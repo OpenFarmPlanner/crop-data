@@ -104,6 +104,16 @@ Bad neighbours:
   not harvest duration.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 11 g, the midpoint of the 8-14 g that [Hortipendium
+  - Rettich (Erwerbsanbau)](https://www.hortipendium.de/Rettich_Erwerbsanbau)
+  and the [Sativa Rheinau - Radies und
+  Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
+  sheet both give.
+- Seed requirement (direct sowing): 0.75 g/m², the midpoint of the 0.5-1.0
+  g/m² in the Sativa sheet.
+- Spacing, source conflict: the Sativa sheet gives about 20 cm between rows
+  and 25 cm in the row, against 25 x 15 cm above. The note keeps its spacing.
+- Yield: still open. Neither source gives a yield per area.
 - Growth duration: 65 days, the middle of the 50-80 day source range; summer
   types are faster, winter types slower.
 - Harvest duration: 14 days, inferred. Summer radishes turn pithy and bolt
@@ -128,9 +138,9 @@ Bad neighbours:
   general crop; their growth and harvest durations differ strongly.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: seed
-  requirement, thousand kernel weight and yield. Region-dependent sowing
-  windows are out of scope.
+  a source exists, spacing. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table combines small radish and large radish in
   one row; it is applied to both. Ambiguous table groups left out:

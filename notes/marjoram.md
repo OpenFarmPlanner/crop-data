@@ -2,6 +2,15 @@
 - Marjoram (`Majoran`) is `Origanum majorana`, grown as an annual herb in
   Central Europe and cut before flowering.
 
+## Sowing & Planting
+- Sowing depth: about 0.5 cm. [Hortipendium - Majoran
+  (Erwerbsanbau)](https://www.hortipendium.de/Majoran_Erwerbsanbau) gives 5-10
+  mm; the Kiepenkerl guide (see `Germination`) calls marjoram a light
+  germinator to be covered by at most 0.5 cm, so the shallow end is used.
+- Spacing: 25-30 cm between rows and 10-15 cm within the row, aiming at about
+  30 plants/m² ([Hortipendium - Majoran
+  (Erwerbsanbau)](https://www.hortipendium.de/Majoran_Erwerbsanbau)).
+
 ## Germination
 - Optimal germination temperature: 16-20 °C
 - Germination time: 10-15 days
@@ -50,11 +59,23 @@
   ground ([Hortipendium - Majoran](https://www.hortipendium.de/Majoran)).
 
 ## Planning Value Derivations
+- Thousand kernel weight: 0.25 g, the midpoint of the 0.2-0.3 g given by
+  [Hortipendium - Majoran
+  (Erwerbsanbau)](https://www.hortipendium.de/Majoran_Erwerbsanbau)
+  (3,330-5,000 seeds per gram).
+- Seed requirement (direct sowing): 0.9 g/m², the midpoint of the 8-10 kg/ha
+  Hortipendium gives for a crop grown for drying.
+- Yield: 1.2 kg/m² of fresh herb, derived. Hortipendium expects 2,000-4,000 kg
+  of dried herb per hectare (0.2-0.4 kg/m²) from two or three cuts, at a
+  fresh-to-dry ratio of 3.5-4.5 to 1. The midpoints (0.3 kg/m² dried x 4) give
+  1.2 kg/m² fresh. Uncertain: it is a field crop for drying, not a
+  fresh-market planting.
 - Harvest duration: 60 days, inferred: three cuts with regrowth of roughly
   four to five weeks between them give about two intervals, or 60 days. Later
   plantings give fewer cuts.
 
 ## Sources
+- [Hortipendium - Majoran (Erwerbsanbau)](https://www.hortipendium.de/Majoran_Erwerbsanbau)
 - [Kiepenkerl - Majoran](https://www.kiepenkerl.de/kulturanleitungen/majoran/)
 - [NaturaDB - Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/)
 - [Hortipendium - Majoran](https://www.hortipendium.de/Majoran)
@@ -62,12 +83,12 @@
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Germination and growth duration: not yet researched.
+- Growth duration: not yet researched.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists. Not yet researched: sowing depth, seed requirement,
-  thousand kernel weight and yield, spacing. Region-dependent sowing windows
-  are out of scope.
+  a source exists. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: growth
+  duration. Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.

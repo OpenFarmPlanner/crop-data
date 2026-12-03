@@ -8,6 +8,11 @@
 - Spacing: about 35 cm between rows and 10 cm within the row ([Biogemüse
   Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+- Sowing depth: about 2 cm ([Sativa Rheinau -
+  Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)).
+  Source conflict: [Hortipendium - Pastinake
+  (Erwerbsanbau)](https://www.hortipendium.de/Pastinake_Erwerbsanbau) gives
+  10-15 mm.
 
 ## Germination
 - Optimal germination temperature: 15-25 °C; minimum: 6 °C
@@ -70,6 +75,21 @@ Bad neighbours:
   Pastinake](https://www.hortipendium.de/Pastinake) favours light, well-draining soils because roots are lifted in late autumn and winter.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 4 g, the midpoint of the 3-5 g given by
+  [Hortipendium - Pastinake
+  (Erwerbsanbau)](https://www.hortipendium.de/Pastinake_Erwerbsanbau) (200-333
+  seeds per gram). Source conflict: the [Sativa Rheinau -
+  Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)
+  sheet gives 2-4 g.
+- Seed requirement (direct sowing): 0.4 g/m², the midpoint of the 0.3-0.5 g/m²
+  in the Sativa sheet. Hortipendium aims at about 25 plants/m².
+- Yield: 5.5 kg/m², the midpoint of the expected yields Hortipendium gives for
+  commercial cultivation: about 600 dt/ha (6 kg/m²) from March sowings and
+  about 500 dt/ha (5 kg/m²) from April sowings.
+- Growth duration, cross-check: Hortipendium gives a culture of about 7-8
+  months, longer than the 180-200 days above.
+- Spacing, cross-check: the Sativa sheet gives 30-40 cm between rows and 10-20
+  cm in the row.
 - Growth duration: 190 days, the middle of the 180-200 day source range.
 - Harvest duration: 120 days, inferred as field storage. One sowing reaches
   harvest size in late autumn and is lifted as needed through winter while the
@@ -79,6 +99,7 @@ Bad neighbours:
   soils or a hard frozen ground shorten it.
 
 ## Sources
+- [Hortipendium - Pastinake (Erwerbsanbau)](https://www.hortipendium.de/Pastinake_Erwerbsanbau)
 - [Sativa Rheinau - Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Echter Pastinak](https://www.naturadb.de/pflanzen/pastinaca-sativa/)
@@ -91,9 +112,9 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: sowing depth, seed
-  requirement, thousand kernel weight and yield. Region-dependent sowing
-  windows are out of scope.
+  a source exists, spacing. Seed weight, seed requirement, yield and sowing
+  depth added on 2026-12-03 from Hortipendium and Sativa Rheinau.
+  Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from the DLR row `Pastinake`.
 - Crop rotation section added on 2026-12-03.
