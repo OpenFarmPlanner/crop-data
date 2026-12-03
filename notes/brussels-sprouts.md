@@ -27,6 +27,13 @@
   for this tall crop. Net cover against cabbage fly, cabbage white, and aphids
   is useful.
 
+## Germination
+- Optimal germination temperature: 18-22 °C; minimum: 8 °C
+- Germination time: 6-12 days
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Rosenkohl`).
+
 ## Harvest & Use
 - Harvest sprouts progressively from the bottom of the stem upward as they
   reach usable size, typically from autumn through winter; pinching out the
@@ -97,6 +104,7 @@
 - Yield and spacing values researched on: 2026-09-22
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: needs review (calendar values inferred; yield, thousand
   kernel weight and sowing depth now source-backed, with the yield conflict
   documented above; no live sync performed).

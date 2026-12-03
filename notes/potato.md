@@ -213,7 +213,8 @@ Bad neighbours:
   and bad, and the potato row lists beetroot as bad; the pair is left
   out. `Kohlgewächse` is not resolved (see `notes/bush-bean.md`).
   Tomato applies to every tomato crop identity in this repository;
-  the other side is not yet recorded in the tomato and kohlrabi notes.
+  The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: needs review (yield and calendar values are
   representative planning values for a mid-early garden crop; two source
   conflicts documented; seed-tuber planting framing is a documented template

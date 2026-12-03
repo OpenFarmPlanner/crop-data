@@ -38,6 +38,14 @@ Recommended handling:
 The crop-species link cannot be set through the sync API token (it is ignored
 on PATCH); this step has to be done in the OpenFarmPlanner UI.
 
+## Germination
+- Optimal germination temperature: 25-28 °C; minimum: 16 °C
+- Germination time: 10-20 days
+- The ProSpecieRara row covers sweet and hot peppers together.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Paprika, Chili`).
+
 ## Planning Value Derivations
 
 - Harvest duration review (2026-12-03): Repeated picking of one planting from
@@ -60,5 +68,6 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
   (`Capsicum annuum`) species. Needs a UI decision; not syncable via token.
 - Harvest duration reviewed on 2026-12-03 (added: 90 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: identity clarified; the structured record is already
   complete, only the crop-species link is open.

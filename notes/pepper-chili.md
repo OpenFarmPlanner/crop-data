@@ -55,6 +55,16 @@
 - Site: full sun, warm, wind-sheltered; nutrient-rich, well-drained soil,
   matching the general warmth/nutrient needs of `Paprika` and `Pfefferoni`.
 
+## Germination
+- Optimal germination temperature: 25-28 °C; minimum: 16 °C
+- Germination time: 10-20 days
+- Source conflict: this note's sowing guidance gives at least 20 °C and an
+  optimum of 25-27 °C; the ProSpecieRara minimum of 16 °C is the lower limit
+  for germination, not a recommended temperature.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Paprika, Chili`).
+
 ## Harvest & Use
 - Harvest from summer into late autumn as pods ripen; pungency and color
   intensify with ripeness, so pods can be picked green (milder, less typical
@@ -175,6 +185,7 @@
 - Yield and spacing values researched on: 2026-09-22
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: needs review (spacing conflicts open; yield left open;
   calendar values inferred; identity/crop-species link is a known open
   question shared with `Pfefferoni`).

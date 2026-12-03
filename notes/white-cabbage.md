@@ -20,6 +20,13 @@
 - Site: full sun, deep nutrient-rich soil, consistent moisture. Net cover
   against cabbage fly, cabbage white, and aphids.
 
+## Germination
+- Optimal germination temperature: 18-22 °C; minimum: 8 °C
+- Germination time: 6-12 days
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Kopfkohl (Rot, Weiss, Wirz)`).
+
 ## Harvest & Use
 - Cut heads when firm. Storage types are harvested in a short autumn window
   before hard frost and keep for weeks to months in a cool cellar.
@@ -59,4 +66,5 @@
   growth duration must be researched separately, not inherited from this value.
 - Harvest duration reviewed on 2026-12-03 (45 -> 21 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: growth duration set for the storage type.

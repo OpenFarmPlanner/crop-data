@@ -46,6 +46,38 @@
   pH of about 6.5-7. Avoid excess nitrogen, which is linked to crown rot and
   leaf-edge burn in different sources. Mature plants tolerate some frost.
 
+## Germination
+- Optimal germination temperature: 20-25 °C; minimum: 12 °C
+- Germination time: not given by the source.
+- Source conflict: this note's sowing guidance says endive germinates best
+  around 16-20 °C and poorly above about 20 °C, while ProSpecieRara gives an
+  optimum of 20-25 °C. Both are kept; the planner field uses the ProSpecieRara
+  range until a third source settles it.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Endivie`).
+
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Florence fennel (`Fenchel`): other; both rows.
+- Leek (`Lauch`, `Porree`): other; both rows.
+- Pole bean (`Stangenbohne`): other; both rows.
+
+Bad neighbours:
+- Kohlrabi: other; Endivien row only.
+- Sweet pepper (`Paprika`): other; Endivien row only.
+- Tomato (`Tomate`): other; Endivien row only.
+
 ## Harvest & Use
 - Cut whole heads/rosettes once filled. Smooth-leaved heads are often
   blanched or self-blanch with age to reduce bitterness; curly-leaved
@@ -272,6 +304,11 @@ merge.
     split and its full sourced comparison remain in git history and in the
     (now superseded) [split migration note](../docs/endive-split-migration.md)
     if that happens.
+- Companion mapping notes: The table also lists `Bohnen` (beans) as bad
+  without saying which; it is left out. Ambiguous table groups left out:
+  `Bohnen`, `Kohlgewächse` (broad groups or unclear identity; see
+  `notes/bush-bean.md`).
+- Germination and companion planting added on 2026-12-03.
 - Public-readiness: needs review before a Phase 2 sync; see
   [the merge migration note](../docs/endive-merge-2026-09-28.md) for the
   required live-record changes (existing separate live records for Glatte

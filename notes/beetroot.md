@@ -143,8 +143,8 @@ Bad neighbours:
 - Germination and companion planting researched on: 2026-11-26
 - Companion conflict: the BUND beetroot row lists potato as both a
   good and a bad neighbour, and the potato row lists beetroot as bad.
-  The pair is left out until another source resolves it. The other
-  side is not yet recorded for kohlrabi and cucumber.
+  The pair is left out until another source resolves it. The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: needs review (calendar values inferred, yield now a
   single documented planning value with a noted source conflict; no live
   sync performed).

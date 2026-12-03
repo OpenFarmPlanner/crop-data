@@ -28,6 +28,39 @@
   adapting row spacing to machinery and prefers dense in-row spacing.
 - Site: sun, deep humus-rich, constantly moist soil.
 
+## Germination
+- Optimal germination temperature: 22-30 °C; minimum: 18 °C
+- Germination time: 10-14 days
+- Light requirement: light germinator (`Lichtkeimer`).
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Sellerie (Knollen-/Stangen-)`).
+
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Bush bean (`Buschbohne`): other; both rows.
+- Cucumber (`Gurke`): other; both rows.
+- Kohlrabi: other; both rows.
+- Head lettuce (`Kopfsalat`): other; Sellerie row only.
+- Leek (`Lauch`, `Porree`): other; both rows.
+- Spinach (`Spinat`): other; both rows.
+- Pole bean (`Stangenbohne`): other; both rows.
+- Tomato (`Tomate`): other; both rows.
+
+Bad neighbours:
+- Potato (`Kartoffel`): other; both rows.
+- Sweet corn (`Mais`): other; both rows.
+
 ## Harvest & Use
 - Cut whole plants or outer stalks once stalks are full length; harvest from
   about June to October depending on type and planting date.
@@ -104,5 +137,9 @@
   confirmed qualitatively by Hortipendium but no kg/ha figure was found.
 - Yield and spacing values researched on: 2026-09-22 (yield, sowing depth and
   thousand kernel weight now source-backed, documented above)
+- Companion mapping notes: The table says `Sellerie` without separating
+  celeriac and celery; it is applied to both. Ambiguous table groups left out:
+  `Kohlgewächse` (broad groups or unclear identity; see `notes/bush-bean.md`).
+- Germination and companion planting added on 2026-12-03.
 - Public-readiness: needs review; calendar values are planning values; yield,
   sowing depth and thousand kernel weight now source-backed.

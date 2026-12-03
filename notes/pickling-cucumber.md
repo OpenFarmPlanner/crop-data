@@ -177,8 +177,8 @@ Bad neighbours:
 - Companion mapping questions: the BUND table says `Gurken` without
   separating pickling and slicing cucumber; it is applied to pickling
   cucumber here, and snake cucumber stays open. `Kohlgewächse` is not
-  resolved (see `notes/bush-bean.md`). The other side is not yet
-  recorded for sweet pepper and pumpkin.
+  resolved (see `notes/bush-bean.md`). The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Harvest duration re-researched on 2026-12-03 (45 -> 75 days; see
   `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; growth duration rests on a single regional

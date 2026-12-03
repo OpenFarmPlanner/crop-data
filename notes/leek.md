@@ -165,8 +165,8 @@ Bad neighbours:
 - Germination and companion planting researched on: 2026-11-26
 - Companion mapping questions: `Kohlgewächse` is not resolved (see
   `notes/bush-bean.md`); pole bean has no confirmed crop note here
-  yet. The other side is not yet recorded for tomato, kohlrabi,
-  endive and sweet pepper.
+  yet. The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; calendar values are inferred compromise

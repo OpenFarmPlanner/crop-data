@@ -20,6 +20,14 @@
 - Site: full sun, warm, wind-sheltered, ideally under cover; rich, well-drained
   soil.
 
+## Germination
+- Optimal germination temperature: 22-28 °C; minimum: 18 °C
+- Germination time: 6-30 days
+- Young plants should never be exposed to less than about 10 °C.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Aubergine`).
+
 ## Harvest & Use
 - Pick fruit while the skin is still glossy, over a long summer-to-autumn
   window under good conditions.
@@ -52,5 +60,6 @@
 - Open mapping questions: none outstanding for the structured fields.
 - Harvest duration reviewed on 2026-12-03 (added: 75 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: seed weight added; the rest of the record was already
   complete.

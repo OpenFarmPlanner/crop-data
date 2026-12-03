@@ -129,7 +129,7 @@ Bad neighbours:
   (`Zichoriensalat`, `Chicoree`) as good; the group is broad and was
   left out except endive, which the BUND table names separately. The
   tables say `Fenchel`; in a vegetable table this is read as Florence
-  fennel, not herb fennel. The other side is not yet recorded for
-  endive and sweet pepper.
+  fennel, not herb fennel. The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: general crop created; seed weight now
   source-backed.

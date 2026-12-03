@@ -35,6 +35,15 @@
   2 cm; garden sources 30-40 cm x 2-3 cm) gives small roots and lower yields.
 - Site: sun, deep loose humus-rich soil, even moisture.
 
+## Germination
+- Optimal germination temperature: 18-25 °C; minimum: 3 °C
+- Germination time: 15-25 days
+- This note's earlier Hortipendium figures (about 45 days at 5 °C, 25 days at
+  12 °C and 12 days at 20 °C) agree with the slow ProSpecieRara range.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Wurzelpetersilie`).
+
 ## Harvest & Use
 - Harvest from about October to December when roots are fully developed; roots
   are frost-hardy and may be lifted as needed (field storage) or lifted before
@@ -108,4 +117,5 @@
   ("Wurzelpetersilie", synonym "Hamburg parsley") is a deliberate decision.
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: needs review

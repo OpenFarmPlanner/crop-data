@@ -42,6 +42,14 @@
   incorporation before planting and additional feeding during flowering and
   fruit set.
 
+## Germination
+- Optimal germination temperature: 20-30 °C; minimum: 18 °C
+- Germination time: 7-14 days
+- Young plants should never be exposed to less than about 10 °C.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Melone`).
+
 ## Harvest & Use
 - Cantaloup-Typ: typically detaches ("slips") from the stem at full ripeness
   and develops a strong, sweet aroma; harvest duration from late summer into
@@ -133,6 +141,7 @@
   carried into that variety's Short Description. Thousand kernel weight was
   searched for but no source giving a gram figure for `Cucumis melo` seed was
   found; left open.
+- Germination added on 2026-12-03.
 - Public-readiness: identity and grouping decision documented; growth
   duration, harvest duration, propagation duration and yield are set as
   representative planning values (types differ, see `Planning Value

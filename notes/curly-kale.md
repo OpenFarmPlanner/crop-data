@@ -30,6 +30,13 @@
   supply. High nutrient demand. Net cover against cabbage fly and caterpillars
   is useful.
 
+## Germination
+- Optimal germination temperature: 18-22 °C; minimum: 3 °C
+- Germination time: 6-12 days
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Federkohl`).
+
 ## Harvest & Use
 - Harvest from October through winter into spring; leaves are commonly
   harvested progressively from the bottom of the plant upward, and quality is
@@ -122,6 +129,7 @@
 - Yield and spacing values researched on: 2026-09-22
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: needs review (calendar values are inferred planning
   values; yield and thousand kernel weight now source-backed; no live sync
   performed).

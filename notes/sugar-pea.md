@@ -17,6 +17,15 @@
 - Site: sun to light shade; cool, moisture-retentive, not freshly manured
   soil. Provide support.
 
+## Germination
+- Optimal germination temperature: 15-20 °C; minimum: 6 °C
+- Germination time: 8-14 days
+- `Kefe` is the Swiss name for sugar and snow peas, so the row covers this
+  crop.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Erbse/Kefe`).
+
 ## Harvest & Use
 - Pick pods young while flat and tender (snow pea) or just as peas swell (snap
   pea), repeatedly over a few weeks.
@@ -77,5 +86,6 @@
 - Open mapping questions: none outstanding for the structured fields.
 - Harvest duration reviewed on 2026-12-03 (added: 21 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

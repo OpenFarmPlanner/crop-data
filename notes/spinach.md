@@ -106,8 +106,7 @@ Bad neighbours:
 - Germination and companion planting researched on: 2026-11-26
 - Companion mapping questions: `Rüben` (good) is ambiguous and was
   left out; read as beets it would contradict the beetroot entry.
-  `Kohlgewächse` is not resolved (see `notes/bush-bean.md`). The
-  other side is not yet recorded for tomato, kohlrabi and Swiss
-  chard.
+  `Kohlgewächse` is not resolved (see `notes/bush-bean.md`). The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: calendar values inferred; seed weight set from a
   seed-count chart.

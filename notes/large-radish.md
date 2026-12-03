@@ -11,6 +11,34 @@
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing; sowing date depends on
   type).
 
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Bush bean (`Buschbohne`): other; both rows.
+- Pea (`Erbse`): other; both rows.
+- Strawberry (`Erdbeere`): other; both rows.
+- Nasturtium (`Kapuzinerkresse`): other; Radieschen/Rettich row only.
+- Kohlrabi: other; both rows.
+- Head lettuce (`Kopfsalat`): other; both rows.
+- Swiss chard (`Mangold`): other; both rows.
+- Carrot (`Möhre`, `Karotte`): other; both rows.
+- Leaf lettuce (`Pflücksalat`): other; both rows.
+- Spinach (`Spinat`): other; both rows.
+- Pole bean (`Stangenbohne`): other; both rows.
+- Tomato (`Tomate`): other; both rows.
+
+Bad neighbours:
+- Cucumber (`Gurke`): other; both rows.
+
 ## Harvest & Use
 - Harvest duration: 14 days per sowing for summer types (see derivations).
 - Late types are lifted in late autumn and can be stored for several months in
@@ -41,4 +69,9 @@
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
+- Companion mapping notes: The table combines small radish and large radish in
+  one row; it is applied to both. Ambiguous table groups left out:
+  `Kohlgewächse`, `Petersilie` (broad groups or unclear identity; see
+  `notes/bush-bean.md`).
+- Companion planting added on 2026-12-03.
 - Public-readiness: needs review (partial note).

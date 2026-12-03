@@ -156,7 +156,7 @@ Bad neighbours:
 - Companion mapping questions: the table says `Sellerie` without
   separating celeriac and celery; it is applied to celeriac here, and
   celery stays open. `Kohlgewächse` is not resolved (see
-  `notes/bush-bean.md`). The other side is not yet recorded for
-  tomato, kohlrabi and cucumber.
+  `notes/bush-bean.md`). The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: needs review (harvest duration inferred; yield, sowing
   depth and nutrient demand now source-backed).

@@ -25,6 +25,18 @@
   Derivations`), depending on intended leaf size.
 - Site: sunny; calcareous, loamy soil is sufficient; undemanding otherwise.
 
+## Germination
+- Optimal germination temperature: 15-18 °C; minimum: 5 °C
+- Germination time: 8-14 days
+- Germination is inhibited from about 20 °C.
+- Source conflict: this note earlier cited about 18-22 days at 18-20 °C;
+  ProSpecieRara gives 8-14 days with an optimum of 15-18 °C. The difference
+  may come from the warmer temperature, which the ProSpecieRara row says
+  inhibits germination.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Nüsslisalat, Feldsalat`).
+
 ## Harvest & Use
 - Harvest whole rosettes once filled; frost-tolerant varieties can be
   harvested through winter and into early spring in mild spells.
@@ -132,6 +144,7 @@
   Thousand kernel weight is open at the general level.
 - Harvest duration reviewed on 2026-12-03 (60 -> 30 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is an uncertain derived value; seed weight open at the
   general level; nutrient demand and botanical family are now decided with

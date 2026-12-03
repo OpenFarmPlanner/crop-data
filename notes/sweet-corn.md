@@ -9,6 +9,28 @@
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Mais`).
 
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Cucumber (`Gurke`): other; Mais row only.
+- Potato (`Kartoffel`): other; Mais row only.
+- Head lettuce (`Kopfsalat`): other; both rows.
+- Pumpkin (`Kürbis`): other; both rows.
+- Melon (`Melone`): other; Mais row only.
+
+Bad neighbours:
+- Beetroot (`Rote Bete`): other; both rows.
+- Celery or celeriac (`Sellerie`): other; both rows.
+
 ## Harvest & Use
 - Harvest duration: 7 days per planting. Cobs are picked at milk ripeness,
   when a pricked kernel gives milky sap and the silks have turned brown
@@ -35,4 +57,8 @@
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
+- Companion mapping notes: The table says `Mais`; in a vegetable table this is
+  read as sweet corn. Companion conflict: the table lists `Tomaten` as both
+  good and bad for this crop across its rows; left out until resolved.
+- Companion planting added on 2026-12-03.
 - Public-readiness: needs review (partial note).

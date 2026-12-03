@@ -20,6 +20,13 @@
 - Site: full sun, deep moisture-retentive soil. Winter types with protection
   can stand into February.
 
+## Germination
+- Optimal germination temperature: 22-28 °C; minimum: 12 °C
+- Germination time: not given by the source.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Radicchio`).
+
 ## Harvest & Use
 - Cut heads once the heart has fully coloured and feels firm, from autumn
   onward. Winter types are harvested gradually through the cold season.
@@ -81,5 +88,6 @@
   not a direct source figure.
 - Harvest duration re-researched on 2026-12-03 (30 -> 21 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
 - Public-readiness: calendar values inferred and seed weight set;
   yield is now a derived planning value with a documented basis.

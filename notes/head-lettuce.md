@@ -218,8 +218,7 @@ Bad neighbours:
 - Companion mapping questions: the table names `Kopfsalat` and
   `Pflücksalat` separately; only the `Kopfsalat` row is used here.
   `Zichoriensalat` (chicory salads) and `Rüben` are ambiguous and were
-  left out. Parsley and `Kohlgewächse` are not resolved. The other
-  side is not yet recorded for tomato, cucumber, kohlrabi, Florence
-  fennel and the parsley notes.
+  left out. Parsley and `Kohlgewächse` are not resolved. The other side of each pair is now recorded in the partner notes
+  (2026-12-03), except the parsley notes.
 - Public-readiness: needs review; calendar values are inferred; yield is a
   derived planning value.

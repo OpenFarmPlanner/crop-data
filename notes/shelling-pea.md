@@ -142,8 +142,8 @@ Bad neighbours:
   Companion mapping questions: the table says `Erbsen` without
   separating shelling pea and sugar pea; it is applied to shelling pea
   only, and sugar pea stays open. `Kohlgewächse` and `Rüben` are not
-  resolved (see `notes/bush-bean.md`). The other side is not yet
-  recorded for tomato, kohlrabi, Florence fennel and pumpkin.
+  resolved (see `notes/bush-bean.md`). The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: needs review; thousand kernel weight is intentionally left
   open pending variety-level data. Growth duration, harvest duration and yield
   are set as mid-season planning values.
