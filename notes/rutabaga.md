@@ -24,6 +24,16 @@
 - Site: sun; humus-rich, loamy soil that holds moisture well. Net cover
   against cabbage fly and flea beetles is useful while plants are young.
 
+## Germination
+- Germination temperature: about 15 °C (retailer seed-packet data; a single
+  value, recorded as both ends of the optimal range)
+- Germination time: 7-10 days (retailer seed-packet data)
+- Sowing depth: about 1 cm (retailer seed-packet data)
+- Source: [Gärtnerei Jungepflanzen.de - Kohlrübe/Steckrübe
+  Wilhelmsburger](https://www.jungepflanzen.de/kohlruebe-steckruebe-wilhelmsburger-500-samen-5033),
+  for the variety `Wilhelmsburger`. Retailer data, not a cultivation or trial
+  source; replace when a better source is found.
+
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
@@ -108,6 +118,7 @@
   (350-400 seeds per gram, cross-checking to about 2.5-2.9 g).
 
 ## Sources
+- [Gärtnerei Jungepflanzen.de - Kohlrübe/Steckrübe Wilhelmsburger](https://www.jungepflanzen.de/kohlruebe-steckruebe-wilhelmsburger-500-samen-5033)
 - [NaturaDB - Kohlrübe](https://www.naturadb.de/pflanzen/brassica-napus-subsp-rapifera/)
 - [Bio-Gärtner - Steckrübe](https://www.bio-gaertner.de/Pflanzen/Steckruebe)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
@@ -134,8 +145,7 @@
   `docs/harvest-duration-audit.md`).
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
+- Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

@@ -21,6 +21,15 @@
 - Spacing: about 25-30 cm each way.
 - Site: full sun, well-drained soil; wind-sheltered so stems stay straight.
 
+## Germination
+- Optimal germination temperature: 16-20 °C (retailer seed-packet data)
+- Germination time: 7-14 days (retailer seed-packet data)
+- Sowing depth: 0.5-1 cm (retailer seed-packet data)
+- Source: [HORNBACH - FloraSelf Strohblume
+  Mischung](https://www.hornbach.at/p/blumensamen-floraself-strohblume-mischung/12011222/).
+  Retailer data, not a cultivation or trial source; replace when a better
+  source is found.
+
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
@@ -62,6 +71,7 @@
   it that way.
 
 ## Sources
+- [HORNBACH - FloraSelf Strohblume Mischung](https://www.hornbach.at/p/blumensamen-floraself-strohblume-mischung/12011222/)
 - [NaturaDB - Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
 - [Xerochrysum bracteatum - Wikipedia](https://en.wikipedia.org/wiki/Xerochrysum_bracteatum)
 
@@ -75,8 +85,7 @@
   `docs/harvest-duration-audit.md`).
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
+- Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

@@ -31,6 +31,15 @@
 - Site: sunny to partially shaded; moist, nutrient-rich soil is supported by
   the `Green in Snow` supplier sources.
 
+## Germination
+- Optimal germination temperature: 10-25 °C (retailer seed-packet data)
+- Germination time: 6-12 days (retailer seed-packet data)
+- Sowing depth: 1-1.5 cm (retailer seed-packet data)
+- Source: [Gartenversandhaus - Blattsenf Red
+  Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant).
+  Retailer data, not a cultivation or trial source; replace when a better
+  source is found.
+
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB - Brauner
@@ -97,6 +106,7 @@
   set.
 
 ## Sources
+- [Gartenversandhaus - Blattsenf Red Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant)
 - [NaturaDB - Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)
 - [ReinSaat - Green in Snow](https://www.reinsaat.at/shop/EN/salate/asiasalate/gruen_im_schnee/)
 - [ReinSaat - Asian greens category](https://www.reinsaat.at/shop/DE/salate/asiasalate/)
@@ -115,8 +125,7 @@
   `docs/harvest-duration-audit.md`).
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
+- Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
