@@ -63,6 +63,9 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Kürbis`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown 3-4 cm deep
+  ([Sativa Rheinau -
+  Kürbis](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kuerbis.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -109,6 +112,8 @@ Good neighbours:
 Bad neighbours:
 - Cucumber (`Gurke`): other; Kürbis row only.
 - Tomato (`Tomate`): other; Kürbis row only.
+- Potato (`Kartoffel`): other; Sativa Rheinau pumpkin sheet.
+- Zucchini (`Zucchetti`): other; Sativa Rheinau pumpkin sheet.
 
 ## Harvest & Use
 - Harvest from late summer into autumn once fruits are fully ripe (skin
@@ -177,6 +182,7 @@ Bad neighbours:
   gives a window in days. Four weeks is a plausible planning value.
 
 ## Sources
+- [Sativa Rheinau - Kürbis](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kuerbis.html)
 - [LfL Bayern - Gurken und Zucchini: Krankheiten und Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
 - [ReinSaat - Edible Pumpkins/Squash (category)](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/)
 - [onfarming.at - Kürbis: Sorten, Anbau und Kulturführung](https://www.onfarming.at/inhalt/sortiment-ratgeber/ratgeber/landwirte/ackerbau/aussaat/kurbis-sorten-anbau-und-kulturfuhrung)
@@ -212,6 +218,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review; calendar values, yield and spacing are
   documented planning compromises given type diversity; thousand kernel
   weight is intentionally left open.

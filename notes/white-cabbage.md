@@ -86,6 +86,9 @@ Bad neighbours:
   before hard frost and keep for weeks to months in a cool cellar.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 4.0 g, the midpoint of the 3-5 g thousand kernel
+  mass (200-330 seeds per gram) given by [Hortipendium - Weißkohl
+  (Erwerbsanbau)](https://www.hortipendium.de/Weißkohl_Erwerbsanbau).
 
 - Harvest duration review (2026-12-03): Single harvest with some field
   holding: market cabbage is cut when the heads are firm, and the first split
@@ -107,6 +110,7 @@ Bad neighbours:
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [Hortipendium - Weißkohl (Erwerbsanbau)](https://www.hortipendium.de/Weißkohl_Erwerbsanbau)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Weiss- und Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
@@ -129,4 +133,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: growth duration set for the storage type.

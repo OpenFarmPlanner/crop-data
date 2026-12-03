@@ -134,6 +134,10 @@ Bad neighbours:
   relying on this general note's single representative values.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 7 g, the midpoint of the 6-8 g thousand kernel mass
+  (125-166 seeds per gram) given by [Hortipendium - Chili
+  (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau). The table
+  covers all five cultivated `Capsicum` species together.
 
 - Harvest duration review (2026-12-03): One planting is picked from summer
   until cold nights stop ripening, so the season length is the per-planting
@@ -206,6 +210,7 @@ Bad neighbours:
   with variety-specific figures where available.
 
 ## Sources
+- [Hortipendium - Chili (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau)
 - [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
@@ -248,6 +253,8 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Water need added on 2026-12-03 from NaturaDB.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: needs review (spacing conflicts open; yield left open;
   calendar values inferred; identity/crop-species link is a known open
   question shared with `Pfefferoni`).

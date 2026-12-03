@@ -127,6 +127,10 @@ Bad neighbours:
 - Ornamental pumpkin (`Zierkürbis`): competition for space, light, water or
   nutrients; Plantura pumpkin page only (partner side added 2026-12-03;
   retailer garden magazine, gardening tradition).
+- Sweet pepper (`Paprika`): other; Sativa Rheinau potato sheet.
+- Eggplant (`Aubergine`): other; Sativa Rheinau potato sheet.
+- Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau beetroot sheet only
+  (partner side added 2026-12-03).
 
 ## Harvest & Use
 - Harvest timing depends on maturity group: very early varieties from about
@@ -210,6 +214,8 @@ Bad neighbours:
   reuse.
 
 ## Sources
+- [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
+- [Sativa Rheinau - Kartoffel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kartoffel.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [NaturaDB - Kartoffel](https://www.naturadb.de/pflanzen/solanum-tuberosum/)
 - [Plantura - Kartoffeln pflanzen: Richtig vorkeimen & setzen](https://www.plantura.garden/gemuese/kartoffeln/kartoffeln-pflanzen)

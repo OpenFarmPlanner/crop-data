@@ -75,11 +75,16 @@ Good neighbours:
 - Zucchini: other; DLR zucchini row only.
 - Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
   side added 2026-12-03).
+- Chinese cabbage (`Chinakohl`): other; Sativa Rheinau carrot sheet.
+- Sage (`Salbei`): other; Sativa Rheinau carrot sheet.
+- Head lettuce (`Kopfsalat`): other; Sativa Rheinau head lettuce sheet only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Coriander (`Koriander`): shares pests or diseases; Plantura coriander page
   only (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+- Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau carrot sheet.
 
 ## Harvest & Use
 - Harvest duration: 30 days per sowing (see derivations).
@@ -98,6 +103,8 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
+- [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)

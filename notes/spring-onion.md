@@ -124,6 +124,11 @@ is not listed.
   `fistulosum` framing by default.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 2.25 g, the midpoint of the 2-2.5 g thousand kernel
+  mass (400-500 seeds per gram) given by [Hortipendium - Bundzwiebeln
+  (Erwerbsanbau)](https://www.hortipendium.de/Bundzwiebel). The page covers
+  bunching onions of both `Allium fistulosum` (most of them) and `Allium
+  cepa`.
 - Growth duration: 70 days, counted from direct sowing to the first usable
   harvest. Source basis: [Plantura](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
   and the [Samen.de](https://samen.de/blog/der-richtige-zeitpunkt-fuer-die-aussaat-von-lauchzwiebeln.html)
@@ -176,6 +181,7 @@ is not listed.
   confirmed value; this is an open mapping question, not a resolved fact.
 
 ## Sources
+- [Hortipendium - Bundzwiebeln (Erwerbsanbau)](https://www.hortipendium.de/Bundzwiebel)
 - [beetfreunde - Winterheckzwiebel 'Satschen'](https://www.beetfreunde.de/produkt/winterheckzwiebel-satschen/)
 - [NaturaDB - Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
@@ -207,6 +213,8 @@ is not listed.
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

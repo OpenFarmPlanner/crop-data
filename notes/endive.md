@@ -56,6 +56,9 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Endivie`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown 1-2 cm deep
+  ([Sativa Rheinau -
+  Endivien](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/endivien.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -275,6 +278,7 @@ merge.
   which lists "Endivie" as Mittelzehrer without separating leaf types.
 
 ## Sources
+- [Sativa Rheinau - Endivien](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/endivien.html)
 - [NaturaDB - Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/)
 - [Sperli - Endivien Kulturanleitung](https://www.sperli.de/anbauexperte/kulturanleitung-endivien/)
 - [Plantura - Endiviensalat Pflanzenportrait](https://www.plantura.garden/gemuese/endiviensalat/endiviensalat-pflanzenportrait)
@@ -346,6 +350,8 @@ merge.
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review before a Phase 2 sync; see
   [the merge migration note](../docs/endive-merge-2026-09-28.md) for the
   required live-record changes (existing separate live records for Glatte

@@ -21,16 +21,24 @@
 - Optimal germination temperature: 10-20 °C; minimum: 2 °C
 - Germination time: 6-15 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing; spring and late-summer sowings).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2 cm deep
+  ([Sativa Rheinau -
+  Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)).
+- Source conflict: the Sativa Rheinau sheet gives germination at 18-22 °C
+  within 6 days; the ProSpecieRara range above is kept because it is the one
+  source used for the planner fields.
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
 - Water need: medium, from [NaturaDB -
   Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/) (`frisch`).
-- Winter hardiness: open. Autumn sowings overwinter in the field (see above),
-  but no source in this note gives a frost limit or a hardiness class;
+- Winter hardiness: hardy. The [Sativa Rheinau -
+  Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
+  sheet says spinach plants are not frost-sensitive, and autumn sowings
+  overwinter in the field (see above). No source gives a frost limit;
   [NaturaDB - Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)
-  describes spinach as a winter vegetable without a hardiness rating.
+  describes spinach as a winter vegetable without a rating.
 - Pests and diseases: the [Hortipendium - Spinat
   Erwerbsanbau](https://www.hortipendium.de/Spinat_Erwerbsanbau) page names
   downy mildew, Rhizoctonia, and beet fly (leaf miner). Listed as named by the
@@ -78,6 +86,8 @@ Good neighbours:
   side added 2026-12-03).
 - Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
   only (partner side added 2026-12-03).
+- Leek (`Lauch`): other; Sativa Rheinau spinach sheet only.
+- Eggplant (`Aubergine`): other; Sativa Rheinau spinach sheet only.
 - Spring onion (`Lauchzwiebel`): other; Plantura spring onion page only
   (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
@@ -118,9 +128,13 @@ Bad neighbours:
   about 50-80 seeds per gram, i.e. roughly 12-20 g per thousand
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
   12 g is at the lower, small-seeded end; round-seeded types can be heavier.
+  Source conflict: the [Sativa Rheinau -
+  Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
+  sheet gives 8-10 g, lighter than the seed-count chart.
 - Propagation duration: left empty. Spinach is direct sown.
 
 ## Sources
+- [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [NaturaDB - Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)
 - [Hortipendium - Spinat Erwerbsanbau](https://www.hortipendium.de/Spinat_Erwerbsanbau)
@@ -151,5 +165,9 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Winter hardiness, light requirement and two neighbours (leek, eggplant)
+  added on 2026-12-03 from the Sativa Rheinau spinach sheet, which also names
+  beans and cabbages as good neighbours (broad groups, not listed) and
+  confirms chard and beetroot as bad neighbours.
 - Public-readiness: calendar values inferred; seed weight set from a
   seed-count chart.

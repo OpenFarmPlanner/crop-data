@@ -72,7 +72,6 @@ Good neighbours:
 - Bush bean (`Buschbohne`): other; both rows.
 - Cucumber (`Gurke`): other; both rows.
 - Kohlrabi: other; both rows.
-- Head lettuce (`Kopfsalat`): other; Sellerie row only.
 - Leek (`Lauch`, `Porree`): other; both rows.
 - Spinach (`Spinat`): other; both rows.
 - Pole bean (`Stangenbohne`): other; both rows.
@@ -87,6 +86,7 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
+- Zucchini (`Zucchetti`): other; Sativa Rheinau celery sheet.
 
 Bad neighbours:
 - Potato (`Kartoffel`): other; both rows.
@@ -94,6 +94,13 @@ Bad neighbours:
 - Coriander (`Koriander`): shares pests or diseases; Plantura coriander page
   only (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+
+Left out, source conflict: the BUND table lists head lettuce and celery
+(`Sellerie`) as good neighbours in the celery row only, while the [Sativa
+Rheinau -
+Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
+sheet calls celery unsuitable next to head lettuce. The pair between head
+lettuce and this crop stays out until the conflict is resolved.
 
 ## Harvest & Use
 - Cut whole plants or outer stalks once stalks are full length; harvest from
@@ -153,6 +160,8 @@ Bad neighbours:
   conflict is documented there.
 
 ## Sources
+- [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
+- [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)

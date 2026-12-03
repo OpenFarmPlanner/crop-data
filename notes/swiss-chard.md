@@ -41,6 +41,9 @@
 - Source conflict: this note earlier gave about 4-10 days at 14-18 °C
   soil temperature without a recorded source. The ProSpecieRara values
   are used because they are traceable.
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2 cm deep
+  ([Sativa Rheinau -
+  Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -53,6 +56,11 @@
   ([Purdue Extension - Indiana Vegetable Planting Calendar
   (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)).
   Garden sources report regrowth in spring after milder winters.
+  The [Sativa Rheinau -
+  Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
+  sheet separates the types: cut chard (`Schnittmangold`) is hardy, while
+  stalk chard (`Stielmangold`) freezes in winter. The general value stays `not
+  hardy` because this note covers both types.
 - Pests and diseases: the [Hortipendium - Mangold
   Erwerbsanbau](https://www.hortipendium.de/Mangold_Erwerbsanbau) page names
   Cercospora leaf spot (`Cercospora beticola`), downy mildew, and bacterial
@@ -90,10 +98,14 @@ Good neighbours:
 - The same four neighbours also appear in the [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf) table (2006).
 - White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
   (partner side added 2026-12-03).
+- Parsnip (`Pastinake`): other; Sativa Rheinau parsnip sheet only (partner
+  side added 2026-12-03).
 
 Bad neighbours:
 - Spinach (`Spinat`): other; spinach row only. Both are Amaranthaceae;
   the source gives no reason, so a shared-pest reason is not assumed.
+- Black salsify (`Schwarzwurzel`): other; Sativa Rheinau chard sheet.
+- Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau chard sheet.
 
 ## Harvest & Use
 - Leaf/cut chard is harvested repeatedly by cutting outer leaves or a third
@@ -162,6 +174,8 @@ Bad neighbours:
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [Sativa Rheinau - Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)
+- [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [Gartenberatung - Kultur- und Anzuchtdaten Mangold](https://www.gartenberatung.de/gemuese/blattgemuese/Kultur-Anzuchtdaten-Mangold.htm)
 - [Plantura - Mangold anbauen](https://www.plantura.garden/gemuese/mangold/mangold-anbauen)
@@ -195,6 +209,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review; type-split question is open; yield is an
   uncertain derived value; sowing depth and nutrient demand are now decided
   with sources.

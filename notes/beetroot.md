@@ -28,6 +28,9 @@
 - Optimal germination temperature: 16-22 °C; minimum: 2 °C
 - Germination time: 10-20 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Rande, Rote Bete`; direct sowing or transplants).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown 1-2 cm deep
+  ([Sativa Rheinau - Randen/Rote
+  Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -39,6 +42,10 @@
 - Winter hardiness: not hardy; harvest before frost ([Gartenakademie
   Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
   Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
+  Source conflict: the [Sativa Rheinau - Randen/Rote
+  Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
+  sheet says the plants also tolerate frost, without a limit. The
+  Gartenakademie value is kept.
 - Pests and diseases: the [ISIP - Gemüse-Broschüre 2026, Kapitel 9
   Wurzelgemüse](https://www.isip.de/resource/blob/858120/9c6e50a42b4508f871c956b0a787bf89/isip-gemuese-broschuere-2026-kapitel09-wurzelgemuese-data.pdf)
   lists Pythium damping-off and root rot (`Wurzelbrand`), downy mildew,
@@ -81,6 +88,7 @@ Good neighbours:
 - Coriander (`Koriander`): repels or lures away pests; Plantura coriander page
   only (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+- Tomato (`Tomate`): other; Sativa Rheinau beetroot sheet.
 
 Bad neighbours:
 - Leek (`Lauch`, `Porree`): other; both rows.
@@ -88,6 +96,11 @@ Bad neighbours:
 - Spinach (`Spinat`): other; spinach row only. Spinach and beetroot
   are both Amaranthaceae; the source gives no reason, so a
   shared-pest reason is not assumed.
+- Carrot (`Möhre`, `Karotte`): other; Sativa Rheinau carrot sheet only
+  (partner side added 2026-12-03).
+- Swiss chard (`Mangold`): other; Sativa Rheinau chard sheet only (partner
+  side added 2026-12-03).
+- Potato (`Kartoffel`): other; Sativa Rheinau beetroot sheet.
 
 ## Harvest & Use
 - Harvest from about 5-6 weeks after sowing for baby beets, through 3-4 months
@@ -151,6 +164,9 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
+- [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
+- [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [ISIP - Gemüse-Broschüre 2026, Kapitel 9 Wurzelgemüse](https://www.isip.de/resource/blob/858120/9c6e50a42b4508f871c956b0a787bf89/isip-gemuese-broschuere-2026-kapitel09-wurzelgemuese-data.pdf)
@@ -185,6 +201,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review (calendar values inferred, yield now a
   single documented planning value with a noted source conflict; no live
   sync performed).

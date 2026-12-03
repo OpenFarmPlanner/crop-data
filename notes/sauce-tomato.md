@@ -45,6 +45,9 @@
 - Germination time: 10-15 days
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (row for tomato; applies to all tomato types).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau -
+  Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -108,6 +111,10 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Chives (`Schnittlauch`): other; Plantura chives page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
+- Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau beetroot sheet only
+  (partner side added 2026-12-03).
+- Basil (`Basilikum`): other; Sativa Rheinau tomato sheet.
+- Sweet corn (`Mais`): other; Sativa Rheinau tomato sheet.
 
 Bad neighbours:
 - Potato (`Kartoffel`): shares pests or diseases; both rows. Late blight
@@ -126,6 +133,9 @@ Bad neighbours:
   2026-12-03).
 - Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
   2026-12-03).
+- Cucumber (`Gurke`): other; Sativa Rheinau cucumber sheet only (partner side
+  added 2026-12-03).
+
 ## Harvest & Use
 - Harvest when fully colored and firm; fruit is typically picked loose
   rather than on the truss for processing.
@@ -139,6 +149,10 @@ Bad neighbours:
 - Long fruit clusters (trusses of 7-12 fruits) are typical for this class.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 3.25 g, the midpoint of the 2.5-4.0 g thousand
+  kernel mass (350-500 seeds per gram) given by [Hortipendium - Tomate
+  (Erwerbsanbau)](https://www.hortipendium.de/Tomate_Erwerbsanbau) for tomato
+  in general; no type-specific figure was found.
 
 - Harvest duration review (2026-12-03): One planting is picked from the first
   ripe fruit until frost; paste types concentrate ripening, so the shorter
@@ -180,6 +194,10 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
+- [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
+- [Sativa Rheinau - Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
+- [Hortipendium - Tomate (Erwerbsanbau)](https://www.hortipendium.de/Tomate_Erwerbsanbau)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [ReinSaat - Tomatoes/Paradeiser category page](https://www.reinsaat.at/shop/EN/tomaten_paradeiser/)
 - [saemereien.ch - Romatomate Bolstar Sensatica](https://www.saemereien.ch/tomatensamen-kaufen-roma-tomate-bolstar-sensatica-lycopersicon-esculentum-tomatensamen)
@@ -223,4 +241,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: ready

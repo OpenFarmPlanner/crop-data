@@ -63,6 +63,8 @@ Good neighbours:
 - Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
   (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+- Tomato (`Tomate`): other; Sativa Rheinau tomato sheet only (partner side
+  added 2026-12-03).
 
 Bad neighbours:
 - Beetroot (`Rote Bete`): other; both rows.
@@ -82,6 +84,7 @@ Bad neighbours:
   of one planting. Extra-sweet hybrids keep their quality somewhat longer.
 
 ## Sources
+- [Sativa Rheinau - Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Sativa Rheinau - Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)
 - [NaturaDB - Mais](https://www.naturadb.de/pflanzen/zea-mays/)

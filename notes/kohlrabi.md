@@ -92,6 +92,8 @@ Good neighbours:
 - Black salsify (`Schwarzwurzel`): other; both rows.
 - Asparagus (`Spargel`): other; both rows.
 - Pumpkin (`Kürbis`): other; pumpkin row only.
+- Celery (`Stangensellerie`): other; Sativa Rheinau celery sheet only (partner
+  side added 2026-12-03).
 
 Bad neighbours:
 - Endive (`Endivie`): other; endive row only.
@@ -141,6 +143,7 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Kohlrabi](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)

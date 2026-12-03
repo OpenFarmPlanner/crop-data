@@ -34,6 +34,10 @@
 - Germination time: 7-14 days
 - Light requirement: light germinator (`Lichtkeimer`); seed is covered
   only lightly (0-0.5 cm).
+- Source conflict: the [Sativa Rheinau -
+  Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
+  sheet calls head lettuce a dark germinator (`Dunkelkeimer`) sown about 1 cm
+  deep. The light-germinator entry above is kept; the conflict is open.
 - Germination is inhibited at high temperatures: no germination above
   about 18 °C. Summer sowings therefore need cool, shaded conditions.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf).
@@ -95,7 +99,6 @@ Good neighbours:
 - Asparagus (`Spargel`): other; both rows.
 - Rhubarb (`Rhabarber`): other; both rows.
 - Peppermint (`Pfefferminze`): other; both rows.
-- Celeriac (`Sellerie`): other; celery row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
 - White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
   (partner side added 2026-12-03).
@@ -105,6 +108,7 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
   side added 2026-12-03).
+- Carrot (`Möhre`, `Karotte`): other; Sativa Rheinau head lettuce sheet.
 
 Bad neighbours:
 - Parsley (`Petersilie`): other; both rows. The source does not say
@@ -114,6 +118,14 @@ Bad neighbours:
   (partner side added 2026-12-03).
 - Flat-leaf parsley (`Glatte Petersilie`): other; BUND `Petersilie` row only
   (partner side added 2026-12-03).
+
+Left out, source conflict: the BUND table lists head lettuce and celery
+(`Sellerie`) as good neighbours in the celery row only, while the [Sativa
+Rheinau -
+Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
+sheet calls celery unsuitable next to head lettuce. The pair between head
+lettuce and celery or celeriac stays out until the conflict is resolved.
+
 ## Harvest & Use
 - Cut heads once firm; a self-sown/self-thinned stand can be ready in about
   8 weeks under favourable conditions, but this varies by season and type.
@@ -217,6 +229,7 @@ Bad neighbours:
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Grüner Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/)
 - [Das Grüne Archiv - Kopfsalat](https://www.gruenes-archiv.de/kopfsalat-aussaat-pflege-sorten/)
