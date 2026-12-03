@@ -54,7 +54,10 @@
 - Water need: medium, from [NaturaDB - Echtes
   Bohnenkraut](https://www.naturadb.de/pflanzen/satureja-hortensis/) (`frisch
   bis trocken`). The source range spans two classes; the moister end is used.
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: not hardy. The [Kiepenkerl -
+  Bohnenkraut](https://www.kiepenkerl.de/kulturanleitungen/bohnenkraut/) guide
+  states that summer savory is not hardy, unlike winter savory (*Satureja
+  montana*).
 - Pests and diseases: the [LfULG Sachsen, Gartenakademie - Krankheiten und
   Schädlinge beim Anbau von Küchenkräutern im Garten
   (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
@@ -189,5 +192,7 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Pests and diseases added on 2026-12-03 from the Saxon herb leaflet.
+- Winter hardiness added on 2026-12-03 from the Kiepenkerl guide (seed
+  company).
 - Public-readiness: needs review; identity assumption must be confirmed before
   any live sync. Yield and thousand kernel weight remain open.

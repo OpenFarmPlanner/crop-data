@@ -16,11 +16,15 @@
   Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) (`Sonne`).
 - Water need: low, from [NaturaDB -
   Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) (`trocken`).
-- Winter hardiness: open, source conflict. [NaturaDB -
+- Winter hardiness: not hardy in Central Europe. The [Kiepenkerl -
+  Majoran](https://www.kiepenkerl.de/kulturanleitungen/majoran/) guide says
+  marjoram is a perennial but so frost-sensitive that it can only be grown
+  outdoors as a non-hardy annual, and the [Hortipendium -
+  Majoran](https://www.hortipendium.de/Majoran) page calls the seedlings
+  frost-sensitive. Source conflict: [NaturaDB -
   Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) rates the
-  species as a conditionally hardy perennial down to about -17 °C, while the
-  [Hortipendium - Majoran](https://www.hortipendium.de/Majoran) page calls the
-  seedlings frost-sensitive; in Central Europe marjoram is grown as an annual.
+  species as conditionally hardy down to about -17 °C. The two cultivation
+  sources are preferred for the planning value.
 - Pests and diseases: the [Hortipendium -
   Majoran](https://www.hortipendium.de/Majoran) page names Alternaria leaf
   spot, grey mould (Botrytis), Fusarium wilt, Pythium and Rhizoctonia root
@@ -70,4 +74,6 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness conflict resolved on 2026-12-03 in favour of the Kiepenkerl
+  and Hortipendium statements; the NaturaDB rating stays documented.
 - Public-readiness: needs review (partial note).
