@@ -34,6 +34,10 @@
 - Eaten cooked.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked from the bottom
+  upward over several weeks; maturity groups are staggered, but each group is
+  picked over roughly two months; kept.
 - Definitions used for all calendar values of Brussels sprouts (general and
   varieties): growth duration is counted from transplanting to first harvest;
   propagation duration is sowing to transplanting; the harvest duration is the
@@ -91,6 +95,8 @@
 - Open mapping questions: none for identity.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (calendar values inferred; yield, thousand
   kernel weight and sowing depth now source-backed, with the yield conflict
   documented above; no live sync performed).

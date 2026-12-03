@@ -107,6 +107,9 @@
   documented once here rather than repeated per variety.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked repeatedly over
+  autumn; kept.
 - Definitions used for all calendar values of flowersprout (general and
   varieties): growth duration is counted from transplanting to first harvest;
   propagation duration is sowing to transplanting; harvest duration is the
@@ -196,6 +199,8 @@
   `Naming`). The live instance still shows `Flowersprout` as of this writing;
   renaming it is an unperformed Phase 2 step.
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (spacing, sowing depth, nutrient demand and
   thousand kernel weight now source-backed; yield left open because no
   verifiable source gave a figure; nutrient-demand classification is a

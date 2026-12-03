@@ -33,6 +33,10 @@
   (0.64 g); strawflower seed is very small.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Repeated cutting of flowers from one
+  planting: flowering starts about 8-9 weeks after sowing and continues until
+  frost. Roughly July to early October gives about 90 days; inferred.
 - Thousand kernel weight: 0.6 g as a planning value, reused from the project's
   `niedrig` variety record (0.64 g). No separate general seed-weight source was
   needed; strawflower seed is consistently very light.
@@ -49,4 +53,6 @@
 - Open source conflicts: none.
 - Open mapping questions: yield and harvest method are intentionally left open
   for this ornamental crop.
+- Harvest duration reviewed on 2026-12-03 (added: 90 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: seed weight added; yield deliberately open.

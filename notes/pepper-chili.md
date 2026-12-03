@@ -72,6 +72,10 @@
   relying on this general note's single representative values.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked from summer
+  until cold nights stop ripening, so the season length is the per-planting
+  duration; kept.
 - Spacing: sources give 30-40 cm and 40-50 cm between plants for chili in
   general garden guidance; no single authoritative figure was found. A
   cautious mid-range planning value of about 40 cm within the row was chosen
@@ -169,6 +173,8 @@
 - Calendar values researched on: 2026-09-21
 - Calendar values re-verified on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (spacing conflicts open; yield left open;
   calendar values inferred; identity/crop-species link is a known open
   question shared with `Pfefferoni`).

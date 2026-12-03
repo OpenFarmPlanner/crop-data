@@ -48,6 +48,10 @@
 - Suited to repeated cut-and-come-again harvest over a long window.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is cut repeatedly through
+  winter (field storage); the value was taken from a category range but
+  matches this logic; kept.
 - Crop identity: use `Schnittkohl` / `Siberian kale` (`Brassica napus var.
   pabularia`), not `Grünkohl/Schnittkohl`. The supplier category combines
   `Brassica oleracea` curly-kale varieties (for example `Rosco`,
@@ -106,5 +110,7 @@
     set. Needs the OpenFarmPlanner publish/crop-species step in the UI.
   - Yield (1.5 kg/m²) is species-transferred from curly kale and should be
     replaced when a Siberian-kale-specific source is found.
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: identity and calendar values researched; yield
   and the crop-species link still need review.

@@ -98,6 +98,10 @@ Bad neighbours:
 - Long fruit clusters (trusses of 7-12 fruits) are typical for this class.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked from the first
+  ripe fruit until frost; paste types concentrate ripening, so the shorter
+  value is kept.
 - Definition: growth duration is counted from transplanting to the first
   harvest; harvest duration is the length of the picking period; propagation
   duration is sowing to transplanting.
@@ -172,4 +176,6 @@ Bad neighbours:
   all tomato types; the same list is used for every tomato crop in this
   repository. Parsley, `Rüben` and `Kohlgewächse` are not resolved
   (see `notes/bush-bean.md`).
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: ready

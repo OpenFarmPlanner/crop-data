@@ -53,6 +53,9 @@
   variety list).
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting stands in the bed and is
+  picked through winter (field storage), so a long duration is correct; kept.
 - Definitions used for all calendar values of curly kale (general and
   varieties): growth duration is counted from transplanting to the first leaf
   harvest; propagation duration is sowing to transplanting; the harvest duration
@@ -117,6 +120,8 @@
   species split itself is the resolved mapping question, cross-referenced in
   `notes/siberian-kale.md`.
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (calendar values are inferred planning
   values; yield and thousand kernel weight now source-backed; no live sync
   performed).

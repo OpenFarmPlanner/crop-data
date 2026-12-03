@@ -78,6 +78,12 @@
   is plausible for an early, high-yielding variety but not proof.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Kept: a summer leek planted in spring
+  is harvested over mid-July to August, and summer types are not meant to
+  stand into winter. The catalogue range here describes one planting window
+  rather than successive sowings, so the season length is used as the per-
+  planting duration. Inferred.
 - Definitions: growth duration counts from transplanting; propagation duration
   from sowing to transplanting; harvest duration is the harvest period of one
   planting. All three are inferred, not direct variety figures.
@@ -122,5 +128,7 @@
   a second search pass and is not used as an independent value. Calendar
   values are maturity-group-level inferences, not `Krypton`-specific
   measurements.
+- Harvest duration reviewed on 2026-12-03 (kept at 45 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; yield is a reused general value with an
   unverified corroborating lead, and calendar values are inferred.

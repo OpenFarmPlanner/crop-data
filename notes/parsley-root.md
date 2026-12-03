@@ -53,6 +53,9 @@
 - Common carrot-fly and Apiaceae disease pressure applies; keep rotation.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting can stay in the ground
+  from October into winter (field storage); kept.
 - Growth duration: 180 days from sowing. Sources: 170-180 days (garden seed
   shops) and 180-210 days (Hortipendium). The overlap point 180 is used;
   later harvests simply extend the harvest duration. Uncertainty about +/- 20
@@ -103,4 +106,6 @@
   found or not readable, so the sources are Hortipendium, ReinSaat and shop
   guides; sowing windows are stored as month ranges only; Kultur naming
   ("Wurzelpetersilie", synonym "Hamburg parsley") is a deliberate decision.
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review

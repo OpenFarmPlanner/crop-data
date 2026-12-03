@@ -33,6 +33,11 @@
   live record needs updating in a private sync.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Repeated picking of young pods. No
+  sugar-pea-specific duration was found; the shelling-pea source for one
+  sowing (2-3 weeks of picking every 2-3 days) applies to the same plant
+  habit. 21 days, inferred by analogy.
 - Thousand kernel weight: 165 g as a planning value. Pea seed spans a wide
   range by type (small wrinkled sugar types roughly 150-250 g per thousand,
   large types more); the project's `Norli` record measures 165.76 g, so 165 g
@@ -70,5 +75,7 @@
   has been corrected to 1.0 kg/m²; documented as a correction, not a silent
   overwrite.
 - Open mapping questions: none outstanding for the structured fields.
+- Harvest duration reviewed on 2026-12-03 (added: 21 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

@@ -68,6 +68,13 @@
   variety-specific source found.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Kept as field storage of one
+  overwintering sowing: a late-summer sowing reaches harvest size in late
+  autumn and stands in the bed through winter, growing very little, until it
+  bolts in spring. The value was first read off an October-to-March harvest
+  chart that spans several sowings; it is now justified only as winter field
+  holding of one sowing and stays inferred.
 - Growth duration: 84 days, taken directly from the source's "total culture
   duration of 12 weeks" for autumn/winter cultivation
   ([ReinSaat](https://www.reinsaat.at/shop/EN/salate/feldsalat/vit/)). This
@@ -106,5 +113,7 @@
   reused, Hortipendium-derived general-crop value instead.
 - Open mapping questions: yield is a reused general-crop value, not
   variety-specific; the 90-day harvest duration is inferred from a chart.
+- Harvest duration reviewed on 2026-12-03 (kept at 90 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; yield and within-row spacing are reused
   general values, not variety-specific.

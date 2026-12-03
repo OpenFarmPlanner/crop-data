@@ -77,6 +77,10 @@
   (mid-June-July vs. late March-April), harvest October onward vs. July-August.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): A winter leek planting stands in the
+  bed and is harvested from autumn to spring (field storage), so the long
+  value is correct for this type; kept.
 - Definitions: growth duration counts from transplanting; propagation duration
   from sowing to transplanting; harvest duration is the harvest period of one
   planting. All values are winter-group inferences, not `Pluston`-specific
@@ -116,4 +120,6 @@
 - Open mapping questions: yield (kg/m²) is a reused general-crop value, not
   variety-specific; growth duration, harvest duration and propagation duration
   are winter-group inferences, not variety-specific.
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; variety-specific source data is thin.

@@ -60,6 +60,10 @@
   allows, rather than relying on this general note's representative values.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked from August
+  until cold nights stop ripening, so the season length is the per-planting
+  duration; kept.
 - Yield: 5.5 kg/m² (open field to unheated tunnel). Source basis: general
   garden guidance gives about 5 kg/m² in open-field cultivation
   ([Plantura - Paprika](https://www.plantura.garden/gemuese/paprika/paprika-pflanzenportrait));
@@ -156,6 +160,8 @@
 - Calendar values researched on: 2026-09-21
 - Calendar values re-verified on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (calendar values inferred; identity/
   crop-species link is a known open question shared with `Pfefferoni` and
   `Chili`).

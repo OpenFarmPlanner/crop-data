@@ -50,6 +50,11 @@
   give `Brassica juncea`.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Repeated cutting of one sowing until
+  it bolts or, for autumn sowings, freezes hard. Spring sowings bolt within
+  weeks; autumn sowings can be cut longer. 45 days is an inferred middle
+  value; the earlier 90 days had no per-sowing basis.
 - Crop identity: use `Mustard greens` rather than `Asian leaf vegetables` or
   `Asian leaf vegetables/mustard cabbage`. The broad category source combines
   `Brassica juncea` with `Brassica rapa`, and its product list includes leaf,
@@ -64,8 +69,8 @@
   record (45 days) and with general `Brassica juncea` leaf-harvest timing of
   roughly 40-60 days. Documented as inferred, not a direct source value;
   baby-leaf (about 3 weeks) and overwintered crops deviate strongly.
-- Harvest duration: 90 days as an inferred planning value for a long
-  cut-and-come-again harvest, matching the `Green in Snow` variety record.
+- Harvest duration: 45 days; see "Harvest duration review (2026-12-03)" above,
+  which replaces the earlier derivation.
 - Spacing: no single general planning value. Dense baby-leaf spacing, row
   sowing, broadcast sowing, and wider rosette spacing all appear in the source
   set.
@@ -84,5 +89,7 @@
   the crop identity.
 - Open mapping questions: the stored growth duration and harvest duration are
   inferred; spacing and yield still need more mustard-greens-specific sources.
+- Harvest duration reviewed on 2026-12-03 (90 -> 45 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

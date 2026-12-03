@@ -25,6 +25,15 @@
   gradually through the cold season and are frost-hardy.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Single harvest per head. The
+  [Hortipendium - Wirsing
+  Erwerbsanbau](https://www.hortipendium.de/Wirsing_Erwerbsanbau) lists
+  harvest from May to November and with frost-hardy types from November to
+  March, which spans plantings and types. A summer planting holds only a few
+  weeks before heads loosen or split; frost-hardy winter types stand much
+  longer. 30 days is an inferred general value; winter types need their own
+  longer value.
 - Growth duration: 95 days as an inferred planning value for an
   autumn/winter savoy from a spring-to-early-summer sowing. Garden sources give
   about 60-140 days depending on type
@@ -34,8 +43,8 @@
   whole-day mid value; early types are faster, hard winter types slower.
   Documented as inferred. The live variety record `Vertus 3`, a late winter
   type, stores 85 days.
-- Harvest duration: about 60 days is kept as the stored general value; winter
-  savoy is picked gradually over a long period.
+- Harvest duration: 30 days; see "Harvest duration review (2026-12-03)" above,
+  which replaces the earlier derivation.
 - Yield: about 4.0 kg/m² is the stored general value; not re-derived here.
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
@@ -50,4 +59,6 @@
 - Open source conflicts: none; the wide day range is a type spread.
 - Open mapping questions: early summer savoy, if added, needs its own growth
   duration.
+- Harvest duration reviewed on 2026-12-03 (60 -> 30 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: growth duration inferred for the autumn/winter type.

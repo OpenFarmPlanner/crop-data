@@ -86,6 +86,10 @@ Bad neighbours:
   Concrete values are assigned at the variety level.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Compromise between summer and winter
+  types; each planting stands in the bed and is harvested over weeks to months
+  (field storage); kept.
 - All values below are inferred planning values, not direct source figures.
   Definitions: growth duration counts from transplanting; propagation
   duration counts from sowing to transplanting; harvest duration is the length
@@ -163,5 +167,7 @@ Bad neighbours:
   `notes/bush-bean.md`); pole bean has no confirmed crop note here
   yet. The other side is not yet recorded for tomato, kohlrabi,
   endive and sweet pepper.
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; calendar values are inferred compromise
   values; yield is not from a fully verified authoritative source.

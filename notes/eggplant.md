@@ -32,6 +32,10 @@
   `Luiza` (4.33 g) and with general seed-count data.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Repeated picking of one planting from
+  first fruit (late July or August outdoors) until cold nights stop ripening.
+  75 days, as already used in the variety note; inferred.
 - Thousand kernel weight: 4.3 g as a planning value. Eggplant seed is about
   250-350 seeds per gram, i.e. roughly 2.9-4 g per thousand
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart));
@@ -46,5 +50,7 @@
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: none.
 - Open mapping questions: none outstanding for the structured fields.
+- Harvest duration reviewed on 2026-12-03 (added: 75 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: seed weight added; the rest of the record was already
   complete.

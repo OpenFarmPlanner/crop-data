@@ -73,6 +73,9 @@
   affects whether pollination is needed and is documented per variety.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked repeatedly
+  until mildew or cool nights end it; the conservative 60 days stays.
 - Spacing: sources disagree by training method and growing scale - garden
   guidance gives 40-130 cm depending on trellised vs. ground cultivation;
   commercial guidance gives about 30-40 cm within the row on 1.40 m rows. No
@@ -150,6 +153,8 @@
   harvest vs. once-over/multi-pick pickling harvest). Calendar values are
   defined from planting out for the transplant variant; `Einlegegurke` is
   direct sown and uses sowing-based values (see `pickling-cucumber.md`).
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; wider spacing conflict remains open (a
   planning-value compromise is now set); calendar values, yield, spacing and
   thousand kernel weight are documented planning values above.

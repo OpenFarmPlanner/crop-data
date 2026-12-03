@@ -53,6 +53,9 @@
 
 ## Planning Value Derivations
 
+- Harvest duration review (2026-12-03): One planting is cut repeatedly from
+  July until flowering ends good quality; kept.
+
 - Propagation duration: 42 days. [grove.eco](https://www.grove.eco/en/plants/satureja-hortensis/) recommends pre-growing
   about 42 days before transplanting (mid-March to mid-April sowing, planting
   early to late May). Used as given.
@@ -121,5 +124,7 @@
 - Open mapping questions: species identity (`Satureja hortensis` vs. `Satureja
   montana`) is assumed rather than confirmed. Yield and thousand kernel weight
   remain open; no source with a usable figure was found for either.
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; identity assumption must be confirmed before
   any live sync. Yield and thousand kernel weight remain open.

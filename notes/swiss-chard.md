@@ -77,6 +77,9 @@ Bad neighbours:
   falsely precise.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is cut repeatedly until
+  hard frost, so a long duration is correct for this crop; kept.
 - Definitions: growth duration counts from direct sowing to the first cut;
   harvest duration is the cutting period (repeated cuts), not a single harvest.
   Both are inferred planning values.
@@ -154,6 +157,8 @@ Bad neighbours:
   it is ambiguous (beets or turnips) and was left out. `Kohlgewächse`
   is not resolved (see `notes/bush-bean.md`). The neighbours apply to
   both leaf and stalk chard; the sources do not separate them.
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; type-split question is open; yield is an
   uncertain derived value; sowing depth and nutrient demand are now decided
   with sources.

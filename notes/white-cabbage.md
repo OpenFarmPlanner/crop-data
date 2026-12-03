@@ -25,6 +25,14 @@
   before hard frost and keep for weeks to months in a cool cellar.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Single harvest with some field
+  holding: market cabbage is cut when the heads are firm, and the first split
+  heads mark the end of the window ([BLE](https://ble-medienservice.de/simpled
+  ownloadable/freedownload/link/hash/d958c7619f468b18f08def228176f90f), as
+  summarised in search results; not verified in full). Early types split
+  within days to a week or two, storage types hold a few weeks. 21 days is an
+  inferred middle value; the earlier 45 days was an unsourced stored value.
 - Growth duration: 120 days as the general planning value for late
   storage/kraut white cabbage from a spring sowing. Garden sources give roughly
   50 days for early types and about 120 days for mid-late and late types
@@ -32,8 +40,8 @@
   [Plantura](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)).
   The stored crop is the storage type, so the late-type value is used; early
   types deviate strongly. The live variety record `Türkis` also stores 120 days.
-- Harvest duration: about 45 days is kept as the stored general value; storage
-  cabbage is cut over a fairly short autumn window.
+- Harvest duration: 21 days; see "Harvest duration review (2026-12-03)" above,
+  which replaces the earlier derivation.
 - Yield: about 5.0 kg/m² is the stored general value (heavy heads); not
   re-derived here.
 - Propagation duration: about 42 days (pre-cultivation), already stored.
@@ -50,4 +58,6 @@
   conflict. The general value is deliberately set for the storage type.
 - Open mapping questions: if an early white-cabbage variety is added, its
   growth duration must be researched separately, not inherited from this value.
+- Harvest duration reviewed on 2026-12-03 (45 -> 21 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: growth duration set for the storage type.
