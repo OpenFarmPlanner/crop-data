@@ -85,6 +85,8 @@ Good neighbours:
 - Carrot (`Möhre`, `Karotte`): other; both rows.
 - Pumpkin (`Kürbis`): other; pumpkin row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; both rows.
@@ -92,7 +94,8 @@ Bad neighbours:
 - Garlic (`Knoblauch`): other; both rows.
 - Potato (`Kartoffel`): other; both rows.
 - Bush bean (`Buschbohne`): other; bean row only.
-
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
 ## Harvest & Use
 - Pick pods once the seeds have filled out but are still tender, roughly 60-70
   days after sowing for early varieties; shell for fresh use, freezing, or

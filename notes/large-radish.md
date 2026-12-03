@@ -74,6 +74,14 @@ Good neighbours:
 - Spinach (`Spinat`): other; both rows.
 - Pole bean (`Stangenbohne`): other; both rows.
 - Tomato (`Tomate`): other; both rows.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
+- Curly parsley (`Krause Petersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
+- Flat-leaf parsley (`Glatte Petersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
+- Parsley root (`Wurzelpetersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Cucumber (`Gurke`): other; both rows.

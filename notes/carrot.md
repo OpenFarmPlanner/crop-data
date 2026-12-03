@@ -73,6 +73,8 @@ Good neighbours:
 - Tomato (`Tomate`): other; both rows.
 - Onion (`Zwiebel`): other; both rows.
 - Zucchini: other; DLR zucchini row only.
+- Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
+  side added 2026-12-03).
 
 Bad neighbours:
 - none listed

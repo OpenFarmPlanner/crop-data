@@ -80,6 +80,8 @@ Good neighbours:
 - Lettuce, cucumber, pea and sage also appear in the [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf) table
   (2006).
 - Zucchini: other; DLR zucchini row only.
+- Puntarelle: other; Sativa Rheinau chicory sheet only (partner side added
+  2026-12-03).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; both rows, and also in the Rhineland-Palatinate
@@ -90,7 +92,8 @@ Bad neighbours:
 - Dill: other; dill row only. Both are Apiaceae; the source gives no
   reason.
 - Sweet pepper (`Paprika`): other; pepper row only.
-
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
 ## Harvest & Use
 - Cut bulbs from about fist size. Early sowings are harvested before flowering;
   late sowings can be lifted with the root from October/November and tolerate

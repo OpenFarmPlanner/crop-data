@@ -97,6 +97,14 @@ Good neighbours:
 - Sweet corn (`Mais`): other; corn row only.
 - Sweet pepper (`Paprika`): other; pepper row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
+- Chili: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
+- Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
 
 Bad neighbours:
 - Radish (`Radieschen`, `Rettich`): other; both rows.

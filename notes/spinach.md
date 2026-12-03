@@ -72,6 +72,10 @@ Good neighbours:
   and harvests it by mid-May; spinach left too long stunts the corn.
   Extension example, not in the BUND table.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
+- Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
+  side added 2026-12-03).
+- Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
+  only (partner side added 2026-12-03).
 
 Bad neighbours:
 - Beetroot (`Rote Bete`): other; spinach row only.

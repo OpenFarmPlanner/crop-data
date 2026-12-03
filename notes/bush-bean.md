@@ -86,6 +86,14 @@ Good neighbours:
   Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
   sheet says it promotes beans and counters the black bean aphid (gardening
   guidance, not trial evidence).
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
+- Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
+  side added 2026-12-03).
+- Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
+  only (partner side added 2026-12-03).
+- Puntarelle: other; Sativa Rheinau chicory sheet only (partner side added
+  2026-12-03).
 
 Bad neighbours:
 - Leek (`Lauch`, `Porree`): other; both rows.
