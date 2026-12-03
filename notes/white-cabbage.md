@@ -15,6 +15,7 @@
 - Sowing: about March to May for autumn and storage harvest.
 - Outdoor planting: about 5-6 weeks after sowing.
 
+- Sowing depth: about 1-2 cm, as stated with its source under `Germination`.
 - Spacing: about 50-60 cm between rows, 40-50 cm within the row for large
   storage heads.
 - Site: full sun, deep nutrient-rich soil, consistent moisture. Net cover

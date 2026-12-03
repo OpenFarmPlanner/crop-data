@@ -16,6 +16,7 @@
 - Sowing: about May to July for a November-to-March harvest.
 - Outdoor planting: about 5-6 weeks after sowing.
 
+- Sowing depth: about 1-2 cm, as stated with its source under `Germination`.
 - Spacing: about 50 cm between rows and within the row.
 - Site: full sun, nutrient-rich soil, firm seedbed. Net cover against cabbage
   fly and caterpillars.
