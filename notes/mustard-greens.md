@@ -46,8 +46,13 @@
 - Water need: medium, from [NaturaDB - Brauner
   Senf](https://www.naturadb.de/pflanzen/brassica-juncea/) (`feucht bis
   frisch`). The source range spans two classes; the middle class is used.
-- Winter hardiness: open. Late-summer and autumn sowings are grown with local
-  frost protection (see above), but no source gives a frost limit; [NaturaDB -
+- Winter hardiness: hardy with protection. The [Bingenheimer Saatgut
+  Gemüsebauportal - Wintergemüse im geschützten
+  Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
+  article (seed company, aimed at unheated protected cultivation) says Asian
+  salads and leaf mustards, especially `Brassica juncea`, keep growing almost
+  throughout the winter, and that fleece of 17 g/m² is enough protection down
+  to about -10 °C. No outdoor frost limit without cover was found; [NaturaDB -
   Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/) has no
   hardiness rating.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
@@ -109,6 +114,7 @@
   set.
 
 ## Sources
+- [Bingenheimer Saatgut Gemüsebauportal - Wintergemüse im geschützten Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
 - [Gartenversandhaus - Blattsenf Red Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant)
 - [NaturaDB - Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)
 - [ReinSaat - Green in Snow](https://www.reinsaat.at/shop/EN/salate/asiasalate/gruen_im_schnee/)
@@ -134,5 +140,7 @@
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Winter hardiness added on 2026-12-03 from the Bingenheimer winter-vegetable
+  article (seed company, protected cultivation; flagged).
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

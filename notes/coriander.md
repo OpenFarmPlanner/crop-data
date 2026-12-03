@@ -25,6 +25,17 @@
 - Source: [DLR Rheinland-Pfalz - Anbau- und Sortenhinweise Koriander,
   Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf).
   No germination temperature is given.
+- Optimal germination temperature: 12-22 °C (seed company data from the
+  [Kiepenkerl -
+  Koriander](https://www.kiepenkerl.de/kulturanleitungen/koriander/) guide,
+  which also gives 12-15 days and a sowing depth of 0.5 cm). Replace with a
+  cultivation or trial source when one is found.
+- Light requirement: open, source conflict. The Kiepenkerl guide calls
+  coriander a light germinator (`Lichtkeimer`) and advises sowing only 0.5 cm
+  deep; the [Bingenheimer Saatgut Gemüsebauportal - Topfkräuterproduktion mit
+  Saatscheiben](https://gemuesebauportal.bingenheimersaatgut.de/topfkraeuter-aus-saatscheiben-produzieren)
+  table, also from a seed company, calls it a dark germinator (`Dunkelkeimer`)
+  that needs good soil contact.
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -76,6 +87,8 @@
 - Propagation duration: left empty. Coriander is direct sown.
 
 ## Sources
+- [Bingenheimer Saatgut Gemüsebauportal - Topfkräuterproduktion mit Saatscheiben](https://gemuesebauportal.bingenheimersaatgut.de/topfkraeuter-aus-saatscheiben-produzieren)
+- [Kiepenkerl - Koriander](https://www.kiepenkerl.de/kulturanleitungen/koriander/)
 - [NaturaDB - Koriander](https://www.naturadb.de/pflanzen/coriandrum-sativum/)
 - [Hortipendium - Koriander](https://www.hortipendium.de/Koriander)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
@@ -99,4 +112,7 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination temperature added on 2026-12-03 from seed company data
+  (flagged); the light requirement stays open because two seed companies
+  contradict each other.
 - Public-readiness: calendar values inferred; yield open.
