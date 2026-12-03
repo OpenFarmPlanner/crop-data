@@ -22,9 +22,13 @@ often contradict each other. Treat these entries as gardening tradition.
 Good neighbours:
 - Pole bean (`Stangenbohne`): other; both rows.
 - Onion (`Zwiebel`): other; both rows.
+- Beetroot (`Rote Bete`): other; DLR row only.
+- Carrot (`Möhre`): other; DLR row only.
+- Florence fennel (`Fenchel`): other; DLR row only.
+- Dill: other; DLR row only.
 
 Bad neighbours:
-- none listed
+- Cabbage crops (`Kohlgewächse`): other; DLR row only; broad group, mapping open.
 
 ## Harvest & Use
 - Harvest duration: 75 days per planting. One planting is picked every one to
@@ -39,6 +43,7 @@ Bad neighbours:
   not a range across sowings.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Zucchini Erwerbsanbau](https://www.hortipendium.de/Zucchini_Erwerbsanbau)
 
@@ -51,4 +56,7 @@ Bad neighbours:
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03.
+- Companion planting extended on 2026-12-03 with the DLR row `Zucchini`
+  (second source: onion and beans agree with BUND; beetroot, carrot, fennel
+  and dill are DLR-only).
 - Public-readiness: needs review (partial note).

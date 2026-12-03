@@ -23,4 +23,8 @@
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
+- Germination: open; no traceable source with germination temperature or time
+  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Public-readiness: needs review (partial note).

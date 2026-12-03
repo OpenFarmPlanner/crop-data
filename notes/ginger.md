@@ -45,6 +45,9 @@
   plants burn above about 32 °C), loose humus-rich soil, even moisture
   without waterlogging (about 500-1200 mm per season).
 
+## Germination
+- Not applicable: the crop is propagated from rhizome pieces, not from seed.
+
 ## Harvest & Use
 - Central Europe, protected cultivation: mature harvest from mid/late
   September to November/December, before frost reaches the rhizome; lift
@@ -149,4 +152,7 @@
   large spread. Peer-reviewed papers were not checked directly.
 - Harvest duration reviewed on 2026-12-03 (60 -> 30 days; see
   `docs/harvest-duration-audit.md`).
+- Germination section added on 2026-12-03 (not applicable).
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: needs review.

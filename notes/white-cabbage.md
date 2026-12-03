@@ -67,4 +67,7 @@
 - Harvest duration reviewed on 2026-12-03 (45 -> 21 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
+- Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
+  and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
+  the broad group to this crop would be a silent mapping, so it is left open.
 - Public-readiness: growth duration set for the storage type.

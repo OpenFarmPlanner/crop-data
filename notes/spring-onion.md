@@ -125,6 +125,11 @@
   crop record should represent `Allium fistulosum` only, or needs a documented
   split for `Allium cepa`-type bunching onions, is unresolved; flagged here so
   it is not silently decided at variety level.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it. The BUND `Zwiebeln` row is for bulb
+  onions and is not applied to spring onions.
+- Germination: open; no traceable source with germination temperature or time
+  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

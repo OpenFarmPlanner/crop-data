@@ -44,6 +44,14 @@
   nutrient demand (`Starkzehrer`, see `Notes`).
 - Sowing depth: 2-3 cm (see `Notes`).
 
+## Germination
+- Optimal germination temperature: 20-25 °C; minimum: 15 °C
+- Germination time: 8-12 days
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Kürbis`, applied because ornamental pumpkins are the same genus and
+  grown like edible pumpkins).
+
 ## Harvest & Use
 - Harvest September to October when fully ripe.
 - Decoration and carving; flesh of the carving type is edible but the general
@@ -106,5 +114,8 @@
   `pumpkin.md`. Yield and thousand kernel weight remain open after a repeat
   search; nutrient demand and sowing depth are now sourced. Calendar values
   follow the carving `C. pepo` type and may not fit all ornamental gourds.
+- Germination added on 2026-12-03 by analogy with the pumpkin row.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: needs review; yield and thousand kernel weight open;
   nutrient demand and sowing depth are now documented.

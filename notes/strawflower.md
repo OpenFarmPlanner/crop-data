@@ -55,4 +55,8 @@
   for this ornamental crop.
 - Harvest duration reviewed on 2026-12-03 (added: 90 days; see
   `docs/harvest-duration-audit.md`).
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
+- Germination: open; no traceable source with germination temperature or time
+  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Public-readiness: seed weight added; yield deliberately open.

@@ -19,6 +19,13 @@
 - Site: sun to light shade; light, free-draining soil; cooler conditions delay
   bolting.
 
+## Germination
+- Germination time: about 14-21 days; coriander germinates slowly, especially
+  in early spring.
+- Source: [DLR Rheinland-Pfalz - Anbau- und Sortenhinweise Koriander,
+  Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf).
+  No germination temperature is given.
+
 ## Harvest & Use
 - Cut leaves from about 4-5 weeks after sowing, always before flowering.
   Cut-and-come-again is possible for a few weeks until the plant bolts.
@@ -58,4 +65,7 @@
   set through the sync token.
 - Harvest duration re-researched on 2026-12-03 (60 -> 14 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03 (DLR coriander sheet).
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: calendar values inferred; yield open.

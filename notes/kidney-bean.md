@@ -71,5 +71,7 @@
 - Harvest duration reviewed on 2026-12-03 (60 -> 14 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: growth duration and seed weight set; yield needs
   review.

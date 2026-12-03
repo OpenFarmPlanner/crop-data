@@ -33,6 +33,7 @@ Good neighbours:
 - Black salsify (`Schwarzwurzel`): other; both rows.
 - Tomato (`Tomate`): other; both rows.
 - Onion (`Zwiebel`): other; both rows.
+- Zucchini: other; DLR zucchini row only.
 
 Bad neighbours:
 - none listed
@@ -54,6 +55,7 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 

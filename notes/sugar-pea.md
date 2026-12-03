@@ -26,6 +26,32 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Erbse/Kefe`).
 
+## Companion Planting
+Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
+Kultur verschiedener Gemüsearten im
+Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
+table (2006, gardening experience without reasons), so the reason is "other"
+throughout. The [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten,
+Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Beets (`Rüben`): other; DLR row; ambiguous group, see Research Status.
+- Lettuce (`Salat`): other; DLR row.
+- Kohlrabi: other; DLR row; also good on the BUND pea and kohlrabi rows.
+- Carrot (`Möhre`): other; DLR row; also on the BUND pea and carrot rows.
+- Florence fennel (`Fenchel`): other; DLR row; also on the BUND pea and fennel rows.
+- Dill: other; DLR row; also on the BUND pea and dill rows.
+
+Bad neighbours:
+- Tomato (`Tomate`): other; DLR row; also on the BUND pea and tomato rows.
+- Beans (`Bohnen`): other; DLR row; the BUND table lists bush bean as bad on the bean row.
+- Leek (`Lauch`): other; DLR row; also on the BUND pea and leek rows.
+- Garlic (`Knoblauch`): other; DLR row; also on the BUND rows.
+- Potato (`Kartoffel`): other; DLR row; also on the BUND pea and potato rows.
+
 ## Harvest & Use
 - Pick pods young while flat and tender (snow pea) or just as peas swell (snap
   pea), repeatedly over a few weeks.
@@ -71,6 +97,7 @@
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bobby-Seeds - Erbse Ambrosia BIO Zuckererbse](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/582/erbse-ambrosia-bio-zuckererbse)
 - [Bobby-Seeds - Erbse Sweet Horizon, Zuckererbse](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2409/erbse-sweet-horizon-zuckererbse)
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)
@@ -87,5 +114,9 @@
 - Harvest duration reviewed on 2026-12-03 (added: 21 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
+- Companion planting added on 2026-12-03 from the DLR row `Zuckererbsen`,
+  cross-checked with the BUND `Erbsen` rows. `Rüben`, `Salat` and
+  `Kohlgewächse` (also good in the DLR row) are broad groups; `Rüben` and
+  `Kohlgewächse` are not resolved, `Salat` is read as lettuce in general.
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

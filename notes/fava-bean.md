@@ -136,6 +136,8 @@
   (350 g field type to 1900+ g large garden type) is too wide for one
   planning value.
 - Germination added on 2026-12-03.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: needs review; thousand kernel weight remains open, and the
   identity question above is still open. Growth duration, harvest duration and
   yield are set as planning values for the green-shell form.

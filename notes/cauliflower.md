@@ -37,4 +37,7 @@
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
+- Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
+  and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
+  the broad group to this crop would be a silent mapping, so it is left open.
 - Public-readiness: needs review (partial note).

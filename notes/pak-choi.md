@@ -138,5 +138,9 @@
   supplies the 50-65 day range. Yield (3.0 kg/m²) is a derived, uncertain
   general planning value from search-summarized variety trials, not a
   directly read primary source.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
+- Germination: open; no traceable source with germination temperature or time
+  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Public-readiness: needs review; calendar values are inferred; yield is an
   uncertain derived value.

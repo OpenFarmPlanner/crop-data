@@ -30,6 +30,14 @@
 - Site: sun to partial shade, any reasonably fertile, moisture-retentive soil;
   water during dry spells.
 
+## Germination
+- Germination time: 10-25 days.
+- Germination temperature: about 18-20 °C for germination, then cooler for
+  young plants.
+- Source: [DLR Rheinland-Pfalz - Anbau- und Sortenhinweise
+  Schnittlauch](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf).
+  No minimum temperature is given.
+
 ## Harvest & Use
 - Cut leaves to about 2 cm above ground; harvest possible outdoors from about
   March/April to November. In the sowing year, usually only one cut is taken;
@@ -105,5 +113,8 @@
   instruction asked to reconsider chives specifically.
 - Harvest duration re-researched on 2026-12-03: replaced by the recurring
   harvest period `04-01/10-31` (see `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03 (DLR chives sheet).
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is now a direct DLR Rheinpfalz source figure per cut.

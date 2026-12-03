@@ -9,6 +9,23 @@
 - Germination time: 21-28 days (slow); seed loses viability quickly
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
 
+## Companion Planting
+Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
+Kultur verschiedener Gemüsearten im
+Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
+table (2006, gardening experience without reasons), so the reason is "other"
+throughout. The [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten,
+Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Onion (`Zwiebel`): other; DLR row.
+
+Bad neighbours:
+- none listed
+
 ## Harvest & Use
 - Harvest duration: 120 days per sowing (field storage, see derivations).
 - Harvest window (calendar): late autumn through winter; the [Hortipendium -
@@ -35,4 +52,5 @@
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
+- Companion planting added on 2026-12-03 from the DLR row `Pastinake`.
 - Public-readiness: needs review (partial note).

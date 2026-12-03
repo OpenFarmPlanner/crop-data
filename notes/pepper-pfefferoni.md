@@ -69,5 +69,7 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
 - Harvest duration reviewed on 2026-12-03 (added: 90 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: identity clarified; the structured record is already
   complete, only the crop-species link is open.

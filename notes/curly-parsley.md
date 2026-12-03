@@ -38,6 +38,17 @@
 - Spacing: 25 cm between rows; 3 cm within the row (about 125-150 plants/m²)
 - Site: sun to partial shade; loose, humus-rich soil; even water supply.
 
+## Germination
+- Optimal germination temperature: 18-25 °C; minimum: 3 °C
+- Germination time: about 12-45 days depending on soil temperature: about 45
+  days at 5 °C, 25 days at 12 °C and 12 days at 20 °C.
+- Sources: [Hortipendium - Petersilie](https://www.hortipendium.de/Petersilie)
+  for the temperature-dependent times; [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  gives 15-25 days, minimum 3 °C and optimum 18-25 °C in its root-parsley row,
+  used here because leaf and root parsley are the same species (`Petroselinum
+  crispum`).
+
 ## Harvest & Use
 - Cut the leaves with a low cutting height (bunches or loose in crates) once
   the stand has enough leaf mass; leave the growing point so it regrows. Up to
@@ -195,5 +206,11 @@
   read in detail (LfL page had no parsley data; Bio Austria yielded nothing
   specific), and ReinSaat's own page was not reachable (variety data via a
   retailer listing). Sources rarely separate curly from flat-leaf parsley.
+- Germination added on 2026-12-03; temperature values taken from the
+  root-parsley row by species identity.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it. Both tables list `Petersilie` (bad next
+  to head lettuce, good next to tomato and radish) without saying which
+  parsley; see `notes/head-lettuce.md`.
 - Public-readiness: needs review (inferred harvest duration, yield not
   type-specific, botanical rank unverified).

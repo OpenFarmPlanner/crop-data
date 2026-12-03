@@ -50,6 +50,7 @@ Good neighbours:
 - Sage (`Salbei`): other; both rows.
 - Lettuce, cucumber, pea and sage also appear in the [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf) table
   (2006).
+- Zucchini: other; DLR zucchini row only.
 
 Bad neighbours:
 - Tomato (`Tomate`): other; both rows, and also in the Rhineland-Palatinate
