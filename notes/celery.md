@@ -36,6 +36,12 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Sellerie (Knollen-/Stangen-)`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: high (stated elsewhere in this note).
+- Winter hardiness: not hardy (stated elsewhere in this note).
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Apiaceae
 - Nutrient demand: open; no source classifies this crop.
@@ -151,5 +157,7 @@ Bad neighbours:
   `Kohlgewächse` (broad groups or unclear identity; see `notes/bush-bean.md`).
 - Germination and companion planting added on 2026-12-03.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; calendar values are planning values; yield,
   sowing depth and thousand kernel weight now source-backed.

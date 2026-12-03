@@ -39,6 +39,14 @@
   table gives for head cabbage; the source value is kept as given and not
   explained further.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: cabbage fly, clubroot, flea
+  beetles. Structured catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Brassicaceae
 - Nutrient demand: open; The BUND Region Hannover list names kohlrabi both as
@@ -152,5 +160,7 @@ Bad neighbours:
   cabbages are Brassicaceae, so rotation already keeps them apart. The other side of each pair is now recorded in the partner notes
   (2026-12-03).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (calendar values inferred; yield and
   thousand kernel weight now source-backed; no live sync performed).

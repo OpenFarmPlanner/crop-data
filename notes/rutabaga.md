@@ -24,6 +24,14 @@
 - Site: sun; humus-rich, loamy soil that holds moisture well. Net cover
   against cabbage fly and flea beetles is useful while plants are young.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: cabbage fly, clubroot, flea
+  beetles. Structured catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Brassicaceae
 - Nutrient demand: medium, as documented elsewhere in this note.
@@ -127,6 +135,8 @@
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (calendar values inferred; yield derived,
   not directly source-stated; nutrient demand has a documented source
   conflict; no live sync performed).

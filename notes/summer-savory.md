@@ -39,6 +39,13 @@
   `Planning Value Derivations`).
 - Site: full sun, permeable, nutrient-rich but not heavily fertilized soil.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Lamiaceae
 - Nutrient demand: low, as documented elsewhere in this note.
@@ -141,5 +148,7 @@
   (light germinator per most seed suppliers); germination temperature and time
   are still open (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; identity assumption must be confirmed before
   any live sync. Yield and thousand kernel weight remain open.

@@ -64,6 +64,14 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Kürbis`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: high (stated elsewhere in this note).
+- Winter hardiness: not hardy; young plants should never be exposed to less
+  than about 10 °C ([ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Cucurbitaceae
 - Nutrient demand: high, as documented elsewhere in this note; consistent with
@@ -196,6 +204,8 @@ Bad neighbours:
   `Bohnen` (broad groups or unclear identity; see `notes/bush-bean.md`).
 - Germination and companion planting added on 2026-12-03.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; calendar values, yield and spacing are
   documented planning compromises given type diversity; thousand kernel
   weight is intentionally left open.

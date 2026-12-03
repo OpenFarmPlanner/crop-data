@@ -38,6 +38,14 @@
 - Site: full sun, loose, well-drained, humus-rich soil; heavy clay or very
   sandy soils are unsuitable.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Amaryllidaceae
 - Nutrient demand: medium, as documented elsewhere in this note; consistent
@@ -144,6 +152,8 @@
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

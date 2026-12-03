@@ -38,6 +38,15 @@
   Schnittlauch](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/b48832557a0e458bc1257ac50056c295/1ef319fcf05534dbc125876e002d5a6f/$FILE/Schnittlauch.pdf).
   No minimum temperature is given.
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Amaryllidaceae
 - Nutrient demand: medium, as documented elsewhere in this note; consistent
@@ -130,5 +139,7 @@
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is now a direct DLR Rheinpfalz source figure per cut.

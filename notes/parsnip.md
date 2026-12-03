@@ -9,6 +9,14 @@
 - Germination time: 21-28 days (slow); seed loses viability quickly
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Apiaceae
 - Nutrient demand: medium, from the [BUND Region Hannover - Stark-, Mittel-
@@ -66,4 +74,6 @@ Bad neighbours:
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from the DLR row `Pastinake`.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

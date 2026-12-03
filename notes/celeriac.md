@@ -48,6 +48,13 @@
   ranges are kept as source values; the planner field uses the
   ProSpecieRara range.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: not hardy (stated elsewhere in this note).
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Apiaceae
 - Nutrient demand: high, as documented elsewhere in this note; consistent with
@@ -171,5 +178,7 @@ Bad neighbours:
   `notes/bush-bean.md`). The other side of each pair is now recorded in the partner notes
   (2026-12-03).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (harvest duration inferred; yield, sowing
   depth and nutrient demand now source-backed).

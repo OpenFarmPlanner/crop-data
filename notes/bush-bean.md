@@ -27,6 +27,15 @@
   thinly. Seedlings do not tolerate frost.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (row for bush and pole beans).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: not hardy; beans do not tolerate frost ([ProSpecieRara -
+  Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Fabaceae
 - Nutrient demand: low, as documented elsewhere in this note. Source conflict:
@@ -169,5 +178,7 @@ Bad neighbours:
   The other side of each pair is now recorded in the partner notes
   (2026-12-03).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: seed weight added; the rest of the record was already
   complete.

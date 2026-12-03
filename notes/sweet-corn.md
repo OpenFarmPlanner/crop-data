@@ -9,6 +9,15 @@
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Mais`).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: not hardy; young plants should never be exposed to less
+  than about 10 °C ([ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Poaceae
 - Nutrient demand: high, from the [BUND Region Hannover - Stark-, Mittel- und
@@ -74,4 +83,6 @@ Bad neighbours:
   good and bad for this crop across its rows; left out until resolved.
 - Companion planting added on 2026-12-03.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

@@ -27,6 +27,14 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Radicchio`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Asteraceae
 - Nutrient demand: medium, as documented elsewhere in this note; consistent
@@ -125,5 +133,7 @@ Bad neighbours:
 - Companion planting added on 2026-12-03 from the DLR row `Radicchio`;
   `Bohnen` (beans, also good) is left out because it does not say which bean.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: calendar values inferred and seed weight set;
   yield is now a derived planning value with a documented basis.

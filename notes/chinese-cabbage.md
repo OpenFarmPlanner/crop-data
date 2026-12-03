@@ -7,6 +7,14 @@
   days in a market-garden table ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: clubroot. Structured
+  catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Brassicaceae
 - Nutrient demand: medium, from the [BUND Region Hannover - Stark-, Mittel-
@@ -76,4 +84,6 @@ Bad neighbours:
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

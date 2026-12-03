@@ -27,6 +27,15 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Kopfkohl (Rot, Weiss, Wirz)`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: aphids, cabbage fly,
+  cabbage white, clubroot. Structured catalogue links wait for crop-data issue
+  #8.
+
 ## Crop Rotation
 - Plant family: Brassicaceae
 - Nutrient demand: high, as documented elsewhere in this note; consistent with
@@ -85,4 +94,6 @@
   and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
   the broad group to this crop would be a silent mapping, so it is left open.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: growth duration set for the storage type.

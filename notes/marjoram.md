@@ -2,6 +2,13 @@
 - Marjoram (`Majoran`) is `Origanum majorana`, grown as an annual herb in
   Central Europe and cut before flowering.
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Lamiaceae
 - Nutrient demand: low, from the [BUND Region Hannover - Stark-, Mittel- und
@@ -40,4 +47,6 @@
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

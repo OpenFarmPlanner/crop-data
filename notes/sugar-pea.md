@@ -26,6 +26,15 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Erbse/Kefe`).
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: fusarium, mildew.
+  Structured catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Fabaceae
 - Nutrient demand: low, as documented elsewhere in this note; consistent with
@@ -132,5 +141,7 @@ Bad neighbours:
   `Kohlgewächse` (also good in the DLR row) are broad groups; `Rüben` and
   `Kohlgewächse` are not resolved, `Salat` is read as lettuce in general.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

@@ -42,6 +42,14 @@
   similar requirements to Brussels sprouts and kale (both parent crops); high
   nutrient demand (see `Planning Value Derivations`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: clubroot. Structured
+  catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Brassicaceae
 - Nutrient demand: high, as documented elsewhere in this note.
@@ -217,6 +225,8 @@
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (spacing, sowing depth, nutrient demand and
   thousand kernel weight now source-backed; yield left open because no
   verifiable source gave a figure; nutrient-demand classification is a

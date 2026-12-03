@@ -39,6 +39,15 @@
 - Site: sun to partial shade; nutrient-rich, evenly moist soil. As a heavy
   feeder, poor soil should be enriched with mature compost before sowing.
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: clubroot. Structured
+  catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Brassicaceae
 - Nutrient demand: high, as documented elsewhere in this note.
@@ -154,5 +163,7 @@
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; calendar values are inferred; yield is an
   uncertain derived value.

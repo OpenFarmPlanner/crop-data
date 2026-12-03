@@ -64,6 +64,17 @@
   used here because leaf and root parsley are the same species (`Petroselinum
   crispum`).
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases named elsewhere in this note: aphids, carrot fly, downy
+  mildew, nematodes, septoria. Structured catalogue links wait for crop-data
+  issue #8.
+
 ## Crop Rotation
 - Plant family: Apiaceae
 - Nutrient demand: high, as documented elsewhere in this note. Source
@@ -265,5 +276,7 @@
   neighbour tables have no row for it. Both tables list `Petersilie` without
   saying which parsley; see `notes/head-lettuce.md`.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (harvest duration and yield inferred; no LfL,
   Bio Austria or KTBL source read; POWO rank unverified).

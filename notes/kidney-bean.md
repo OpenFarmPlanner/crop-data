@@ -26,6 +26,14 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Busch- und Stangenbohne`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: high (stated elsewhere in this note).
+- Winter hardiness: not hardy; beans do not tolerate frost ([ProSpecieRara -
+  Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Fabaceae
 - Nutrient demand: medium, as documented elsewhere in this note; consistent
@@ -87,5 +95,7 @@
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: growth duration and seed weight set; yield needs
   review.

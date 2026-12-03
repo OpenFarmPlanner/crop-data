@@ -29,6 +29,14 @@
 - Germination time: 10-20 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Rande, Rote Bete`; direct sowing or transplants).
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Amaranthaceae (formerly Chenopodiaceae, `Gänsefußgewächse`)
 - Nutrient demand: medium, from the [BUND Region Hannover - Stark-, Mittel-
@@ -160,6 +168,8 @@ Bad neighbours:
   The pair is left out until another source resolves it. The other side of each pair is now recorded in the partner notes
   (2026-12-03).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (calendar values inferred, yield now a
   single documented planning value with a noted source conflict; no live
   sync performed).

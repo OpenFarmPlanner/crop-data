@@ -8,6 +8,16 @@
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Zucchetti`).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: not hardy; young plants should never be exposed to less
+  than about 10 °C ([ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases named elsewhere in this note: mildew. Structured
+  catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Cucurbitaceae
 - Nutrient demand: high, from the [BUND Region Hannover - Stark-, Mittel- und
@@ -72,4 +82,6 @@ Bad neighbours:
   (second source: onion and beans agree with BUND; beetroot, carrot, fennel
   and dill are DLR-only).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

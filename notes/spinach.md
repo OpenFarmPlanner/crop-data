@@ -22,6 +22,15 @@
 - Germination time: 6-15 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing; spring and late-summer sowings).
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Amaranthaceae (formerly Chenopodiaceae, `Gänsefußgewächse`)
 - Nutrient demand: medium, as documented elsewhere in this note; consistent
@@ -122,5 +131,7 @@ Bad neighbours:
   `Kohlgewächse` is not resolved (see `notes/bush-bean.md`). The other side of each pair is now recorded in the partner notes
   (2026-12-03).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: calendar values inferred; seed weight set from a
   seed-count chart.

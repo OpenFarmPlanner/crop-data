@@ -47,6 +47,14 @@
 ## Germination
 - Not applicable: the crop is propagated from rhizome pieces, not from seed.
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Zingiberaceae (not in OpenFarmPlanner's plant-family list;
   mapping question)
@@ -185,4 +193,6 @@
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review.

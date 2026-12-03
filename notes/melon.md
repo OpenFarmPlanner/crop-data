@@ -50,6 +50,16 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Melone`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: not hardy; young plants should never be exposed to less
+  than about 10 °C ([ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases named elsewhere in this note: aphids, powdery mildew.
+  Structured catalogue links wait for crop-data issue #8.
+
 ## Crop Rotation
 - Plant family: Cucurbitaceae
 - Nutrient demand: high, as documented elsewhere in this note; consistent with
@@ -165,6 +175,8 @@ Bad neighbours:
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 (one BUND entry only).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: identity and grouping decision documented; growth
   duration, harvest duration, propagation duration and yield are set as
   representative planning values (types differ, see `Planning Value

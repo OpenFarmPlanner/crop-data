@@ -42,6 +42,14 @@
   soil temperature without a recorded source. The ProSpecieRara values
   are used because they are traceable.
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Amaranthaceae (formerly Chenopodiaceae, `Gänsefußgewächse`)
 - Nutrient demand: medium, as documented elsewhere in this note; consistent
@@ -173,6 +181,8 @@ Bad neighbours:
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; type-split question is open; yield is an
   uncertain derived value; sowing depth and nutrient demand are now decided
   with sources.

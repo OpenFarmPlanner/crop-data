@@ -52,6 +52,15 @@
   (row `Kürbis`, applied because ornamental pumpkins are the same genus and
   grown like edible pumpkins).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: not hardy; young plants should never be exposed to less
+  than about 10 °C ([ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Cucurbitaceae
 - Nutrient demand: high, as documented elsewhere in this note; consistent with
@@ -130,5 +139,7 @@
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; yield and thousand kernel weight open;
   nutrient demand and sowing depth are now documented.

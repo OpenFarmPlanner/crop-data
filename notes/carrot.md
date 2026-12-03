@@ -10,6 +10,13 @@
 - Germination time: 15-25 days (slow)
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Karotte, Rüebli`; direct sowing).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases: open; not yet researched for this crop.
+
 ## Crop Rotation
 - Plant family: Apiaceae
 - Nutrient demand: medium, from the [BUND Region Hannover - Stark-, Mittel-
@@ -83,4 +90,6 @@ Bad neighbours:
   unclear identity; see `notes/bush-bean.md`).
 - Companion planting added on 2026-12-03.
 - Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).
