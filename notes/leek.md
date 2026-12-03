@@ -95,6 +95,8 @@ Good neighbours:
 - Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
   (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+- Spinach (`Spinat`): other; Sativa Rheinau spinach sheet only (partner side
+  added 2026-12-03).
 
 Bad neighbours:
 - Bush bean (`Buschbohne`): other; both rows.
@@ -171,6 +173,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Hortipendium - Porree (Erwerbsanbau)](https://www.hortipendium.de/Porree_Erwerbsanbau)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)

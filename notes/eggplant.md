@@ -67,6 +67,8 @@ reasons), so they are one-sided and the reason is "other".
 Good neighbours:
 - Brussels sprouts (`Rosenkohl`): other; Brussels sprouts sheet only.
 - Cauliflower (`Karfiol`): other; cauliflower sheet only.
+- Spinach (`Spinat`): other; Sativa Rheinau spinach sheet only (partner side
+  added 2026-12-03).
 
 Bad neighbours:
 - Sweet pepper, chili and Pfefferoni (`Paprika und Peperoni`): other; pepper
@@ -95,6 +97,7 @@ Bad neighbours:
   general crop.
 
 ## Sources
+- [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Sativa Rheinau - Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
 - [NaturaDB - Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/)
 - [Hortipendium - Aubergine](https://www.hortipendium.de/Aubergine)
