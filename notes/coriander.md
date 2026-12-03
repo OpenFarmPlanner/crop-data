@@ -43,7 +43,10 @@
 - Water need: low, from [NaturaDB -
   Koriander](https://www.naturadb.de/pflanzen/coriandrum-sativum/)
   (`trocken`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: hardy with protection. The [DLR Rheinland-Pfalz - Anbau-
+  und Sortenhinweise Koriander,
+  Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)
+  sheet (2024/2025) says coriander is frost-hardy to about -9 °C.
 - Pests and diseases: the [Hortipendium -
   Koriander](https://www.hortipendium.de/Koriander) page names Alternaria and
   Cercospora leaf spots, bacterial diseases (Pseudomonas), and plant bugs.
@@ -97,6 +100,10 @@ Bad neighbours:
 - Thousand kernel weight: 10 g, the midpoint of the 8-12 g thousand kernel
   mass given by [Hortipendium - Koriander
   (Erwerbsanbau)](https://www.hortipendium.de/Koriander_Erwerbsanbau).
+- Growth duration, source conflict: the DLR sheet gives 50-75 days from direct
+  sowing to harvest start for commercial fresh-market sets (50 days for
+  sowings from mid May to mid June, longer in spring and autumn), much longer
+  than the garden value used here.
 - Growth duration: 30 days as a planning value for a first leaf cut. Garden
   sources give about 4-5 weeks (roughly 28-35 days) to leaf harvest
   ([meine-ernte](https://www.meine-ernte.de/pflanzen-a-z/kraeuter/koriander/),
@@ -111,9 +118,13 @@ Bad neighbours:
   main cut plus a short follow-up cut; a single-cut stand is done within
   about a week. The earlier 60 days was too long: it described repeated
   cutting over the season, which in practice comes from successive sowings.
-- Yield: left open. No reliable leaf-yield source was found for coriander; herb
-  leaf yield per m² depends heavily on cutting frequency and season.
-- Harvest method: left open until a yield basis exists.
+- Yield: 1.2 kg/m² (`per_sqm`). The DLR sheet gives 120 dt fresh mass per
+  hectare as yield (equal to the amount removed from the field) in its
+  fertiliser data from LfL Freising, for a single cut of a commercial
+  fresh-market crop. Garden yields with repeated cuts can differ.
+- Seed requirement (direct sowing): 1.4 g/m², the midpoint of the 10-18 kg/ha
+  in the DLR sheet, which aims at about 100 plants/m² with rows 12-30 cm
+  apart.
 - Propagation duration: left empty. Coriander is direct sown.
 
 ## Sources
@@ -151,4 +162,8 @@ Bad neighbours:
   cultivation data.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
-- Public-readiness: calendar values inferred; yield open.
+- Winter hardiness, yield and seed requirement added on 2026-12-03 from the
+  DLR Rheinland-Pfalz sheet; its longer growth duration is documented as a
+  conflict.
+- Public-readiness: calendar values inferred; yield from a commercial
+  fertiliser-data basis.
