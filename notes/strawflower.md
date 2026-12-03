@@ -35,8 +35,14 @@
 - Water need: medium, from [NaturaDB -
   Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
   (`frisch`).
-- Winter hardiness: not hardy (stated elsewhere in this note).
-- Pests and diseases: open; not yet researched for this crop.
+- Winter hardiness: not hardy. [NaturaDB -
+  Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
+  calls the plant an annual that is not frost-hardy and gives a frost
+  tolerance of only about 4 °C (climate zone 11).
+- Pests and diseases: susceptible to aphids and plant bugs ([NaturaDB -
+  Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/));
+  no prevention is given. Structured catalogue links wait for crop-data issue
+  #8.
 
 ## Crop Rotation
 - Plant family: Asteraceae
@@ -89,4 +95,5 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness confirmed and pests added on 2026-12-03 from NaturaDB.
 - Public-readiness: seed weight added; yield deliberately open.

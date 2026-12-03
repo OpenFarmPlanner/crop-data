@@ -18,8 +18,22 @@
 - Water need: medium, from [NaturaDB -
   Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/) (`feucht
   bis frisch`). The source range spans two classes; the moister end is used.
-- Winter hardiness: open; no explicit statement found.
-- Pests and diseases: open; not yet researched for this crop.
+- Winter hardiness: open, mapping question. [NaturaDB -
+  Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/) rates
+  borage as conditionally hardy to about -17 °C (climate zone 7), but also as
+  an annual that reseeds itself. Plants die after seeding, so a hardiness
+  class for overwintering plants does not fit the crop; the class is left
+  open.
+- Pests and diseases: aphids are the main pest, and powdery mildew appears on
+  damp sites ([NaturaDB -
+  Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/)). The
+  [LfULG Sachsen, Gartenakademie - Krankheiten und Schädlinge beim Anbau von
+  Küchenkräutern im Garten
+  (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
+  leaflet lists borage among the herbs hosting powdery mildew and advises
+  removing infected parts and giving plants an airy position. NaturaDB rates
+  borage as not attractive to slugs. Structured catalogue links wait for
+  crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Boraginaceae
@@ -40,6 +54,7 @@
   yields usable leaves or flowers.
 
 ## Sources
+- [LfULG Sachsen, Gartenakademie - Krankheiten und Schädlinge beim Anbau von Küchenkräutern im Garten (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
 - [HORNBACH - FloraSelf Boretsch einjährig](https://www.hornbach.at/p/kraeutersamen-floraself-boretsch-einjaehrig/12011204/)
 - [NaturaDB - Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/)
 
@@ -54,4 +69,6 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Pests and diseases added on 2026-12-03 from NaturaDB and the Saxon herb
+  leaflet; winter hardiness left open as a mapping question.
 - Public-readiness: needs review (partial note).

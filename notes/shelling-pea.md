@@ -42,14 +42,18 @@
   note).
 - Water need: medium, from [NaturaDB -
   Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) (`frisch`).
-- Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
-  Calendar
+- Winter hardiness: not hardy. [NaturaDB -
+  Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) rates the pea as not
+  hardy. The [Purdue Extension - Indiana Vegetable Planting Calendar
   (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
-  peas as hardy against hard frost at spring planting; winter survival is not
-  stated.
+  peas as hardy against hard frost at spring planting, so young plants
+  tolerate light frost. Autumn-sown winter pea varieties are not covered here.
 - Pests and diseases named elsewhere in this note: anthracnose, ascochyta,
-  fusarium, leaf spot, powdery mildew. Structured catalogue links wait for
-  crop-data issue #8.
+  fusarium, leaf spot, powdery mildew. NaturaDB adds aphids on young shoots,
+  cutworms, pea weevil (*Bruchus pisorum*), pea moth (*Cydia nigricana*) and
+  pea aphid (*Acyrthosiphon pisum*), and advises never sowing peas where they
+  grew the year before. Structured catalogue links wait for crop-data issue
+  #8.
 
 ## Crop Rotation
 - Plant family: Fabaceae
@@ -183,6 +187,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness added on 2026-12-03 from NaturaDB.
 - Public-readiness: needs review; thousand kernel weight is intentionally left
   open pending variety-level data. Growth duration, harvest duration and yield
   are set as mid-season planning values.

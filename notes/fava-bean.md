@@ -36,8 +36,11 @@
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: high, from [NaturaDB -
   Ackerbohne](https://www.naturadb.de/pflanzen/vicia-faba/) (`feucht`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: not hardy. [NaturaDB -
+  Ackerbohne](https://www.naturadb.de/pflanzen/vicia-faba/) calls the species
+  annual and not hardy; young plants tolerate light frost (see above).
+  Autumn-sown winter field beans are separate varieties and are not covered
+  here.
 - Pests and diseases named elsewhere in this note: aphid. Structured catalogue
   links wait for crop-data issue #8.
 
@@ -163,6 +166,8 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: needs review; thousand kernel weight remains open, and the
   identity question above is still open. Growth duration, harvest duration and
   yield are set as planning values for the green-shell form.

@@ -51,8 +51,11 @@
 - Water need: medium, from [NaturaDB -
   Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
   (`frisch`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy, for `Allium fistulosum`. [NaturaDB -
+  Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
+  rates the species as a hardy perennial, frost-tolerant to about -28 °C
+  (climate zone 5). Spring onions of `Allium cepa` origin are not covered by
+  this rating (see the identity note above).
 - Pests and diseases: the [Hortipendium - Bundzwiebeln
   Erwerbsanbau](https://www.hortipendium.de/Bundzwiebeln_Erwerbsanbau) page
   names grey mould (Botrytis), leaf spots, downy mildew, Fusarium basal rot
@@ -169,6 +172,8 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

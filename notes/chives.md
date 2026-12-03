@@ -45,8 +45,10 @@
   Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/)
   (`feucht bis frisch`). The source range spans two classes; the middle class
   is used.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy. [NaturaDB -
+  Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/) rates
+  chives as a hardy perennial, frost-tolerant to about -28 °C (climate zone
+  5).
 - Pests and diseases: the [Hortipendium -
   Schnittlauch](https://www.hortipendium.de/Schnittlauch) page names rust,
   downy mildew, grey mould (Botrytis), Alternaria, thrips, spider mites, and
@@ -149,5 +151,7 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is now a direct DLR Rheinpfalz source figure per cut.

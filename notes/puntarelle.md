@@ -38,8 +38,11 @@
 - Water need: medium, from [NaturaDB -
   Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
   (leaf chicory group profile) (`frisch`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy with protection. [NaturaDB -
+  Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
+  rates leaf chicory as conditionally hardy, frost-tolerant to about -12 °C
+  (climate zone 8), depending on the variety. The rating covers leaf chicory
+  as a group, not puntarelle specifically.
 - Pests and diseases: open; not yet researched for this crop.
 
 ## Crop Rotation
@@ -117,4 +120,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: calendar values and seed weight set; yield open.

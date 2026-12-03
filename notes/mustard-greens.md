@@ -41,12 +41,15 @@
   source is found.
 
 ## Site & Plant Health
-- Light: full sun (from the site description elsewhere in this note).
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
 - Water need: medium, from [NaturaDB - Brauner
   Senf](https://www.naturadb.de/pflanzen/brassica-juncea/) (`feucht bis
   frisch`). The source range spans two classes; the middle class is used.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: open. Late-summer and autumn sowings are grown with local
+  frost protection (see above), but no source gives a frost limit; [NaturaDB -
+  Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/) has no
+  hardiness rating.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
 
@@ -129,5 +132,7 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

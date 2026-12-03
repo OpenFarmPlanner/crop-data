@@ -32,10 +32,18 @@
 - Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
   Calendar
   (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
-  radish as hardy against hard frost at spring planting; winter survival is
-  not stated.
-- Pests and diseases named elsewhere in this note: clubroot. Structured
-  catalogue links wait for crop-data issue #8.
+  radish as hardy against hard frost at spring planting. [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/) rates
+  the species `Raphanus sativus` as conditionally hardy to about -12 °C; that
+  rating covers winter radishes too, and no source rates small radishes
+  (`Radieschen`), which are harvested within weeks, on their own.
+- Pests and diseases: [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/) names
+  clubroot, flea beetles and cabbage fly where crop rotation is ignored, and
+  also black root (`Rettichschwärze`), rust, mildew, aphids and gall midges.
+  Keep crucifers off the same bed in successive crops and avoid too much
+  nitrogen, which makes roots more prone to pests. Uneven moisture makes roots
+  split. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Brassicaceae
@@ -125,4 +133,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Pests and diseases expanded on 2026-12-03 from NaturaDB; winter hardiness
+  left open (species-level rating only).
 - Public-readiness: needs review (partial note).

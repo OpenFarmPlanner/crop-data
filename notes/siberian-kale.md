@@ -47,8 +47,13 @@
   note).
 - Water need: open; the note describes soil moisture but gives no water-need
   class.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: open, depends on the variety. Smaller plants from later
+  sowings overwinter better under mulch (see above). The [VEN - Steckrübe,
+  Gemüse des Jahres 2017/2018
+  (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
+  leaflet describes Schnittkohl as a leaf vegetable for late autumn and early
+  spring and says some varieties can stand over winter like kale; no frost
+  limit is given.
 - Pests and diseases named elsewhere in this note: cabbage fly, caterpillars,
   clubroot. Structured catalogue links wait for crop-data issue #8.
 
@@ -111,6 +116,7 @@
   lighter at about 2.86 g.
 
 ## Sources
+- [VEN - Steckrübe, Gemüse des Jahres 2017/2018 (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
 - [ReinSaat - Grünkohl/Schnittkohl category](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/)
 - [ReinSaat - Winter Red](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/winter_red/)
 - [RHS - Brassica napus (Pabularia Group) 'Red Russian'](https://www.rhs.org.uk/plants/173056/brassica-napus-pabularia-group-red-russian/details)
@@ -140,5 +146,7 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: identity and calendar values researched; yield
   and the crop-species link still need review.
