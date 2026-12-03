@@ -55,9 +55,9 @@
 ## Planning Value Derivations
 - Growth duration: 180 days from sowing. Sources: 170-180 days (garden seed
   shops) and 180-210 days (Hortipendium). The overlap point 180 is used;
-  later harvests simply extend the harvest window. Uncertainty about +/- 20
+  later harvests simply extend the harvest duration. Uncertainty about +/- 20
   days by sowing date and harvest date.
-- Harvest window: 60 days, inferred. Sources give a harvest from about October
+- Harvest duration: 60 days, inferred. Sources give a harvest from about October
   to November/December, and roots can stay in the ground. About two months
   from earliest usable size is used; not a direct source value.
 - Sowing depth: 1 cm, lower bound of the 1-2 cm range, consistent with

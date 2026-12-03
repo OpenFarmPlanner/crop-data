@@ -32,7 +32,7 @@
   [Plantura](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)).
   The stored crop is the storage type, so the late-type value is used; early
   types deviate strongly. The live variety record `Türkis` also stores 120 days.
-- Harvest window: about 45 days is kept as the stored general value; storage
+- Harvest duration: about 45 days is kept as the stored general value; storage
   cabbage is cut over a fairly short autumn window.
 - Yield: about 5.0 kg/m² is the stored general value (heavy heads); not
   re-derived here.

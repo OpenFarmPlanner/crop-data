@@ -7,7 +7,7 @@
 - Growth duration: about 12 weeks (84 days) total culture duration is given
   by the source for autumn/winter cultivation; see
   `Planning Value Derivations`.
-- Harvest window: 90 days (inferred from the October to March harvest chart).
+- Harvest duration: 90 days (inferred from the October to March harvest chart).
 - Propagation duration: not applicable; direct sown.
 
 ## Sowing & Planting
@@ -52,7 +52,7 @@
   derived from this variety's ~12-week (84-day) figure, so the two are
   intentionally close by construction; documented explicitly rather than
   presented as two independent confirmations.
-- Harvest window: general 60 days, `Vit` 90 days. `Vit` is frost-hardy and
+- Harvest duration: general 60 days, `Vit` 90 days. `Vit` is frost-hardy and
   marketed for winter harvest through March, so the value is longer than the
   general compromise. Documented as a deliberate variety deviation, inferred
   from a chart, not a direct day count.
@@ -72,7 +72,7 @@
   duration of 12 weeks" for autumn/winter cultivation
   ([ReinSaat](https://www.reinsaat.at/shop/EN/salate/feldsalat/vit/)). This
   is a direct source value, not inferred.
-- Harvest window: 90 days. Source basis: the
+- Harvest duration: 90 days. Source basis: the
   [ReinSaat](https://www.reinsaat.at/shop/EN/salate/feldsalat/vit/) cultivation
   chart shows harvest from October to March (about 5-6 months across all
   sowing dates), and a search summary states that September sowings are
@@ -105,6 +105,6 @@
   portion is used from this source, and the within-row figure now uses the
   reused, Hortipendium-derived general-crop value instead.
 - Open mapping questions: yield is a reused general-crop value, not
-  variety-specific; the 90-day harvest window is inferred from a chart.
+  variety-specific; the 90-day harvest duration is inferred from a chart.
 - Public-readiness: needs review; yield and within-row spacing are reused
   general values, not variety-specific.

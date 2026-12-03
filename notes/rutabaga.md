@@ -48,7 +48,7 @@
   for this crop type (see `notes/rutabaga-helenor.md` for a variety-specific
   100-day source value). Documented as inferred rather than a single direct
   source figure for the general crop.
-- Harvest window: 60 days, inferred. Roots are harvestable from late September
+- Harvest duration: 60 days, inferred. Roots are harvestable from late September
   and are commonly lifted in October and November (regionally mid-September to
   end of November) and should be out by about Christmas because they turn
   woody ([Gartenjournal](https://www.gartenjournal.net/steckrueben-anbau),

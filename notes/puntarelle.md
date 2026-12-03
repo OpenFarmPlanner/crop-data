@@ -35,7 +35,7 @@
   about 6 weeks after sowing. 70 days is used directly; documented as the
   shoot-harvest value. The live variety record
   `Catalogna Puntarelle di Galatina/Medusa` stores 80 days.
-- Harvest window: 30 days as a planning value, matching the live variety
+- Harvest duration: 30 days as a planning value, matching the live variety
   record; the shoot harvest per sowing is fairly short, though protected winter
   crops extend it.
 - Yield: left open. No reliable per-m² yield source was found for the shoot

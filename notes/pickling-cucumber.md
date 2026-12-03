@@ -18,7 +18,7 @@
   feeders in German horticultural sources, and this project's `Schlangengurke`
   (same species) is also classed `high`.
 - Growth duration: 63 days from sowing to first harvest in commercial field
-  cultivation ([Hortigate](https://www.hortigate.de/publikation/97356/Einlegegurke-Anbau-und-Sortenhinweise-fuer-den-Anbau-in-RheinlandPfalz/)); harvest window 75 days (inferred, see
+  cultivation ([Hortigate](https://www.hortigate.de/publikation/97356/Einlegegurke-Anbau-und-Sortenhinweise-fuer-den-Anbau-in-RheinlandPfalz/)); harvest duration 75 days (inferred, see
   `Planning Value Derivations`). No propagation: direct sown.
 
 ## Sowing & Planting
@@ -104,7 +104,7 @@ Bad neighbours:
   sowing to first harvest (commercial field cultivation in Rheinland-Pfalz);
   the midpoint 62.5 is rounded up to 63. Single regional commercial
   source; garden sowings in cooler soil may need 10-14 days longer.
-- Harvest window: 75 days, inferred from per-planting evidence. In the
+- Harvest duration: 75 days, inferred from per-planting evidence. In the
   [LWG Bayern - Exaktversuch Einlegegurken 2025](https://lwg.bayern.de/mam/cms06/gartenbau/dateien/exaktversuch_einlegegurken_2025.pdf) one direct-sown planting was picked 23 times, about every 4 days,
   from 16 June to 16 September (92 days, early sowing, with downy mildew
   pressure later in the season). 75 days is used as a conservative planning
@@ -164,7 +164,7 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: none found, but the growth-duration figure relies on
   a single regional commercial source; not cross-confirmed against a second
-  independent source. The harvest window is inferred. Garden-scale spacing
+  independent source. The harvest duration is inferred. Garden-scale spacing
   (100 x 30-40 cm) is now used from a dedicated home-garden source, alongside
   the wider commercial mechanized-harvest figure documented separately.
 - Open mapping questions: `Gurke` is used only as a generic alias in prose,
@@ -179,8 +179,8 @@ Bad neighbours:
   cucumber here, and snake cucumber stays open. `Kohlgewächse` is not
   resolved (see `notes/bush-bean.md`). The other side is not yet
   recorded for sweet pepper and pumpkin.
-- Harvest window re-researched on 2026-12-03 (45 -> 75 days; see
-  `docs/harvest-window-audit.md`).
+- Harvest duration re-researched on 2026-12-03 (45 -> 75 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; growth duration rests on a single regional
-  source; harvest window is an inferred planning value; nutrient demand and
+  source; harvest duration is an inferred planning value; nutrient demand and
   thousand kernel weight are cross-crop reuses.

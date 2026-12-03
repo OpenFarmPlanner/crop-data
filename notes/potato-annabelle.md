@@ -57,7 +57,7 @@
   range; this is documented as a source conflict. The variety uses 100 days,
   20 days below the general `Kartoffel` value of 120 days, a real
   variety-specific deviation reflecting the very early maturity group.
-- Harvest window: no variety-specific figure for a single planting; the
+- Harvest duration: no variety-specific figure for a single planting; the
   general 30 days is intentionally reused. The sourced June-to-September
   period reflects different planting dates and leaving tubers in the ground,
   not one lifting window.
@@ -87,7 +87,7 @@
   and 80-90 days in another source. Derivation: midpoint of 90-110 days; the
   80-90 day figure is treated as an outlier and noted, not averaged in. Fits
   pre-sprouted tubers planted in April for a mid-June to early-July harvest.
-- Harvest window: 30 days, reused from the general crop; inferred, not a
+- Harvest duration: 30 days, reused from the general crop; inferred, not a
   source value.
 - Yield: 3.5 kg/m², reused from the general `Kartoffel` note; no
   `Annabelle`-specific kg/m² figure was found. Uncertainty: very-early

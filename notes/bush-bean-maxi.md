@@ -45,8 +45,8 @@
   from an earlier 49 days on 2026-09-21). The 7-day deviation follows the
   supplier figures for this mid-early variety (see `Planning Value
   Derivations`).
-- Harvest window and yield are reused from the general crop note (11 days
-  harvest window, about 1.3 kg/m², re-confirmed against garden and trial
+- Harvest duration and yield are reused from the general crop note (11 days
+  harvest duration, about 1.3 kg/m², re-confirmed against garden and trial
   sources on 2026-09-22). No `Maxi`-specific figures for these were found;
   this is an intentional reuse of the general planning values, not a
   variety-specific source claim. The source describes repeated picking from
@@ -77,7 +77,7 @@
   Sperli lower bound (70); it is an inferred planning value, not a direct
   source value. Uncertainty: about plus/minus 7 days depending on sowing date
   and soil warmth.
-- Harvest window: 11 days, reused from the general crop (LWG Veitshöchheim
+- Harvest duration: 11 days, reused from the general crop (LWG Veitshöchheim
   gives 8-14 days per sowing; see above);
   inferred, not a variety-specific source value.
 
@@ -98,5 +98,5 @@
 - Open mapping questions: whether the general crop's 160 g thousand-kernel
   weight applies to `Maxi` specifically is unresolved; no variety-specific
   seed-weight source was found to confirm or contradict it.
-- Public-readiness: needs review; harvest window and yield are intentional
+- Public-readiness: needs review; harvest duration and yield are intentional
   reuses of the general crop, and thousand kernel weight remains open.

@@ -30,7 +30,7 @@
   [Plantura](https://www.plantura.garden/kraeuter/koriander/koriander-ernten)).
   30 days is a whole-day value near the lower end for a first cut. The live
   variety record `Blattkoriander Thai` stores 35 days.
-- Harvest window: 14 days per sowing, inferred. Commercial guidance
+- Harvest duration: 14 days per sowing, inferred. Commercial guidance
   ([DLR Rheinland-Pfalz - Anbau- und Sortenhinweise Koriander, Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)) sows leaf coriander weekly from April to early August and usually
   takes only one cut, because the crop bolts in heat and long days; only
   some varieties (for example `Rumba`, `Calypso`) allow several cuts. Garden
@@ -56,6 +56,6 @@
 - Open mapping questions: leaf yield and harvest method are unresolved; the
   `crop_display_language_code` and crop-species link are not set and cannot be
   set through the sync token.
-- Harvest window re-researched on 2026-12-03 (60 -> 14 days; see
-  `docs/harvest-window-audit.md`).
+- Harvest duration re-researched on 2026-12-03 (60 -> 14 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: calendar values inferred; yield open.

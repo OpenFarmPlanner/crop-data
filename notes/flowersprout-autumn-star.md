@@ -7,7 +7,7 @@
   lavender stalk; earliest of the three named Kalettes varieties
   (`Autumn Star`, `Mistletoe`, `Snowdrop`), which mature in that order through
   the season.
-- Growth duration: 135 days from transplanting; harvest window 45 days;
+- Growth duration: 135 days from transplanting; harvest duration 45 days;
   propagation 45 days (see `Planning Value Derivations`). One other source
   lists 110 days; see the source conflict there.
 
@@ -41,7 +41,7 @@
 - Growth duration: 135 days, equal to the general note's representative value
   (which was itself derived from this variety's source); later varieties
   (`Mistletoe`, `Snowdrop`) need longer.
-- Harvest window: 45 days vs. 60 days in the general note; `Autumn Star` has
+- Harvest duration: 45 days vs. 60 days in the general note; `Autumn Star` has
   a harvest period of October to November.
 - Propagation duration: 45 days, equal to the general note.
 - Spacing and sowing depth: no variety-specific source was found; the general
@@ -85,7 +85,7 @@
   June transplant with fast growth.
 - Propagation duration: 45 days, the difference between 180 days from seed
   and 135 days from transplant at Harris Seeds.
-- Harvest window: 45 days, inferred from the October-November harvest
+- Harvest duration: 45 days, inferred from the October-November harvest
   described by Harris Seeds; calendar reading, not a direct day count.
 - Field/form constraint: whole days.
 

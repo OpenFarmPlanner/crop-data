@@ -69,7 +69,7 @@
   an explicit day count, so the variety uses 130 days (midpoint of the day
   count), 10 days above the general `Kartoffel` value of 120 days. The late
   reading is kept as a documented alternative.
-- Harvest window: no variety-specific figure; the general 30 days is
+- Harvest duration: no variety-specific figure; the general 30 days is
   intentionally reused. Storage-type harvest after die-back is compatible.
 - Propagation duration: not applicable (seed tubers are planted directly).
 - Planting depth: 10-15 cm is within the general crop's cited 6-10/10-15 cm
@@ -99,7 +99,7 @@
   ([Stadtverband Leipzig](https://www.stadtverband-leipzig.de/pflanzenraritaeten-bamberger-hoernchen/))
   is not an explicit day count and was not used numerically. Derivation:
   midpoint of 120-140 days.
-- Harvest window: 30 days, reused from the general crop; inferred.
+- Harvest duration: 30 days, reused from the general crop; inferred.
 - Yield: 0.9 kg/m² (midpoint of 0.7-1.05 kg/m²). Source basis: general crop
   value 3.5 kg/m² (`potato.md`) x 20-30% ([Utopia](https://utopia.de/ratgeber/bamberger-hoernchen-anbau-ernte-und-wissenswertes-zur-kartoffelsorte_162984/)).
   Derivation: 3.5 x 0.20 = 0.70 kg/m², 3.5 x 0.30 = 1.05 kg/m², midpoint

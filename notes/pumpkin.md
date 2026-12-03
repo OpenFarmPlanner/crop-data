@@ -117,7 +117,7 @@
   compromise leaning to the calendar since fruits should be fully ripe, skin
   hardened and stem corked. The variety values are 100 (`Hokkaido`) and 110
   (`Butternut`). Uncertainty: about +/- 15 days, mainly with summer warmth.
-- Harvest window: 28 days. Inferred: sources give September to October (or
+- Harvest duration: 28 days. Inferred: sources give September to October (or
   to November for Hokkaido) as the harvest season, but pumpkins are harvested
   in one or two passes before the first frost after curing, and no source
   gives a window in days. Four weeks is a plausible planning value.

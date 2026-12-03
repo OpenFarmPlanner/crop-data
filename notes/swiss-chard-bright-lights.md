@@ -8,7 +8,7 @@
   hold up during cooking. Plants reach about 80 cm in height.
 - Growth duration: 75 days from direct sowing to the first cut, inferred from
   a 60-90 day retailer range; see `Planning Value Derivations`.
-- Harvest window: 120 days (cutting period until frost), reused from the
+- Harvest duration: 120 days (cutting period until frost), reused from the
   general crop.
 - Propagation duration: not applicable; direct sown.
 
@@ -67,7 +67,7 @@
   dual-purpose and its stalk use needs longer, so it is set deliberately
   above the general cut-leaf value. Both count from direct sowing to the first
   cut.
-- Harvest window: general 120 days, `Bright Lights` 120 days, intentionally
+- Harvest duration: general 120 days, `Bright Lights` 120 days, intentionally
   reused. Sowing runs April to July, the source describes repeated cutting,
   and no variety-specific harvest-window source was found or contradicts the
   general value. Counted as the cutting period, as in `swiss-chard.md`.
@@ -88,7 +88,7 @@
   ([Samen Fetzer - Mangold Bio Bright Lights](https://samen-fetzer.de/mangold-bio-bright-lights/91509)).
   Documented as inferred, and flagged as uncertain for the stalk-harvest use
   case, which likely needs longer than a leaf-harvest-oriented mid-value.
-- Harvest window: 120 days, reused from `swiss-chard.md` (cutting period from
+- Harvest duration: 120 days, reused from `swiss-chard.md` (cutting period from
   first cut to first frost, about mid-June to mid-October); no
   variety-specific source. Sowing in July would shorten it.
 - Field/form constraint: whole integer days. Propagation duration is left

@@ -13,7 +13,7 @@
   of soil-borne diseases. Sun to partial shade, evenly moist, well prepared
   and firmly settled seedbed.
 - Growth duration: 85 days from direct sowing to the first cut (planning
-  value; 80-92 days depending on sowing date). Harvest window: 70 days (first
+  value; 80-92 days depending on sowing date). Harvest duration: 70 days (first
   cut plus two regrowth cuts). Both are planning values; see Planning Value
   Derivations.
 - Expected yield: 6 kg/m² per season with three cuts (inferred planning
@@ -142,7 +142,7 @@
   in 3-4 cm pots (Hortipendium), 40-59 days in the DLR table (47 days for
   Jan-March pots). Derivation: about 45 days from the middle of the ranges.
   Uncertainty: cool winter pre-cultivation takes longer; commercial method.
-- Harvest window: 70 days. Source basis: DLR table (up to 4 cuts per year,
+- Harvest duration: 70 days. Source basis: DLR table (up to 4 cuts per year,
   follow-up cuts after about 5 weeks for smooth parsley; the table shows a
   second harvest for every listed sowing). Derivation: first cut plus two
   regrowth cuts at 35-day intervals = 70 days, an inferred planning value, not
@@ -171,7 +171,7 @@
   first cut and 160 dt/ha after each further cut (240/160 with the industry
   dataset). Derivation: 300 dt/ha = 3.0 kg/m² for the first cut; 160 dt/ha =
   1.6 kg/m² per regrowth cut; 3.0 + 1.6 + 1.6 = 6.2, rounded to 6 kg/m² for a
-  crop with three cuts (matching the harvest window). Uncertainty: this is a
+  crop with three cuts (matching the harvest duration). Uncertainty: this is a
   fertilization yield level for leaf parsley in general, not a measured
   marketable yield of smooth types, and the number of cuts strongly changes the
   season total (one cut 3, two cuts 4.6, four cuts 7.8 kg/m²).
@@ -235,5 +235,5 @@
   window and yield depend on the number of cuts, so a fixed value is an
   inferred planning value; overwintering and transplant variants are only
   partly modelled.
-- Public-readiness: needs review (harvest window and yield inferred; no LfL,
+- Public-readiness: needs review (harvest duration and yield inferred; no LfL,
   Bio Austria or KTBL source read; POWO rank unverified).

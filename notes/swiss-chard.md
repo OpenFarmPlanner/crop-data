@@ -10,7 +10,7 @@
 - Growth duration: 63 days from direct sowing to the first cut as a general
   planning value (leaf chard about 8-10 weeks, stalk chard about 10-12 weeks
   in the sources); see `Planning Value Derivations`.
-- Harvest window: 120 days, the cutting period of one planting (repeated
+- Harvest duration: 120 days, the cutting period of one planting (repeated
   cuts until frost).
 - Propagation duration: not applicable; direct sown.
 - Expected yield: 4.0 kg/m² for the cut/leaf-chard harvest form, as an
@@ -78,7 +78,7 @@ Bad neighbours:
 
 ## Planning Value Derivations
 - Definitions: growth duration counts from direct sowing to the first cut;
-  harvest window is the cutting period (repeated cuts), not a single harvest.
+  harvest duration is the cutting period (repeated cuts), not a single harvest.
   Both are inferred planning values.
 - Growth duration: 63 days (9 weeks). A search summary of garden sources
   ([Plantura](https://www.plantura.garden/gemuese/mangold/mangold-ernten),
@@ -90,7 +90,7 @@ Bad neighbours:
   63 days is the middle of the leaf-chard range and is chosen because the
   general crop is used mainly as a cut crop. Stalk chard fits about 10-20 days
   later.
-- Harvest window: 120 days. The chard season runs from mid-June until the
+- Harvest duration: 120 days. The chard season runs from mid-June until the
   first autumn frost, about mid-June to mid-October (about 120 days), and
   both forms regrow after cutting. Stalk chard is often harvested over a
   shorter period, and sowings in late June give a shorter window. Inferred
@@ -147,7 +147,7 @@ Bad neighbours:
 - Open mapping questions: whether OpenFarmPlanner should model leaf/cut
   chard and stalk chard as separate Kultur entries is an open question,
   documented explicitly rather than silently decided; thousand kernel weight
-  remains open. Growth duration, harvest window, and yield are inferred/
+  remains open. Growth duration, harvest duration, and yield are inferred/
   derived values that mix both types or target the cut-chard case only.
 - Germination and companion planting researched on: 2026-11-26
 - Companion mapping questions: both tables also list `Rüben` as good;

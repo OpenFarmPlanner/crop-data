@@ -14,7 +14,7 @@
   ([GemüseProfi](https://gemueseprofi.de/schnittlauch)); planning value 49
   days.
 - Recurring harvest period (perennial): May to October (`05-01/10-31`) from
-  the variety source; harvest window in days left open, as for the general
+  the variety source; harvest duration in days left open, as for the general
   crop.
 - Propagation duration: not applicable; direct sown.
 
@@ -87,7 +87,7 @@
   refinement of the general crop's inferred 63-day value; documented as
   inferred, not a direct single-figure source value.
 - Recurring harvest period `05-01/10-31` (replaces the former 180-day
-  harvest window, which treated one season of cutting as one planting's
+  harvest duration, which treated one season of cutting as one planting's
   window). Source basis:
   [GemüseProfi](https://gemueseprofi.de/schnittlauch) states harvest May to
   October, May to October. Fits an established stand;

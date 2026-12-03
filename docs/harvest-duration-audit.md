@@ -1,7 +1,7 @@
-# Harvest Window Audit (2026-12)
+# Harvest Duration Audit (2026-12)
 
-The harvest window must describe **one planting**: from its first usable
-harvest to its last harvest of acceptable quality (see "Harvest Window Means
+The harvest duration must describe **one planting**: from its first usable
+harvest to its last harvest of acceptable quality (see "Harvest Duration Means
 One Planting" in [`rules/crop-research.md`](rules/crop-research.md)). Several
 notes derived it instead from a calendar harvest season ("harvest July to
 October") taken from seed catalogues such as

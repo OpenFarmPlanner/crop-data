@@ -66,7 +66,7 @@
   the two figures are not in real conflict. The variety uses 110 days, 10
   days below the general `Kartoffel` value of 120 days (a real deviation
   reflecting the mid-early group).
-- Harvest window: no variety-specific figure; the general 30 days is
+- Harvest duration: no variety-specific figure; the general 30 days is
   intentionally reused.
 - Propagation duration: not applicable (seed tubers are planted directly).
 - Spacing and planting depth: no `Laura`-specific source was found, so the
@@ -92,7 +92,7 @@
   midpoint of the 100-120 day range; cross-checked against 90 days plus about
   14 days emergence time (about 104 days), which is inside the range. The
   emergence allowance is an assumption, not a source value.
-- Harvest window: 30 days, reused from the general crop; inferred.
+- Harvest duration: 30 days, reused from the general crop; inferred.
 - Yield: 3.5 kg/m², reused from the general `Kartoffel` note; no
   `Laura`-specific kg/m² figure was found.
 - Planting depth: 10 cm, reused from the general `Kartoffel` note; no

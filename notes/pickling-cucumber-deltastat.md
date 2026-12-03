@@ -19,7 +19,7 @@
   once-over/multi-pick pickling fruit implied by `Einlegegurke`). This note
   does **not** silently assume `Deltastat` = `Deltastar`; the possible
   connection is documented here as an open question rather than decided.
-- Calendar values: growth duration 63 days (from sowing) and harvest window
+- Calendar values: growth duration 63 days (from sowing) and harvest duration
   75 days, both reused from the general crop; no propagation (direct sown).
 - Because no confirmed variety-specific source was found, all cultivation
   guidance below is inherited from the general `Einlegegurke` crop note
@@ -54,11 +54,11 @@
 ## Comparison With General Crop Data
 - No `Deltastat`-specific source was found at all, so no values could be
   compared or deviated from. Every cultivation value in this note (sowing
-  timing, sowing depth, spacing, growth duration, harvest window) is an
+  timing, sowing depth, spacing, growth duration, harvest duration) is an
   intentional reuse of the general `Einlegegurke` crop note's values, because
   no variety-specific source contradicts them and no reliable
   variety-specific value exists.
-- Growth duration (63 days from sowing) and harvest window (75 days) are
+- Growth duration (63 days from sowing) and harvest duration (75 days) are
   intentionally reused from the general crop; not confirmed for `Deltastat`.
   If `Deltastat` turns out to be the greenhouse hybrid `Deltastar F1`, these
   values (a field pickling crop) would not apply.
@@ -73,7 +73,7 @@
 
 ## Planning Value Derivations
 
-- Growth duration and harvest window: 63 days and 75 days, reused unchanged
+- Growth duration and harvest duration: 63 days and 75 days, reused unchanged
   from `pickling-cucumber.md` and defined identically (growth duration from
   direct sowing). No variety-specific source exists, so nothing can contradict
   the general values. Uncertainty: identity unresolved (see `Research

@@ -6,7 +6,7 @@
   undemanding overall.
 - Growth duration: about 10-12 weeks from sowing to harvest as a general
   planning value; see `Planning Value Derivations`.
-- Harvest window: 60 days per sowing (inferred). No propagation; direct sown.
+- Harvest duration: 60 days per sowing (inferred). No propagation; direct sown.
 - Expected yield: 1.0 kg/m² as an uncertain general planning value (see
   `Planning Value Derivations`).
 - Botanical family: `Caprifoliaceae` (honeysuckle family), subfamily
@@ -58,7 +58,7 @@
   dedicated general-crop day count, rounded down slightly to 80 days as a
   whole-day mid-season value. Documented as inferred, not a direct general
   crop source figure.
-- Harvest window: 60 days, counted from the start of harvest of one sowing.
+- Harvest duration: 60 days, counted from the start of harvest of one sowing.
   Sources describe harvest from September or October through March for hardy
   varieties ([ReinSaat](https://www.reinsaat.at/shop/EN/salate/feldsalat/vit/)
   chart: October to March; August sowings harvested September to October in
@@ -94,7 +94,7 @@
 - Distance within the row: 1.5 cm. Source basis: [Hortipendium - Feldsalat
   Erwerbsanbau](https://hortipendium.de/Feldsalat_Erwerbsanbau) gives an
   in-row plant density of 50-100 plants per linear meter of row for field
-  cultivation (higher densities give a shorter harvest window). Derivation:
+  cultivation (higher densities give a shorter harvest duration). Derivation:
   spacing = 1 m / plants per meter, giving about 1-2 cm; 1.5 cm is the
   rounded middle. This is a new, sourced value; the previous note left this
   field open.
@@ -129,7 +129,7 @@
   (1.0 kg/m²) is an uncertain planning value derived mostly from
   protected-cultivation trials, not a direct open-field source figure.
   Thousand kernel weight is open at the general level.
-- Public-readiness: needs review; growth duration and harvest window
+- Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is an uncertain derived value; seed weight open at the
   general level; nutrient demand and botanical family are now decided with
   sources.

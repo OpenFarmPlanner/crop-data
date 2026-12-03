@@ -12,7 +12,7 @@
   after fruiting rather than removed early
   ([ReinSaat - Arola](https://www.reinsaat.at/shop/DE/gurken/salatgurken/arola/)).
 - Growth duration: 50 days from planting out (reused from the general crop);
-  harvest window 75 days and propagation duration 30 days are variety-specific
+  harvest duration 75 days and propagation duration 30 days are variety-specific
   inferences (see `Planning Value Derivations`).
 
 ## Sowing & Planting
@@ -60,7 +60,7 @@
 - Sowing depth (about 2 cm) matches the general crop's 2-3 cm guidance.
 - Growth duration (50 days) is intentionally reused from the general crop; no
   `Arola`-specific day count was found and nothing contradicts it.
-- Harvest window deviates: 75 days versus 60 days in the general crop, based
+- Harvest duration deviates: 75 days versus 60 days in the general crop, based
   on the source's statement that the robust variety can be harvested into
   autumn (inferred, see `Planning Value Derivations`).
 - Propagation duration deviates: 30 days versus 21 days, from the ReinSaat
@@ -90,7 +90,7 @@
   greenhouse variant with cooler early-season conditions takes about 40 days.
 - Growth duration: 50 days, reused from the general crop (planting out to
   first harvest).
-- Harvest window: 75 days. Inferred, not a direct source value: the source
+- Harvest duration: 75 days. Inferred, not a direct source value: the source
   says the robust, disease-resistant variety can be harvested into autumn,
   later than many other varieties. Mid-July first harvest plus harvest until
   about the end of September gives about 75 days; the general crop uses 60
@@ -109,5 +109,5 @@
 - Open mapping questions: none beyond the `Gurke` alias handling documented in
   `snake-cucumber.md`.
 - Public-readiness: needs review; yield is now an intentional reuse of the
-  general crop's 2.0 kg/m² planning value; harvest window and propagation
+  general crop's 2.0 kg/m² planning value; harvest duration and propagation
   duration are documented inferences.

@@ -35,8 +35,8 @@
   (`bush-bean.md`, 56 days, corrected from an earlier 49 days on 2026-09-21).
   No `Rocdor`-specific day count exists, and wax beans are not documented as
   faster or slower than green types (see `Planning Value Derivations`).
-- Harvest window and yield are likewise reused from the general crop note
-  (harvest window 11 days, yield about 1.3 kg/m², re-confirmed against garden
+- Harvest duration and yield are likewise reused from the general crop note
+  (harvest duration 11 days, yield about 1.3 kg/m², re-confirmed against garden
   and trial sources on 2026-09-22). No `Rocdor`-specific figures were found
   and no source contradicts the general values.
 - Spacing (including the general crop's newly documented 8 cm within-row
@@ -66,7 +66,7 @@
   the early green bush bean `Saxa` is quoted at 60-66 days
   ([raimund Biogartenbedarf](https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/buschbohne-saxa/)).
   Inferred, not a variety source value; uncertainty about plus/minus 7 days.
-- Harvest window: 11 days, reused from the general crop; both values are
+- Harvest duration: 11 days, reused from the general crop; both values are
   measured from direct sowing (no propagation). [LWG Veitshöchheim](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php)
   gives an average harvest period per sowing of about 8-14 days. Inferred,
   not a `Rocdor` source value.

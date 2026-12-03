@@ -1,6 +1,6 @@
 ---
 name: phase2-culture-sync
-description: Copy approved public crop and variety notes from this repository into a private OpenFarmPlanner project's Culture records (Phase 2 sync) - growth duration, harvest window, spacing, yield, seed weight, germination, site and hardiness, pests and diseases, rotation, live notes; good and bad neighbours are prepared for UI entry because tokens cannot write them. Use when the user asks to sync, push, or "live schalten" researched crops into their project ("in mein Projekt übernehmen", "Phase 2", "sync to OpenFarmPlanner"). Not for official crop species names (use phase2-species-sync or import-crop-species-list) and not for research.
+description: Copy approved public crop and variety notes from this repository into a private OpenFarmPlanner project's Culture records (Phase 2 sync) - growth duration, harvest duration, spacing, yield, seed weight, germination, site and hardiness, pests and diseases, rotation, live notes; good and bad neighbours are prepared for UI entry because tokens cannot write them. Use when the user asks to sync, push, or "live schalten" researched crops into their project ("in mein Projekt übernehmen", "Phase 2", "sync to OpenFarmPlanner"). Not for official crop species names (use phase2-species-sync or import-crop-species-list) and not for research.
 argument-hint: "[crop or variety names]"
 ---
 

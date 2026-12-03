@@ -15,7 +15,7 @@
   high-yielding, with clusters of up to 12 fruits and good disease
   resistance; well suited to organic protected cultivation (tunnels, lightly
   heated greenhouses).
-- Growth duration: 70 days from transplanting; harvest window 60 days;
+- Growth duration: 70 days from transplanting; harvest duration 60 days;
   propagation duration 49 days. No variety-specific figure was found, so the
   general `Soßentomate` planning values are intentionally reused (see `Comparison
   With General Crop Data`).
@@ -63,9 +63,9 @@
 - Sowing window: no Bolstar-specific date found; the general crop's
   February-to-March sowing window is intentionally reused because no
   contradicting variety-specific source was found.
-- Growth duration, harvest window and propagation duration: no
+- Growth duration, harvest duration and propagation duration: no
   `Bolstar`-specific day counts were found. The general `Soßentomate` note gives
-  70 days (transplanting to first harvest), 60 days (harvest window) and 49
+  70 days (transplanting to first harvest), 60 days (harvest duration) and 49
   days (sowing to transplanting); these are intentionally reused, and no
   variety-specific source contradicts them. Qualitative wording about
   earliness or vigor in the sources was not converted into a number. This is a
@@ -86,7 +86,7 @@
   silently smoothed into the general value.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest window 60 days, propagation duration
+- Growth duration 70 days, harvest duration 60 days, propagation duration
   49 days: reused from the general `Soßentomate` note, where the source basis and
   derivation are documented. No `Bolstar` day count was found.
 - Field/form constraint: whole integer days.

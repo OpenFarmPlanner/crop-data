@@ -12,7 +12,7 @@
   about 25-28 °C.
 - Growth duration: 60 days from transplanting to harvest (planning value,
   averaged across both leaf types; see "Planning Value Derivations").
-- Harvest window: 18 days per planting (planning value, averaged).
+- Harvest duration: 18 days per planting (planning value, averaged).
 - Propagation duration: 27 days (pre-cultivation, sowing to transplanting;
   planning value, averaged).
 - Expected yield: 4.75 kg/m² (planning value, averaged; see "Planning Value
@@ -123,7 +123,7 @@ merge.
   research (documented here and in [the merge migration
   note](../docs/endive-merge-2026-09-28.md)) found that most of the
   differences underlying the split do not hold up:
-  - Growth duration and harvest window differences (70 vs 49 days; 21 vs 14
+  - Growth duration and harvest duration differences (70 vs 49 days; 21 vs 14
     days) rested on choosing different source ranges per type rather than on
     an independently measured difference; both types' own sources
     (`Samen.de` for growth duration; French/Belgian production guides found
@@ -169,9 +169,9 @@ merge.
 
 ## Planning Value Derivations
 - Averaging methodology: for every quantitative planning value where the two
-  former leaf-type notes (`escarole.md` growth 70d, harvest window 21d,
+  former leaf-type notes (`escarole.md` growth 70d, harvest duration 21d,
   propagation 25d, spacing 35x30cm, yield 6kg/m²; `frisee.md` growth 49d,
-  harvest window 14d, propagation 28d, spacing 30x30cm, yield 3.5kg/m²) had
+  harvest duration 14d, propagation 28d, spacing 30x30cm, yield 3.5kg/m²) had
   different values, the merged value is the arithmetic mean of the two,
   rounded half up to the nearest whole day/cm where the field needs an
   integer (per "Respect Field And Form Constraints"). This is a documented
@@ -181,7 +181,7 @@ merge.
   [the merge migration note](../docs/endive-merge-2026-09-28.md).
   - Growth duration: (70 + 49) / 2 = 59.5, rounded to 60 days.
   - Propagation duration: (25 + 28) / 2 = 26.5, rounded to 27 days.
-  - Harvest window: (21 + 14) / 2 = 17.5, rounded to 18 days.
+  - Harvest duration: (21 + 14) / 2 = 17.5, rounded to 18 days.
   - Row spacing: (35 + 30) / 2 = 32.5, rounded to 33 cm; within-row spacing
     was 30 cm for both types, unchanged.
   - Yield: (6 + 3.5) / 2 = 4.75 kg/m², kept unrounded (one decimal place is
@@ -258,7 +258,7 @@ merge.
     production guides describe both types with shared, undifferentiated
     figures. Resolved here by averaging, documented as a compromise, not a
     finding.
-  - Growth duration, harvest window and spacing: different sources give
+  - Growth duration, harvest duration and spacing: different sources give
     different ranges per type; treated as source-range noise, not a
     confirmed botanical difference, hence merged/averaged.
 - Open mapping questions:

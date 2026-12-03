@@ -23,7 +23,7 @@
   [Rougella](salad-tomato-rougella.md) in the general `Salattomate` crop
   note - both are yellow-vs-red counterparts of the same round, ~100-135 g,
   truss-harvested slicing-tomato class.
-- Growth duration: 70 days from transplanting; harvest window 70 days;
+- Growth duration: 70 days from transplanting; harvest duration 70 days;
   propagation duration 49 days. No variety-specific figure was found, so the
   general `Salattomate` planning values are intentionally reused (see `Comparison
   With General Crop Data`).
@@ -68,9 +68,9 @@
   explicitly as "Salattomate" the way Rougella and Sacher were - the
   classification here is inferred from fruit size/shape/growth-habit
   similarity, not a direct retailer label.
-- Growth duration, harvest window and propagation duration: no
+- Growth duration, harvest duration and propagation duration: no
   `Lorenzo`-specific day counts were found. The general `Salattomate` note gives
-  70 days (transplanting to first harvest), 70 days (harvest window) and 49
+  70 days (transplanting to first harvest), 70 days (harvest duration) and 49
   days (sowing to transplanting); these are intentionally reused, and no
   variety-specific source contradicts them. Qualitative wording about
   earliness or vigor in the sources was not converted into a number. This is a
@@ -84,7 +84,7 @@
   `Lorenzo`-specific source was found.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest window 70 days, propagation duration
+- Growth duration 70 days, harvest duration 70 days, propagation duration
   49 days: reused from the general `Salattomate` note, where the source basis and
   derivation are documented. No `Lorenzo` day count was found.
 - Field/form constraint: whole integer days.

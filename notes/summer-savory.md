@@ -14,7 +14,7 @@
   ([naturadb.de - Satureja montana](https://www.naturadb.de/pflanzen/satureja-montana/)).
   If the intended crop is actually winter savory, this note and its planning
   values do not apply and a separate crop identity should be created.
-- Growth duration: 60 days from planting out to first cut; harvest window 90
+- Growth duration: 60 days from planting out to first cut; harvest duration 90
   days; propagation duration 42 days (see `Planning Value Derivations`).
 - Sun-loving, warmth-demanding annual; grown from seed only. Low nutrient
   demand; excess fertilizing reduces aroma.
@@ -64,7 +64,7 @@
   to June) take about 60 days from sowing to first cut instead, so a
   direct-sown crop is ready earlier relative to its planting date; the value
   is defined for the transplant variant.
-- Harvest window: 90 days. Inferred, not a direct source value: the source
+- Harvest duration: 90 days. Inferred, not a direct source value: the source
   allows cutting from early July to late October (about 110 days), but
   [Floragard](https://www.floragard.de/de-de/pflanzeninfothek/pflanze/kraeuter/satureja-hortensis)
   lists harvest as July to September and aroma is best before flowering, so

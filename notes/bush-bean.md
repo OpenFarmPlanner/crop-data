@@ -69,7 +69,7 @@ Bad neighbours:
 - The earlier live general record carried growth duration 49 days, harvest
   window 21 days, and yield about 1.3 kg/m² (`per_sqm`). Re-verified on
   2026-09-21: the 49 days sit below every source found, so the recommended
-  planning values are now growth duration 56 days and harvest window 11 days
+  planning values are now growth duration 56 days and harvest duration 11 days
   (see `Planning Value Derivations`). The live record still needs to be
   updated in a private sync.
 - Yield re-checked on 2026-09-22: a garden-yield reference table on
@@ -88,7 +88,7 @@ Bad neighbours:
   kept as the planning value.
 - The variety notes [Maxi](bush-bean-maxi.md) (63 days) and
   [Rocdor](bush-bean-rocdor.md) (60 days) deviate from the general 56 days
-  and document why; both reuse the harvest window.
+  and document why; both reuse the harvest duration.
 - Thousand kernel weight: 160 g, matching the live variety record `Faraday`
   (160.72 g); green bush-bean seed is far lighter than large kidney-bean seed.
 
@@ -105,7 +105,7 @@ Bad neighbours:
   [Saxa](https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/buschbohne-saxa/)
   needs 60-66 days. The value is inferred from these; it fits a
   mid-season green bush bean and is shorter for very early types.
-- Harvest window: 11 days per sowing, the midpoint of the 8-14 days given by
+- Harvest duration: 11 days per sowing, the midpoint of the 8-14 days given by
   [LWG Bayern](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php).
   Inferred rounding; longer if plants are picked regularly and stay healthy.
 - Propagation duration: left empty. Bush beans are direct sown.

@@ -20,7 +20,7 @@
   head) and its own named varieties/harvest logic, so merging it into either
   parent crop's Kultur would misrepresent both the plant form and the
   crop-calendar logic. See `Notes` for the reasoning in more detail.
-- Planning values: growth duration 135 days from transplanting, harvest window
+- Planning values: growth duration 135 days from transplanting, harvest duration
   60 days, propagation 45 days (see `Planning Value Derivations`); growth
   duration is variety-dependent within the Kalettes series.
 
@@ -109,7 +109,7 @@
 ## Planning Value Derivations
 - Definitions used for all calendar values of flowersprout (general and
   varieties): growth duration is counted from transplanting to first harvest;
-  propagation duration is sowing to transplanting; harvest window is the
+  propagation duration is sowing to transplanting; harvest duration is the
   period over which one planting is picked.
 - Growth duration: 135 days. [Harris Seeds](https://www.harrisseeds.com/products/12769-kalette-autumn-star-f1)
   gives 135 days from transplant (180 days from seed) for the earliest
@@ -121,7 +121,7 @@
   value for the early main crop; later varieties (`Mistletoe`, `Snowdrop`)
   need several weeks more. Selected value, not a direct value for the crop as
   a whole.
-- Harvest window: 60 days, inferred. `Autumn Star` is picked October to
+- Harvest duration: 60 days, inferred. `Autumn Star` is picked October to
   November (about 45 days); the three varieties are staggered through autumn
   and early winter, so 60 days is a representative single-planting window.
 - Propagation duration: 45 days, from the difference between 180 days from

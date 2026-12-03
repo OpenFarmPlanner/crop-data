@@ -5,7 +5,7 @@
   only in mild regions.
 - Warm, humid, partly shaded site; very long cultivation cycle.
 - Growth duration: 170 days from planting out to first mature harvest,
-  propagation (pre-sprouting) 56 days, harvest window 60 days; planning values
+  propagation (pre-sprouting) 56 days, harvest duration 60 days; planning values
   for protected Central European cultivation, see `Planning Value
   Derivations`. These differ strongly from tropical field values (about
   10 months in the field, harvest from December in Hawaii).
@@ -91,7 +91,7 @@
 - Propagation duration: 56 days. The FiBL guide states about 50 days average
   germination and 6-8 weeks (42-56 days) in total for young plant raising;
   the upper end is used. Direct source range, day count chosen from it.
-- Harvest window: 60 days. Sources give mid/late September to November/
+- Harvest duration: 60 days. Sources give mid/late September to November/
   December (FiBL) and early/mid October to year end ([Ja! Natuerlich](https://www.janatuerlich.at/magazin/exotisch-und-aus-oesterreich-bio-ingwer/)),
   i.e. 60-90 days; a step-wise harvest as needed is recommended. 60 days is
   a conservative planning value (October-November); inferred.
@@ -138,7 +138,7 @@
 - Remaining source limits: the FiBL guide is a compilation of trials (Bamberg,
   Wies, New Hampshire, Delaware) and gives no explicit planting depth for
   young plants; the depth comes from tropical extension guidance and garden
-  sources. Growth duration and harvest window are still inferred from date
+  sources. Growth duration and harvest duration are still inferred from date
   ranges. Yield is a rounded planning value from a few tunnel trials, with
   large spread. Peer-reviewed papers were not checked directly.
 - Public-readiness: needs review.

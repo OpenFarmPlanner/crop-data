@@ -49,7 +49,7 @@
 - Growth duration (90-100 days, taken as 95 days) is documented directly from
   a variety-specific source and matches the general crop's inferred midpoint
   closely; no meaningful deviation.
-- Harvest window: 60 days, intentionally reused from the general note; the
+- Harvest duration: 60 days, intentionally reused from the general note; the
   variety sources only say to harvest after at least two good frosts, so no
   variety-specific day count exists and none contradicts the general value.
 - Spacing deviates from the general crop's guidance: the general note gives
@@ -83,7 +83,7 @@
   ("100 Days"). 95 is used as a whole-day midpoint between two directly
   source-stated values; documented as a small inferred adjustment, not a pure
   single-source copy.
-- Harvest window: 60 days, reused from the general note (see Comparison).
+- Harvest duration: 60 days, reused from the general note (see Comparison).
   Growth duration is counted from direct sowing, as in the general note.
 - Field/form constraint: whole days.
 - Spacing: sowing depth (3/8 in -> about 1 cm), row spacing (18-24 in -> about

@@ -12,7 +12,7 @@
   [Territorial Seed](https://territorialseed.com/products/pea-sweet-horizon)).
 - Growth duration: 90 days from sowing to first pods, intentionally reused
   from the general `Zuckererbse` crop; sources for this variety conflict (see
-  `Comparison With General Crop Data`). Harvest window 30 days, also reused.
+  `Comparison With General Crop Data`). Harvest duration 30 days, also reused.
 
 ## Sowing & Planting
 
@@ -88,9 +88,9 @@
   June/July implies roughly 75-100 days. The general value of 90 days lies
   inside the plausible spread and no variety-specific source contradicts it
   reliably, so it is reused rather than picking one source silently.
-- Harvest window: no `Sweet Horizon`-specific day-count source was found.
+- Harvest duration: no `Sweet Horizon`-specific day-count source was found.
   Multiple sources describe an extended, repeated-picking harvest, consistent
-  with (not contradicting) the general crop's 30-day harvest window planning
+  with (not contradicting) the general crop's 30-day harvest duration planning
   value; that general value is intentionally reused here because no reliable
   variety-specific figure was found and nothing contradicts it.
 - Yield: no `Sweet Horizon`-specific kg/m² figure was found. The general
@@ -108,12 +108,12 @@
 - Growth duration: 90 days, reused from the general crop and measured from
   direct sowing to first pods. Source basis: Territorial Seed's 60-70 days
   (US catalog day count, probably for warmer-season sowings) versus the
-  implied 75-100 days from German sowing and harvest windows (April sowing,
+  implied 75-100 days from German sowing and harvest durations (April sowing,
   harvest from June/July). Derivation: no source is silently preferred; the
   general crop value falls within the credible spread and is used as an
   intentional general planning value. Uncertainty: about +/- 15 days
   depending on sowing date; an early cold-soil sowing is at the upper end.
-- Harvest window and yield: both reused directly from the general crop note
+- Harvest duration and yield: both reused directly from the general crop note
   (30 days; 1.0 kg/m², corrected from 1.5 kg/m² on 2026-09-22) as intentional
   general planning values; no variety-specific source was found for either,
   and no variety-specific source contradicts the general values.

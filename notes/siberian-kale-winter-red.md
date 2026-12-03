@@ -47,7 +47,7 @@
   which gives about 20 plants/m2.
 - Sowing depth deviates on purpose: 1 cm is the variety-specific value; the
   general crop keeps the 1-2 cm range.
-- Harvest window (120 days) is reused from the general crop. No reliable
+- Harvest duration (120 days) is reused from the general crop. No reliable
   variety-specific harvest-duration value was found; the general winter
   cut-and-come-again planning value was intentionally reused and no
   variety-specific source contradicts it.
@@ -73,7 +73,7 @@
   55-day value was intentionally reused rather than inventing a variety value.
   The previous live record stored 75 days, an older project value without a
   source; it was replaced with 55 during the 2026-09-04 sync.
-- Harvest window: 120 days, reused from the general crop as a winter
+- Harvest duration: 120 days, reused from the general crop as a winter
   cut-and-come-again planning value; ReinSaat gives a November-to-March range
   for the kale group and an overwintering slot for `Winter Red`.
 - Yield: 1.5 kg/m2 (`per_sqm`), reused from the general crop; species-transferred

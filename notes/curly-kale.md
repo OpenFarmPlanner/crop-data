@@ -9,7 +9,7 @@
   convert to sugars.
 - Growth duration: about 100 days from transplanting to first leaf harvest as a
   planning value for the main autumn/winter crop (see `Planning Value
-  Derivations`); harvest window about 150 days; propagation about 40 days.
+  Derivations`); harvest duration about 150 days; propagation about 40 days.
 
 ## Sowing & Planting
 
@@ -55,7 +55,7 @@
 ## Planning Value Derivations
 - Definitions used for all calendar values of curly kale (general and
   varieties): growth duration is counted from transplanting to the first leaf
-  harvest; propagation duration is sowing to transplanting; the harvest window
+  harvest; propagation duration is sowing to transplanting; the harvest duration
   is the period during which a single planting can be picked.
 - Growth duration: 100 days, inferred for the main-crop situation (sowing
   May-June, planting out mid-July to early August, first pick in October).
@@ -69,7 +69,7 @@
   varieties and cool sites. It deviates for early leaf-picking of young plants
   (much shorter) and for very late plantings (longer). Not a direct source
   value.
-- Harvest window: 150 days, inferred from harvest beginning in early October
+- Harvest duration: 150 days, inferred from harvest beginning in early October
   and extending into February or March in winter-hardy types (about
   mid-October to mid-March); [Winterbor sources](https://www.treppens.de/Saatgut/Gemuesesaatgut/Kohlgemuese/Gruenkohl-Winterbor-F1-Brassica-oleracea-var-sabellica::2353.html)
   state up to April. Actual length depends on winter severity.

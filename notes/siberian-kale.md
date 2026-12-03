@@ -71,7 +71,7 @@
   developed-leaf range, documented as inferred, not a direct source value.
   Baby-leaf (about 30 days) and overwintered crops deviate strongly; the
   OpenFarmPlanner publish form nonetheless requires one mandatory value.
-- Harvest window: 120 days as a planning value for a long cut-and-come-again
+- Harvest duration: 120 days as a planning value for a long cut-and-come-again
   winter harvest. The
   [ReinSaat category](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/)
   gives a November-to-March harvest range for this kale group; 120 days is a

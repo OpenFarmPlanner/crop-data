@@ -56,7 +56,7 @@
 - Because `Paprika` spans fruit shapes from blocky to pointed, variety notes
   should document the specific fruit-shape type (blocky/bell vs. Spitzpaprika)
   as a short description note, not as a separate Kultur, and should carry
-  concrete growth duration/harvest window values where a variety source
+  concrete growth duration/harvest duration values where a variety source
   allows, rather than relying on this general note's representative values.
 
 ## Planning Value Derivations
@@ -86,7 +86,7 @@
   while the `Pallodio` variety source gives 9-12 weeks (63-84 days). 70 days
   is an inferred value within that range, closest to colored (ripe) fruit
   rather than the earliest green fruit. Not a direct source value.
-- Harvest window: 90 days, from the August-to-October harvest period in
+- Harvest duration: 90 days, from the August-to-October harvest period in
   [Kiepenkerl - Paprika](https://www.kiepenkerl.de/kulturanleitungen/paprika/)
   and [Plantura - Paprika](https://www.plantura.garden/gemuese/paprika/paprika-pflanzenportrait)
   (roughly 1 August to end of October is 92 days, rounded to 90). Fits
@@ -151,7 +151,7 @@
   the shared official crop species (`Capsicum annuum`) that `Pfefferoni` and
   `Chili` link to, or whether each Kultur should link to its own. Not
   re-decided here; follow the recommendation already documented in
-  `notes/pepper-pfefferoni.md`. Growth duration, harvest window, propagation
+  `notes/pepper-pfefferoni.md`. Growth duration, harvest duration, propagation
   duration and yield are set as representative planning values.
 - Calendar values researched on: 2026-09-21
 - Calendar values re-verified on: 2026-09-21

@@ -13,7 +13,7 @@ note reverses.
 On 2026-09-24, `Endiviensalat` was split into two Kulturen, `Glatte Endivie`
 (Eskariol/Escariol) and `Krause Endivie` (Frisée), under the "lowest
 cultivation level" naming rule, based on apparently different growth
-duration, harvest window, spacing, yield and nitrogen demand values per leaf
+duration, harvest duration, spacing, yield and nitrogen demand values per leaf
 type. That split was already synced live (see private sync logs, not part of
 this public repository).
 
@@ -28,7 +28,7 @@ decision, made after the counter-research below, not a silent reversal.
 | Field | Glatte Endivie (smooth) | Krause Endivie (curly) | Merged (averaged) |
 |---|---|---|---|
 | Growth duration (from transplanting) | 70 d | 49 d | 60 d |
-| Harvest window | 21 d (inferred) | 14 d (inferred) | 18 d |
+| Harvest duration | 21 d (inferred) | 14 d (inferred) | 18 d |
 | Propagation duration | 25 d | 28 d | 27 d |
 | Row / in-row spacing | 35 x 30 cm | 30 x 30 cm | 33 x 30 cm |
 | Sowing depth | 1 cm | 1 cm | 1 cm (unchanged) |
@@ -73,7 +73,7 @@ Sources newly consulted, not part of the original 2026-09-24 split research:
 
 ## Conclusion
 
-- Growth duration, harvest window, propagation duration and spacing: treated
+- Growth duration, harvest duration, propagation duration and spacing: treated
   as source-range noise rather than a confirmed leaf-type difference, because
   independent production guides (French, Belgian, German) describe a single
   shared cycle and protocol for both leaf types. Merged by averaging the two

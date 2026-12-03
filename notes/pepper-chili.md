@@ -17,7 +17,7 @@
   and high nutrient demand, like `Paprika` and `Pfefferoni`
   ([bloomify.de - Cayenne-Chilis](https://wissen.bloomify.de/wissen/pflanzen/chili)).
 - Growth duration: about 80 days from transplanting to first ripe pods; the
-  harvest window is about 100 days and the propagation duration about 84
+  harvest duration is about 100 days and the propagation duration about 84
   days (sowing to transplanting). These are representative planning values
   for a mid-season garden chili, not exact source values; pod size/shape and
   earliness vary strongly between chili types (see `Planning Value
@@ -68,7 +68,7 @@
   `Pfefferoni`, tomato, potato, eggplant) on the same spot for several years.
 - Because "Chili" spans multiple fruit shapes and heat levels within
   `C. annuum`, variety notes should document the specific type (e.g.
-  cayenne-style) and its concrete growth duration/harvest window rather than
+  cayenne-style) and its concrete growth duration/harvest duration rather than
   relying on this general note's single representative values.
 
 ## Planning Value Derivations
@@ -119,7 +119,7 @@
   Chili pods usually need to reach full color and are slower than sweet
   pepper, so 80 days was chosen as an inferred value slightly above the
   `Pfefferoni` figure. Not a direct source value.
-- Harvest window: 100 days. Sources describe harvest from summer into late
+- Harvest duration: 100 days. Sources describe harvest from summer into late
   autumn ("summer to late autumn"); roughly mid-July to end of October is
   about 100 days. Inferred from that calendar wording; fits plants in a
   tunnel or warm site, shorter outdoors in cool years.
@@ -162,7 +162,7 @@
   as documented in the Pfefferoni general crop note - whether `Chili` should
   link to a shared `Paprika` (`Capsicum annuum`) crop species or its own.
   Not re-decided here; follow the recommendation already documented in
-  `notes/pepper-pfefferoni.md`. Growth duration, harvest window and propagation
+  `notes/pepper-pfefferoni.md`. Growth duration, harvest duration and propagation
   duration are set as representative planning values (see above). Yield is
   left open; no reliable chili-specific kg/m² source was found (see
   `Planning Value Derivations`).

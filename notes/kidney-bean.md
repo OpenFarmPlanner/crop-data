@@ -32,7 +32,7 @@
   100 days is a whole-day value between the ~90-day fast dry types and the
   ~120-day slow ones; documented as inferred, not a direct source value.
   The live variety record `Canadian Wonder` stores 110 days, a late type.
-- Harvest window: about 60 days is kept as the general planning value (already
+- Harvest duration: about 60 days is kept as the general planning value (already
   stored). Dry beans mature over a few weeks; 60 days covers an uneven stand.
 - Yield: about 0.23 kg/m² dry seed is the stored general value; dry-bean yields
   are far lower than green-bean yields. Not re-derived here.

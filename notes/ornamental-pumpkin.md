@@ -83,7 +83,7 @@
   100 days is used. This is 5 days below the edible `Kürbis` general value,
   reflecting the earlier-ripening `C. pepo` type; other ornamental gourds
   (mixed species) may differ. Uncertainty: about +/- 15 days.
-- Harvest window: 28 days. Inferred: harvest runs from late summer through
+- Harvest duration: 28 days. Inferred: harvest runs from late summer through
   autumn until before the first frost, with fruits fully hardened and cured
   ([Samen.de](https://samen.de/blog/zierkuerbisse-anbauen-von-der-aussaat-zur-ernte.html)); no window in days is given. Reuses the general edible
   pumpkin planning value of 28 days.

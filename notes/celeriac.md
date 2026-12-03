@@ -13,7 +13,7 @@
   `high`-demand crops in this repository (see `Planning Value Derivations`
   for the reasoning); no source gives a lower categorical classification.
 - Growth duration: 135 days from planting (planning value; source range about
-  120-150 days from planting; harvest window 28 days; propagation duration 63
+  120-150 days from planting; harvest duration 28 days; propagation duration 63
   days). Range per
   [Hortipendium](https://www.hortipendium.de/Knollensellerie_und_Bundsellerie_Erwerbsanbau),
   roughly 6-7 months from sowing according to garden guidance.
@@ -110,7 +110,7 @@ Bad neighbours:
 - Sowing depth: 0.5 cm (5 mm), taken directly from
   [Hortipendium](https://www.hortipendium.de/Knollensellerie_und_Bundsellerie_Erwerbsanbau),
   consistent with the light-germinator description already in this note.
-- Harvest window: 28 days, inferred. No source gives a per-planting window.
+- Harvest duration: 28 days, inferred. No source gives a per-planting window.
   Basis: planting April to May plus 135 days gives first harvest from about
   mid-August (early plantings) to mid-October (late plantings), while sources
   put the harvest between September and November before hard frost
@@ -147,7 +147,7 @@ Bad neighbours:
   pre-cultivation is separated); yield 3.5 kg/m² (Hortipendium estimate) vs.
   4.6 kg/m² (national statistical average), resolved in favor of the
   statistical average, documented above.
-- Open mapping questions: harvest window is inferred; the Arenenberg
+- Open mapping questions: harvest duration is inferred; the Arenenberg
   cultivation sheet was not readable and should be checked manually.
   Celeriac vs. stalk celery separation is a deliberate Kultur decision.
 - Yield and spacing values researched on: 2026-09-22 (yield updated, sowing
@@ -158,5 +158,5 @@ Bad neighbours:
   celery stays open. `Kohlgewächse` is not resolved (see
   `notes/bush-bean.md`). The other side is not yet recorded for
   tomato, kohlrabi and cucumber.
-- Public-readiness: needs review (harvest window inferred; yield, sowing
+- Public-readiness: needs review (harvest duration inferred; yield, sowing
   depth and nutrient demand now source-backed).

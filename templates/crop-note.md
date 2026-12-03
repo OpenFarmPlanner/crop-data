@@ -84,10 +84,13 @@ that as a general statement instead of a list entry.
 
 ## Harvest & Use
 - Harvest timing or harvest criterion
-- Harvest window of one planting: from first harvest until quality drops (for
+- Harvest duration of one planting: from first harvest until quality drops (for
   example before roots turn woody), with the harvest logic (single harvest,
   repeated picking, repeated cutting, field storage). Not the calendar
   harvest season from a catalogue.
+- Harvest window (calendar, regional): months in which the crop is generally
+  harvested, with the region or climate the source assumes. Kept separate
+  from the harvest duration.
 - Perennials: recurring harvest period (for example early May to mid-June) and
   years from planting to the first harvest
 - Usual harvest unit: kg, pieces, or bunches; average piece or bunch weight
@@ -111,7 +114,7 @@ Use short prose or a few bullets:
 - For reused general planning values, explicitly name the general value, the
   variety value, the reason, and that no contradicting variety-specific source
   was found.
-- Check especially: growth duration, harvest window, yield, piece weight, seed
+- Check especially: growth duration, harvest duration, yield, piece weight, seed
   requirement, spacing, sowing depth, germination, winter hardiness, and
   pests or diseases (for example a stated resistance).
 - Plant family, nutrient demand, rotation break, and neighbours always come
@@ -137,7 +140,7 @@ Use short prose or a few bullets:
 - Uncertainty: which cultivation situation does the value fit, and where can it
   differ?
 
-Use readable field labels such as "growth duration", "harvest window", "sowing
+Use readable field labels such as "growth duration", "harvest duration", "sowing
 depth", or "seed requirement". Do not use technical API field names in this
 section.
 

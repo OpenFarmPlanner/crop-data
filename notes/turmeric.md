@@ -7,7 +7,7 @@
   temperatures should not fall below about 15 °C outdoors
   ([Plantura](https://www.plantura.garden/gemuese/kurkuma/kurkuma-pflanzenportrait)).
 - Growth duration: 170 days from planting out to first harvest, propagation
-  140 days, harvest window 30 days; planning values for an unheated Central
+  140 days, harvest duration 30 days; planning values for an unheated Central
   European tunnel with an early start (see `Planning Value Derivations`).
   Total about 10 months, as reported by an Austrian organic producer. Tropical
   field values (7-9 months from planting) are a different regime.
@@ -89,7 +89,7 @@
   was 56.
 - Total of 310 days matches the roughly 10 months of the producer report and
   the garden sources' 7-10 months only at the upper end.
-- Harvest window: 30 days, inferred; harvest from October when leaves yellow
+- Harvest duration: 30 days, inferred; harvest from October when leaves yellow
   and die back, before cold. No source gives a day count.
 - Start date conflict: December/January (Austrian commercial example) versus
   March (garden sources). Because the tunnel season from end of April to

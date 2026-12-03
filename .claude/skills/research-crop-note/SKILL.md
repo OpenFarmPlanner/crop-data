@@ -1,6 +1,6 @@
 ---
 name: research-crop-note
-description: Research or update a public crop note or variety note in notes/ (Phase 1) for OpenFarmPlanner - general crop facts, variety values, sowing, spacing, growth duration, harvest window, yield, germination, site and winter hardiness, pests and diseases, crop rotation, good and bad neighbours (companion planting), sources. Use when the user asks to research a crop or a variety ("recherchiere Sorte X", "neue Kultur", "Kulturnotiz"), to fill or check planning values, or to compare a variety with its general crop. Not for naming or importing official crop species (use import-crop-species-list or grin-species-batch) and not for writing to a live API.
+description: Research or update a public crop note or variety note in notes/ (Phase 1) for OpenFarmPlanner - general crop facts, variety values, sowing, spacing, growth duration, harvest duration, yield, germination, site and winter hardiness, pests and diseases, crop rotation, good and bad neighbours (companion planting), sources. Use when the user asks to research a crop or a variety ("recherchiere Sorte X", "neue Kultur", "Kulturnotiz"), to fill or check planning values, or to compare a variety with its general crop. Not for naming or importing official crop species (use import-crop-species-list or grin-species-batch) and not for writing to a live API.
 argument-hint: "[crop or variety name]"
 ---
 

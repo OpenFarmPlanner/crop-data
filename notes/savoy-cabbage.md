@@ -34,7 +34,7 @@
   whole-day mid value; early types are faster, hard winter types slower.
   Documented as inferred. The live variety record `Vertus 3`, a late winter
   type, stores 85 days.
-- Harvest window: about 60 days is kept as the stored general value; winter
+- Harvest duration: about 60 days is kept as the stored general value; winter
   savoy is picked gradually over a long period.
 - Yield: about 4.0 kg/m² is the stored general value; not re-derived here.
 - Propagation duration: about 42 days (pre-cultivation), already stored.

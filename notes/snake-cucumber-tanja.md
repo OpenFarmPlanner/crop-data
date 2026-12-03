@@ -11,7 +11,7 @@
 - Dark green, slender fruits about 25-30 cm long with a small core and firm,
   crisp flesh
   ([ReinSaat - Tanja](https://www.reinsaat.at/shop/EN/gurken/salatgurken/tanja/)).
-- Growth duration: 50 days from planting out, harvest window 60 days,
+- Growth duration: 50 days from planting out, harvest duration 60 days,
   propagation duration 21 days; all intentionally reused from the general
   `Schlangengurke` crop (see `Comparison With General Crop Data`).
 
@@ -57,7 +57,7 @@
   crop's open range.
 - Sowing depth (about 2 cm) matches the general crop's 2-3 cm guidance; no
   meaningful deviation.
-- Growth duration (50 days), harvest window (60 days) and propagation
+- Growth duration (50 days), harvest duration (60 days) and propagation
   duration (21 days) are intentionally reused from the general crop; no
   `Tanja`-specific day count was found and nothing variety-specific
   contradicts them. The [ReinSaat](https://www.reinsaat.at/shop/EN/gurken/salatgurken/tanja/) timeline (transplant sowing mid-April,
@@ -72,7 +72,7 @@
 
 ## Planning Value Derivations
 
-- Growth duration, harvest window, propagation duration: 50 days, 60 days and
+- Growth duration, harvest duration, propagation duration: 50 days, 60 days and
   21 days, reused from the general crop and defined identically (growth
   duration from planting out to first harvest). Source basis for the
   propagation figure: the sowing and planting dates in

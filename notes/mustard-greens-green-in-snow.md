@@ -77,7 +77,7 @@ derived.
 - Spacing: leave the structured value open unless the harvest form is selected.
   Close row spacing fits cut-leaf production, while wider square spacing fits
   rosette production.
-- Harvest window: leave open. The source set gives calendar ranges and
+- Harvest duration: leave open. The source set gives calendar ranges and
   repeated-harvest logic, but not a single duration in days.
 
 ## Sources
@@ -91,7 +91,7 @@ derived.
 - General crop note exists: yes
 - Open source conflicts: spacing and sowing windows vary by supplier and
   intended harvest form; this is not a botanical identity conflict.
-- Open mapping questions: structured spacing, growth duration, harvest window,
+- Open mapping questions: structured spacing, growth duration, harvest duration,
   and yield should remain open until the intended harvest form is chosen or
   better variety-specific planning sources are found.
 - Public-readiness: ready for identity mapping; planning values need review.

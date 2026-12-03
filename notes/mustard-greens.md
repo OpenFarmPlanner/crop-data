@@ -64,7 +64,7 @@
   record (45 days) and with general `Brassica juncea` leaf-harvest timing of
   roughly 40-60 days. Documented as inferred, not a direct source value;
   baby-leaf (about 3 weeks) and overwintered crops deviate strongly.
-- Harvest window: 90 days as an inferred planning value for a long
+- Harvest duration: 90 days as an inferred planning value for a long
   cut-and-come-again harvest, matching the `Green in Snow` variety record.
 - Spacing: no single general planning value. Dense baby-leaf spacing, row
   sowing, broadcast sowing, and wider rosette spacing all appear in the source
@@ -82,7 +82,7 @@
 - Open source conflicts: no conflict on `Green in Snow` belonging to
   `Brassica juncea`; broad category sources remain mixed and should not define
   the crop identity.
-- Open mapping questions: the stored growth duration and harvest window are
+- Open mapping questions: the stored growth duration and harvest duration are
   inferred; spacing and yield still need more mustard-greens-specific sources.
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

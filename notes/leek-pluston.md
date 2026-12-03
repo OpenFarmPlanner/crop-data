@@ -12,7 +12,7 @@
   autumn-to-winter harvest.
 - Growth duration: 120 days from transplanting to the start of harvest
   (inferred; see `Planning Value Derivations`).
-- Harvest window: 180 days (October to April).
+- Harvest duration: 180 days (October to April).
 - Propagation duration: 70 days of pre-cultivation.
 
 ## Sowing & Planting
@@ -44,7 +44,7 @@
 ## Notes
 - Identity/type conflict documented explicitly: one source describes `Pluston`
   as an autumn-cultivation variety, others call it a frost-hardy winter leek.
-  Both fit the late maturity group; the exact end of the harvest window
+  Both fit the late maturity group; the exact end of the harvest duration
   (autumn vs. spring) is not resolved.
 - Winter hardiness ratings from breeder or trial data were not found.
 
@@ -61,7 +61,7 @@
   types are transplanted mid-June to July and harvested from October. Both
   count from transplanting. No variety-specific day count exists; the value
   is the winter-group value.
-- Harvest window: general 90 days, `Pluston` 180 days (October to April, a
+- Harvest duration: general 90 days, `Pluston` 180 days (October to April, a
   winter-group range, not a variety claim).
 - Propagation duration: general 75 days, `Pluston` 70 days (April to mid-May
   sowing, mid-June to July planting).
@@ -78,7 +78,7 @@
 
 ## Planning Value Derivations
 - Definitions: growth duration counts from transplanting; propagation duration
-  from sowing to transplanting; harvest window is the harvest period of one
+  from sowing to transplanting; harvest duration is the harvest period of one
   planting. All values are winter-group inferences, not `Pluston`-specific
   source values.
 - Growth duration: 120 days. [Kiepenkerl](https://www.kiepenkerl.de/kulturanleitungen/porree/)
@@ -87,7 +87,7 @@
   planting to mid-October harvest is about 120 days; late-July plantings need
   about 80-90 days to first harvest. 120 days is used as the value for
   first harvest, with uncertainty of 30 days either way.
-- Harvest window: 180 days, October to April (about 6 months), rounded from
+- Harvest duration: 180 days, October to April (about 6 months), rounded from
   the winter-leek season. A mild-winter or autumn-only harvest would be
   shorter (see the autumn/winter classification conflict).
 - Propagation duration: 70 days. Sowing from April to mid-May and transplanting
@@ -114,6 +114,6 @@
   8-15 cm vs. 50 x 15 cm in the general note. Breeder identity not verified
   (a search summary suggested Nunhems; not confirmed).
 - Open mapping questions: yield (kg/m²) is a reused general-crop value, not
-  variety-specific; growth duration, harvest window and propagation duration
+  variety-specific; growth duration, harvest duration and propagation duration
   are winter-group inferences, not variety-specific.
 - Public-readiness: needs review; variety-specific source data is thin.

@@ -8,7 +8,7 @@
 - Growth duration: about 120-150 days from sowing to full-size harvest is a
   commonly cited general range; early bunching types and baby-beet harvest are
   much faster (see variety notes for concrete values).
-- Planning values: growth duration 130 days and harvest window 30 days, both
+- Planning values: growth duration 130 days and harvest duration 30 days, both
   from sowing (direct sown; no propagation).
 
 ## Sowing & Planting
@@ -87,7 +87,7 @@ Bad neighbours:
   `Chioggia`) describe earlier first harvests of medium roots and are
   documented in the variety notes; US catalog figures of 55-65 days count to
   small harvest size and were not used.
-- Harvest window: 30 days, inferred. Roots can be pulled from baby size to
+- Harvest duration: 30 days, inferred. Roots can be pulled from baby size to
   full size over several weeks and left in the ground into autumn, but
   quality declines with size, so about one month per sowing is used; no
   source gives a day count. Storage types lifted once before frost need a

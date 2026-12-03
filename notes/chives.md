@@ -50,8 +50,8 @@
 - Recurring harvest period (perennial): early April to end of October
   (`04-01/10-31`), with years to first harvest 0 (a first cut is possible in
   the sowing year). Chives are perennial, so the planner's yearly harvest
-  window replaces a day count; the harvest window in days is left open.
-  Derivation below. Earlier this note stored a 180-day harvest window, which
+  window replaces a day count; the harvest duration in days is left open.
+  Derivation below. Earlier this note stored a 180-day harvest duration, which
   treated the whole cutting season as one planting's window.
 - Former 180-day value, for reference: the cutting period of one season
   (repeated cuts every 3-4 weeks), not a single harvest. Source basis:
@@ -75,7 +75,7 @@
   crop. Derivation: 300 dt/ha = 3.0 kg/m² (divide dt/ha by 10). This is a
   direct source figure for the first cut of a field-grown stand, not an
   inferred value; it is documented per cut, not as a cumulative seasonal
-  total, consistent with how the harvest window above is defined as a cutting
+  total, consistent with how the harvest duration above is defined as a cutting
   period rather than one harvest. Later cuts in the same season are lower,
   about 2.0 kg/m² per the same source.
 - Thousand kernel weight: 1.25 g, the middle of the 1.0-1.5 g range given by
@@ -97,13 +97,13 @@
   thickness is documented as a variety trait, not a crop-identity conflict.
 - Open mapping questions: growth duration for the first cut is inferred from
   commercial descriptions rather than a dedicated trial source; the 180-day
-  harvest window is an inferred cutting-season length that depends on stand
+  harvest duration is an inferred cutting-season length that depends on stand
   age (see above). Nutrient demand (medium) matches the BUND Region Hannover
   Mittelzehrer classification; the DLR Rheinpfalz N-Bedarfswert of about
   210 kg N/ha up to the first cut is higher than many other "medium" crops,
   documented here as context rather than reclassified to high, since no task
   instruction asked to reconsider chives specifically.
-- Harvest window re-researched on 2026-12-03: replaced by the recurring
-  harvest period `04-01/10-31` (see `docs/harvest-window-audit.md`).
-- Public-readiness: needs review; growth duration and harvest window
+- Harvest duration re-researched on 2026-12-03: replaced by the recurring
+  harvest period `04-01/10-31` (see `docs/harvest-duration-audit.md`).
+- Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is now a direct DLR Rheinpfalz source figure per cut.

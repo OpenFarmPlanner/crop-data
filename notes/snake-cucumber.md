@@ -119,7 +119,7 @@
   as a mid-season open-field planning value; greenhouse cultivation starts
   earlier but has similar plant-age timing. Uncertainty: about +/- 10 days
   with weather and variety.
-- Harvest window: 60 days. Inferred: sources describe continuous harvest from
+- Harvest duration: 60 days. Inferred: sources describe continuous harvest from
   late June/July to mid October under favorable conditions
   ([grove.eco](https://www.grove.eco/pflanzen/cucumis-sativus/)), but a single planting of an open-field slicing cucumber
   usually declines earlier because of mildew and cooler nights; 60 days is a

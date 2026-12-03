@@ -88,7 +88,7 @@
   earlier-maturing type.
 - Propagation duration deviates: 21 days versus 28 days, based on
   [Plantura](https://www.plantura.garden/gemuese/kuerbis/hokkaido-kuerbis) (seedlings planted out about 3 weeks after sowing).
-- Harvest window: 28 days, intentionally reused from the general crop; no
+- Harvest duration: 28 days, intentionally reused from the general crop; no
   variety-specific source contradicts it.
 - Yield: no reliable kg/m² figure specific to `Hokkaido` was found. Fruit
   weight is 2-3 kg per source ([ReinSaat](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)),
@@ -117,7 +117,7 @@
   the sowing-based range, rounded to 100 days, is used. Inferred, not a
   direct source value. Uncertainty: about +/- 15 days with summer warmth; a
   cool year delays ripeness.
-- Harvest window: 28 days, reused from the general crop (September to
+- Harvest duration: 28 days, reused from the general crop (September to
   October or November per [Plantura](https://www.plantura.garden/gemuese/kuerbis/hokkaido-kuerbis), one or two harvest passes before
   frost).
 - Yield: 7 kg/m², reused unchanged from the general crop's 2026-09-22 planning
