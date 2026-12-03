@@ -216,4 +216,7 @@
 - Light, water need and pests and diseases added on 2026-12-03 from the
   ICAR-IISR good agricultural practices guide (tropical field production;
   transfer to Central Europe flagged in the text).
+- Companion planting, checked again on 2026-12-03: the Plantura turmeric page
+  has no neighbour statement; the ICAR-IISR guide covers only tropical field
+  intercropping (maize, chillies, castor) and is not transferred.
 - Public-readiness: needs review.

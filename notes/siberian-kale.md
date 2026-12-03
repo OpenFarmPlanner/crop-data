@@ -154,5 +154,7 @@
   keywords in this note, not from a source statement.
 - Water need added on 2026-12-03 from the NaturaDB species page (oilseed rape;
   transfer flagged).
+- Companion planting and germination, checked again on 2026-12-03: no
+  Schnittkohl page at Kiepenkerl, Plantura or the Bingenheimer portal.
 - Public-readiness: identity and calendar values researched; yield
   and the crop-species link still need review.

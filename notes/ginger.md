@@ -184,4 +184,6 @@
   keywords in this note, not from a source statement.
 - Water need set on 2026-12-03 from the seasonal water amount already in this
   note.
+- Companion planting, checked again on 2026-12-03: the Plantura ginger page
+  has no neighbour statement.
 - Public-readiness: needs review.

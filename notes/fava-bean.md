@@ -168,6 +168,12 @@
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Companion planting, checked again on 2026-12-03: Kiepenkerl, Plantura and
+  the Bingenheimer portal have no broad bean neighbour statement. The only
+  list found is an uncited
+  [Gartenjournal](https://www.gartenjournal.net/puffbohnen-mischkultur) blog
+  article (2026) that mixes broad groups (cabbages, legumes, alliums); it is
+  not used.
 - Public-readiness: needs review; thousand kernel weight remains open, and the
   identity question above is still open. Growth duration, harvest duration and
   yield are set as planning values for the green-shell form.

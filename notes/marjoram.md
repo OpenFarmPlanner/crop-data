@@ -76,4 +76,6 @@
   this note; open items are marked in the section.
 - Winter hardiness conflict resolved on 2026-12-03 in favour of the Kiepenkerl
   and Hortipendium statements; the NaturaDB rating stays documented.
+- Companion planting, checked again on 2026-12-03: the Kiepenkerl and Plantura
+  marjoram pages have no neighbour statement.
 - Public-readiness: needs review (partial note).

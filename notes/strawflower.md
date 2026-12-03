@@ -96,4 +96,6 @@
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Winter hardiness confirmed and pests added on 2026-12-03 from NaturaDB.
+- Companion planting, checked again on 2026-12-03: no neighbour source found
+  (Kiepenkerl and Plantura have no strawflower page).
 - Public-readiness: seed weight added; yield deliberately open.

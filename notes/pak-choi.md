@@ -187,5 +187,8 @@
   in the row) and culture duration (50-65 days, sowing from mid July) agree
   with this note; it adds that temperatures below 10 °C together with days
   longer than 12 hours trigger bolting.
+- Companion planting, checked again on 2026-12-03: the LWG Merkblatt 2156 and
+  the Plantura pak choi pages give only rotation advice (no crucifers before
+  pak choi), no neighbours.
 - Public-readiness: needs review; calendar values are inferred; yield is an
   uncertain derived value.

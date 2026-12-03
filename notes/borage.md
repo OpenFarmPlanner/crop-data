@@ -83,4 +83,6 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Pests and diseases added on 2026-12-03 from NaturaDB and the Saxon herb
   leaflet; winter hardiness left open as a mapping question.
+- Companion planting, checked again on 2026-12-03: the Plantura borage page
+  has no neighbour statement of its own.
 - Public-readiness: needs review (partial note).
