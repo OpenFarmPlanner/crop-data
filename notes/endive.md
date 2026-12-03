@@ -62,8 +62,12 @@
   note).
 - Water need: high, from [NaturaDB -
   Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/) (`feucht`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: not hardy. [NaturaDB -
+  Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/) says frost is
+  always a risk, endive tolerates cold better than many other salads, and
+  plants must be lifted at the latest when temperatures fall below about -5
+  °C. Which endive type is hardier is a documented source conflict (see
+  below).
 - Pests and diseases: the [Hortipendium - Endivien
   Erwerbsanbau](https://www.hortipendium.de/Endivien_Erwerbsanbau) page names
   Alternaria leaf spot (`Alternaria cichorii`), grey mould (Botrytis),
@@ -340,6 +344,8 @@ merge.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: needs review before a Phase 2 sync; see
   [the merge migration note](../docs/endive-merge-2026-09-28.md) for the
   required live-record changes (existing separate live records for Glatte

@@ -45,8 +45,10 @@
   Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/)
   (`feucht bis frisch`). The source range spans two classes; the middle class
   is used.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy. [NaturaDB -
+  Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/) rates
+  chives as a hardy perennial, frost-tolerant to about -28 °C (climate zone
+  5).
 - Pests and diseases: the [Hortipendium -
   Schnittlauch](https://www.hortipendium.de/Schnittlauch) page names rust,
   downy mildew, grey mould (Botrytis), Alternaria, thrips, spider mites, and
@@ -65,6 +67,36 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
+
+## Companion Planting
+Evidence: every entry comes from the [Plantura - Schnittlauch
+pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
+page of a garden-products retailer's magazine. It gives neighbours from
+gardening experience, mostly without reasons and without trial data; the
+[Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove. Treat the entries as gardening
+tradition.
+
+Good neighbours:
+- Tomato (`Tomate`): other; grown next to tomatoes; no reason given.
+- Dill: other; named as a herb neighbour; no reason given.
+- Large radish (`Rettich`): other; a deep-rooted crop that shares the bed
+  well; no further reason given.
+- Strawberry (`Erdbeere`): other; said to lower the risk of grey mould on
+  strawberries.
+- Cucumber (`Gurke`): other; said to lower the risk of downy mildew on
+  cucumbers.
+
+Bad neighbours:
+- Onion family (Amaryllidaceae, other `Allium` species): shares pests or
+  diseases; alliums do not tolerate each other well; the source advises 4-6
+  years before alliums return.
+- Curly kale (`Grünkohl`): other; the source says problems can occur, without
+  a reason.
+- Kohlrabi: other; the source says problems can occur, without a reason.
+- Radish (`Radieschen`): other; the source says problems can occur, without a
+  reason.
 
 ## Harvest & Use
 - Cut leaves to about 2 cm above ground; harvest possible outdoors from about
@@ -118,6 +150,7 @@
   the same DLR Rheinpfalz source (1 g = 650-1000 seeds).
 
 ## Sources
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [NaturaDB - Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/)
 - [Hortipendium - Schnittlauch](https://www.hortipendium.de/Schnittlauch)
 - [LWG Bayern - Kräuter zum Frischverzehr aus dem eigenen Garten](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/157754/index.php)
@@ -144,10 +177,13 @@
 - Harvest duration re-researched on 2026-12-03: replaced by the recurring
   harvest period `04-01/10-31` (see `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03 (DLR chives sheet).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from a Plantura page (retailer
+  magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
+  have no row for this crop.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is now a direct DLR Rheinpfalz source figure per cut.

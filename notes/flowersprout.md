@@ -229,6 +229,8 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Companion planting and germination, checked again on 2026-12-03: no
+  Kohlröschen page at Kiepenkerl, Plantura or the Bingenheimer portal.
 - Public-readiness: needs review (spacing, sowing depth, nutrient demand and
   thousand kernel weight now source-backed; yield left open because no
   verifiable source gave a figure; nutrient-demand classification is a

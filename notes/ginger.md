@@ -49,11 +49,14 @@
 - Not applicable: the crop is propagated from rhizome pieces, not from seed.
 
 ## Site & Plant Health
-- Light: full sun, shade (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Light: partial shade; the site description above asks for a partly shaded
+  site with shading against strong sun.
+- Water need: high. Ginger needs even moisture without waterlogging and about
+  500-1200 mm of water per season in protected cultivation (see `Site` above),
+  well above most outdoor vegetables.
+- Winter hardiness: not hardy. Ginger is a tropical crop; outdoor plants must
+  be lifted before frost ([Hortipendium -
+  Ingwer](https://www.hortipendium.de/Ingwer)).
 - Pests and diseases named elsewhere in this note: bacterial. Structured
   catalogue links wait for crop-data issue #8.
 
@@ -177,4 +180,10 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
+- Water need set on 2026-12-03 from the seasonal water amount already in this
+  note.
+- Companion planting, checked again on 2026-12-03: the Plantura ginger page
+  has no neighbour statement.
 - Public-readiness: needs review.

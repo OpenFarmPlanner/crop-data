@@ -54,8 +54,21 @@
 - Water need: medium, from [NaturaDB - Echtes
   Bohnenkraut](https://www.naturadb.de/pflanzen/satureja-hortensis/) (`frisch
   bis trocken`). The source range spans two classes; the moister end is used.
-- Winter hardiness: open; no explicit statement found.
-- Pests and diseases: open; not yet researched for this crop.
+- Winter hardiness: not hardy. The [Kiepenkerl -
+  Bohnenkraut](https://www.kiepenkerl.de/kulturanleitungen/bohnenkraut/) guide
+  states that summer savory is not hardy, unlike winter savory (*Satureja
+  montana*).
+- Pests and diseases: the [LfULG Sachsen, Gartenakademie - Krankheiten und
+  Schädlinge beim Anbau von Küchenkräutern im Garten
+  (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
+  leaflet says mainly young plants are damaged, older plants are more robust.
+  It names Pythium damping-off (seedlings collapse at the stem base; change
+  the bed every year), downy mildew (irregular violet leaf spots with a bluish
+  spore layer underneath; remove affected parts), mint rust (cinnamon-brown
+  pustules from June, favoured by damp sites and one-sided nitrogen; cut out
+  affected shoots early and keep plants airy) and the leafhopper
+  `Schwarzpunktzikade` (white speckled leaves; cut out affected shoots).
+  Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Lamiaceae
@@ -145,6 +158,7 @@ Bad neighbours:
   was found.
 
 ## Sources
+- [LfULG Sachsen, Gartenakademie - Krankheiten und Schädlinge beim Anbau von Küchenkräutern im Garten (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
 - [Kiepenkerl - Bohnenkraut](https://www.kiepenkerl.de/kulturanleitungen/bohnenkraut/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
@@ -177,5 +191,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Pests and diseases added on 2026-12-03 from the Saxon herb leaflet.
+- Winter hardiness added on 2026-12-03 from the Kiepenkerl guide (seed
+  company).
 - Public-readiness: needs review; identity assumption must be confirmed before
   any live sync. Yield and thousand kernel weight remain open.

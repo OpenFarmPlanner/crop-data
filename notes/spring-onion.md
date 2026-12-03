@@ -51,8 +51,11 @@
 - Water need: medium, from [NaturaDB -
   Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
   (`frisch`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy, for `Allium fistulosum`. [NaturaDB -
+  Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
+  rates the species as a hardy perennial, frost-tolerant to about -28 °C
+  (climate zone 5). Spring onions of `Allium cepa` origin are not covered by
+  this rating (see the identity note above).
 - Pests and diseases: the [Hortipendium - Bundzwiebeln
   Erwerbsanbau](https://www.hortipendium.de/Bundzwiebeln_Erwerbsanbau) page
   names grey mould (Botrytis), leaf spots, downy mildew, Fusarium basal rot
@@ -73,6 +76,39 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
+
+## Companion Planting
+Evidence: every entry comes from the [Plantura - Frühlingszwiebeln
+pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
+page of a garden-products retailer's magazine. It gives neighbours from
+gardening experience, mostly without reasons and without trial data; the
+[Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove. Treat the entries as gardening
+tradition.
+
+Good neighbours:
+- Corn salad (`Feldsalat`): other; no reason given.
+- Spinach (`Spinat`): other; no reason given.
+- Strawberry (`Erdbeere`): other; no reason given.
+
+Bad neighbours:
+- Legume family (Fabaceae, for example bush bean and pea): competition for
+  space, light, water or nutrients; the source says they compete for light,
+  water and nutrients.
+- Cabbage family (Brassicaceae): competition for space, light, water or
+  nutrients; the source says they compete for light, water and nutrients.
+
+Left out, source conflict: the Plantura page also recommends carrot, parsnip
+and parsley because onions and umbellifers are said to keep onion fly and
+carrot fly away from each other. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+leaflet says the classic onion-and-carrot mix cannot be recommended, because
+the two crops need different amounts of nutrients and water and the fly
+defence works only in a few cases. Lettuce (`Salat`, *Lactuca sativa*) is
+named as good without saying head or leaf lettuce; that mapping is open, so it
+is not listed.
 
 ## Harvest & Use
 - Harvest by pulling or cutting once shafts reach usable size; `Allium
@@ -163,12 +199,14 @@
   crop record should represent `Allium fistulosum` only, or needs a documented
   split for `Allium cepa`-type bunching onions, is unresolved; flagged here so
   it is not silently decided at variety level.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it. The BUND `Zwiebeln` row is for bulb
-  onions and is not applied to spring onions.
+- Companion planting added on 2026-12-03 from a Plantura page (retailer
+  magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
+  have no row for this crop.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

@@ -42,14 +42,18 @@
   note).
 - Water need: medium, from [NaturaDB -
   Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) (`frisch`).
-- Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
-  Calendar
+- Winter hardiness: not hardy. [NaturaDB -
+  Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) rates the pea as not
+  hardy. The [Purdue Extension - Indiana Vegetable Planting Calendar
   (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
-  peas as hardy against hard frost at spring planting; winter survival is not
-  stated.
+  peas as hardy against hard frost at spring planting, so young plants
+  tolerate light frost. Autumn-sown winter pea varieties are not covered here.
 - Pests and diseases named elsewhere in this note: anthracnose, ascochyta,
-  fusarium, leaf spot, powdery mildew. Structured catalogue links wait for
-  crop-data issue #8.
+  fusarium, leaf spot, powdery mildew. NaturaDB adds aphids on young shoots,
+  cutworms, pea weevil (*Bruchus pisorum*), pea moth (*Cydia nigricana*) and
+  pea aphid (*Acyrthosiphon pisum*), and advises never sowing peas where they
+  grew the year before. Structured catalogue links wait for crop-data issue
+  #8.
 
 ## Crop Rotation
 - Plant family: Fabaceae
@@ -87,6 +91,11 @@ Good neighbours:
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
 - White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
   (partner side added 2026-12-03).
+- Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
+- Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; both rows.
@@ -96,6 +105,10 @@ Bad neighbours:
 - Bush bean (`Buschbohne`): other; bean row only.
 - Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
   side added 2026-12-03).
+- Spring onion (`Lauchzwiebel`): competition for space, light, water or
+  nutrients; Plantura spring onion page only (partner side added 2026-12-03;
+  retailer garden magazine, gardening tradition).
+
 ## Harvest & Use
 - Pick pods once the seeds have filled out but are still tender, roughly 60-70
   days after sowing for early varieties; shell for fresh use, freezing, or
@@ -145,6 +158,9 @@ Bad neighbours:
   falsely precise general figure.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
+- [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
+- [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Sativa Rheinau - Erbsen und Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)
@@ -183,6 +199,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness added on 2026-12-03 from NaturaDB.
 - Public-readiness: needs review; thousand kernel weight is intentionally left
   open pending variety-level data. Growth duration, harvest duration and yield
   are set as mid-season planning values.

@@ -102,6 +102,9 @@ Bad neighbours:
 - Florence fennel (`Fenchel`): other; both rows.
 - Shelling pea (`Erbse`): other; bean row only. The pea row names only
   pole beans as bad.
+- Spring onion (`Lauchzwiebel`): competition for space, light, water or
+  nutrients; Plantura spring onion page only (partner side added 2026-12-03;
+  retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
 - Pick pods young and tender, repeatedly over a few weeks; regular picking
@@ -168,6 +171,7 @@ Bad neighbours:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Sativa Rheinau - Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
 - [NaturaDB - Buschbohnen](https://www.naturadb.de/pflanzen/phaseolus-vulgaris-var-nanus/)
 - [Hortipendium - Buschbohne](https://www.hortipendium.de/Buschbohne)

@@ -92,6 +92,9 @@ Good neighbours:
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
 - Puntarelle: other; Sativa Rheinau chicory sheet only (partner side added
   2026-12-03).
+- Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Bush bean (`Buschbohne`): other; both rows.
@@ -165,6 +168,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Lauch](https://www.naturadb.de/pflanzen/allium-porrum/)
 - [Kiepenkerl - Porree Kulturanleitung](https://www.kiepenkerl.de/kulturanleitungen/porree/)

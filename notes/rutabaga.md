@@ -39,9 +39,17 @@
 - Water need: medium, from [NaturaDB -
   Kohlrübe](https://www.naturadb.de/pflanzen/brassica-napus-subsp-rapifera/)
   (`frisch`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: hardy with protection, in mild areas only. The [VEN -
+  Steckrübe, Gemüse des Jahres 2017/2018
+  (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
+  leaflet says the root survives moderate frost but is not fully hardy and
+  should be lifted before Christmas at the latest; in mild areas, roots kept
+  for seed survive short frosts down to about -8 °C in the open when earthed
+  up and covered. For a vegetable crop this means: harvest before hard frost.
+- Soil: humus-rich, loamy soil; on light soils water and fertilise with care.
+  A cool, moist climate keeps the crop healthy; it is sensitive to heat (VEN).
 - Pests and diseases named elsewhere in this note: cabbage fly, clubroot, flea
-  beetles. Structured catalogue links wait for crop-data issue #8.
+  beetles. VEN advises moving the crop around the garden to prevent clubroot. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Brassicaceae
@@ -53,6 +61,26 @@
   sheet also says crucifers should be grown only every 4 years, which would be
   a break of 3. The longer, explicit break is used; the wording conflict is
   documented here. After clubroot, at least 7 years.
+
+## Companion Planting
+Evidence: every entry comes from the [Plantura - Steckrübe
+Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
+page of a garden-products retailer's magazine. It gives neighbours from
+gardening experience, mostly without reasons and without trial data; the
+[Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove. Treat the entries as gardening
+tradition.
+
+Good neighbours:
+- Pea (`Erbse`): other; no reason given.
+- Corn salad (`Feldsalat`): other; no reason given.
+- Dill: other; no reason given.
+- Celery or celeriac (`Sellerie`): other; no reason given.
+- Cucumber (`Gurke`): other; no reason given.
+
+Bad neighbours:
+- none listed
 
 ## Harvest & Use
 - Harvest in autumn after one or more frosts, which is commonly said to
@@ -118,6 +146,7 @@
   (350-400 seeds per gram, cross-checking to about 2.5-2.9 g).
 
 ## Sources
+- [VEN - Steckrübe, Gemüse des Jahres 2017/2018 (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
 - [Gärtnerei Jungepflanzen.de - Kohlrübe/Steckrübe Wilhelmsburger](https://www.jungepflanzen.de/kohlruebe-steckruebe-wilhelmsburger-500-samen-5033)
 - [NaturaDB - Kohlrübe](https://www.naturadb.de/pflanzen/brassica-napus-subsp-rapifera/)
 - [Bio-Gärtner - Steckrübe](https://www.bio-gaertner.de/Pflanzen/Steckruebe)
@@ -143,12 +172,17 @@
   conflict between Plantura and Hortipendium documented above)
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from a Plantura page (retailer
+  magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
+  have no row for this crop.
 - Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness and soil added on 2026-12-03 from the VEN leaflet; the
+  leaflet also gives sowing from mid May to mid June, 4-5 seeds per station
+  at 30-40 x 40 cm, and the main harvest in October, consistent with this
+  note.
 - Public-readiness: needs review (calendar values inferred; yield derived,
   not directly source-stated; nutrient demand has a documented source
   conflict; no live sync performed).

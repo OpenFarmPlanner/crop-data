@@ -48,12 +48,28 @@
 - Not applicable: the crop is propagated from rhizome pieces, not from seed.
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Light: full sun, partial shade. Central European sources ask for the
+  brightest, warmest position (see above); the [ICAR-IISR - Turmeric: Good
+  Agricultural Practices
+  (2019)](https://www.indianspices.com/sites/default/files/cultivation_practices-TURMERIC-1.pdf)
+  guide keeps sprouted seed rhizomes in about 50 % shade and suggests border
+  plantings of castor or pigeon pea to shade field turmeric.
+- Water need: high. The ICAR guide assumes 1500 mm of annual rainfall or more,
+  or 15-40 irrigations depending on soil, and stresses good drainage; the
+  Central European sources ask for evenly moist substrate without
+  waterlogging.
+- Winter hardiness: not hardy. Turmeric is a tropical crop harvested before
+  cold weather; rhizomes kept for replanting are stored dry at about 10 °C
+  (see `Harvest & Use`).
+- Pests and diseases: for tropical field production the ICAR guide names
+  rhizome rot (the pseudostem collar turns water-soaked and the rot spreads
+  into the rhizome; starts with the monsoon), leaf blotch, leaf spot and leaf
+  blight, root-knot and burrowing nematodes (which aggravate rhizome rot),
+  shoot borer (the most serious pest), rhizome scale (also in storage) and
+  turmeric thrips. Prevention there: healthy, treated seed rhizomes and
+  well-drained soil. The tropical pest list is not transferable one to one to
+  Central European tunnel or pot culture, where no crop-specific pest source
+  was found. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Zingiberaceae (not in OpenFarmPlanner's plant-family list;
@@ -156,7 +172,7 @@
 - [Virginia State University - Growing and Selling High Tunnel Fresh Turmeric in Virginia](https://static1.squarespace.com/static/56bb6533c2ea51c6431244f6/t/5c1139524fa51a9a7c12949d/1544632659199/Turmeric-Publication-AR-TN-110716-Second+draft.pdf)
 - [OakWoods Farm - Ginger and Turmeric Production in High Tunnels (Missouri workshop slides)](https://ag.missouristate.edu/StateFruit/_Files/GingerTurmeric_KarenScott.pdf)
 - [ICAR-IISR - Turmeric extension pamphlet](https://indianspices.com/sites/default/files/185.%20Institute%20Publication-Turmeric%20Extension%20Pamphlet%20-%20March%202022.pdf)
-- [Indian Spices Board - Turmeric cultivation practices](https://www.indianspices.com/sites/default/files/cultivation_practices-TURMERIC-1.pdf)
+- [ICAR-IISR - Turmeric: Good Agricultural Practices (2019), hosted by the Indian Spices Board](https://www.indianspices.com/sites/default/files/cultivation_practices-TURMERIC-1.pdf)
 - [FiBL Austria - Anbauratgeber Ingwer im geschuetzten Anbau](https://www.fibl.org/fileadmin/documents/shop/1804-anbauratgeber-ingwer.pdf)
   (ginger and turmeric in tunnels; mentions turmeric only in passing, used
   for context)
@@ -195,4 +211,12 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
+- Light, water need and pests and diseases added on 2026-12-03 from the
+  ICAR-IISR good agricultural practices guide (tropical field production;
+  transfer to Central Europe flagged in the text).
+- Companion planting, checked again on 2026-12-03: the Plantura turmeric page
+  has no neighbour statement; the ICAR-IISR guide covers only tropical field
+  intercropping (maize, chillies, castor) and is not transferred.
 - Public-readiness: needs review.

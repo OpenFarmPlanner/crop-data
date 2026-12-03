@@ -49,12 +49,20 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: medium, from [NaturaDB - Pak
-  Choi](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-chinensis/)
-  (`frisch`).
-- Winter hardiness: open; no explicit statement found.
-- Pests and diseases named elsewhere in this note: clubroot. Structured
-  catalogue links wait for crop-data issue #8.
+- Water need: high. The [Bayerische Gartenakademie - Pak Choi, Merkblatt
+  2156](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2156_pak_choi.pdf)
+  leaflet states a high water need and no tolerance of waterlogging. Source
+  conflict: [NaturaDB - Pak
+  Choi](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-chinensis/) gives
+  `frisch` (medium); the extension leaflet is preferred.
+- Winter hardiness: not hardy. The LWG leaflet says pak choi keeps well in the
+  bed until the first frost.
+- Pests and diseases: the LWG leaflet calls pak choi very susceptible to
+  clubroot (stunted plants, thick swellings on the roots) and asks for a wide
+  rotation with other crucifers. Insect nets protect against the other cabbage
+  pests. Flea beetles can endanger seedlings; even soil moisture reduces them,
+  and a fine-mesh flea beetle net protects young plants. Structured catalogue
+  links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Brassicaceae
@@ -141,6 +149,7 @@
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [Bayerische Gartenakademie - Pak Choi, Merkblatt 2156](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2156_pak_choi.pdf)
 - [Floragard - Brassica rapa var. chinensis](https://www.floragard.de/de-de/pflanzeninfothek/pflanze/gemuese/brassica-rapa-var-chinensis)
 - [NaturaDB - Pak Choi](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-chinensis/)
 - [Plantura - Pak Choi Pflanzenportrait](https://www.plantura.garden/gemuese/pak-choi/pak-choi-pflanzenportrait)
@@ -173,5 +182,13 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Water need, winter hardiness and pests added on 2026-12-03 from LWG
+  Merkblatt 2156 (2008). The leaflet's spacing (30-40 cm between rows, 30 cm
+  in the row) and culture duration (50-65 days, sowing from mid July) agree
+  with this note; it adds that temperatures below 10 °C together with days
+  longer than 12 hours trigger bolting.
+- Companion planting, checked again on 2026-12-03: the LWG Merkblatt 2156 and
+  the Plantura pak choi pages give only rotation advice (no crucifers before
+  pak choi), no neighbours.
 - Public-readiness: needs review; calendar values are inferred; yield is an
   uncertain derived value.

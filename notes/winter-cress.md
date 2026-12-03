@@ -62,4 +62,7 @@
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Companion planting, checked again on 2026-12-03: no neighbour source found
+  (Kiepenkerl, Plantura and the Bingenheimer portal have no winter cress
+  page).
 - Public-readiness: needs review (partial note).

@@ -106,6 +106,8 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Parsley root (`Wurzelpetersilie`): other; BUND `Petersilie` row only
   (partner side added 2026-12-03).
+- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 Bad neighbours:
 - Potato (`Kartoffel`): shares pests or diseases; both rows. Late blight
@@ -178,6 +180,7 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [ReinSaat - Tomatoes/Paradeiser category page](https://www.reinsaat.at/shop/EN/tomaten_paradeiser/)
 - [saemereien.ch - Romatomate Bolstar Sensatica](https://www.saemereien.ch/tomatensamen-kaufen-roma-tomate-bolstar-sensatica-lycopersicon-esculentum-tomatensamen)
 - [Plantura - San-Marzano-Tomate](https://www.plantura.garden/gemuese/tomatensorten/san-marzano-tomate)

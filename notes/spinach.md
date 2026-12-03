@@ -27,8 +27,10 @@
   note).
 - Water need: medium, from [NaturaDB -
   Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/) (`frisch`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: open. Autumn sowings overwinter in the field (see above),
+  but no source in this note gives a frost limit or a hardiness class;
+  [NaturaDB - Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)
+  describes spinach as a winter vegetable without a hardiness rating.
 - Pests and diseases: the [Hortipendium - Spinat
   Erwerbsanbau](https://www.hortipendium.de/Spinat_Erwerbsanbau) page names
   downy mildew, Rhizoctonia, and beet fly (leaf miner). Listed as named by the
@@ -76,6 +78,9 @@ Good neighbours:
   side added 2026-12-03).
 - Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
   only (partner side added 2026-12-03).
+- Spring onion (`Lauchzwiebel`): other; Plantura spring onion page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Beetroot (`Rote Bete`): other; spinach row only.
@@ -116,6 +121,7 @@ Bad neighbours:
 - Propagation duration: left empty. Spinach is direct sown.
 
 ## Sources
+- [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [NaturaDB - Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)
 - [Hortipendium - Spinat Erwerbsanbau](https://www.hortipendium.de/Spinat_Erwerbsanbau)
 - [meine-ernte - Spinat](https://www.meine-ernte.de/pflanzen-a-z/gemuese/spinat/)
@@ -143,5 +149,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
 - Public-readiness: calendar values inferred; seed weight set from a
   seed-count chart.

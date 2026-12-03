@@ -41,12 +41,20 @@
   source is found.
 
 ## Site & Plant Health
-- Light: full sun (from the site description elsewhere in this note).
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
 - Water need: medium, from [NaturaDB - Brauner
   Senf](https://www.naturadb.de/pflanzen/brassica-juncea/) (`feucht bis
   frisch`). The source range spans two classes; the middle class is used.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy with protection. The [Bingenheimer Saatgut
+  Gemüsebauportal - Wintergemüse im geschützten
+  Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
+  article (seed company, aimed at unheated protected cultivation) says Asian
+  salads and leaf mustards, especially `Brassica juncea`, keep growing almost
+  throughout the winter, and that fleece of 17 g/m² is enough protection down
+  to about -10 °C. No outdoor frost limit without cover was found; [NaturaDB -
+  Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/) has no
+  hardiness rating.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
 
@@ -60,6 +68,28 @@
   sheet also says crucifers should be grown only every 4 years, which would be
   a break of 3. The longer, explicit break is used; the wording conflict is
   documented here. After clubroot, at least 7 years.
+
+## Companion Planting
+Evidence: every entry comes from the [Plantura - Senf
+pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen) page of a
+garden-products retailer's magazine. It gives neighbours from gardening
+experience, mostly without reasons and without trial data; the [Bayerische
+Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove. Treat the entries as gardening
+tradition.
+
+Good neighbours:
+- none listed
+
+Bad neighbours:
+- Cabbage family (Brassicaceae, other crucifers): shares pests or diseases;
+  the source advises against mixing mustard with other crucifers because
+  diseases can pass between them.
+
+The same page says almost any other vegetable can grow next to mustard. It
+covers white, brown and black mustard together and mainly as a green manure,
+so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 
 ## Harvest & Use
 - Harvest leaves young for salads or as a cooked leafy vegetable, depending on
@@ -106,6 +136,8 @@
   set.
 
 ## Sources
+- [Plantura - Senf pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen)
+- [Bingenheimer Saatgut Gemüsebauportal - Wintergemüse im geschützten Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
 - [Gartenversandhaus - Blattsenf Red Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant)
 - [NaturaDB - Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)
 - [ReinSaat - Green in Snow](https://www.reinsaat.at/shop/EN/salate/asiasalate/gruen_im_schnee/)
@@ -123,11 +155,16 @@
   inferred; spacing and yield still need more mustard-greens-specific sources.
 - Harvest duration reviewed on 2026-12-03 (90 -> 45 days; see
   `docs/harvest-duration-audit.md`).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from a Plantura page (retailer
+  magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
+  have no row for this crop.
 - Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness corrected on 2026-12-03: the earlier line was derived from
+  keywords in this note, not from a source statement.
+- Winter hardiness added on 2026-12-03 from the Bingenheimer winter-vegetable
+  article (seed company, protected cultivation; flagged).
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

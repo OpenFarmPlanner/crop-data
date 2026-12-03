@@ -28,13 +28,21 @@
 - Water need: medium, from [NaturaDB -
   Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
   (`frisch`).
-- Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
-  Calendar
+- Winter hardiness: hardy with protection. [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/) rates
+  `Raphanus sativus` as conditionally hardy, frost-tolerant to about -12 °C
+  (climate zone 8). The rating is for the species, not for large radish alone;
+  storage winter radishes are usually lifted in autumn. The [Purdue Extension
+  - Indiana Vegetable Planting Calendar
   (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
-  radish as hardy against hard frost at spring planting; winter survival is
-  not stated.
-- Pests and diseases named elsewhere in this note: clubroot. Structured
-  catalogue links wait for crop-data issue #8.
+  radish as hardy against hard frost at spring planting.
+- Pests and diseases: [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/) names
+  clubroot, flea beetles and cabbage fly where crop rotation is ignored, and
+  also black root (`Rettichschwärze`), rust, mildew, aphids and gall midges.
+  Keep crucifers off the same bed in successive crops and avoid too much
+  nitrogen, which makes roots more prone to pests. Uneven moisture makes roots
+  split. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Brassicaceae
@@ -82,6 +90,8 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Parsley root (`Wurzelpetersilie`): other; BUND `Petersilie` row only
   (partner side added 2026-12-03).
+- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 Bad neighbours:
 - Cucumber (`Gurke`): other; both rows.
@@ -103,6 +113,7 @@ Bad neighbours:
   calendar values differ too much.
 
 ## Sources
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Radies und Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
@@ -129,4 +140,5 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Winter hardiness and pests added on 2026-12-03 from NaturaDB.
 - Public-readiness: needs review (partial note).

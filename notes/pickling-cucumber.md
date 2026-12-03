@@ -105,11 +105,21 @@ Good neighbours:
   2026-12-03).
 - Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
   2026-12-03).
+- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
+- Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
+- Coriander (`Koriander`): repels or lures away pests; Plantura coriander page
+  only (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Radish (`Radieschen`, `Rettich`): other; both rows.
 - Pumpkin (`Kürbis`): other; pumpkin row only. Both are Cucurbitaceae;
   the source gives no reason.
+- Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
+  pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
+  gardening tradition).
 
 ## Harvest & Use
 - Harvest young, small fruits (typically a few cm to about 10 cm depending on
@@ -179,6 +189,10 @@ Bad neighbours:
   harvest types within the same species.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
+- [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
+- [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Hortigate - Einlegegurke: Anbau- und Sortenhinweise für den Anbau in Rheinland-Pfalz](https://www.hortigate.de/publikation/97356/Einlegegurke-Anbau-und-Sortenhinweise-fuer-den-Anbau-in-RheinlandPfalz/)
 - [Hortipendium - Einlegegurken Erwerbsanbau](https://www.hortipendium.de/Einlegegurken_Erwerbsanbau)
 - [ReinSaat - Gurken > Einlegegurken](https://www.reinsaat.at/shop/DE/gurken/einlegegurken/)
