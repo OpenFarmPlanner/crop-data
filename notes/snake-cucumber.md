@@ -63,6 +63,30 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Gurke`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: high. Fruiting crops that set fruit over a long period need a
+  good water supply until the last harvest ([Bayerische Gartenakademie -
+  Bewässerung im Haus- und
+  Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
+- Winter hardiness: not hardy; young plants should never be exposed to less
+  than about 10 °C ([ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
+- Pests and diseases named elsewhere in this note: mildew. Structured
+  catalogue links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Cucurbitaceae
+- Nutrient demand: high, from the [BUND Region Hannover - Stark-, Mittel- und
+  Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Companion Planting
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
@@ -197,6 +221,9 @@ Bad neighbours:
   and snake cucumber alike. Ambiguous table groups left out: `Kohlgewächse`
   (broad groups or unclear identity; see `notes/bush-bean.md`).
 - Germination and companion planting added on 2026-12-03.
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; wider spacing conflict remains open (a
   planning-value compromise is now set); calendar values, yield, spacing and
   thousand kernel weight are documented planning values above.

@@ -44,6 +44,29 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Wurzelpetersilie`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: low. Deep taproot crops sown in early spring reach water deep in
+  the subsoil and bridge dry spells of several weeks ([Bayerische
+  Gartenakademie - Bewässerung im Haus- und
+  Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
+## Crop Rotation
+- Plant family: Apiaceae
+- Nutrient demand: medium, as documented elsewhere in this note; consistent
+  with the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im
+  Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Harvest from about October to December when roots are fully developed; roots
   are frost-hardy and may be lifted as needed (field storage) or lifted before
@@ -120,4 +143,7 @@
 - Germination added on 2026-12-03.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review

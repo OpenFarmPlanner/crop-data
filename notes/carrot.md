@@ -10,6 +10,27 @@
 - Germination time: 15-25 days (slow)
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Karotte, Rüebli`; direct sowing).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: low. Deep taproot crops sown in early spring reach water deep in
+  the subsoil and bridge dry spells of several weeks ([Bayerische
+  Gartenakademie - Bewässerung im Haus- und
+  Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases: open; not yet researched for this crop.
+
+## Crop Rotation
+- Plant family: Apiaceae
+- Nutrient demand: medium, from the [BUND Region Hannover - Stark-, Mittel-
+  und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Companion Planting
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
@@ -70,4 +91,7 @@ Bad neighbours:
   general. Ambiguous table groups left out: `Zichoriensalat` (broad groups or
   unclear identity; see `notes/bush-bean.md`).
 - Companion planting added on 2026-12-03.
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

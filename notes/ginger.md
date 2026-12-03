@@ -48,6 +48,25 @@
 ## Germination
 - Not applicable: the crop is propagated from rhizome pieces, not from seed.
 
+## Site & Plant Health
+- Light: full sun, shade (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases named elsewhere in this note: bacterial. Structured
+  catalogue links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Zingiberaceae (not in OpenFarmPlanner's plant-family list;
+  mapping question)
+- Nutrient demand: high, as documented elsewhere in this note.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Central Europe, protected cultivation: mature harvest from mid/late
   September to November/December, before frost reaches the rhizome; lift
@@ -155,4 +174,7 @@
 - Germination section added on 2026-12-03 (not applicable).
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review.

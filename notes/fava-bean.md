@@ -32,6 +32,27 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Puffbohne`).
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases named elsewhere in this note: aphid. Structured catalogue
+  links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Fabaceae
+- Nutrient demand: low, as documented elsewhere in this note. Source conflict:
+  the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list classes it as medium.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Garden/vegetable use: pick pods once fully developed but while the seeds are
   still soft and green, for shelling as a green vegetable.
@@ -138,6 +159,9 @@
 - Germination added on 2026-12-03.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; thousand kernel weight remains open, and the
   identity question above is still open. Growth duration, harvest duration and
   yield are set as planning values for the green-shell form.

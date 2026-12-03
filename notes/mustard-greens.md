@@ -31,6 +31,26 @@
 - Site: sunny to partially shaded; moist, nutrient-rich soil is supported by
   the `Green in Snow` supplier sources.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases named elsewhere in this note: clubroot. Structured
+  catalogue links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: open; no source classifies this crop.
+- Rotation break: 4 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet names cabbage crops as needing a longer break of 4 years; the same
+  sheet also says crucifers should be grown only every 4 years, which would be
+  a break of 3. The longer, explicit break is used; the wording conflict is
+  documented here. After clubroot, at least 7 years.
+
 ## Harvest & Use
 - Harvest leaves young for salads or as a cooked leafy vegetable, depending on
   variety and pungency.
@@ -95,5 +115,8 @@
   neighbour tables have no row for it.
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

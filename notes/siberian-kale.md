@@ -42,6 +42,27 @@
 - Site: sun to partial shade; moist, nutrient-rich, well-drained soil. High
   nutrient demand. Net cover against cabbage fly and caterpillars is useful.
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases named elsewhere in this note: cabbage fly, caterpillars,
+  clubroot. Structured catalogue links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: high, as documented elsewhere in this note.
+- Rotation break: 4 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet names cabbage crops as needing a longer break of 4 years; the same
+  sheet also says crucifers should be grown only every 4 years, which would be
+  a break of 3. The longer, explicit break is used; the wording conflict is
+  documented here. After clubroot, at least 7 years.
+
 ## Harvest & Use
 - Harvest young leaves and tender stems at several development stages: baby leaf
   for salads, larger leaves as a cooked vegetable.
@@ -116,5 +137,8 @@
   neighbour tables have no row for it.
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: identity and calendar values researched; yield
   and the crop-species link still need review.

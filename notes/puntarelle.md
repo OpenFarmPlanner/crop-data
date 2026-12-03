@@ -23,6 +23,24 @@
 - Site: sun to light shade; deep, moisture-retentive soil. Winter protection
   lets the shoot harvest continue into early spring.
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
+## Crop Rotation
+- Plant family: Asteraceae
+- Nutrient demand: medium, as documented elsewhere in this note.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Cut tender leaves from about 6 weeks after sowing. The inner flowering shoots
   are cut from autumn onward, and with protection through winter into early
@@ -67,4 +85,7 @@
   neighbour tables have no row for it.
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: calendar values and seed weight set; yield open.

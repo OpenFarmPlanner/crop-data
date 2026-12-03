@@ -50,6 +50,28 @@
   used here because leaf and root parsley are the same species (`Petroselinum
   crispum`).
 
+## Site & Plant Health
+- Light: full sun, partial shade (from the site description elsewhere in this
+  note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
+  frost limit depends on type and climate, see the note.
+- Pests and diseases: open; not yet researched for this crop.
+
+## Crop Rotation
+- Plant family: Apiaceae
+- Nutrient demand: medium, as documented elsewhere in this note; consistent
+  with the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im
+  Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Cut leaves once the plant is well established, always leaving the growing
   point intact for regrowth. Commercial sources give a first cut around 85-110
@@ -166,6 +188,9 @@
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it. Both tables list `Petersilie` without
   saying which parsley; see `notes/head-lettuce.md`.
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review; calendar values are planning values derived
   from one regional sheet plus Hortipendium; spacing/depth ranges not narrowed
   to single values. Yield and thousand kernel weight are now direct DLR

@@ -9,6 +9,30 @@
 - Germination time: 6-12 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Blumenkohl und Brokkoli`).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: high. Cauliflower uses over 300 mm of water during about 12
+  weeks in the field, and the curd stage is critical ([Bayerische
+  Gartenakademie - Bewässerung im Haus- und
+  Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: botrytis, clubroot.
+  Structured catalogue links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: high, from the [BUND Region Hannover - Stark-, Mittel- und
+  Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 4 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet names cabbage crops as needing a longer break of 4 years; the same
+  sheet also says crucifers should be grown only every 4 years, which would be
+  a break of 3. The longer, explicit break is used; the wording conflict is
+  documented here. After clubroot, at least 7 years.
+
 ## Harvest & Use
 - Harvest duration: 14 days per planting. Curds of one planting mature
   unevenly, so fresh-market stands are cut in several passes; for processing,
@@ -40,4 +64,7 @@
 - Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
   and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
   the broad group to this crop would be a silent mapping, so it is left open.
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

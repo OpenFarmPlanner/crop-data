@@ -7,6 +7,28 @@
   days in a market-garden table ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Site & Plant Health
+- Light: open; the note has no explicit light statement.
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: clubroot. Structured
+  catalogue links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: medium, from the [BUND Region Hannover - Stark-, Mittel-
+  und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 4 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet names cabbage crops as needing a longer break of 4 years; the same
+  sheet also says crucifers should be grown only every 4 years, which would be
+  a break of 3. The longer, explicit break is used; the wording conflict is
+  documented here. After clubroot, at least 7 years.
+
 ## Companion Planting
 Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
 Kultur verschiedener Gemüsearten im
@@ -61,4 +83,7 @@ Bad neighbours:
   BUND table has no Chinese cabbage row.
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (partial note).

@@ -21,6 +21,22 @@
 - Spacing: about 25-30 cm each way.
 - Site: full sun, well-drained soil; wind-sheltered so stems stay straight.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: not hardy (stated elsewhere in this note).
+- Pests and diseases: open; not yet researched for this crop.
+
+## Crop Rotation
+- Plant family: Asteraceae
+- Nutrient demand: medium, as documented elsewhere in this note.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Cut flowers as the outer bracts open but the centre is still closed, for
   fresh or dried use; frequent cutting extends flowering over many weeks.
@@ -59,4 +75,7 @@
   neighbour tables have no row for it.
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: seed weight added; yield deliberately open.

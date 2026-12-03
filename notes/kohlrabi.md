@@ -39,6 +39,26 @@
   table gives for head cabbage; the source value is kept as given and not
   explained further.
 
+## Site & Plant Health
+- Light: full sun (from the site description elsewhere in this note).
+- Water need: open; the note describes soil moisture but gives no water-need
+  class.
+- Winter hardiness: open; no explicit statement found.
+- Pests and diseases named elsewhere in this note: cabbage fly, clubroot, flea
+  beetles. Structured catalogue links wait for crop-data issue #8.
+
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: open; The BUND Region Hannover list names kohlrabi both as
+  a heavy and a medium feeder; left as a documented conflict.
+- Rotation break: 4 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet names cabbage crops as needing a longer break of 4 years; the same
+  sheet also says crucifers should be grown only every 4 years, which would be
+  a break of 3. The longer, explicit break is used; the wording conflict is
+  documented here. After clubroot, at least 7 years.
+
 ## Companion Planting
 Evidence: unless stated otherwise, every entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
@@ -111,6 +131,7 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [Lubera - Kohlrabi pflanzen](https://www.lubera.com/de/gartenbuch/kohlrabi-anbauen-pflanzen-p2589)
 - [Plantura - Kohlrabi pflanzen](https://www.plantura.garden/gemuese/kohlrabi/kohlrabi-pflanzen)
 - [Kiepenkerl - Kohlrabi Kulturanleitung](https://www.kiepenkerl.de/kulturanleitungen/kohlrabi/)
@@ -138,5 +159,8 @@ Bad neighbours:
   as bad. Whether that covers kohlrabi is open; kohlrabi and the other
   cabbages are Brassicaceae, so rotation already keeps them apart. The other side of each pair is now recorded in the partner notes
   (2026-12-03).
+- Crop rotation section added on 2026-12-03.
+- Site and plant health section added on 2026-12-03 from statements already in
+  this note; open items are marked in the section.
 - Public-readiness: needs review (calendar values inferred; yield and
   thousand kernel weight now source-backed; no live sync performed).
