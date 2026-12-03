@@ -7,6 +7,9 @@
   pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
 
 ## Sowing & Planting
+- Sowing depth: 1-1.5 cm ([Sächsische Gartenakademie - Zeitige Gemüseaussaaten
+  im
+  Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)).
 - Spacing: about 20 cm between rows and 5 cm within the row ([Biogemüse
   Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
@@ -84,6 +87,7 @@ Bad neighbours:
   sowings, not a longer window, give a continuous supply.
 
 ## Sources
+- [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)
 - [NaturaDB - Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
@@ -94,7 +98,7 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: sowing depth, seed
+  a source exists, spacing. Not yet researched: seed
   requirement, thousand kernel weight and yield. Region-dependent sowing
   windows are out of scope.
 - Open source conflicts: none beyond those named above.

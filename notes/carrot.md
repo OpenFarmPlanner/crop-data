@@ -6,6 +6,9 @@
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
 ## Sowing & Planting
+- Sowing depth: 1-2 cm ([Sächsische Gartenakademie - Zeitige Gemüseaussaaten
+  im
+  Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)).
 - Spacing: about 35 cm between rows; 2 cm within the row for early carrots and
   5 cm for late carrots ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
@@ -85,6 +88,7 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)
 - [Hortipendium - Möhren Erwerbsanbau](https://www.hortipendium.de/Möhren_Erwerbsanbau)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
@@ -95,7 +99,7 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: sowing depth, seed
+  a source exists, spacing. Not yet researched: seed
   requirement, thousand kernel weight and yield. Region-dependent sowing
   windows are out of scope.
 - Open source conflicts: none beyond those named above.
