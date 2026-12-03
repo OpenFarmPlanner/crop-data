@@ -120,6 +120,12 @@ Bad neighbours:
 - Propagation duration: about 42 days (pre-cultivation), reused from `Lorenzo`.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 400 dt/ha (4 kg/m²) for `Knollenfenchel` in
+  commercial field production. The yield value of this note comes from its own
+  sources and is not changed; a large gap usually reflects garden versus
+  commercial conditions or a different harvest form.
 - Growth duration: 70 days, inferred planning value for the main-crop phase
   after planting. General sources give 60-80 days from planting and 90-120 days
   from sowing
@@ -140,6 +146,7 @@ Bad neighbours:
   other varieties.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Fenchel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/fenchel.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Bayerische Gartenakademie - Bewässerung im Haus- und Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)

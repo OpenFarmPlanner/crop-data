@@ -125,6 +125,12 @@ Bad neighbours:
   Concrete values are assigned at the variety level.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 600 dt/ha (6 kg/m²) for `Porree` in commercial
+  field production. The yield value of this note comes from its own sources
+  and is not changed; a large gap usually reflects garden versus commercial
+  conditions or a different harvest form.
 - Thousand kernel weight: 3.0 g, the midpoint of the 2.5-3.5 g thousand kernel
   mass (300-400 seeds per gram) given by [Hortipendium - Porree
   (Erwerbsanbau)](https://www.hortipendium.de/Porree_Erwerbsanbau).
@@ -178,6 +184,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Sativa Rheinau - Lauch](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lauch.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)

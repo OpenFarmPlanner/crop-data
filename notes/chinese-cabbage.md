@@ -94,15 +94,20 @@ Bad neighbours:
   m²).
 - Hortipendium names about 8 plants/m² for small heads and 6 for large heads,
   and harvest about 50-65 days after planting, consistent with this note.
-- Yield: still open. Hortipendium uses 1000 dt/ha (10 kg/m²) removed from the
-  field as the basis for fertiliser planning; that is a planning assumption,
-  not a measured yield, and is not used.
+- Yield: 7.0 kg/m², from the yield level of 700 dt/ha that the
+  [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
+  Chinese cabbage. The ordinance states the yield level its nitrogen demand
+  values refer to; it is a reference for commercial field production, not a
+  measured garden yield, and garden yields are often lower. The 1000 dt/ha
+  Hortipendium uses for its fertiliser example is higher and is not used.
 - Growth duration: 60 days from planting, consistent with both sources.
 - Harvest duration: 14 days, inferred. Heads of one planting are cut once they
   are firm; they then bolt or develop tipburn and rot within one to two weeks,
   faster in warm weather. No source gives a day count.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
 - [Sativa Rheinau - Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)
 - [NaturaDB - Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
@@ -117,7 +122,7 @@ Bad neighbours:
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
   a source exists, spacing. Seed weight, seed requirement and spacing added on
-  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  2026-12-03 from Hortipendium and Sativa Rheinau; yield added from the fertiliser ordinance reference level.
   Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from one source (DLR row
@@ -126,4 +131,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Yield added on 2026-12-03 from the reference yield level in the German
+  fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
+  a garden yield.
 - Public-readiness: needs review (partial note).

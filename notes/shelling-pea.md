@@ -122,6 +122,12 @@ Bad neighbours:
   conditions; good air circulation and crop rotation help.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 80 dt/ha (0.8 kg/m²) for `Gemüseerbse` in
+  commercial field production. The yield value of this note comes from its own
+  sources and is not changed; a large gap usually reflects garden versus
+  commercial conditions or a different harvest form.
 - Growth duration: 73 days, measured from direct sowing to first pods (no
   propagation; peas are direct sown). Source basis: [Samen.de](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html) gives
   55-65 days for early types, 65-80 days for mid-season types and 80-90 days
@@ -158,6 +164,7 @@ Bad neighbours:
   falsely precise general figure.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)

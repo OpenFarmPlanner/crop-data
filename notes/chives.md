@@ -111,6 +111,12 @@ Bad neighbours:
 - Regular fertilization after each cut supports fast regrowth.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 300 dt/ha (3 kg/m²) for `Schnittlauch, gesät, bis
+  1. Schnitt` in commercial field production. The yield value of this note
+  comes from its own sources and is not changed; a large gap usually reflects
+  garden versus commercial conditions or a different harvest form.
 - Growth duration: 63 days used as an inferred planning value for the first
   cut after spring sowing, from the "8-10 weeks to first cut" range implied by
   commercial seedling descriptions (see `Polyvert` note); documented as
@@ -150,6 +156,7 @@ Bad neighbours:
   the same DLR Rheinpfalz source (1 g = 650-1000 seeds).
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [NaturaDB - Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/)
 - [Hortipendium - Schnittlauch](https://www.hortipendium.de/Schnittlauch)

@@ -95,13 +95,19 @@ Bad neighbours:
 - Growth duration, cross-check: Hortipendium times one cultivar at about 60
   days in the field after 30 days of raising, at the short end of the 70-100
   days above.
-- Yield: still open. Neither source gives a yield per area.
+- Yield: 3.5 kg/m², from the yield level of 350 dt/ha that the
+  [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
+  cauliflower (`Blumenkohl`). The ordinance states the yield level its
+  nitrogen demand values refer to; it is a reference for commercial field
+  production, not a measured garden yield, and garden yields are often lower.
 - Growth duration: 85 days from planting, the middle of the 70-100 day source
   range.
 - Harvest duration: 14 days, inferred from several selective passes every few days for the fresh market.
   Processing stands cleared in one or two passes are shorter.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
@@ -116,11 +122,14 @@ Bad neighbours:
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
   a source exists, spacing. Seed weight, seed requirement and spacing added on
-  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  2026-12-03 from Hortipendium and Sativa Rheinau; yield added from the fertiliser ordinance reference level.
   Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Yield added on 2026-12-03 from the reference yield level in the German
+  fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
+  a garden yield.
 - Public-readiness: needs review (partial note).

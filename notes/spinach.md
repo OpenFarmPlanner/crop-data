@@ -103,6 +103,12 @@ Bad neighbours:
   early spring.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 250 dt/ha (2.5 kg/m²) for `Spinat, Blatt-,
+  Standard` in commercial field production. The yield value of this note comes
+  from its own sources and is not changed; a large gap usually reflects garden
+  versus commercial conditions or a different harvest form.
 - Growth duration: 50 days as an inferred planning value for a main-season leaf
   harvest from direct sowing. Garden sources give about 10-12 weeks to a full
   plant but note a usable leaf harvest after roughly 6-8 weeks
@@ -134,6 +140,7 @@ Bad neighbours:
 - Propagation duration: left empty. Spinach is direct sown.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [NaturaDB - Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)

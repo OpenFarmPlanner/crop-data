@@ -115,6 +115,12 @@ Bad neighbours:
   classification.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 80 dt/ha (0.8 kg/m²) for `Feldsalat` in commercial
+  field production. The yield value of this note comes from its own sources
+  and is not changed; a large gap usually reflects garden versus commercial
+  conditions or a different harvest form.
 
 - Harvest duration review (2026-12-03): Single cut of rosettes. The
   [Hortipendium - Feldsalat
@@ -172,6 +178,7 @@ Bad neighbours:
   "low" classification; documented as a deliberate change, not a silent one.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)

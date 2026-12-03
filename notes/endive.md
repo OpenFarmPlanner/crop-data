@@ -234,6 +234,13 @@ merge.
   general note.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 350 dt/ha (3.5 kg/m²) for `Salate, Endivien,
+  Frisée` in commercial field production. The table gives 600 dt/ha for
+  smooth-leaved endive (`Salate, Endivien, glattblättrig`). The yield value of
+  this note comes from its own sources and is not changed; a large gap usually
+  reflects garden versus commercial conditions or a different harvest form.
 - Averaging methodology: for every quantitative planning value where the two
   former leaf-type notes (`escarole.md` growth 70d, harvest duration 21d,
   propagation 25d, spacing 35x30cm, yield 6kg/m²; `frisee.md` growth 49d,
@@ -278,6 +285,7 @@ merge.
   which lists "Endivie" as Mittelzehrer without separating leaf types.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Endivien](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/endivien.html)
 - [NaturaDB - Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/)
 - [Sperli - Endivien Kulturanleitung](https://www.sperli.de/anbauexperte/kulturanleitung-endivien/)

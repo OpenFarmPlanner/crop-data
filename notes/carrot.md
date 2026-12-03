@@ -105,7 +105,14 @@ Bad neighbours:
   for late storage carrots.
 - Spacing, cross-check: the Sativa sheet gives 25-35 cm between rows and 6-10
   cm in the row.
-- Yield: still open. Neither source gives a yield per area.
+- Yield: 6.0 kg/m², from the yield level of 600 dt/ha that the
+  [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
+  bunching carrots (`Möhren, Bund-`); it gives 700 dt/ha for washed carrots
+  and 900 dt/ha for processing carrots. The bunching value fits the harvest
+  logic of this note. The ordinance states the yield level its nitrogen demand
+  values refer to; it is a reference for commercial field production, not a
+  measured garden yield, and garden yields are often lower.
 - Growth duration: left as a source range (80-100 days early, 100-150 days
   late); a single general value would be falsely precise. Variety notes should
   give their own value.
@@ -116,6 +123,7 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Möhren (Erwerbsanbau)](https://www.hortipendium.de/M%C3%B6hren_Erwerbsanbau)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
@@ -134,7 +142,7 @@ Bad neighbours:
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
   a source exists, spacing. Seed weight, seed requirement and spacing added on
-  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  2026-12-03 from Hortipendium and Sativa Rheinau; yield added from the fertiliser ordinance reference level.
   Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table says `Möhren`; it applies to carrot in
@@ -144,4 +152,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Yield added on 2026-12-03 from the reference yield level in the German
+  fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
+  a garden yield.
 - Public-readiness: needs review (partial note).

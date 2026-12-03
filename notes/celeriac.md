@@ -131,6 +131,12 @@ lettuce and this crop stays out until the conflict is resolved.
   Sativa Rheinau).
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 650 dt/ha (6.5 kg/m²) for `Sellerie, Knollen-` in
+  commercial field production. The yield value of this note comes from its own
+  sources and is not changed; a large gap usually reflects garden versus
+  commercial conditions or a different harvest form.
 - Growth duration: 135 days, inferred midpoint of the 120-150 day
   from-planting range; add pre-cultivation separately (about 8-10 weeks).
   Uncertain by about +/- 15 days by variety, site and planting date. Counted
@@ -174,6 +180,7 @@ lettuce and this crop stays out until the conflict is resolved.
   commercial 5-6 plants/m².
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
