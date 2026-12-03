@@ -56,6 +56,11 @@
   ([Purdue Extension - Indiana Vegetable Planting Calendar
   (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)).
   Garden sources report regrowth in spring after milder winters.
+  The [Sativa Rheinau -
+  Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
+  sheet separates the types: cut chard (`Schnittmangold`) is hardy, while
+  stalk chard (`Stielmangold`) freezes in winter. The general value stays `not
+  hardy` because this note covers both types.
 - Pests and diseases: the [Hortipendium - Mangold
   Erwerbsanbau](https://www.hortipendium.de/Mangold_Erwerbsanbau) page names
   Cercospora leaf spot (`Cercospora beticola`), downy mildew, and bacterial
