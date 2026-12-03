@@ -60,8 +60,8 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: high, from [NaturaDB -
+  Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/) (`feucht`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases: the [Hortipendium - Endivien
@@ -271,6 +271,7 @@ merge.
   which lists "Endivie" as Mittelzehrer without separating leaf types.
 
 ## Sources
+- [NaturaDB - Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/)
 - [Sperli - Endivien Kulturanleitung](https://www.sperli.de/anbauexperte/kulturanleitung-endivien/)
 - [Plantura - Endiviensalat Pflanzenportrait](https://www.plantura.garden/gemuese/endiviensalat/endiviensalat-pflanzenportrait)
 - [Kiepenkerl - Endivien Kulturanleitung](https://www.kiepenkerl.de/kulturanleitungen/endivien/)

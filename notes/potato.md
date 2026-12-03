@@ -65,8 +65,9 @@ replaces the template's sowing framing.)*
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Kartoffel](https://www.naturadb.de/pflanzen/solanum-tuberosum/) (`frisch bis
+  trocken`). The source range spans two classes; the middle class is used.
 - Winter hardiness: not hardy (stated elsewhere in this note).
 - Pests and diseases named elsewhere in this note: late blight. Structured
   catalogue links wait for crop-data issue #8.
@@ -196,6 +197,7 @@ Bad neighbours:
   reuse.
 
 ## Sources
+- [NaturaDB - Kartoffel](https://www.naturadb.de/pflanzen/solanum-tuberosum/)
 - [Plantura - Kartoffeln pflanzen: Richtig vorkeimen & setzen](https://www.plantura.garden/gemuese/kartoffeln/kartoffeln-pflanzen)
 - [Plantura - Frühkartoffeln: Sorten, Anbau & Ernte](https://www.plantura.garden/gemuese/kartoffeln/fruehkartoffeln)
 - [Hausgarten.net - Kartoffeln legen: idealer Abstand und Tiefe](https://www.hausgarten.net/kartoffeln-legen-abstand-tiefe/)

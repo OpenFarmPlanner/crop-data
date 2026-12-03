@@ -39,8 +39,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Feldsalat](https://www.naturadb.de/pflanzen/valerianella-locusta/) (`frisch
+  bis trocken`). The source range spans two classes; the middle class is used.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases: the [Hortipendium - Feldsalat
@@ -144,6 +145,7 @@
   "low" classification; documented as a deliberate change, not a silent one.
 
 ## Sources
+- [NaturaDB - Feldsalat](https://www.naturadb.de/pflanzen/valerianella-locusta/)
 - [Hortipendium - Feldsalat Erwerbsanbau](https://www.hortipendium.de/Feldsalat_Erwerbsanbau)
 - [Hortipendium - Feldsalat](https://hortipendium.de/Feldsalat)
 - [Bio-Gärtner - Feldsalat](https://www.bio-gaertner.de/Pflanzen/Feldsalat)

@@ -41,8 +41,10 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/)
+  (`feucht bis frisch`). The source range spans two classes; the middle class
+  is used.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases: the [Hortipendium -
@@ -116,6 +118,7 @@
   the same DLR Rheinpfalz source (1 g = 650-1000 seeds).
 
 ## Sources
+- [NaturaDB - Schnittlauch](https://www.naturadb.de/pflanzen/allium-schoenoprasum/)
 - [Hortipendium - Schnittlauch](https://www.hortipendium.de/Schnittlauch)
 - [LWG Bayern - Kräuter zum Frischverzehr aus dem eigenen Garten](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/157754/index.php)
 - [Hortipendium - Schnittlauch Erwerbsanbau](https://www.hortipendium.de/Schnittlauch_Erwerbsanbau)

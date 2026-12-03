@@ -40,8 +40,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
+  (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases: the [Hortipendium - Bundzwiebeln
@@ -131,6 +132,7 @@
   confirmed value; this is an open mapping question, not a resolved fact.
 
 ## Sources
+- [NaturaDB - Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [derkleinegarten.de - Frühlingszwiebel Anbau](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/wurzelgemuese-und-zwiebelgemuese/fruehlingszwiebel.html)
 - [Coras Garten - Zwiebeln Kulturdaten](http://coras-garten.de/kulturanleitung-samenbauer/kulturdaten/zwiebeln/)

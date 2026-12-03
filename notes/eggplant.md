@@ -30,8 +30,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/) (`feucht bis
+  frisch`). The source range spans two classes; the middle class is used.
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
@@ -76,6 +77,7 @@
   general crop.
 
 ## Sources
+- [NaturaDB - Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/)
 - [Hortipendium - Aubergine](https://www.hortipendium.de/Aubergine)
 - [Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)
 

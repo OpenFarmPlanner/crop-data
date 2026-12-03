@@ -23,8 +23,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
+  (`frisch`).
 - Winter hardiness: not hardy (stated elsewhere in this note).
 - Pests and diseases: open; not yet researched for this crop.
 
@@ -61,6 +62,7 @@
   it that way.
 
 ## Sources
+- [NaturaDB - Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
 - [Xerochrysum bracteatum - Wikipedia](https://en.wikipedia.org/wiki/Xerochrysum_bracteatum)
 
 ## Research Status

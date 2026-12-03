@@ -67,8 +67,9 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/)
+  (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases named elsewhere in this note: aphids, carrot fly, downy
@@ -230,6 +231,7 @@
 - Crop family: Apiaceae (all sources).
 
 ## Sources
+- [NaturaDB - Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/)
 - [GRAB 2019 - Persil plat et frisé, essai variétal sous abris (organic field trial)](https://www.grab.fr/wp-content/uploads/2020/02/5-compte-rendu-vari%C3%A9t%C3%A9s-persil-plat-et-fris%C3%A9-abris-GRAB-2019.pdf)
 - [DLR Rheinpfalz - Anbau- und Sortenhinweise Petersilie, Blatt](https://www.bbs-landwirtschaft.de/Internet/global/themen.nsf/0/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau)
