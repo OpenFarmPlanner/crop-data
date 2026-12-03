@@ -85,20 +85,62 @@ Preferred rule:
 
 General crop records must not contain falsely precise calendar values when
 varieties, crop cycles, harvest forms, or overwintering logic differ strongly.
-In those cases, leave values such as growth duration or harvest window open and
+In those cases, leave values such as growth duration or harvest duration open and
 document the source ranges.
 
-Variety records should contain concrete growth duration and harvest window
+Variety records should contain concrete growth duration and harvest duration
 values whenever possible, because the crop calendar needs them. If a value can
 only be inferred from wording such as "ongoing", "several weeks", or a source
 range, the inferred planning value may be used only when the source basis,
 derivation, and uncertainty are documented. Never present an inferred planning
 value as a direct source value.
 
+## Harvest Duration Means One Planting
+
+The harvest duration (`harvest_duration_days`) is the number of days that **one
+planting** (one sowing or one set of transplants) stays harvestable: from its
+first usable harvest to its last harvest of acceptable quality, for example
+until radishes turn woody, lettuce bolts, or beans get stringy. The planner
+adds it to the planting date plus growth duration to block the bed and to
+plan harvest work.
+
+It is **not** the calendar harvest season. Seed catalogues and growing guides
+(for example "Ernte Juli bis Oktober" in a [ReinSaat](https://www.reinsaat.at/)
+product page or a harvest chart) give the months in which a crop can be
+harvested at all; in the planner that is the **harvest window**
+(`Erntefenster`, a timing window, see `docs/culture-field-mapping.md`).
+Record it in the note as regional guidance, separately from the harvest
+duration. That range spans successive sowings, early and late
+varieties, and storage in the field, so it is almost always far too long for
+one planting. Never convert such a month range into days directly.
+
+Find the window from the harvest logic of one planting:
+
+- **Single harvest** (heads, bulbs, fennel, kohlrabi, sweet corn, radish): how
+  long a ready crop can wait in the field before quality drops. Usually days to
+  a few weeks.
+- **Repeated picking** (beans, peas, cucumbers, zucchini, tomatoes, peppers):
+  from the first to the last productive picking of that planting. Fruiting
+  crops planted once and picked until frost may legitimately span most of the
+  season; say so explicitly.
+- **Repeated cutting** (chard, leaf herbs, cut-and-come-again greens): the
+  cutting period of one planting until it bolts, gets tough, or freezes.
+- **Field storage** (leek, kale, parsnip, root celery, winter roots): the
+  period one planting can stand in the bed and still be harvested in good
+  quality. Name the climate this assumes.
+- **Perennials:** use the recurring annual harvest period instead (see
+  below), not a day count.
+
+Good sources state this directly: "Erntedauer je Satz", "Erntezeitraum pro
+Pflanzung", "Ernteperiode", picking frequency and number of picks, or how long
+a ready crop keeps in the field. When only a season is available, derive the
+window explicitly (for example season length minus the spread of sowing
+dates), mark it as inferred, and document why the season itself is not used.
+
 Perennials are planned differently: a recurring yearly harvest period (for
 example early May to mid-June for asparagus), the number of years from
 planting to the first harvest, and the standing time in years. Research these
-instead of forcing a perennial into growth duration and harvest window.
+instead of forcing a perennial into growth duration and harvest duration.
 
 Sowing and planting periods depend on local climate and altitude. Record them
 as regional guidance with the region or climate the source assumes, at month

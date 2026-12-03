@@ -8,7 +8,7 @@
   point is not damaged
   ([Saat & Gut](https://www.saat-und-gut.de/bio-petersilie-glatt-gigante-ditalia.html),
   [Quedlinburger Saatgut](https://www.quedlinburger-saatgut.de/saatgut/artikel/petersilie-gigante-ditalia-292919.html)).
-- Growth duration: 85 days from direct sowing to first cut; harvest window 70
+- Growth duration: 85 days from direct sowing to first cut; harvest duration 70
   days. Both are the general flat-leaf values, intentionally reused.
 
 ## Sowing & Planting
@@ -43,7 +43,7 @@ the matching values of the new note.
   `Gigante d'Italia` day counts found. The DLR table's speed score of 8 out of
   9 does not contradict it; "fast-growing" supplier text is not converted into
   a shorter duration.
-- Harvest window: 70 days (previous 105), intentional reuse.
+- Harvest duration: 70 days (previous 105), intentional reuse.
 - Propagation (45 days), sowing depth, spacing (25 x 3 cm): intentional reuse.
 - Sowing window: reused; the July autumn recommendation is a variety-sourced
   refinement inside it, not a deviation.
@@ -61,7 +61,7 @@ the matching values of the new note.
 - Frost: no variety data; general note applies.
 
 ## Planning Value Derivations
-- Growth duration 85 days, harvest window 70 days, yield 6 kg/m²: reused from
+- Growth duration 85 days, harvest duration 70 days, yield 6 kg/m²: reused from
   `flat-leaf-parsley.md` (85 = rounded midpoint of 80-92 days; 70 = first cut
   plus two regrowth cuts at 35 days; 3.0 + 1.6 + 1.6 rounded), based on the
   [DLR Rheinpfalz sheet](https://www.bbs-landwirtschaft.de/Internet/global/themen.nsf/0/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf)
@@ -82,10 +82,10 @@ the matching values of the new note.
   type (`var. neapolitanum`) confirmed.
 - General crop note exists: yes (`flat-leaf-parsley.md`)
 - Open source conflicts: none among variety sources. Values changed by
-  re-attachment: growth duration 90 -> 85, harvest window 105 -> 70, yield
+  re-attachment: growth duration 90 -> 85, harvest duration 105 -> 70, yield
   2.4 -> 6 kg/m², nutrient demand medium -> high, spacing 20 x 8-10 ->
   25 x 3 cm.
-- Open mapping questions: no variety-specific growth duration, harvest window
+- Open mapping questions: no variety-specific growth duration, harvest duration
   or yield; confirm correspondence with the "Typ glatt" Gigante entries of the
   LWG Veitshöchheim/DLR trial tables.
 - Public-readiness: needs review; agronomic values are reused general values.

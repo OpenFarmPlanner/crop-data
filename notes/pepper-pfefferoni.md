@@ -39,6 +39,9 @@ The crop-species link cannot be set through the sync API token (it is ignored
 on PATCH); this step has to be done in the OpenFarmPlanner UI.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Repeated picking of one planting from
+  August until the first cold nights, as for sweet pepper (see `pepper-paprika.md`). 90 days, inferred by analogy.
 - No structured values are set from this note. The live `Pfefferoni` records
   already carry a complete field set; only the official crop-species link is
   open.
@@ -55,5 +58,7 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
 - Open mapping questions: which official OpenFarmPlanner crop species
   `Pfefferoni` should link to. Recommendation: a single `Paprika`
   (`Capsicum annuum`) species. Needs a UI decision; not syncable via token.
+- Harvest duration reviewed on 2026-12-03 (added: 90 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: identity clarified; the structured record is already
   complete, only the crop-species link is open.

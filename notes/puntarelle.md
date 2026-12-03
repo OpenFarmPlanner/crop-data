@@ -29,15 +29,19 @@
   spring.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Single harvest: the shoot heads are
+  cut once the buds have formed and before they elongate and toughen, so one
+  planting is ready over about two weeks. Inferred; the earlier 30 days was
+  copied from a stored value without a source.
 - Growth duration: 70 days as a planning value for the shoot harvest from
   planting. [Plantura](https://www.plantura.garden/gemuese/puntarelle/puntarelle-anbauen)
   gives harvest about 70 days after planting, with a tender-leaf cut possible
   about 6 weeks after sowing. 70 days is used directly; documented as the
   shoot-harvest value. The live variety record
   `Catalogna Puntarelle di Galatina/Medusa` stores 80 days.
-- Harvest window: 30 days as a planning value, matching the live variety
-  record; the shoot harvest per sowing is fairly short, though protected winter
-  crops extend it.
+- Harvest duration: 14 days; see "Harvest duration review (2026-12-03)" above,
+  which replaces the earlier derivation.
 - Yield: left open. No reliable per-m² yield source was found for the shoot
   harvest.
 - Harvest method: left open until a yield basis exists.
@@ -57,4 +61,6 @@
   the general value is the shoot harvest.
 - Open mapping questions: yield and harvest method are open; no crop-species
   link or display language is set.
+- Harvest duration reviewed on 2026-12-03 (30 -> 14 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: calendar values and seed weight set; yield open.

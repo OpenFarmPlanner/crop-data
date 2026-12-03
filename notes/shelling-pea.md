@@ -6,7 +6,7 @@
   Fixes nitrogen, so nutrient demand is low.
 - Prefers cool, moist conditions and struggles in summer heat; `Markerbse`
   types are more cold-sensitive at sowing than `Palerbse` types.
-- Growth duration: about 73 days from sowing to first pods; harvest window
+- Growth duration: about 73 days from sowing to first pods; harvest duration
   about 21 days per sowing (planning values for a mid-season main type, see
   `Planning Value Derivations`).
 
@@ -83,7 +83,7 @@ Bad neighbours:
   73 as the representative general value. It fits a mid-season `Markerbse`
   sown in April; early `Palerbse` types are up to about 2 weeks quicker and
   late types (such as `Maxigold`, 85 days) about 2 weeks slower.
-- Harvest window: 21 days. The same source reports about 2-3 weeks of
+- Harvest duration: 21 days. The same source reports about 2-3 weeks of
   continuous picking from one sowing when pods are picked every 2-3 days; the
   lower-middle value of 21 days is used. Season-long harvest comes from
   successive sowings, not from a longer window per sowing.
@@ -145,5 +145,5 @@ Bad neighbours:
   resolved (see `notes/bush-bean.md`). The other side is not yet
   recorded for tomato, kohlrabi, Florence fennel and pumpkin.
 - Public-readiness: needs review; thousand kernel weight is intentionally left
-  open pending variety-level data. Growth duration, harvest window and yield
+  open pending variety-level data. Growth duration, harvest duration and yield
   are set as mid-season planning values.

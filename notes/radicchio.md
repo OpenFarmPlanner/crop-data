@@ -33,9 +33,13 @@
   85 days is a whole-day mid value for autumn/winter types; documented as
   inferred. The live variety record `Rossa di Chioggia/Vesuvio`, a faster type,
   stores 55 days.
-- Harvest window: 30 days as a planning value, matching the live variety
-  record; heads are cut over a fairly short autumn window, longer for protected
-  winter types.
+- Harvest duration: 21 days per planting, inferred. The [FiBL - Anbau- und Sortenratgeber Radicchio](https://fibl.org/fileadmin/documents/shop/1814-ratgeber-radicchio.pdf) states that
+  heads of one planting mature unevenly even in hybrids, so two to three
+  harvest passes are normal. With roughly weekly passes this gives about two
+  to three weeks. Late, long-standing types tolerate frost down to about
+  -6 °C and can stand in the field longer before harvest; that is field
+  holding of a late type, not the window of an autumn planting. The earlier
+  30 days was copied from a stored value without a source.
 - Yield: 3.5 kg/m² as a derived general planning value, resolving the
   previous "left open" status. Source basis:
   [Hortipendium - Radicchio Erwerbsanbau](https://www.hortipendium.de/Radicchio_Erwerbsanbau)
@@ -75,5 +79,7 @@
 - Open mapping questions: no crop-species link or display language is set.
   Yield (3.5 kg/m²) is a derived value from density and target head weight,
   not a direct source figure.
+- Harvest duration re-researched on 2026-12-03 (30 -> 21 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: calendar values inferred and seed weight set;
   yield is now a derived planning value with a documented basis.

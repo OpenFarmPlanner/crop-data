@@ -14,7 +14,7 @@
   general `Paprika` crop's nutrient demand
   ([GemüseProfi - Spitzpaprika gelb](https://gemueseprofi.de/jungpflanzen/spitzpaprika-gelb)).
 - Growth duration: 74 days from transplanting. The source gives "9-12
-  weeks" development time from planting out, not from sowing; harvest window
+  weeks" development time from planting out, not from sowing; harvest duration
   90 days (August to October) and propagation duration 70 days (reused from
   the general crop). See `Planning Value Derivations`; the growth duration is
   an inferred planning value, not a direct source day count.
@@ -58,7 +58,7 @@
   after planting out. The general `Paprika` note uses 70 days; this variety
   uses 74 days, the midpoint of its own source range, as a small
   variety-specific deviation (see `Planning Value Derivations`).
-- Harvest window: `Pallodio` sources give August-October, matching the
+- Harvest duration: `Pallodio` sources give August-October, matching the
   general `Paprika` note's August-to-October guidance; the general value of 90
   days is intentionally reused.
 - Propagation duration: no `Pallodio`-specific figure; the general 70 days is
@@ -95,7 +95,7 @@
   Derivation: midpoint 73.5 days, rounded up to 74. The reading matches the
   stated harvest period (planting in May/June plus 9-12 weeks lands in
   July-September). Inferred, not a direct source value.
-- Harvest window: 90 days from the August, September and October harvest
+- Harvest duration: 90 days from the August, September and October harvest
   months named by the source (about 92 days, rounded down to 90; equals the
   general value).
 - Propagation duration: 70 days, reused from the general `Paprika` note; no
@@ -127,7 +127,7 @@
 - Open mapping questions: same official OpenFarmPlanner crop-species question
   documented in `pepper-paprika.md` and `pepper-pfefferoni.md`. Growth duration is an
   inferred planning value (midpoint of a "9-12 weeks after planting" source
-  range); harvest window, propagation duration, yield and sowing depth reuse
+  range); harvest duration, propagation duration, yield and sowing depth reuse
   the general crop.
 - Calendar values researched on: 2026-09-21
 - Calendar values re-verified on: 2026-09-21

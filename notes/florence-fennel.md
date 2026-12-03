@@ -72,7 +72,7 @@ Bad neighbours:
   should be compared against it explicitly when its note is written.
 - Growth duration: general 70 days for the field/main-crop phase, reused from
   the `Lorenzo` record, which is inside the 60-80 day from-planting range.
-- Harvest window: general 14 days, reused from the `Lorenzo` record;
+- Harvest duration: general 14 days, reused from the `Lorenzo` record;
   [Hortipendium](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten)
   gives about 14-17 days per sowing.
 - Yield: general 3.0 kg/m² (`per_sqm`), reused from the `Lorenzo` record;
@@ -87,7 +87,7 @@ Bad neighbours:
   [Der kleine Garten](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/blattgemuese/knollenfenchel-anbauen.html)).
   Documented as inferred; add the pre-cultivation phase separately for a
   sowing-to-harvest total.
-- Harvest window: 14 days, from the per-sowing figure in
+- Harvest duration: 14 days, from the per-sowing figure in
   [Hortipendium](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten).
 - Thousand kernel weight: 4.4 g, now source-backed for the general crop.
   Seed-catalog listings for several bulb-fennel varieties give: `Fino`

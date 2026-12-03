@@ -44,7 +44,7 @@
 
 ## Harvest & Use
 - Cantaloup-Typ: typically detaches ("slips") from the stem at full ripeness
-  and develops a strong, sweet aroma; harvest window from late summer into
+  and develops a strong, sweet aroma; harvest duration from late summer into
   autumn.
 - Honigmelone-Typ: usually stays attached to the vine at ripeness and has a
   much fainter aroma than cantaloupe types; ripeness is judged more by skin
@@ -80,7 +80,7 @@
   84 days is a mid-season compromise for open-field or tunnel cultivation in
   Central Europe. Uncertainty: about +/- 14 days depending on type, summer
   weather and variety.
-- Harvest window: 28 days. Inferred: sources give harvest from late August
+- Harvest duration: 28 days. Inferred: sources give harvest from late August
   "into autumn" and 6-8 fruits per plant that ripen one after another, but no
   window in days. Four weeks is used as a plausible per-planting window;
   late honeydew types and cold autumns can shorten it because harvest must
@@ -134,6 +134,6 @@
   searched for but no source giving a gram figure for `Cucumis melo` seed was
   found; left open.
 - Public-readiness: identity and grouping decision documented; growth
-  duration, harvest window, propagation duration and yield are set as
+  duration, harvest duration, propagation duration and yield are set as
   representative planning values (types differ, see `Planning Value
   Derivations`); thousand kernel weight remains open.

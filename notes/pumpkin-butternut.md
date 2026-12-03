@@ -74,7 +74,7 @@
 - Growth duration deviates slightly from the general crop: 110 days versus
   105 days, because `Butternut` needs a longer warm period than `Hokkaido`
   and is the later-maturing type.
-- Propagation duration (28 days) and harvest window (28 days) are
+- Propagation duration (28 days) and harvest duration (28 days) are
   intentionally reused from the general crop; no variety-specific source
   contradicts them.
 - Yield: no reliable kg/m² figure specific to `Butternut` was found. Several
@@ -99,7 +99,7 @@
   calendar, and stays 10 days above the `Hokkaido` value. Inferred, not a
   direct source value. Uncertainty: about +/- 15 days; fruit must be fully
   ripe and harvested before the first frost.
-- Harvest window: 28 days, reused from the general crop (September to
+- Harvest duration: 28 days, reused from the general crop (September to
   October, one or two harvest passes before frost).
 - Yield: 7 kg/m², reused unchanged from the general crop's 2026-09-22 planning
   value (see `pumpkin.md`); conflicting, unreliable per-plant blog figures

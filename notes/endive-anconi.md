@@ -12,7 +12,7 @@
   crop note `endive.md` (see "Comparison With General Crop Data"; this
   changed from the smooth-leaf-type-specific 70 days used before the
   2026-09-28 Kultur merge).
-- Harvest window: 18 days and propagation duration: 27 days, both reused from
+- Harvest duration: 18 days and propagation duration: 27 days, both reused from
   the general crop.
 
 ## Sowing & Planting
@@ -76,7 +76,7 @@ now-removed `escarole.md` on 2026-09-24).
   was the smooth-type-specific 70 days; it is now the merged average, which
   is 10 days shorter. Slow bolting and tipburn resistance may allow a longer
   usable period, but this is not quantified and not turned into a value.
-- Harvest window: general 18 days (averaged, inferred); variety 18 days,
+- Harvest duration: general 18 days (averaged, inferred); variety 18 days,
   intentionally reused; no variety-specific source. Was 21 days
   (smooth-type-specific) before the merge.
 - Propagation duration: general 27 days (averaged); variety 27 days, reused;
@@ -103,7 +103,7 @@ now-removed `escarole.md` on 2026-09-24).
   general note and is not a variety source claim.
 
 ## Planning Value Derivations
-- Growth duration 60 days, harvest window 18 days, propagation duration 27
+- Growth duration 60 days, harvest duration 18 days, propagation duration 27
   days, yield 4.75 kg/m², thousand kernel weight 1.5 g: reused from
   `endive.md`, where the 2026-09-28 merge/averaging methodology and the
   original per-leaf-type source basis are documented. They are not

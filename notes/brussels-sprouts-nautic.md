@@ -7,7 +7,7 @@
   to white rust (`Weißer Rost`), powdery mildew, and `Mycosphaerella` leaf
   spot.
 - Growth duration: 155 days from transplanting (variety-specific source);
-  harvest window 42 days; propagation 49 days (see `Planning Value
+  harvest duration 42 days; propagation 49 days (see `Planning Value
   Derivations`).
 
 ## Sowing & Planting
@@ -35,7 +35,7 @@
   are `Brassica oleracea var. gemmifera`.
 - Growth duration: 155 days vs. 160 days in the general note; nearly equal,
   variety value taken from a variety-specific source.
-- Harvest window: 42 days vs. 60 days in the general note; shorter because
+- Harvest duration: 42 days vs. 60 days in the general note; shorter because
   `Nautic` is an early type with an early October to mid-November harvest.
 - Propagation duration: 49 days, intentionally reused from the general note;
   the planting period (early to late May) fits sowing from March to April and
@@ -65,7 +65,7 @@
   days gives mid-October, matching the early-October harvest start, whereas a
   sowing-based count would give a September start. The source does not state
   the reference point explicitly, so this reading is an inference.
-- Harvest window: 42 days, inferred from the "early October to mid-November"
+- Harvest duration: 42 days, inferred from the "early October to mid-November"
   harvest description at
   [Beringmeier](https://www.beringmeier.de/kohl-saatgut/oeko-kohl/Rosenkohl-Nautic-F1-oeko.html)
   and [Bejo](https://www.bejosamen.de/rosenkohl/nautic-f1) (about 6 weeks).

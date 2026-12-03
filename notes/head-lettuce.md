@@ -9,7 +9,7 @@
 - Growth duration: 50 days from transplanting to harvest as a general
   planning value; it varies strongly with season and head type (about 36-60
   days). See `Planning Value Derivations`.
-- Harvest window: 7 days per planting.
+- Harvest duration: 7 days per planting.
 - Propagation duration: 28 days of pre-cultivation.
 - Expected yield: 4.0 kg/m² as a derived general planning value (see
   `Planning Value Derivations`).
@@ -130,8 +130,8 @@ Bad neighbours:
   seedlings and about 70 days for the first sowings under cold conditions;
   a commercial source gives about 30 days. 28 days (four weeks) was chosen as
   a value for the main season.
-- Harvest window: 7 days (was 10). Source basis: [Land schafft Leben](https://www.landschafftleben.at/lebensmittel/salat/herstellung/ernte-und-verkauf)
-  (page read directly) states that lettuce has a harvest window of only three
+- Harvest duration: 7 days (was 10). Source basis: [Land schafft Leben](https://www.landschafftleben.at/lebensmittel/salat/herstellung/ernte-und-verkauf)
+  (page read directly) states that lettuce has a harvest duration of only three
   to four days in commercial production, which is why plantings are made
   weekly. Home-garden sources recommend successive plantings every 2-3 weeks
   (see [Lubera](https://www.lubera.com/de/gartenbuch/salat-saeen-p5339) and
@@ -198,15 +198,15 @@ Bad neighbours:
 ## Research Status
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
-- Calendar values re-verified on: 2026-09-21 (harvest window 7 days kept after a second search round; only a 3-4 day commercial figure and qualitative "few days" statements exist; season dependence documented)
+- Calendar values re-verified on: 2026-09-21 (harvest duration 7 days kept after a second search round; only a 3-4 day commercial figure and qualitative "few days" statements exist; season dependence documented)
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: sources give differing growth durations by season
   and head type (36-60 days from planting in the Hortipendium table, "about
   8 weeks" elsewhere); the 50-day value is a documented average, not a
   resolution.
-- Open mapping questions: whether the harvest window should be split by season type (summer about 4 days vs spring/autumn about 7-10); thousand kernel weight is left open;
-  growth duration, harvest window and propagation duration are inferred
+- Open mapping questions: whether the harvest duration should be split by season type (summer about 4 days vs spring/autumn about 7-10); thousand kernel weight is left open;
+  growth duration, harvest duration and propagation duration are inferred
   seasonal averages; yield (4.0 kg/m²) is derived from density and target
   head weight, not a direct source figure. Splitting head lettuce by head
   type is resolved (2026-10-02): `Eisbergsalat` and `Römersalat` are separate

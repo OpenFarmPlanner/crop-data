@@ -54,21 +54,35 @@ value for almost every field below. Consequences for notes and sync:
 |---|---|---|
 | Cultivation variants | `cultivation_types` | `direct_sowing`, `pre_cultivation`. |
 | Growth duration | `growth_duration_days` | Use concrete variety values whenever possible; avoid falsely precise general values. |
-| Harvest window | `harvest_duration_days` | Required for useful calendar planning on varieties whenever a plausible value can be documented. |
+| Harvest duration | `harvest_duration_days` | Days one planting stays harvestable, from first to last harvest of acceptable quality. **Not** the calendar harvest season from catalogues; see "Harvest Duration Means One Planting" in `docs/rules/crop-research.md`. Required for useful calendar planning on varieties whenever a plausible value can be documented. |
 | Transplant duration | `propagation_duration_days` | Use whole days; document range-to-value decisions. |
-| Recurring harvest window (perennials) | `annual_harvest_window` | One inclusive window as `MM-DD/MM-DD`, e.g. `05-01/06-20` for asparagus. Only for perennials harvested every year. |
+| Recurring harvest period (perennials) | `annual_harvest_window` | One inclusive window as `MM-DD/MM-DD`, e.g. `05-01/06-20` for asparagus. Only for perennials harvested every year. |
 | Years to first harvest (perennials) | `first_harvest_delay_years` | Whole calendar years after planting before the first harvest; `0` means the planting year. |
 
-Sowing, propagation and planting periods ("sow March to May") map to the
-planner's timing windows (`timing_windows`: kinds `pre_cultivation`,
-`direct_sowing`, `planting`; units are thirds of a month or ISO weeks). They
+Sowing, propagation, planting and harvest periods ("sow March to May",
+"harvest July to October") map to the planner's timing windows
+(`timing_windows`: kinds `pre_cultivation`, `direct_sowing`, `planting`,
+`harvest`; units are thirds of a month or ISO weeks). The `harvest` kind is
+the **harvest window** (`Erntefenster`): the general calendar period in
+which the crop is harvested, as seed catalogues give it. It is a reference
+for the calendar, not the harvest duration of one planting. They
 are **project data**: the planner never publishes them to the crop library
 because they depend on local climate. Keep them in the note as regional
 guidance with the region named. Sync them only on explicit request, as a
 project-specific choice, never as a general crop fact.
 
-The planner has no harvest-period window for annual crops; the harvest start
-follows from planting date plus growth duration.
+Terms used in this repository, aligned with the planner (main, December 2026):
+
+- **Harvest duration** (`harvest_duration_days`, UI `Erntedauer`, older UI
+  label `Erntezeit`): days one planting stays harvestable.
+- **Harvest window** (timing window kind `harvest`, UI `Erntefenster`):
+  calendar months in which the crop is generally harvested; regional,
+  project data.
+- **Recurring harvest period** (`annual_harvest_window`): the yearly harvest
+  dates of a perennial.
+
+Concrete harvest dates of a planting follow from its planting date, growth
+duration and harvest duration.
 
 ## Germination
 

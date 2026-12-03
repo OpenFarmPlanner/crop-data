@@ -6,7 +6,7 @@
   height; resistant to Fusarium
   ([Bobby-Seeds](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2408/erbse-maxigolt-markerbse)).
 - Growth duration: 85 days from sowing to first pods (medium-late type;
-  inferred, see `Planning Value Derivations`); harvest window 21 days.
+  inferred, see `Planning Value Derivations`); harvest duration 21 days.
 
 ## Sowing & Planting
 
@@ -38,7 +38,7 @@
   value is 73 days, while `Maxigold` is a medium-late type and uses 85 days
   (derived from the late-type range, see `Planning Value Derivations`).
   Both values are measured from direct sowing to first pods.
-- Harvest window: 21 days, intentionally reused from the general crop; no
+- Harvest duration: 21 days, intentionally reused from the general crop; no
   `Maxigold`-specific source was found and nothing contradicts it.
 - Thousand kernel weight deviates clearly upward from typical garden pea
   weights: about 250 g, reflecting the "notably large seed" trait specific to
@@ -66,7 +66,7 @@
   +/- 7 days depending on sowing date and weather. The earlier wide
   seasonal-window inference (84-140 days) is superseded by this narrower
   derivation.
-- Harvest window: 21 days, reused from the general crop (2-3 weeks per
+- Harvest duration: 21 days, reused from the general crop (2-3 weeks per
   sowing according to [Samen.de](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html)); inferred for this variety.
 - Thousand kernel weight: 250 g, taken directly from
   [Bobby-Seeds](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2408/erbse-maxigolt-markerbse)

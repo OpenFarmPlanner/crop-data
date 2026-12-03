@@ -7,7 +7,7 @@
   about 8-10 weeks from sowing, while giant/late storage types (for example
   `Superschmelz`) need considerably longer.
 - Planning values for standard types: growth duration 70 days from
-  transplanting, harvest window 14 days, propagation 42 days (see `Planning
+  transplanting, harvest duration 14 days, propagation 42 days (see `Planning
   Value Derivations`).
 
 ## Sowing & Planting
@@ -77,7 +77,7 @@ Bad neighbours:
 ## Planning Value Derivations
 - Definitions used for all calendar values of kohlrabi (general and
   varieties): growth duration is counted from transplanting to first harvest;
-  propagation duration is sowing to transplanting; the harvest window is the
+  propagation duration is sowing to transplanting; the harvest duration is the
   period during which one planting stays at good quality.
 - Growth duration: 70 days for standard early-to-summer types in the field.
   Sources: the breeder calendar for `Eder` implies about 60 days (planting
@@ -91,7 +91,7 @@ Bad neighbours:
   and some sources up to 12 weeks after planting. 70 days is the inferred
   representative value; it deviates for giant/late storage types (16-30 weeks
   from sowing) and for cool-season crops.
-- Harvest window: 14 days, inferred. No source gives a day count; the
+- Harvest duration: 14 days, inferred. No source gives a day count; the
   guidance is to harvest at tennis-ball size before bulbs turn woody, which
   in warm weather is a matter of one to two weeks. Giant types stay usable
   much longer.

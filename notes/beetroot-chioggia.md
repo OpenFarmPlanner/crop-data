@@ -9,7 +9,7 @@
   less earthy than standard red beetroot, and the roots bleed less red juice
   when cut. The ring pattern fades toward salmon color when cooked.
 - Growth duration: 100 days from germination to first harvest (source-backed);
-  harvest window 30 days (see `Planning Value Derivations`).
+  harvest duration 30 days (see `Planning Value Derivations`).
 
 ## Sowing & Planting
 
@@ -45,7 +45,7 @@
   midpoint; this deviation is kept rather than overridden by the general
   value, since it comes from a direct source statement ("about 100 days from
   germination to first harvest").
-- Harvest window: 30 days, intentionally reused from the general note; no
+- Harvest duration: 30 days, intentionally reused from the general note; no
   variety-specific source and none contradicting.
 - Spacing is documented directly from a variety-specific source (30-50 x
   5-10 cm), matching the general crop's range exactly; no deviation.
@@ -79,11 +79,11 @@
   describe different sizes: about 55-70 days baby, about 100 days first
   harvest of medium roots (Garten des Lebens), 120-150 days full size. 100
   days is kept as the value between them; it counts from sowing/germination
-  and targets first harvest of medium roots, and the 30-day harvest window
+  and targets first harvest of medium roots, and the 30-day harvest duration
   spans up to about 130 days, reaching the lower end of full size. The
   general note's 130 days (full-size midpoint) matches ReinSaat's 120-150
   range.
-- Harvest window: 30 days, reused from the general note.
+- Harvest duration: 30 days, reused from the general note.
 - Field/form constraint: whole days.
 - Spacing: 30-50 x 5-10 cm, taken directly from
   [ReinSaat](https://www.reinsaat.at/shop/EN/rote_ruebe/tonda_di_chioggia/).

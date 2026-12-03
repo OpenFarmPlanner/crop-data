@@ -66,7 +66,7 @@ Bad neighbours:
   50 days sits at the leaf-harvest end and is documented as inferred. The live
   variety record `Matador` stores 49 days. Overwintering sowings take much
   longer in calendar terms.
-- Harvest window: 21 days as a planning value; a spinach stand is usable for
+- Harvest duration: 21 days as a planning value; a spinach stand is usable for
   only a short period before bolting or quality loss. The live variety record
   `Matador` also stores 21 days.
 - Yield: about 2.5 kg/m² is the stored general value; corroborated, not

@@ -7,7 +7,7 @@
 - Dark green, finely cut smooth leaves, described as more aromatic than curly
   types; even development and good regrowth after cutting; tolerant of downy
   mildew (same two suppliers).
-- Growth duration: 85 days from direct sowing to first cut; harvest window 70
+- Growth duration: 85 days from direct sowing to first cut; harvest duration 70
   days. Both are the values of the general flat-leaf note, intentionally
   reused (see Comparison and the open conflict below).
 
@@ -42,7 +42,7 @@ matching values of the new note.
   types. Which reading is right is unresolved, so no variety-sourced value is
   claimed; the possible deviation (about 90 versus 85 days) stays an open
   question.
-- Harvest window: 70 days, intentional reuse (previous 105 days assumed four
+- Harvest duration: 70 days, intentional reuse (previous 105 days assumed four
   cuts). No deviation claimed.
 - Propagation (45 days), sowing windows, sowing depth, spacing (25 x 3 cm):
   no `Felicia` data; intentional reuse.
@@ -59,7 +59,7 @@ matching values of the new note.
 
 ## Planning Value Derivations
 - All planning values are reused from `flat-leaf-parsley.md` (85 days growth
-  duration, 70 days harvest window = first cut plus two regrowth cuts at
+  duration, 70 days harvest duration = first cut plus two regrowth cuts at
   35 days, 6 kg/m² from three cuts, 1.5 g TKW, high nutrient demand); see
   its derivations, based on the [DLR Rheinpfalz sheet](https://www.bbs-landwirtschaft.de/Internet/global/themen.nsf/0/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf).
   Not presented as `Felicia`-specific claims. Uncertainty about +/- 10 days.
@@ -78,7 +78,7 @@ matching values of the new note.
 - General crop note exists: yes (`flat-leaf-parsley.md`)
 - Open source conflicts: DLR table reference variety (`Felicia` versus curly
   reference) unresolved; affects growth duration (85 versus about 90 days).
-  Values changed by re-attachment: growth duration 90 -> 85, harvest window
+  Values changed by re-attachment: growth duration 90 -> 85, harvest duration
   105 -> 70, yield 2.4 -> 6 kg/m², nutrient demand medium -> high, spacing
   20 x 8-10 -> 25 x 3 cm.
 - Open mapping questions: no `Felicia`-specific yield source; confirm

@@ -6,7 +6,7 @@
   Retail sources describe round, smooth roots with a fine taproot, well suited
   to bunching and to pickling whole when harvested young.
 - Growth duration: 50 days from sowing (catalog value for a very early type);
-  harvest window 30 days (see `Planning Value Derivations`).
+  harvest duration 30 days (see `Planning Value Derivations`).
 
 ## Sowing & Planting
 
@@ -42,7 +42,7 @@
 - Growth duration: 50 days vs. 130 days in the general note; deliberate
   deviation because the general value fits storage-size roots and this is the
   fastest type in the source trials.
-- Harvest window: 30 days, reused from the general note; the source harvest
+- Harvest duration: 30 days, reused from the general note; the source harvest
   span (June/July to October/November) covers successive sowings.
 - Spacing and sowing depth: no variety-specific figures were found; the
   general crop's values are intentionally reused, since no contradicting
@@ -72,7 +72,7 @@
   with successive sowings. Other retail listings (for example [Kings Seeds](https://www.kingsseeds.com/products/organic-vegetable-seeds/beet/beetroot-alvro-mono-organic-seed))
   are reported to give 55-65 days but could not be opened during this pass, so
   they are not used. Full-size roots need longer.
-- Harvest window: 30 days, reused from the general note.
+- Harvest duration: 30 days, reused from the general note.
 - Field/form constraint: whole days.
 - Yield: reused from the general note (2.7 kg/m²); see above for the
   bunching-size caveat.

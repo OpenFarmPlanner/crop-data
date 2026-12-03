@@ -17,7 +17,7 @@
   and high nutrient demand, like `Paprika` and `Pfefferoni`
   ([bloomify.de - Cayenne-Chilis](https://wissen.bloomify.de/wissen/pflanzen/chili)).
 - Growth duration: about 80 days from transplanting to first ripe pods; the
-  harvest window is about 100 days and the propagation duration about 84
+  harvest duration is about 100 days and the propagation duration about 84
   days (sowing to transplanting). These are representative planning values
   for a mid-season garden chili, not exact source values; pod size/shape and
   earliness vary strongly between chili types (see `Planning Value
@@ -68,10 +68,14 @@
   `Pfefferoni`, tomato, potato, eggplant) on the same spot for several years.
 - Because "Chili" spans multiple fruit shapes and heat levels within
   `C. annuum`, variety notes should document the specific type (e.g.
-  cayenne-style) and its concrete growth duration/harvest window rather than
+  cayenne-style) and its concrete growth duration/harvest duration rather than
   relying on this general note's single representative values.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked from summer
+  until cold nights stop ripening, so the season length is the per-planting
+  duration; kept.
 - Spacing: sources give 30-40 cm and 40-50 cm between plants for chili in
   general garden guidance; no single authoritative figure was found. A
   cautious mid-range planning value of about 40 cm within the row was chosen
@@ -119,7 +123,7 @@
   Chili pods usually need to reach full color and are slower than sweet
   pepper, so 80 days was chosen as an inferred value slightly above the
   `Pfefferoni` figure. Not a direct source value.
-- Harvest window: 100 days. Sources describe harvest from summer into late
+- Harvest duration: 100 days. Sources describe harvest from summer into late
   autumn ("summer to late autumn"); roughly mid-July to end of October is
   about 100 days. Inferred from that calendar wording; fits plants in a
   tunnel or warm site, shorter outdoors in cool years.
@@ -162,13 +166,15 @@
   as documented in the Pfefferoni general crop note - whether `Chili` should
   link to a shared `Paprika` (`Capsicum annuum`) crop species or its own.
   Not re-decided here; follow the recommendation already documented in
-  `notes/pepper-pfefferoni.md`. Growth duration, harvest window and propagation
+  `notes/pepper-pfefferoni.md`. Growth duration, harvest duration and propagation
   duration are set as representative planning values (see above). Yield is
   left open; no reliable chili-specific kg/m² source was found (see
   `Planning Value Derivations`).
 - Calendar values researched on: 2026-09-21
 - Calendar values re-verified on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (spacing conflicts open; yield left open;
   calendar values inferred; identity/crop-species link is a known open
   question shared with `Pfefferoni`).

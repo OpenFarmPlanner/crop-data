@@ -25,7 +25,7 @@
 ## Comparison With General Crop Data
 - Growth duration: 73 days vs general 70 days (from planting); within the
   general 60-80 day range, consistent.
-- Harvest window: general 14 days reused; no variety figure.
+- Harvest duration: general 14 days reused; no variety figure.
 - Yield: general 3.0 kg/m² intentionally reused; no variety yield source
   found and none contradicts it.
 - Spacing, sowing depth, propagation 42 days: general values reused.
@@ -50,7 +50,7 @@
 - General crop note exists: yes (`florence-fennel.md`)
 - Open source conflicts: none found.
 - Open mapping questions: no variety-specific yield or TKG (general values
-  now reused, see above); no variety-specific harvest window (general 14 days
+  now reused, see above); no variety-specific harvest duration (general 14 days
   reused, from transplanting-based logic as in `florence-fennel.md`); breeder
   datasheet not read; the sowing-vs-planting label of the windows is unclear.
 - Yield and spacing values researched on: 2026-09-22 (thousand kernel weight

@@ -8,7 +8,7 @@
   catalog ([Nunhems - Porree Sortiment](https://www.yumpu.com/de/document/view/18962169/porree-sortiment-nunhems)).
 - Growth duration: 100 days from transplanting to the start of harvest
   (inferred; see `Planning Value Derivations`).
-- Harvest window: 45 days (mid-July to end of August).
+- Harvest duration: 45 days (mid-July to end of August).
 - Propagation duration: 84 days (12 weeks) of pre-cultivation.
 - A commercial planting-window listing places transplanting around calendar
   weeks 21-27 (late May to early July)
@@ -33,7 +33,7 @@
 
 ## Harvest & Use
 - Harvested mid-July through August as an early/summer type, per the general
-  crop note's early-type harvest window; no `Krypton`-specific end date was
+  crop note's early-type harvest duration; no `Krypton`-specific end date was
   found.
 - Semi-long shaft, easy to peel; suited to fresh-market bunching.
 
@@ -60,7 +60,7 @@
   a summer type, so the shorter value follows the general note's statement
   that summer types are about 10 days shorter than the autumn-type
   compromise. Both count from transplanting.
-- Harvest window: general 90 days, `Krypton` 45 days, because early/summer
+- Harvest duration: general 90 days, `Krypton` 45 days, because early/summer
   types are harvested mid-July through August only.
 - Propagation duration: general 75 days, `Krypton` 84 days, because January
   sowings for early planting need about 12 weeks.
@@ -78,8 +78,13 @@
   is plausible for an early, high-yielding variety but not proof.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Kept: a summer leek planted in spring
+  is harvested over mid-July to August, and summer types are not meant to
+  stand into winter. The catalogue range here describes one planting window
+  rather than successive sowings, so the season length is used as the per-planting duration. Inferred.
 - Definitions: growth duration counts from transplanting; propagation duration
-  from sowing to transplanting; harvest window is the harvest period of one
+  from sowing to transplanting; harvest duration is the harvest period of one
   planting. All three are inferred, not direct variety figures.
 - Growth duration: 100 days. Source basis:
   [Kiepenkerl](https://www.kiepenkerl.de/kulturanleitungen/porree/) gives
@@ -88,7 +93,7 @@
   days (see `Notes`) is consistent. Derivation: rounded to 100 days. Trials
   with later planting (weeks 21-27) would give a shorter calendar time under
   warmer conditions.
-- Harvest window: 45 days, from the Kiepenkerl statement that summer leek is
+- Harvest duration: 45 days, from the Kiepenkerl statement that summer leek is
   harvested from mid-July to August (about 6-7 weeks), rounded down to 45.
 - Propagation duration: 84 days, from Kiepenkerl's roughly 12 weeks to
   pencil-thick seedlings for a January sowing. Later succession plantings
@@ -122,5 +127,7 @@
   a second search pass and is not used as an independent value. Calendar
   values are maturity-group-level inferences, not `Krypton`-specific
   measurements.
+- Harvest duration reviewed on 2026-12-03 (kept at 45 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; yield is a reused general value with an
   unverified corroborating lead, and calendar values are inferred.

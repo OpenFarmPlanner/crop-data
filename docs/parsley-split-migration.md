@@ -40,7 +40,7 @@ Checked read-only on 2026-09-25.
 
 | Project | Records |
 |---|---|
-| Research project | general `Petersilie, Blatt` (90 d, harvest window 105 d, yield 2.4 kg/m²) and the four varieties Afrodite, Felicia, Gigante d'Italia, Mooskrause |
+| Research project | general `Petersilie, Blatt` (90 d, harvest duration 105 d, yield 2.4 kg/m²) and the four varieties Afrodite, Felicia, Gigante d'Italia, Mooskrause |
 | Sync project for the farm crop library | none |
 
 The variety records are not linked to the general record; they are grouped only
@@ -75,7 +75,7 @@ source.
 | Field | Former mixed note | Krause Petersilie | Glatte Petersilie | Wurzelpetersilie |
 |---|---|---|---|---|
 | Growth duration | 90 d to first cut | 90 d to first cut | 85 d to first cut | 180 d |
-| Harvest window | 105 d (cutting period) | 84 d (inferred) | 70 d (inferred) | 60 d (inferred) |
+| Harvest duration | 105 d (cutting period) | 84 d (inferred) | 70 d (inferred) | 60 d (inferred) |
 | Propagation | none | optional pot culture only | 45 d | none (direct sown) |
 | Yield | 2.4 kg/m² (first cut) | 5.6 kg/m² per three-cut cycle | 6 kg/m² per season | 4.0 kg/m² |
 | Spacing (row x in-row) | see old note | 25 x 3 cm | 25 x 3 cm | 30 x 9 cm |
@@ -153,8 +153,8 @@ Decisions, with the reason:
 3. **Which record inherits:** the old general record becomes `Krause
    Petersilie` (its history stays with the curly type, together with the
    variety Mooskrause); `Glatte Petersilie` is created new.
-4. **Yield basis:** the yield covers the whole harvest window (cutting cycle
-   for the leaf types), because the harvest window covers several cuts and a
+4. **Yield basis:** the yield covers the whole harvest duration (cutting cycle
+   for the leaf types), because the harvest duration covers several cuts and a
    per-cut value would contradict it. The old first-cut value is not carried
    over. Root parsley keeps 4.0 kg/m² (commercial source) and its spacing was
    changed to 30 x 9 cm so that spacing and yield come from the same source

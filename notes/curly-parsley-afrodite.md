@@ -6,7 +6,7 @@
 - Dark green, aromatic foliage with short, strong stems; described as suited
   to pots and balcony boxes and mostly used fresh
   ([Garten Schlüter](https://www.garten-schlueter.de/saatgut/kraeuter-saatgut/petersilie/petersilie-aromapetersilie-afrodite)).
-- Growth duration: 90 days from direct sowing to first cut; harvest window 84
+- Growth duration: 90 days from direct sowing to first cut; harvest duration 84
   days for repeated cuts. Both are the values of the general curly-parsley
   note, intentionally reused. See Planning Value Derivations.
 
@@ -41,7 +41,7 @@ matching values of the new curly note (which already includes the curly delta).
   source.
 - Growth duration: 90 days, intentional reuse (previous 97 days = 90 + 7 was a
   double count). No `Afrodite`-specific source.
-- Harvest window: 84 days, intentional reuse (previous 126 days was an
+- Harvest duration: 84 days, intentional reuse (previous 126 days was an
   inference for four cuts). No deviation.
 - Propagation: no variety data; the general 50 days applies only to the
   optional pre-cultivated variant (intentional reuse, not modelled here).
@@ -77,7 +77,7 @@ matching values of the new curly note (which already includes the curly delta).
 - Spelling: Afrodite versus Aphrodite, see Notes.
 
 ## Planning Value Derivations
-- Growth duration and harvest window: reused from `curly-parsley.md`, where
+- Growth duration and harvest duration: reused from `curly-parsley.md`, where
   they derive from the [DLR Rheinpfalz sheet](https://www.bbs-landwirtschaft.de/Internet/global/themen.nsf/0/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf)
   (80 days reference plus about 7 days for curly types, rounded to 90; three
   cuts at 6-week steps = 84 days). Not presented as `Afrodite`-specific
@@ -98,10 +98,10 @@ matching values of the new curly note (which already includes the curly delta).
   (`leaf-parsley.md`); moved from `leaf-parsley-afrodite.md`.
 - General crop note exists: yes (`curly-parsley.md`)
 - Open source conflicts: none on values. Values that changed through
-  re-attachment: growth duration 97 -> 90 days, harvest window 126 -> 84 days,
+  re-attachment: growth duration 97 -> 90 days, harvest duration 126 -> 84 days,
   spacing 20 x 8-10 -> 25 x 3 cm, yield 2.4 -> 5.6 kg/m².
 - Open mapping questions: leaf type (curly) is provisional until the breeder
   text is read; spelling variant; no variety-specific growth duration,
-  harvest window or yield source.
+  harvest duration or yield source.
 - Public-readiness: needs review for the type assignment; all agronomic
   values are reused general values.

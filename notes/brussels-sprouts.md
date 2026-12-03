@@ -34,9 +34,13 @@
 - Eaten cooked.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked from the bottom
+  upward over several weeks; maturity groups are staggered, but each group is
+  picked over roughly two months; kept.
 - Definitions used for all calendar values of Brussels sprouts (general and
   varieties): growth duration is counted from transplanting to first harvest;
-  propagation duration is sowing to transplanting; the harvest window is the
+  propagation duration is sowing to transplanting; the harvest duration is the
   period over which a single planting is picked.
 - Growth duration: 160 days, the midpoint of the mid-early group. A garden
   guide sorts varieties by development time from planting: very early 120-130,
@@ -46,7 +50,7 @@
   represents a mid-early variety planted in late May to June with harvest from
   October; earlier and later groups deviate by up to about 40 days. Selected,
   not a direct single-source value.
-- Harvest window: 60 days, inferred. `Nautic` (early) is picked early October
+- Harvest duration: 60 days, inferred. `Nautic` (early) is picked early October
   to mid-November (about 6 weeks); the main season runs from late autumn into
   January and later types into February
   ([landservice.de](https://www.landservice.de/regionale-lebensmittel/gemuese/rosenkohl)).
@@ -91,6 +95,8 @@
 - Open mapping questions: none for identity.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (calendar values inferred; yield, thousand
   kernel weight and sowing depth now source-backed, with the yield conflict
   documented above; no live sync performed).

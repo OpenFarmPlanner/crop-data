@@ -14,7 +14,7 @@
   yield level among yellow blocky paprika varieties.
 - No `Sven`-specific day-count growth duration or harvest-window figure was
   found; the breeder page describes yield and fruit quality but not a
-  concrete cultivation calendar. Growth duration (70 days), harvest window (90
+  concrete cultivation calendar. Growth duration (70 days), harvest duration (90
   days) and propagation duration (70 days) intentionally reuse the general
   `Paprika` planning values (see `Comparison With General Crop Data`).
 
@@ -52,9 +52,9 @@
   one-to-one to small-scale garden yield expectations.
 
 ## Comparison With General Crop Data
-- Growth duration, harvest window and propagation duration: no
+- Growth duration, harvest duration and propagation duration: no
   `Sven`-specific figures were found. The general `Paprika` note gives 70
-  days (transplanting to first harvest), 90 days (harvest window) and 70 days
+  days (transplanting to first harvest), 90 days (harvest duration) and 70 days
   (sowing to transplanting); these are intentionally reused for `Sven`, and
   no variety-specific source contradicts them. Yellow blocky types ripen
   fully through green to yellow, which fits the general value. This is a
@@ -79,7 +79,7 @@
   not track fruit weight.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest window 90 days, propagation duration 70
+- Growth duration 70 days, harvest duration 90 days, propagation duration 70
   days: reused from the general `Paprika` note (`pepper-paprika.md`), where
   the source basis and derivation are documented. No `Sven` figure was found.
 - Yield: 5.5 kg/m², reused from the general `Paprika` note; no `Sven`-specific

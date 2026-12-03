@@ -17,7 +17,7 @@
 - Growth duration: 70 days from direct sowing to a usable harvest as a general
   planning value; the source range is about 50-90 days (see `Planning Value
   Derivations`).
-- Harvest window: 30 days of pulling/cutting per sowing (inferred).
+- Harvest duration: 30 days of pulling/cutting per sowing (inferred).
 - Propagation duration: not applicable; direct sown.
 - Expected yield: 3.5 kg/m² as a general planning value for a bunching/pulled
   harvest (see `Planning Value Derivations`).
@@ -60,7 +60,7 @@
   leaf cutting is possible at about 5-6 weeks. Derivation: the middle of the
   overlapping 56-84 day range, rounded to 70 days (10 weeks). This is an
   inferred planning value, not a direct single source figure.
-- Harvest window: 30 days. No source gives a per-sowing figure. Shafts can be
+- Harvest duration: 30 days. No source gives a per-sowing figure. Shafts can be
   pulled from about pencil thickness onward and stay usable for several weeks
   before they lignify or bolt; 30 days was inferred as a succession-sowing
   planning value. Long overwintering harvests (autumn sowing, harvest through
@@ -125,7 +125,7 @@
   crop record should represent `Allium fistulosum` only, or needs a documented
   split for `Allium cepa`-type bunching onions, is unresolved; flagged here so
   it is not silently decided at variety level.
-- Public-readiness: needs review; species scope is open; the harvest window
+- Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand
   (medium) is a source-adjacent estimate, not directly confirmed for this

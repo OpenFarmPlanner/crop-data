@@ -5,7 +5,7 @@
   only in mild regions.
 - Warm, humid, partly shaded site; very long cultivation cycle.
 - Growth duration: 170 days from planting out to first mature harvest,
-  propagation (pre-sprouting) 56 days, harvest window 60 days; planning values
+  propagation (pre-sprouting) 56 days, harvest duration 30 days; planning values
   for protected Central European cultivation, see `Planning Value
   Derivations`. These differ strongly from tropical field values (about
   10 months in the field, harvest from December in Hawaii).
@@ -72,6 +72,14 @@
   value.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Single lift with stepwise harvest
+  before frost. The [Hortipendium -
+  Ingwer](https://www.hortipendium.de/Ingwer) gives a culture of about 5-6
+  months, with the first harvest while the stem base is still green; outdoor
+  plants must be lifted before frost. One planting is lifted over about a
+  month in autumn; the earlier 60 days was read off a September-to-December
+  season spanning sites. Inferred.
 - Definitions: propagation duration is the start of the rhizome pieces
   (pre-sprouting) until planting out; growth duration is counted from
   planting out to first mature harvest.
@@ -91,10 +99,8 @@
 - Propagation duration: 56 days. The FiBL guide states about 50 days average
   germination and 6-8 weeks (42-56 days) in total for young plant raising;
   the upper end is used. Direct source range, day count chosen from it.
-- Harvest window: 60 days. Sources give mid/late September to November/
-  December (FiBL) and early/mid October to year end ([Ja! Natuerlich](https://www.janatuerlich.at/magazin/exotisch-und-aus-oesterreich-bio-ingwer/)),
-  i.e. 60-90 days; a step-wise harvest as needed is recommended. 60 days is
-  a conservative planning value (October-November); inferred.
+- Harvest duration: 30 days; see "Harvest duration review (2026-12-03)" above,
+  which replaces the earlier derivation.
 - Yield: 3 kg/m² (protected cultivation). FiBL cites 2-5 kg/m² depending on
   harvest date and site, Bamberg heated 2.9-3.9 kg/m² (5.5-6.8 and 4.1
   plants/m²), and an unheated 2021 tunnel trial at Bamberg 1.8-4.1 kg/m²
@@ -138,7 +144,9 @@
 - Remaining source limits: the FiBL guide is a compilation of trials (Bamberg,
   Wies, New Hampshire, Delaware) and gives no explicit planting depth for
   young plants; the depth comes from tropical extension guidance and garden
-  sources. Growth duration and harvest window are still inferred from date
+  sources. Growth duration and harvest duration are still inferred from date
   ranges. Yield is a rounded planning value from a few tunnel trials, with
   large spread. Peer-reviewed papers were not checked directly.
+- Harvest duration reviewed on 2026-12-03 (60 -> 30 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review.

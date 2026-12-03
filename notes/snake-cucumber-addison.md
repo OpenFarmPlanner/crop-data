@@ -18,7 +18,7 @@
   ([Rijk Zwaan - Addison F1](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber)).
 - As an F1 hybrid, `Addison` is not seed-stable/nachbaufähig, unlike the
   open-pollinated `Tanja`.
-- Growth duration: 50 days from planting out, harvest window 60 days and
+- Growth duration: 50 days from planting out, harvest duration 60 days and
   propagation duration 21 days, intentionally reused from the general
   `Schlangengurke` crop (see `Comparison With General Crop Data`).
 
@@ -65,7 +65,7 @@
   the source gives no variety-specific figure and `Addison`'s larger,
   heavier fruit could plausibly need different spacing than `Tanja`/`Arola`.
   This is documented as an open question rather than a silent reuse.
-- Growth duration (50 days), harvest window (60 days) and propagation
+- Growth duration (50 days), harvest duration (60 days) and propagation
   duration (21 days) are intentionally reused from the general crop; the
   breeder source gives no day counts and nothing contradicts them. The
   source's "early fruit set" claim may mean a somewhat earlier first harvest
@@ -88,7 +88,7 @@
 
 ## Planning Value Derivations
 
-- Growth duration, harvest window, propagation duration: 50 days, 60 days and
+- Growth duration, harvest duration, propagation duration: 50 days, 60 days and
   21 days, reused from the general crop (growth duration measured from
   planting out). The breeder source
   ([Rijk Zwaan](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber))

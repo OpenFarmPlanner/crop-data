@@ -7,7 +7,7 @@
   vigor, upright growth habit that makes harvest easy, flat-round bulb with
   good internal quality (low tendency to internal hollowing/woodiness).
 - Growth duration: 60 days from transplanting, derived from the breeder's
-  sowing/planting/harvest calendar; harvest window 14 days; propagation 56
+  sowing/planting/harvest calendar; harvest duration 14 days; propagation 56
   days (see `Planning Value Derivations`).
 
 ## Sowing & Planting
@@ -30,7 +30,7 @@
 ## Harvest & Use
 - Harvest once the flat-round bulb reaches usable size; the breeder highlights
   good internal (core) quality, suggesting the bulb tolerates a somewhat wider
-  harvest window than lower-quality standard types before turning woody, but no
+  harvest duration than lower-quality standard types before turning woody, but no
   concrete number of days is given.
 - Eaten raw or cooked.
 
@@ -43,7 +43,7 @@
   which the general note only describes as a type category, not a fixed value.
 - Growth duration: 60 days (from transplanting) vs. 70 days in the general
   note; deviation based on the breeder calendar for spring cultivation.
-- Harvest window: 14 days, intentionally reused from the general note; no
+- Harvest duration: 14 days, intentionally reused from the general note; no
   variety-specific source and none contradicting.
 - Propagation duration: 56 days vs. 42 days in the general note; deviation
   because the breeder's early-season calendar sows in mid-January to mid-March
@@ -75,7 +75,7 @@
   (warmer) plantings would be similar or slightly faster.
 - Propagation duration: 56 days, midpoint reading of the sowing-to-planting
   gap in that calendar (about 8 weeks in winter). Inferred.
-- Harvest window: 14 days, reused from the general note (see Comparison). The
+- Harvest duration: 14 days, reused from the general note (see Comparison). The
   one-month harvest span in the breeder calendar covers staggered plantings
   and is not a single-planting window.
 - Yield and thousand kernel weight: reused from the general note (see

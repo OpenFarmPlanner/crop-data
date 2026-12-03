@@ -12,7 +12,7 @@
 - Growth duration: 70 days from direct sowing, reused from the general crop.
   A supplier page claims about 10 days earlier maturity than "standard
   varieties", but without a defined baseline; see `Planning Value Derivations`.
-- Harvest window: 30 days, reused from the general crop.
+- Harvest duration: 30 days, reused from the general crop.
 - Expected yield: 3.5 kg/m², reused from the general crop; no variety-specific
   yield figure was found.
 
@@ -31,7 +31,7 @@
 
 ## Harvest & Use
 - Harvest once shafts and green tops reach usable size; no variety-specific
-  harvest window was found (the general 30-day value is reused).
+  harvest duration was found (the general 30-day value is reused).
 - Especially suited to Asian-style raw or lightly cooked preparations because
   of its mild flavor and intense green color
   ([Hartmann Brockhaus - Lauchzwiebel Baja Verde](https://www.hartmann-brockhaus.de/detail/Lauchzwiebel-Baja-Verde)).
@@ -74,7 +74,7 @@
   days, i.e. a full-maturity count that is not comparable with the general
   first-usable-harvest value. No variety-specific figure that fits the general
   value's definition exists, and none contradicts it.
-- Harvest window: no variety-specific figure found; the general 30-day value
+- Harvest duration: no variety-specific figure found; the general 30-day value
   is intentionally reused. The heat tolerance and low bulbing tendency could
   extend usable time in summer, but no source quantifies this, and no
   contradicting variety-specific source was found.
@@ -102,7 +102,7 @@
   an undefined baseline cannot be applied to the general value, the claim is
   dropped as a calculation basis; it is not contradicted, only not usable.
   Reuse of the general value is intentional.
-- Harvest window: 30 days, reused from `spring-onion.md` (same derivation and
+- Harvest duration: 30 days, reused from `spring-onion.md` (same derivation and
   uncertainty; no variety-specific source).
 - Field/form constraint: whole integer days.
 - Propagation duration: not applicable; direct sown.
@@ -129,7 +129,7 @@
   contradictory.
 - Open mapping questions: botanical species (`Allium fistulosum` vs. `Allium
   cepa` vs. an interspecific hybrid) is unconfirmed for this variety; the
-  70-day growth duration and the 30-day harvest window are reused general
+  70-day growth duration and the 30-day harvest duration are reused general
   planning values; neither is a direct variety source figure. The 10-day
   earliness claim exists but has no defined baseline.
 - Public-readiness: needs review; species identity is open and calendar

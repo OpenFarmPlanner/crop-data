@@ -6,7 +6,7 @@
   very frost hardy (to roughly -15 C) with high vitamin C and calcium content;
   also usable as animal feed.
 - Growth duration: 90 days from transplanting to first leaf harvest as an
-  inferred planning value; harvest window 180 days; propagation 40 days (see
+  inferred planning value; harvest duration 180 days; propagation 40 days (see
   `Planning Value Derivations`).
 
 ## Sowing & Planting
@@ -37,7 +37,7 @@
 - Growth duration: 90 days (from transplanting) vs. 100 days in the general
   note. Deviation is small and based on the variety-specific season
   description; it is not a strong variety-specific claim.
-- Harvest window: 180 days (October to April, variety source) vs. 150 days in
+- Harvest duration: 180 days (October to April, variety source) vs. 150 days in
   the general note, which assumes harvest into about mid-March.
 - Propagation duration: 40 days, intentionally reused from the general note;
   no variety-specific source contradicts it.
@@ -64,7 +64,7 @@
   [Fedco](https://fedcoseeds.com/seeds/winterbor-curly-kale-3453)), which
   describe early picking of young leaves in a long season and are not used for
   the winter-crop planning value. Inferred, not a direct source value.
-- Harvest window: 180 days, from the October-to-April harvest period in the
+- Harvest duration: 180 days, from the October-to-April harvest period in the
   Treppens variety page; a direct calendar reading (about 6 months), reduced
   in practice by harsh winters.
 - Propagation duration: 40 days, reused from the general note (5-6 weeks).

@@ -57,7 +57,7 @@ Checked read-only on 2026-09-24 in both available projects.
 
 | Project | Records |
 |---|---|
-| Research project | general `Endiviensalat` (growth 75 d, harvest window 21 d) and variety `Anconi` (75 d / 21 d) |
+| Research project | general `Endiviensalat` (growth 75 d, harvest duration 21 d) and variety `Anconi` (75 d / 21 d) |
 | Sync project for the farm crop library | none |
 
 ## Variety Assignment
@@ -82,7 +82,7 @@ not used as a source.
 | Field | Former mixed note | Glatte Endivie | Krause Endivie |
 |---|---|---|---|
 | Growth duration (from transplanting) | 75 d | 70 d | 49 d |
-| Harvest window | 21 d | 21 d (inferred) | 14 d (inferred) |
+| Harvest duration | 21 d | 21 d (inferred) | 14 d (inferred) |
 | Propagation duration | 25 d | 25 d | 28 d |
 | Row / in-row spacing | 30 × 25-30 cm | 35 × 30 cm | 30 × 30 cm |
 | Sowing depth | 1 cm | 1 cm | 1 cm |
@@ -144,7 +144,7 @@ equivalent in outcome.
 2. **Frost hardiness:** sources contradict each other on which type is hardier
    (one source says Frisée, two say Escariol; trade names as used by the sources). No frost value was set for
    either note.
-3. **Harvest windows** (21 d and 14 d) are inferred; no source gives one.
+3. **Harvest durations** (21 d and 14 d) are inferred; no source gives one.
 4. **Yield gap:** Glatte Endivie 6 kg/m² comes from a fertilization-regulation
    yield level, while an Austrian guideline without type gives 3-4 kg/m². The
    6 kg/m² may be high for a garden crop.

@@ -9,7 +9,7 @@
   convert to sugars.
 - Growth duration: about 100 days from transplanting to first leaf harvest as a
   planning value for the main autumn/winter crop (see `Planning Value
-  Derivations`); harvest window about 150 days; propagation about 40 days.
+  Derivations`); harvest duration about 150 days; propagation about 40 days.
 
 ## Sowing & Planting
 
@@ -53,9 +53,12 @@
   variety list).
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting stands in the bed and is
+  picked through winter (field storage), so a long duration is correct; kept.
 - Definitions used for all calendar values of curly kale (general and
   varieties): growth duration is counted from transplanting to the first leaf
-  harvest; propagation duration is sowing to transplanting; the harvest window
+  harvest; propagation duration is sowing to transplanting; the harvest duration
   is the period during which a single planting can be picked.
 - Growth duration: 100 days, inferred for the main-crop situation (sowing
   May-June, planting out mid-July to early August, first pick in October).
@@ -69,7 +72,7 @@
   varieties and cool sites. It deviates for early leaf-picking of young plants
   (much shorter) and for very late plantings (longer). Not a direct source
   value.
-- Harvest window: 150 days, inferred from harvest beginning in early October
+- Harvest duration: 150 days, inferred from harvest beginning in early October
   and extending into February or March in winter-hardy types (about
   mid-October to mid-March); [Winterbor sources](https://www.treppens.de/Saatgut/Gemuesesaatgut/Kohlgemuese/Gruenkohl-Winterbor-F1-Brassica-oleracea-var-sabellica::2353.html)
   state up to April. Actual length depends on winter severity.
@@ -117,6 +120,8 @@
   species split itself is the resolved mapping question, cross-referenced in
   `notes/siberian-kale.md`.
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (calendar values are inferred planning
   values; yield and thousand kernel weight now source-backed; no live sync
   performed).

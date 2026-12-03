@@ -10,7 +10,7 @@
 - Soil and site: loose, humus-rich, evenly moist soil; sun to partial shade.
   Keep a wide crop rotation (more than 3 years) against soil-borne diseases.
 - Growth duration: 90 days from direct sowing to first cut (planning value);
-  harvest window: 84 days for repeated cuts. See Planning Value Derivations.
+  harvest duration: 84 days for repeated cuts. See Planning Value Derivations.
 - Expected yield: 5.6 kg/m² per crop cycle (about three cuts; planning value).
 
 ## Sowing & Planting
@@ -117,7 +117,7 @@
   from pot sowing to planting for a mid-March planting and 59 days for a
   January sowing. Derivation: about 7 weeks, rounded to 50 days. Only for
   the pre-cultivated variant; direct sowing is the standard.
-- Harvest window: 84 days. Source basis: up to four cuts per year, about 6
+- Harvest duration: 84 days. Source basis: up to four cuts per year, about 6
   weeks between cuts for curly parsley. Derivation: first cut plus two
   follow-up cuts at 42 days = 84 days. Inferred planning value, not a direct
   source value; the season can be longer with a fourth cut or overwintering.
@@ -190,10 +190,10 @@
 - Open mapping questions: split of "Petersilie, Blatt" into three Kulturen;
   botanical rank of `var. crispum` (POWO page not opened; cultivar-group
   treatment possible); yield unit per cut versus per season (per season used);
-  harvest window is inferred; overwintering and transplant variants are only
+  harvest duration is inferred; overwintering and transplant variants are only
   partly modelled. LfL Bayern basic-data tables and Bio Austria were not
   read in detail (LfL page had no parsley data; Bio Austria yielded nothing
   specific), and ReinSaat's own page was not reachable (variety data via a
   retailer listing). Sources rarely separate curly from flat-leaf parsley.
-- Public-readiness: needs review (inferred harvest window, yield not
+- Public-readiness: needs review (inferred harvest duration, yield not
   type-specific, botanical rank unverified).

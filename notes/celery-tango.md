@@ -5,7 +5,7 @@
   medium-green, long smooth stalks, high yielding, very resistant to bolting
   and heart rot, few side shoots, frost-sensitive, moderate nutrient need.
 - Growth duration: 80 days from planting (supplier figure; 150-170 days total
-  from sowing is the supplier's culture length); harvest window 21 days;
+  from sowing is the supplier's culture length); harvest duration 21 days;
   propagation duration 56 days (general).
 
 ## Sowing & Planting
@@ -28,7 +28,7 @@
   open. `Conga` about 75 days: the five-day difference is small, so "early vs
   late" refers mainly to the sowing/harvest season, not to a large duration
   gap. Noted as a weak distinction.
-- Harvest window: season July to October; per-planting window 21 days
+- Harvest duration: season July to October; per-planting window 21 days
   inferred (equals the general value; `Conga` uses 14 days, see
   `celery-conga.md`), not a source figure.
 - Early vs late: an additional check of Hortipendium, Sativa Rheinau, Bejo and
@@ -70,7 +70,7 @@
   treated as settled.
 
 ## Planning Value Derivations
-- Harvest window: 21 days, inferred: for planting April to early July plus 80
+- Harvest duration: 21 days, inferred: for planting April to early July plus 80
   days, the stated harvest end in late October leaves about 30 days beyond
   the last planting's harvest start (source-start gap about 11 days); 21 days
   is the middle of that range and equals the general value. Not a source
@@ -93,7 +93,7 @@
 - General crop note exists: yes (`celery.md`)
 - Open source conflicts: none; the "late type" label is the requester's
   framing, sources describe a long season, not a formally late maturity class.
-- Open mapping questions: harvest window inferred; nutrient-demand
+- Open mapping questions: harvest duration inferred; nutrient-demand
   inconsistency with the general crop and `Conga` documented above and not
   fully resolved (kept as `medium`, flagged as likely overstated).
 - Yield and spacing values researched on: 2026-09-22 (yield and sowing depth

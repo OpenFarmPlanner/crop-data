@@ -67,6 +67,9 @@ should distinguish cut-leaf harvest from rosette harvest before being reused or
 derived.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Reuses the general crop's 45 days
+  (repeated cutting until bolting or hard frost); no variety-specific per-sowing figure.
 - Crop identity: map to `Mustard greens` (`Blattsenf`). ReinSaat's product
   page gives `Brassica juncea var. multiceps`, while Hof Jeebel and
   Naturgarten-Samen give `Brassica juncea`. The wider ReinSaat category is too
@@ -77,7 +80,7 @@ derived.
 - Spacing: leave the structured value open unless the harvest form is selected.
   Close row spacing fits cut-leaf production, while wider square spacing fits
   rosette production.
-- Harvest window: leave open. The source set gives calendar ranges and
+- Harvest duration: leave open. The source set gives calendar ranges and
   repeated-harvest logic, but not a single duration in days.
 
 ## Sources
@@ -91,7 +94,9 @@ derived.
 - General crop note exists: yes
 - Open source conflicts: spacing and sowing windows vary by supplier and
   intended harvest form; this is not a botanical identity conflict.
-- Open mapping questions: structured spacing, growth duration, harvest window,
+- Open mapping questions: structured spacing, growth duration, harvest duration,
   and yield should remain open until the intended harvest form is chosen or
   better variety-specific planning sources are found.
+- Harvest duration reviewed on 2026-12-03 (added: 45 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: ready for identity mapping; planning values need review.

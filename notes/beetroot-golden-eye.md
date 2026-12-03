@@ -41,7 +41,7 @@
   harvest at moderate root size, while the general value fits storage-size
   roots. Retail pages also mention 3-4 months for full-size roots, which is
   consistent with the general note.
-- Harvest window: 30 days, intentionally reused from the general note; no
+- Harvest duration: 30 days, intentionally reused from the general note; no
   variety-specific source and none contradicting.
 - Spacing: no variety-specific figure was found; the general crop's range is
   intentionally reused because no contradicting variety-specific source was
@@ -76,11 +76,11 @@
   for baby beets of Chioggia (see `beetroot-chioggia.md`), which matches 75
   days here. 75 days is kept as the best-supported value: it is a direct
   variety-specific number, it counts from sowing, and it describes the first
-  harvest of medium roots. The 30-day harvest window then reaches about 105
+  harvest of medium roots. The 30-day harvest duration then reaches about 105
   days; full-size roots (3-4 months, comparable to the general 130 days)
   come after that. Baby-beet harvest (about 35-42 days) is kept in `Harvest
   & Use`.
-- Harvest window: 30 days, reused from the general note. The Impecta harvest
+- Harvest duration: 30 days, reused from the general note. The Impecta harvest
   span of August to October covers staggered sowings.
 - Field/form constraint: whole days.
 - Yield and thousand kernel weight: reused from the general note (see

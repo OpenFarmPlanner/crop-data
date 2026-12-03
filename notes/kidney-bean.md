@@ -24,6 +24,11 @@
   matures.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Single harvest of dry beans: pods of
+  one planting are pulled once most pods are dry, ideally before autumn rain;
+  uneven ripening gives about two weeks, not two months. Inferred; the earlier
+  60 days was an unsourced stored value.
 - Growth duration: 100 days as an inferred planning value for dry-seed harvest
   from a spring sowing. General garden sources give roughly 8-10 weeks to green
   pods and about four months to a dry harvest
@@ -32,8 +37,8 @@
   100 days is a whole-day value between the ~90-day fast dry types and the
   ~120-day slow ones; documented as inferred, not a direct source value.
   The live variety record `Canadian Wonder` stores 110 days, a late type.
-- Harvest window: about 60 days is kept as the general planning value (already
-  stored). Dry beans mature over a few weeks; 60 days covers an uneven stand.
+- Harvest duration: 14 days; see "Harvest duration review (2026-12-03)" above,
+  which replaces the earlier derivation.
 - Yield: about 0.23 kg/m² dry seed is the stored general value; dry-bean yields
   are far lower than green-bean yields. Not re-derived here.
 - Thousand kernel weight: 470 g as a planning value for a large red-seeded
@@ -54,5 +59,7 @@
 - Open source conflicts: garden sources give broad ranges (8 weeks green to
   4 months dry); no direct conflict.
 - Open mapping questions: a firmer dry-seed yield value still needs a source.
+- Harvest duration reviewed on 2026-12-03 (60 -> 14 days; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: growth duration and seed weight set; yield needs
   review.

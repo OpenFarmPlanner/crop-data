@@ -1,0 +1,40 @@
+## Short Description
+- Radish (`Radieschen`) is `Raphanus sativus` var. `sativus`, a fast small
+  radish harvested as a whole root.
+- Growth duration from sowing to harvest: about 50-70 days in a market-garden
+  table ([Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)); garden sources describe about
+  eight weeks in spring and autumn and much less in summer ([OBI - Radieschen
+  pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
+
+## Germination
+- Optimal germination temperature: 15-22 °C; minimum: 3 °C
+- Germination time: 6-12 days
+- Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
+
+## Harvest & Use
+- Harvest duration: 7 days per sowing. Radishes turn pithy and woody soon
+  after they are ready: about 4 days in summer and about 10 days in spring and
+  autumn ([OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
+- Harvest window (calendar): spring to autumn from successive sowings every
+  one to two weeks.
+
+## Planning Value Derivations
+- Growth duration: left as a source range; it depends strongly on season. A
+  planning value per season or variety is needed.
+- Harvest duration: 7 days, the middle of the 4-day summer and about 10-day
+  spring and autumn figures ([OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)). Successive
+  sowings, not a longer window, give a continuous supply.
+
+## Sources
+- [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
+- [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+- [OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)
+
+## Research Status
+- Researched on: 2026-12-03
+- General crop note exists: not applicable (this is the general crop note)
+- Scope: calendar values and germination only. Sowing and planting, site and
+  plant health, rotation, companion planting, spacing, seed and yield are not
+  yet researched for this note.
+- Open source conflicts: none beyond those named above.
+- Public-readiness: needs review (partial note).

@@ -10,7 +10,7 @@
   ([Plantura - Frühkartoffeln](https://www.plantura.garden/gemuese/kartoffeln/fruehkartoffeln)).
   Because of this spread, the general values below are one representative
   mid-early planning value: growth duration 120 days (seed-tuber planting to
-  harvest readiness) and harvest window 30 days (see `Planning Value
+  harvest readiness) and harvest duration 30 days (see `Planning Value
   Derivations`); variety notes should state their specific maturity group and
   a concrete day-count value. No propagation duration applies, since tubers
   are planted directly.
@@ -131,7 +131,7 @@ Bad neighbours:
   April-May and lifted from August-September. It is too long for very early
   potatoes (about 90-100 days) and too short for late storage types (up to
   160 days). Not a direct source value.
-- Harvest window: 30 days. Potatoes are commonly lifted over a few weeks once
+- Harvest duration: 30 days. Potatoes are commonly lifted over a few weeks once
   the foliage dies back; new potatoes can be lifted earlier and storage
   potatoes stay in the ground for a while, so 30 days is an inferred planning
   value for one planting, not a source figure. Longer windows (June to
@@ -202,7 +202,7 @@ Bad neighbours:
 - Open mapping questions: this crop's `Sowing & Planting` section uses seed
   tuber planting instead of the template's sowing framing, documented
   explicitly as a template adaptation. Yield (3.5 kg/m²), growth duration
-  (120 days) and harvest window (30 days) are representative garden-scale
+  (120 days) and harvest duration (30 days) are representative garden-scale
   planning values because maturity groups differ too strongly for one
   precise figure; `harvest_method` is set to `per_sqm` for consistency with
   the other crops in this repository.

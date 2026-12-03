@@ -6,7 +6,7 @@
   during flowering; struggles on waterlogged ground. Legume break of 3-5 years
   is recommended before resowing the same plot.
 - Growth duration: about 90 days from sowing to first green-shell pods
-  (garden form); harvest window about 21 days. Both are planning values for
+  (garden form); harvest duration about 21 days. Both are planning values for
   the green-shell `Dicke Bohne` form, see `Planning Value Derivations`.
 
 ## Sowing & Planting
@@ -29,7 +29,7 @@
 - Garden/vegetable use: pick pods once fully developed but while the seeds are
   still soft and green, for shelling as a green vegetable.
 - Field/grain use: harvest at full maturity when leaves and stems have turned
-  black, threshing the dry seed; the dry-maturity harvest window is short
+  black, threshing the dry seed; the dry-maturity harvest duration is short
   (about 3-4 days) because pods split quickly once ripe.
 
 ## Notes
@@ -67,9 +67,9 @@
   integer. Full dry-grain maturity for field use takes about 90-120 days
   ([Landberatung](https://landberatung.de/fachartikel/detailansicht/article/aussaat-ackerbohnen.html)),
   so the start of harvest is similar, but the harvest form differs (see
-  harvest window). Uncertainty: early sowings in cool spring soil sit at the
+  harvest duration). Uncertainty: early sowings in cool spring soil sit at the
   upper end (about 100+ days), later sowings at the lower end.
-- Harvest window: 21 days. Inferred, not a direct source value: sources
+- Harvest duration: 21 days. Inferred, not a direct source value: sources
   describe repeated picking of tender pods over several days per pass and a
   June-August season across sowing dates, but give no single per-sowing
   window. Three weeks is a plausible planning value for one sowing of the
@@ -129,5 +129,5 @@
   (350 g field type to 1900+ g large garden type) is too wide for one
   planning value.
 - Public-readiness: needs review; thousand kernel weight remains open, and the
-  identity question above is still open. Growth duration, harvest window and
+  identity question above is still open. Growth duration, harvest duration and
   yield are set as planning values for the green-shell form.

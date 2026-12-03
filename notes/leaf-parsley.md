@@ -17,7 +17,7 @@
 - Biennial grown as an annual for leaf harvest; moderate nutrient demand,
   even moisture, slow and somewhat unreliable germination.
 - Growth duration: 90 days from direct sowing to the first cut (smooth-leaf
-  planning value; curly types about 7 days longer). Harvest window: 105 days
+  planning value; curly types about 7 days longer). Harvest duration: 105 days
   as cutting period (first to fourth cut, smooth type). Both values are
   planning values derived from the ranges below; see Planning Value
   Derivations.
@@ -98,7 +98,7 @@
   (about 97 days), very early covered sowings from January (pot transplants,
   about 59 days plus planting) and autumn sowings for overwintering (about
   230-260 days until the following April). Uncertainty about +/- 10 days.
-- Harvest window: 105 days, defined as the cutting period from the first cut
+- Harvest duration: 105 days, defined as the cutting period from the first cut
   to the last regular cut of one sowing. Source basis: the DLR sheet reports up
   to 4 cuts per year depending on the start of the crop, with follow-up cuts
   after about 5 weeks for smooth and about 6 weeks for curly parsley.

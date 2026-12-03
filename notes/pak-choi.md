@@ -7,7 +7,7 @@
 - Growth duration: 50 days from transplanting to a full-size head as a
   planning value (source range 35-70 days; baby-leaf about 28 days); see
   `Planning Value Derivations`.
-- Harvest window: 10 days per planting.
+- Harvest duration: 10 days per planting.
 - Propagation duration: 21 days of pre-cultivation for transplants (direct
   sowings need no propagation).
 - Expected yield: 3.0 kg/m² for a normal/standard head as a general planning
@@ -52,7 +52,7 @@
 
 ## Planning Value Derivations
 - Definitions: growth duration counts from transplanting to harvest of a full
-  head; propagation duration from sowing to transplanting; harvest window is
+  head; propagation duration from sowing to transplanting; harvest duration is
   the harvest period of one planting. All values are inferred.
 - Growth duration: 50 days. The
   [LWG Bayern leaflet](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2156_pak_choi.pdf)
@@ -68,7 +68,7 @@
   transplanting per Hortipendium.
 - Propagation duration: 21 days, from about 18-25 days of seedling
   production, depending on the season (Hortipendium home-garden article).
-- Harvest window: 10 days (kept after re-check). No source gives a day count
+- Harvest duration: 10 days (kept after re-check). No source gives a day count
   for a single planting. The [LWG Bayern leaflet](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2156_pak_choi.pdf)
   was now read as text (extracted from the downloaded PDF): it gives a
   culture duration of 50-65 days, warns of high bolting risk (long days
@@ -125,7 +125,7 @@
 ## Research Status
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
-- Calendar values re-verified on: 2026-09-21 (harvest window 10 days kept; LWG leaflet now read as text, supports only bolting risk and a field hold until first frost, no day count)
+- Calendar values re-verified on: 2026-09-21 (harvest duration 10 days kept; LWG leaflet now read as text, supports only bolting risk and a field hold until first frost, no day count)
 - Yield researched on: 2026-09-22
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: spacing figures vary noticeably between sources

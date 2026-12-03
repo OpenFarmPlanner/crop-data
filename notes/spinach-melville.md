@@ -5,7 +5,7 @@
 - Thick, round leaves with notably uniform plant development; relatively
   late bolting for its maturity class; good post-harvest shelf life; bred
   for resistance to powdery mildew (pathotypes Pfs 1-15+17).
-- Growth duration: 50 days from direct sowing and harvest window 21 days;
+- Growth duration: 50 days from direct sowing and harvest duration 21 days;
   both are intentionally reused from the general crop because no variety-specific
   day count was found (see `Comparison With General Crop Data`). No
   propagation duration; direct sown.
@@ -52,7 +52,7 @@
   day count was found, and the variety's "early to mid-early maturing"
   classification does not contradict the general value, so no reliable
   variety-specific value exists to override it.
-- Harvest window (21 days) is intentionally reused from the general crop for
+- Harvest duration (21 days) is intentionally reused from the general crop for
   the same reason: no variety-specific figure was found, and nothing
   contradicts the general planning value.
 - Sowing depth (2-3 cm) and spacing (20-25 cm rows) are intentionally reused
@@ -75,7 +75,7 @@
 - Growth duration: 50 days, reused from the general crop (`spinach.md`); no
   reliable `Melville F1`-specific value found, and no variety-specific
   source contradicts it.
-- Harvest window: 21 days, reused from the general crop for the same reason.
+- Harvest duration: 21 days, reused from the general crop for the same reason.
 - Thousand kernel weight: 12 g, reused from the general crop for the same
   reason.
 - Yield: 2.5 kg/m², reused from the general crop for the same reason.

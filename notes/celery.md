@@ -53,7 +53,7 @@
   green-stemmed type planted in spring or early summer; blanched types add
   about 3 weeks of light exclusion before harvest, and cool or late plantings
   take longer. Uncertainty about +/- 10 days.
-- Harvest window: 21 days, inferred. No source states a per-planting window.
+- Harvest duration: 21 days, inferred. No source states a per-planting window.
   Cross-check: for `Conga` the season (planting late March to mid-July,
   harvest mid-June to mid-October) implies about 15 days of harvest beyond
   the last planting's 75-day duration; for `Tango` (planting April to early
@@ -99,7 +99,7 @@
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: planting windows differ between regions and sources
   (mid-March to mid-July vs April to early July).
-- Open mapping questions: harvest window is inferred; Arenenberg sheet needs
+- Open mapping questions: harvest duration is inferred; Arenenberg sheet needs
   manual check for yield data. Nutrient demand (`high`, "Starkzehrer") is
   confirmed qualitatively by Hortipendium but no kg/ha figure was found.
 - Yield and spacing values researched on: 2026-09-22 (yield, sowing depth and

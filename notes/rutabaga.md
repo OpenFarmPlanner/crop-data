@@ -40,6 +40,9 @@
   Steckrübe/rutabaga.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting stands in the bed from
+  late September and can be lifted until hard frost (field storage); kept.
 - Definitions: rutabaga is direct sown, so growth duration is counted from
   sowing to first harvest; propagation duration is left empty (optional
   seedbed pre-cultivation is not the main method).
@@ -48,7 +51,7 @@
   for this crop type (see `notes/rutabaga-helenor.md` for a variety-specific
   100-day source value). Documented as inferred rather than a single direct
   source figure for the general crop.
-- Harvest window: 60 days, inferred. Roots are harvestable from late September
+- Harvest duration: 60 days, inferred. Roots are harvestable from late September
   and are commonly lifted in October and November (regionally mid-September to
   end of November) and should be out by about Christmas because they turn
   woody ([Gartenjournal](https://www.gartenjournal.net/steckrueben-anbau),
@@ -106,6 +109,8 @@
 - Yield and spacing values researched on: 2026-09-22 (yield derived from
   per-plant weight x spacing, documented above; nutrient-demand source
   conflict between Plantura and Hortipendium documented above)
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review (calendar values inferred; yield derived,
   not directly source-stated; nutrient demand has a documented source
   conflict; no live sync performed).

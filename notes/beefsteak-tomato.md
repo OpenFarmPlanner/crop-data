@@ -97,8 +97,12 @@ Bad neighbours:
   built-in resistances and may need more disease management.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): One planting is picked from the first
+  ripe fruit until frost, so the season length is the per-planting duration
+  for this crop; kept.
 - Definition: growth duration is counted from transplanting to the first
-  harvest; harvest window is the length of the picking period; propagation
+  harvest; harvest duration is the length of the picking period; propagation
   duration is sowing to transplanting.
 - Growth duration: 75 days. Source basis: [Garten-Querbeet - Wie lange brauchen Tomaten bis zur Ernte?](https://www.garten-querbeet.de/anbauen/wie-lange-brauchen-tomaten-bis-zur-ernte/) gives 50-90 days from
   flowering to ripe fruit depending on fruit size, about four weeks earlier
@@ -106,7 +110,7 @@ Bad neighbours:
   (early types) to early-to-late July (mid-season types); [Kiepenkerl - Tomaten](https://www.kiepenkerl.de/kulturanleitungen/tomaten/) gives planting
   from mid to late May. Derivation: about 60-80 days from a mid-May planting
   to the first ripe fruit; large-fruited types ripen later than small-fruited ones, so a value at the upper end of the range was chosen. Inferred, not a direct source value.
-- Harvest window: 70 days. Source basis: field tomatoes ripen from about
+- Harvest duration: 70 days. Source basis: field tomatoes ripen from about
   July and must be picked before the first frost in October ([Hausgarten.net - Tomatenanbau](https://www.hausgarten.net/tomatenanbau-tipps/)); the large fruit ripen unevenly over roughly ten weeks in the open, from mid-July to late September.
   Inferred from the calendar wording, not a direct source value.
 - Propagation duration: 49 days (7 weeks), the midpoint of the 6-8 weeks
@@ -171,4 +175,6 @@ Bad neighbours:
   all tomato types; the same list is used for every tomato crop in this
   repository. Parsley, `Rüben` and `Kohlgewächse` are not resolved
   (see `notes/bush-bean.md`).
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: ready

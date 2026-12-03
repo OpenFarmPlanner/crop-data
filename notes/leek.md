@@ -7,7 +7,7 @@
 - Growth duration: 110 days, counted from transplanting to the start of
   harvest, as a representative planning value between the early/summer type
   (about 100 days) and the late/winter type (about 120 days).
-- Harvest window: 90 days, a representative value between summer types (about
+- Harvest duration: 90 days, a representative value between summer types (about
   45 days) and winter types (about 180 days).
 - Propagation duration: 75 days of pre-cultivation from sowing to
   transplanting (range about 70-84 days).
@@ -80,15 +80,19 @@ Bad neighbours:
 
 ## Notes
 - Leek maturity groups (early/summer vs. late/winter) differ strongly in
-  growth duration, frost hardiness, and harvest window. The user asked for a
+  growth duration, frost hardiness, and harvest duration. The user asked for a
   general value regardless; the single general values below are therefore
   deliberate compromises and must not be read as typical for either extreme.
   Concrete values are assigned at the variety level.
 
 ## Planning Value Derivations
+
+- Harvest duration review (2026-12-03): Compromise between summer and winter
+  types; each planting stands in the bed and is harvested over weeks to months
+  (field storage); kept.
 - All values below are inferred planning values, not direct source figures.
   Definitions: growth duration counts from transplanting; propagation
-  duration counts from sowing to transplanting; harvest window is the length
+  duration counts from sowing to transplanting; harvest duration is the length
   of the harvest period of one planting.
 - Growth duration: 110 days. Source basis:
   [Kiepenkerl](https://www.kiepenkerl.de/kulturanleitungen/porree/) gives
@@ -102,7 +106,7 @@ Bad neighbours:
   90-130 day spread, rounded to the nearest 10 days. Fits an autumn-type leek;
   summer types are about 10 days shorter, winter types about 10 days longer
   to first harvest.
-- Harvest window: 90 days. Summer types are harvested mid-July to August
+- Harvest duration: 90 days. Summer types are harvested mid-July to August
   (about 45 days), autumn types mid-August to December (about 120 days), and
   winter types October to April (about 180 days). 90 days is a rough middle
   and fits an autumn crop harvested from about September to November; it is
@@ -163,5 +167,7 @@ Bad neighbours:
   `notes/bush-bean.md`); pole bean has no confirmed crop note here
   yet. The other side is not yet recorded for tomato, kohlrabi,
   endive and sweet pepper.
+- Harvest duration reviewed on 2026-12-03 (kept; see
+  `docs/harvest-duration-audit.md`).
 - Public-readiness: needs review; calendar values are inferred compromise
   values; yield is not from a fully verified authoritative source.
