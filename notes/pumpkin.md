@@ -70,7 +70,12 @@
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [LfL Bayern - Gurken und Zucchini: Krankheiten und
+  Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
+  sheet describes powdery mildew as attacking all members of the gourd family,
+  and names cucumber aphids and spider mites as pests of cucurbits.
+  Pumpkin-specific sources were not checked yet. Structured catalogue links
+  wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Cucurbitaceae
@@ -172,6 +177,7 @@ Bad neighbours:
   gives a window in days. Four weeks is a plausible planning value.
 
 ## Sources
+- [LfL Bayern - Gurken und Zucchini: Krankheiten und Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
 - [ReinSaat - Edible Pumpkins/Squash (category)](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/)
 - [onfarming.at - Kürbis: Sorten, Anbau und Kulturführung](https://www.onfarming.at/inhalt/sortiment-ratgeber/ratgeber/landwirte/ackerbau/aussaat/kurbis-sorten-anbau-und-kulturfuhrung)
 - [Lubera - Hokkaido pflanzen](https://www.lubera.com/at/gartenbuch/hokkaido-pflanzen-p3814)

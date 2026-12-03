@@ -59,7 +59,12 @@
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: as for edible pumpkin, the [LfL Bayern - Gurken und
+  Zucchini: Krankheiten und
+  Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
+  sheet describes powdery mildew as attacking all members of the gourd family,
+  with aphids and spider mites as cucurbit pests. Structured catalogue links
+  wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Cucurbitaceae
@@ -118,6 +123,7 @@
   pumpkin planning value of 28 days.
 
 ## Sources
+- [LfL Bayern - Gurken und Zucchini: Krankheiten und Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
 - [ReinSaat - Ornamental pumpkins](https://www.reinsaat.at/shop/EN/kuerbis/zierkuerbis/)
 - [ReinSaat - Jack o'Lantern](https://www.reinsaat.at/shop/EN/kuerbis/zierkuerbis/jack_o_lantern/)
 - [kraut&rüben - Essbare Zierkürbisse](https://www.krautundrueben.de/kuerbissorten-essbare-zierkuerbisse-fuer-herbstdeko-und-halloween-2515)
