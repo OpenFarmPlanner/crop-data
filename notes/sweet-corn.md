@@ -10,9 +10,10 @@
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Mais`).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Light: full sun, from [NaturaDB -
+  Mais](https://www.naturadb.de/pflanzen/zea-mays/) (`Sonne`).
+- Water need: medium, from [NaturaDB -
+  Mais](https://www.naturadb.de/pflanzen/zea-mays/) (`frisch`).
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
@@ -71,6 +72,7 @@ Bad neighbours:
   of one planting. Extra-sweet hybrids keep their quality somewhat longer.
 
 ## Sources
+- [NaturaDB - Mais](https://www.naturadb.de/pflanzen/zea-mays/)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Zuckermais Erwerbsanbau](https://www.hortipendium.de/Zuckermais_Erwerbsanbau)
 - [Gesundheit.gv.at - Mais im Saisonkalender](https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender/alle/mais.html)

@@ -37,8 +37,8 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: anthracnose, ascochyta,
   fusarium, leaf spot, powdery mildew. Structured catalogue links wait for
@@ -135,6 +135,7 @@ Bad neighbours:
   falsely precise general figure.
 
 ## Sources
+- [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)
 - [Samen.de - Markerbsen im Jahresverlauf: Aussaat- und Erntekalender](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html)
 - [Samen.de - Anleitung zum Anbau und zur Pflege von Markerbsen](https://samen.de/blog/anleitung-zum-anbau-und-zur-pflege-von-markerbsen.html)
 - [Plantura - Markerbsen pflanzen, pflegen & ernten](https://www.plantura.garden/gemuese/erbsen/markerbsen)

@@ -29,8 +29,9 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: low, from [NaturaDB -
+  Koriander](https://www.naturadb.de/pflanzen/coriandrum-sativum/)
+  (`trocken`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases: the [Hortipendium -
   Koriander](https://www.hortipendium.de/Koriander) page names Alternaria and
@@ -75,6 +76,7 @@
 - Propagation duration: left empty. Coriander is direct sown.
 
 ## Sources
+- [NaturaDB - Koriander](https://www.naturadb.de/pflanzen/coriandrum-sativum/)
 - [Hortipendium - Koriander](https://www.hortipendium.de/Koriander)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 - [DLR Rheinland-Pfalz - Anbau- und Sortenhinweise Koriander, Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)

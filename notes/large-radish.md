@@ -12,9 +12,12 @@
   type).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Light: full sun, from [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
+  (`Sonne`).
+- Water need: medium, from [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
+  (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
@@ -78,6 +81,7 @@ Bad neighbours:
   calendar values differ too much.
 
 ## Sources
+- [NaturaDB - Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Rettich Erwerbsanbau](https://www.hortipendium.de/Rettich_Erwerbsanbau)

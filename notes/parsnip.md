@@ -10,7 +10,9 @@
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
+- Light: full sun, partial shade, from [NaturaDB - Echter
+  Pastinak](https://www.naturadb.de/pflanzen/pastinaca-sativa/) (`Sonne bis
+  Halbschatten`).
 - Water need: low. Deep taproot crops sown in early spring reach water deep in
   the subsoil and bridge dry spells of several weeks ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
@@ -67,6 +69,7 @@ Bad neighbours:
   soils or a hard frozen ground shorten it.
 
 ## Sources
+- [NaturaDB - Echter Pastinak](https://www.naturadb.de/pflanzen/pastinaca-sativa/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Pastinake](https://www.hortipendium.de/Pastinake)

@@ -29,8 +29,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
+  profile; applies to the species as a whole) (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases named elsewhere in this note: cabbage fly, caterpillars,
@@ -79,6 +80,7 @@
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [meine-ernte - Wirsing](https://www.meine-ernte.de/pflanzen-a-z/gemuese/wirsing/)
 - [Plantura - Wirsing pflanzen](https://www.plantura.garden/gemuese/wirsing/wirsing-pflanzen)
 - [Gartenjournal - Wirsing-Zeit](https://www.gartenjournal.net/wirsing-zeit)

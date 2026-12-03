@@ -3,10 +3,15 @@
   Central Europe and cut before flowering.
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
-- Winter hardiness: open; no explicit statement found.
+- Light: full sun, from [NaturaDB -
+  Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) (`Sonne`).
+- Water need: low, from [NaturaDB -
+  Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) (`trocken`).
+- Winter hardiness: open, source conflict. [NaturaDB -
+  Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) rates the
+  species as a conditionally hardy perennial down to about -17 °C, while the
+  [Hortipendium - Majoran](https://www.hortipendium.de/Majoran) page calls the
+  seedlings frost-sensitive; in Central Europe marjoram is grown as an annual.
 - Pests and diseases: the [Hortipendium -
   Majoran](https://www.hortipendium.de/Majoran) page names Alternaria leaf
   spot, grey mould (Botrytis), Fusarium wilt, Pythium and Rhizoctonia root
@@ -37,6 +42,7 @@
   plantings give fewer cuts.
 
 ## Sources
+- [NaturaDB - Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/)
 - [Hortipendium - Majoran](https://www.hortipendium.de/Majoran)
 
 ## Research Status

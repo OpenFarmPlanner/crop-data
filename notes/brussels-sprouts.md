@@ -36,8 +36,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
+  profile; applies to the species as a whole) (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases named elsewhere in this note: aphids, cabbage fly,
@@ -110,6 +111,7 @@
   range for Brussels sprouts; not previously stated in this note.
 
 ## Sources
+- [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Wurzelwerk - Rosenkohl pflanzen](https://www.wurzelwerk.net/gemuesegarten/gemueseportraits/rosenkohl/)
 - [Land-Wissen - Rosenkohl](https://www.landservice.de/regionale-lebensmittel/gemuese/rosenkohl)
 - [Der kleine Garten - Rosenkohl selbst anbauen](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/kohlgemuese/rosenkohl-selbst-anbauen.html)

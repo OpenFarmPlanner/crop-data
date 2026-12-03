@@ -9,7 +9,9 @@
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Zucchetti`).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
+- Light: full sun, partial shade, from [NaturaDB -
+  Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/) (species
+  profile; applies to the species as a whole) (`Sonne bis Halbschatten`).
 - Water need: high. Fruiting crops that set fruit over a long period need a
   good water supply until the last harvest ([Bayerische Gartenakademie -
   Bewässerung im Haus- und
@@ -67,6 +69,7 @@ Bad neighbours:
   not a range across sowings.
 
 ## Sources
+- [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Zucchini Erwerbsanbau](https://www.hortipendium.de/Zucchini_Erwerbsanbau)

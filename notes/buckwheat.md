@@ -3,9 +3,12 @@
   green manure or as bee forage.
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Light: full sun, from [NaturaDB - Echter
+  Buchweizen](https://www.naturadb.de/pflanzen/fagopyrum-esculentum/)
+  (`Sonne`).
+- Water need: medium, from [NaturaDB - Echter
+  Buchweizen](https://www.naturadb.de/pflanzen/fagopyrum-esculentum/)
+  (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases: open; not yet researched for this crop.
 
@@ -28,6 +31,7 @@
   manure have different calendar logic.
 
 ## Sources
+- [NaturaDB - Echter Buchweizen](https://www.naturadb.de/pflanzen/fagopyrum-esculentum/)
 
 ## Research Status
 - Researched on: 2026-12-03

@@ -29,8 +29,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
+  profile; applies to the species as a whole) (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: aphids, cabbage fly,
   cabbage white, clubroot. Structured catalogue links wait for crop-data issue
@@ -76,6 +77,7 @@
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Gartenjournal - Weißkohl anbauen](https://www.gartenjournal.net/weisskohl-anbauen)
 - [Plantura - Weißkohl pflanzen](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)
 - [meine-ernte - Weißkohl](https://www.meine-ernte.de/pflanzen-a-z/gemuese/weisskohl/)
