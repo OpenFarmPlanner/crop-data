@@ -103,6 +103,20 @@ Bad neighbours:
   one to two weeks.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 7 g, as given by [Hortipendium - Radieschen
+  (Erwerbsanbau)](https://www.hortipendium.de/Radieschen_Erwerbsanbau) (about
+  140 seeds per gram). The [Sativa Rheinau - Radies und
+  Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
+  sheet gives 6-10 g.
+- Seed requirement (direct sowing): 250 seeds/m², as given by Hortipendium for
+  field sowing at about 15 cm between rows and 3 cm in the row. The Sativa
+  sheet gives 2.5-3 g/m², which at 7 g per thousand seeds is about 360-430
+  seeds/m².
+- Hortipendium also gives greenhouse culture durations from 21 days (May to
+  August sowings) to 62-68 days (January sowings), which supports leaving the
+  growth duration as a seasonal range.
+- Yield: still open. Neither source gives a yield per area or bunches per
+  area.
 - Growth duration: left as a source range; it depends strongly on season. A
   planning value per season or variety is needed.
 - Harvest duration: 7 days, the middle of the 4-day summer and about 10-day
@@ -110,6 +124,7 @@ Bad neighbours:
   sowings, not a longer window, give a continuous supply.
 
 ## Sources
+- [Hortipendium - Radieschen (Erwerbsanbau)](https://www.hortipendium.de/Radieschen_Erwerbsanbau)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Radies und Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
@@ -124,9 +139,9 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: seed
-  requirement, thousand kernel weight and yield. Region-dependent sowing
-  windows are out of scope.
+  a source exists, spacing. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table combines small radish and large radish in
   one row; it is applied to both. Ambiguous table groups left out:

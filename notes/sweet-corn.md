@@ -6,6 +6,11 @@
 ## Sowing & Planting
 - Sowing depth: 3-4 cm ([Sativa Rheinau -
   Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)).
+- Spacing: 40 cm between rows and 10-20 cm within the row ([Sativa Rheinau -
+  Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)).
+  [Hortipendium - Zuckermais
+  (Erwerbsanbau)](https://www.hortipendium.de/Zuckermais_Erwerbsanbau) gives
+  65 x 22 cm for field production.
 
 ## Germination
 - Optimal germination temperature: 18-20 °C; minimum: 10 °C
@@ -79,6 +84,19 @@ Bad neighbours:
   short period.
 
 ## Planning Value Derivations
+- Thousand kernel weight: left open. [Hortipendium - Zuckermais
+  (Erwerbsanbau)](https://www.hortipendium.de/Zuckermais_Erwerbsanbau) gives
+  220-280 g for normal sweet and 120-140 g for extra-sweet types; the [Sativa
+  Rheinau -
+  Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)
+  sheet gives 200-250 g. One general value would be falsely precise.
+- Seed requirement: left open for the same reason. The Sativa sheet gives 4-7
+  g/m² for direct sowing and about 2 g/m² for transplants, which depends on
+  the seed weight of the type.
+- Growth duration: still open. Hortipendium gives only dates (sowing under
+  cover from mid April, harvest from mid July), no day count.
+- Yield: still open. Hortipendium uses 200 dt/ha removed from the field as a
+  fertiliser planning basis, not as a measured yield.
 - Harvest duration: 7 days, inferred. The sources describe milk ripeness as a
   short stage but give no day count; about one week covers the uneven ripening
   of one planting. Extra-sweet hybrids keep their quality somewhat longer.
@@ -98,9 +116,10 @@ Bad neighbours:
 - Growth duration: not yet researched.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists. Not yet researched: seed requirement,
-  thousand kernel weight and yield, spacing. Region-dependent sowing windows
-  are out of scope.
+  a source exists. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: growth
+  duration, yield, thousand kernel weight and seed requirement
+  (type-dependent). Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table says `Mais`; in a vegetable table this is
   read as sweet corn. Companion conflict: the table lists `Tomaten` as both

@@ -93,6 +93,19 @@ Bad neighbours:
   sowings and types.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 1.1 g, the midpoint of the 0.8-1.4 g given by
+  [Hortipendium - Möhren
+  (Erwerbsanbau)](https://www.hortipendium.de/M%C3%B6hren_Erwerbsanbau) (about
+  700-1250 seeds per gram). The [Sativa Rheinau -
+  Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
+  sheet gives 0.8-1.2 g.
+- Seed requirement (direct sowing): 0.3 g/m², the midpoint of the 20-40 g per
+  100 m² in the Sativa sheet (variety-dependent). Hortipendium gives seed
+  densities by type: 80-120 seeds/m² for early, 120-180 for summer and 180-240
+  for late storage carrots.
+- Spacing, cross-check: the Sativa sheet gives 25-35 cm between rows and 6-10
+  cm in the row.
+- Yield: still open. Neither source gives a yield per area.
 - Growth duration: left as a source range (80-100 days early, 100-150 days
   late); a single general value would be falsely precise. Variety notes should
   give their own value.
@@ -103,6 +116,7 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Hortipendium - Möhren (Erwerbsanbau)](https://www.hortipendium.de/M%C3%B6hren_Erwerbsanbau)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
@@ -119,9 +133,9 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: seed
-  requirement, thousand kernel weight and yield. Region-dependent sowing
-  windows are out of scope.
+  a source exists, spacing. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table says `Möhren`; it applies to carrot in
   general. Ambiguous table groups left out: `Zichoriensalat` (broad groups or

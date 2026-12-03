@@ -83,6 +83,20 @@ Bad neighbours:
 - Before harvest, check head weight, pests and internal tipburn in the stand.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 3.25 g, the midpoint of the 2.5-4.0 g given by
+  [Hortipendium - Chinakohl
+  (Erwerbsanbau)](https://www.hortipendium.de/Chinakohl_Erwerbsanbau) (250-400
+  seeds per gram). The [Sativa Rheinau -
+  Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)
+  sheet gives 3-4 g.
+- Seed requirement: 0.055 g/m² for direct sowing and 0.03 g/m² of planted area
+  for transplants, the midpoints of the Sativa ranges (4-7 g and 2-4 g per 100
+  m²).
+- Hortipendium names about 8 plants/m² for small heads and 6 for large heads,
+  and harvest about 50-65 days after planting, consistent with this note.
+- Yield: still open. Hortipendium uses 1000 dt/ha (10 kg/m²) removed from the
+  field as the basis for fertiliser planning; that is a planning assumption,
+  not a measured yield, and is not used.
 - Growth duration: 60 days from planting, consistent with both sources.
 - Harvest duration: 14 days, inferred. Heads of one planting are cut once they
   are firm; they then bolt or develop tipburn and rot within one to two weeks,
@@ -102,9 +116,9 @@ Bad neighbours:
 - Germination: not covered by the sources used; left open.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: seed
-  requirement, thousand kernel weight and yield. Region-dependent sowing
-  windows are out of scope.
+  a source exists, spacing. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from one source (DLR row
   `Chinakohl`); the other side is not recorded in partner notes because the

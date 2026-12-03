@@ -79,6 +79,23 @@ Bad neighbours:
   window is short.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 3.5 g, the midpoint of the 3-4 g given by
+  [Hortipendium - Blumenkohl
+  (Erwerbsanbau)](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau)
+  (200-300 seeds per gram). The [Sativa Rheinau -
+  Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
+  sheet gives 2.5-4 g.
+- Seed requirement (transplants): 2 seeds per plant. The Sativa sheet says 1 g
+  of seed gives about 150 good plants; at 200-300 seeds per gram that is about
+  1.3-2 seeds per plant, rounded up to a whole number.
+- Spacing, source conflict: the Sativa sheet gives 50 cm between rows and
+  50-60 cm in the row, wider than the 35 x 35 cm above; Hortipendium aims at
+  2.5-3 plants/m² for standard heads. The note keeps its spacing; the conflict
+  is open.
+- Growth duration, cross-check: Hortipendium times one cultivar at about 60
+  days in the field after 30 days of raising, at the short end of the 70-100
+  days above.
+- Yield: still open. Neither source gives a yield per area.
 - Growth duration: 85 days from planting, the middle of the 70-100 day source
   range.
 - Harvest duration: 14 days, inferred from several selective passes every few days for the fresh market.
@@ -98,9 +115,9 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: seed
-  requirement, thousand kernel weight and yield. Region-dependent sowing
-  windows are out of scope.
+  a source exists, spacing. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.

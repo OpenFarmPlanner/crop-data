@@ -5,6 +5,9 @@
 ## Sowing & Planting
 - Sowing depth: 2-3 cm ([Sativa Rheinau -
   Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)).
+- Spacing: about 150 cm between rows and 100 cm within the row, depending on
+  the variety ([Sativa Rheinau -
+  Zucchetti/Zucchini](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)).
 
 ## Germination
 - Optimal germination temperature: 20-25 °C; minimum: 10 °C
@@ -75,6 +78,21 @@ Bad neighbours:
   Erwerbsanbau](https://www.hortipendium.de/Zucchini_Erwerbsanbau)).
 
 ## Planning Value Derivations
+- Thousand kernel weight: 175 g, the midpoint of the 150-200 g that
+  [Hortipendium - Zucchini
+  (Erwerbsanbau)](https://www.hortipendium.de/Zucchini_Erwerbsanbau) and the
+  [Sativa Rheinau -
+  Zucchetti/Zucchini](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)
+  sheet both give.
+- Seed requirement: 3 seeds per plant for transplants (the Sativa sheet uses
+  200-300 seeds for 100 strong plants, rounded up to a whole number) and 0.73
+  g/m² for direct sowing (70-75 g per 100 m²).
+- Growth duration: 35 days from planting to first harvest. Hortipendium's
+  planting table gives 35-38 days for plantings from May to August and 43 days
+  for an early April planting under cover; direct sowings take 40-45 days from
+  sowing.
+- Yield: still open. Hortipendium uses 600 dt/ha removed from the field as a
+  fertiliser planning basis for a planted crop, not as a measured yield.
 - Harvest duration: 75 days, inferred: a mid-May planting starts bearing in
   late June or July and is picked until about late September, when cool
   nights, mildew or early frost end it. This is a genuine per-planting season,
@@ -92,12 +110,11 @@ Bad neighbours:
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Growth duration: not yet researched.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists. Not yet researched: seed requirement,
-  thousand kernel weight and yield, spacing. Region-dependent sowing windows
-  are out of scope.
+  a source exists. Seed weight, seed requirement and spacing added on
+  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03.
 - Companion planting extended on 2026-12-03 with the DLR row `Zucchini`
