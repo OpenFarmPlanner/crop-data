@@ -1,0 +1,95 @@
+# Harvest Window Audit (2026-12)
+
+The harvest window must describe **one planting**: from its first usable
+harvest to its last harvest of acceptable quality (see "Harvest Window Means
+One Planting" in [`rules/crop-research.md`](rules/crop-research.md)). Several
+notes derived it instead from a calendar harvest season ("harvest July to
+October") taken from seed catalogues such as
+[ReinSaat](https://www.reinsaat.at/) or from harvest charts. Such ranges span
+successive sowings and early and late varieties, so they overstate the
+window.
+
+This audit lists every note's current value, the harvest logic it should
+follow, and a verdict. Variety notes follow their general crop unless noted.
+
+Verdicts:
+
+- **ok**: derived from the harvest logic of one planting, or from a source
+  that states a per-planting duration.
+- **plausible, recheck source**: the logic of one planting can genuinely span
+  most of the season (repeated picking until frost, field storage over
+  winter), but the value was read off a calendar season. Keep until a
+  per-planting source or an explicit derivation replaces it.
+- **wrong basis, re-research**: a calendar season or an unsourced stored value
+  was converted to days for a crop whose single planting is harvestable for
+  a much shorter time.
+- **gap**: no value documented.
+
+## Results
+
+| Note | Value (days) | Harvest logic | Verdict | Reason |
+|---|---|---|---|---|
+| bush-bean | 11 | repeated picking | ok | [LWG Bayern](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php) gives 8-14 days per sowing. |
+| shelling-pea | 21 | repeated picking | ok | Source gives 2-3 weeks of picking per sowing. |
+| sugar-pea | none | repeated picking | gap | |
+| fava-bean | 21 | repeated picking | ok | Inferred per sowing, documented. |
+| kidney-bean | 60 | single harvest (dry beans) | wrong basis, re-research | Unsourced stored value; dry beans are lifted within a few weeks. |
+| head-lettuce | 7 | single harvest | ok | |
+| pak-choi | 10 | single harvest | ok | |
+| endive | 18 | single harvest | ok | |
+| radicchio | 30 | single harvest | wrong basis, re-research | Copied from a stored value without a source. |
+| puntarelle | 30 | single harvest | wrong basis, re-research | Copied from a stored value without a source. |
+| corn-salad | 60 | single cut or field storage over winter | plausible, recheck source | Inferred; autumn sowings stand in the bed over winter, summer sowings bolt quickly. |
+| corn-salad (Vit) | 90 | field storage over winter | wrong basis, re-research | Read off an October-to-March harvest chart spanning sowings. |
+| spinach | 21 | single or repeated cut | ok | Short before bolting. |
+| swiss-chard | 120 | repeated cutting until frost | plausible, recheck source | One planting is cut until frost, but no source gives the length. |
+| mustard-greens | 90 | repeated cutting | wrong basis, re-research | Inferred without a per-planting source; bolting limits spring sowings. |
+| siberian-kale | 120 | repeated cutting over winter | plausible, recheck source | Taken from a November-to-March category range on [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/). |
+| curly-kale | 150 | repeated picking over winter | plausible, recheck source | Calendar-derived; one planting is picked through winter. |
+| brussels-sprouts | 60 | repeated picking | plausible, recheck source | Calendar-derived. Saxon cultivation guidance reportedly gives about 2.5 months per maturity group; not yet verified. |
+| flowersprout | 60 | repeated picking | plausible, recheck source | Calendar-derived from one variety's October-November period. |
+| white-cabbage | 45 | single harvest | wrong basis, re-research | Unsourced stored value. |
+| savoy-cabbage | 60 | single harvest | wrong basis, re-research | Unsourced stored value. |
+| kohlrabi | 14 | single harvest | ok | |
+| florence-fennel | 14 | single harvest | ok | [Hortipendium](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten) gives 14-17 days per sowing. |
+| celery | 21 | single harvest | ok | Inferred per planting, documented. |
+| celeriac | 28 | field storage until frost | ok | Inferred per planting, documented. |
+| beetroot | 30 | single harvest, some field holding | ok | Inferred per sowing. |
+| rutabaga | 60 | field storage | plausible, recheck source | Calendar-derived (October-November). |
+| parsley-root | 60 | field storage | plausible, recheck source | Calendar-derived (October-December). |
+| potato | 30 | single lift | ok | Inferred per planting. |
+| leek | 90 | field storage | plausible, recheck source | Compromise between summer and winter types. |
+| leek (Krypton) | 45 | field storage, summer type | wrong basis, re-research | Read off a mid-July-to-August catalogue range. |
+| leek (Pluston) | 180 | field storage over winter | plausible, recheck source | October-to-April range of a winter type. |
+| spring-onion | 30 | single pull | ok | Inferred. |
+| chives | 180 -> none | perennial, repeated cutting | fixed 2026-12-03 | Replaced by the recurring harvest period `04-01/10-31`. |
+| coriander | 60 -> 14 | usually one cut | fixed 2026-12-03 | Commercial guidance: weekly sowings, mostly one cut because it bolts. |
+| curly-parsley | 84 | repeated cutting | ok | Derived from cut intervals. |
+| flat-leaf-parsley | 70 | repeated cutting | ok | Derived from cut intervals. |
+| leaf-parsley | 105 | repeated cutting | ok | Derived from cut intervals. |
+| summer-savory | 90 | repeated cutting | plausible, recheck source | One planting cut July to September; aroma drops after flowering. |
+| beefsteak-tomato | 70 | repeated picking until frost | plausible, recheck source | One planting is picked until frost; value read off the season. |
+| cherry-tomato | 80 | repeated picking until frost | plausible, recheck source | As above. |
+| salad-tomato | 70 | repeated picking until frost | plausible, recheck source | As above. |
+| sauce-tomato | 60 | repeated picking until frost | plausible, recheck source | As above. |
+| pepper-paprika | 90 | repeated picking until frost | plausible, recheck source | August-to-October season of one planting. |
+| pepper-chili | 100 | repeated picking until frost | plausible, recheck source | As above. |
+| pepper-pfefferoni | none | repeated picking | gap | |
+| eggplant | none | repeated picking | gap | Variety note uses 75 days. |
+| pickling-cucumber | 45 | repeated picking | wrong basis, re-research | Derived from a general cucumber season; the planting declines earlier. |
+| snake-cucumber | 60 | repeated picking | plausible, recheck source | Conservative per-planting value, documented. |
+| snake-cucumber (Arola) | 75 | repeated picking | wrong basis, re-research | Lengthened from a "harvest into autumn" remark. |
+| melon | 28 | repeated picking | ok | Inferred per planting. |
+| pumpkin | 28 | one or two passes | ok | Inferred per planting. |
+| ornamental-pumpkin | 28 | one or two passes | ok | Reuses pumpkin. |
+| ginger | 60 | single lift, stepwise | wrong basis, re-research | Read off a September-to-December season. |
+| turmeric | 30 | single lift | ok | Inferred. |
+| strawflower | none | repeated cutting of flowers | gap | |
+
+## Next steps
+
+1. Re-research every "wrong basis" row first, then the "plausible, recheck
+   source" rows, crop by crop, with per-planting evidence.
+2. Fill the gaps.
+3. Live records may hold calendar-season values that never came from these
+   notes; they are checked privately before any sync.

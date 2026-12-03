@@ -12,7 +12,8 @@
   cuts and can be cut 3-5 times per season from the second year on
   ([LWG Bayern](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/157754/index.php)).
 - Planning values: growth duration 63 days (sowing to first cut), harvest
-  window 180 days (cutting period per season), no propagation (direct sown),
+  window: none (perennial; see the recurring harvest period below), no
+  propagation (direct sown),
   expected yield 3.0 kg/m² per cut (see `Planning Value Derivations`).
 
 ## Sowing & Planting
@@ -46,12 +47,21 @@
   cut after spring sowing, from the "8-10 weeks to first cut" range implied by
   commercial seedling descriptions (see `Polyvert` note); documented as
   inferred because no single-figure source was found for the general crop.
-- Harvest window: 180 days, defined as the cutting period of one season
-  (repeated cuts every 3-4 weeks), not as a single harvest. Source basis:
+- Recurring harvest period (perennial): early April to end of October
+  (`04-01/10-31`), with years to first harvest 0 (a first cut is possible in
+  the sowing year). Chives are perennial, so the planner's yearly harvest
+  window replaces a day count; the harvest window in days is left open.
+  Derivation below. Earlier this note stored a 180-day harvest window, which
+  treated the whole cutting season as one planting's window.
+- Former 180-day value, for reference: the cutting period of one season
+  (repeated cuts every 3-4 weeks), not a single harvest. Source basis:
   [LWG Bayern](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/157754/index.php)
   gives outdoor harvest from about March/April to November (about 210-240
   days); the seasonal variety note gives May to October (about 184 days). The
-  core season of about 6 months was chosen, rounded to 180 days. It fits an
+  core season of about 6 months was chosen, rounded to 180 days. The
+  recurring period above uses early April to end of October, the main part
+  of the LWG outdoor range, leaving out the uncertain March and November
+  tails. It fits an
   established stand from the second year; in the sowing year usually only one
   cut is taken, so the value overstates the first year. Inferred planning
   value, not a direct source figure.
@@ -93,5 +103,7 @@
   210 kg N/ha up to the first cut is higher than many other "medium" crops,
   documented here as context rather than reclassified to high, since no task
   instruction asked to reconsider chives specifically.
+- Harvest window re-researched on 2026-12-03: replaced by the recurring
+  harvest period `04-01/10-31` (see `docs/harvest-window-audit.md`).
 - Public-readiness: needs review; growth duration and harvest window
   inferred; yield is now a direct DLR Rheinpfalz source figure per cut.

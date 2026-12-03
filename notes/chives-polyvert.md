@@ -13,7 +13,9 @@
 - Growth duration: about 6-8 weeks from sowing to first cut
   ([GemüseProfi](https://gemueseprofi.de/schnittlauch)); planning value 49
   days.
-- Harvest window: 180 days, the cutting period per season (May to October).
+- Recurring harvest period (perennial): May to October (`05-01/10-31`) from
+  the variety source; harvest window in days left open, as for the general
+  crop.
 - Propagation duration: not applicable; direct sown.
 
 ## Sowing & Planting
@@ -57,10 +59,10 @@
   row as an approximate figure; `Polyvert`'s 20 x 20 cm matches directly.
 - Sowing depth: general note gives about 0.5-1 cm; `Polyvert`'s 0.5 cm sits at
   the shallow end of that range, kept as the variety-specific value.
-- Harvest window: general 180 days, `Polyvert` 180 days. The source gives May
-  to October cutting (about 184 days), which matches the general value; the
-  match is documented as an intentional agreement of the general planning
-  value with the variety source, not as independent confirmation.
+- Recurring harvest period: general `04-01/10-31` (LWG outdoor range),
+  `Polyvert` `05-01/10-31` from the variety source (May to October cutting).
+  The variety value is a sourced, slightly narrower season, not a different
+  growth habit.
 - Yield: no `Polyvert`-specific figure was found; the general crop's
   3.0 kg/m² per-cut value is intentionally reused. No reliable
   variety-specific yield source found; the general crop planning value was
@@ -84,10 +86,11 @@
   [GemüseProfi](https://gemueseprofi.de/schnittlauch)). This is a variety-level
   refinement of the general crop's inferred 63-day value; documented as
   inferred, not a direct single-figure source value.
-- Harvest window: 180 days, defined as the cutting period of one season (as
-  in `chives.md`, not a single harvest). Source basis:
+- Recurring harvest period `05-01/10-31` (replaces the former 180-day
+  harvest window, which treated one season of cutting as one planting's
+  window). Source basis:
   [GemüseProfi](https://gemueseprofi.de/schnittlauch) states harvest May to
-  October, about 184 days; rounded to 180 days. Fits an established stand;
+  October, May to October. Fits an established stand;
   in the sowing year the first cut comes after about 49 days and usually only
   one cut is taken, so the value overstates year one. Inferred planning value.
 - Propagation duration: left empty; direct sown.

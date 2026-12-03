@@ -54,7 +54,7 @@ value for almost every field below. Consequences for notes and sync:
 |---|---|---|
 | Cultivation variants | `cultivation_types` | `direct_sowing`, `pre_cultivation`. |
 | Growth duration | `growth_duration_days` | Use concrete variety values whenever possible; avoid falsely precise general values. |
-| Harvest window | `harvest_duration_days` | Required for useful calendar planning on varieties whenever a plausible value can be documented. |
+| Harvest window | `harvest_duration_days` | Days one planting stays harvestable, from first to last harvest of acceptable quality. **Not** the calendar harvest season from catalogues; see "Harvest Window Means One Planting" in `docs/rules/crop-research.md`. Required for useful calendar planning on varieties whenever a plausible value can be documented. |
 | Transplant duration | `propagation_duration_days` | Use whole days; document range-to-value decisions. |
 | Recurring harvest window (perennials) | `annual_harvest_window` | One inclusive window as `MM-DD/MM-DD`, e.g. `05-01/06-20` for asparagus. Only for perennials harvested every year. |
 | Years to first harvest (perennials) | `first_harvest_delay_years` | Whole calendar years after planting before the first harvest; `0` means the planting year. |

@@ -84,6 +84,10 @@ that as a general statement instead of a list entry.
 
 ## Harvest & Use
 - Harvest timing or harvest criterion
+- Harvest window of one planting: from first harvest until quality drops (for
+  example before roots turn woody), with the harvest logic (single harvest,
+  repeated picking, repeated cutting, field storage). Not the calendar
+  harvest season from a catalogue.
 - Perennials: recurring harvest period (for example early May to mid-June) and
   years from planting to the first harvest
 - Usual harvest unit: kg, pieces, or bunches; average piece or bunch weight
