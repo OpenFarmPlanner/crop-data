@@ -49,6 +49,9 @@
 - Germination time: 5-15 days
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (row for cucumber).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau -
+  Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -189,6 +192,7 @@ Bad neighbours:
   harvest types within the same species.
 
 ## Sources
+- [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
@@ -230,6 +234,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review; growth duration rests on a single regional
   source; harvest duration is an inferred planning value; nutrient demand and
   thousand kernel weight are cross-crop reuses.

@@ -34,6 +34,10 @@
 - Germination time: 7-14 days
 - Light requirement: light germinator (`Lichtkeimer`); seed is covered
   only lightly (0-0.5 cm).
+- Source conflict: the [Sativa Rheinau -
+  Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
+  sheet calls head lettuce a dark germinator (`Dunkelkeimer`) sown about 1 cm
+  deep. The light-germinator entry above is kept; the conflict is open.
 - Germination is inhibited at high temperatures: no germination above
   about 18 °C. Summer sowings therefore need cool, shaded conditions.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf).
@@ -217,6 +221,7 @@ Bad neighbours:
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Grüner Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/)
 - [Das Grüne Archiv - Kopfsalat](https://www.gruenes-archiv.de/kopfsalat-aussaat-pflege-sorten/)

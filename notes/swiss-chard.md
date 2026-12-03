@@ -41,6 +41,9 @@
 - Source conflict: this note earlier gave about 4-10 days at 14-18 °C
   soil temperature without a recorded source. The ProSpecieRara values
   are used because they are traceable.
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2 cm deep
+  ([Sativa Rheinau -
+  Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -162,6 +165,7 @@ Bad neighbours:
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [Gartenberatung - Kultur- und Anzuchtdaten Mangold](https://www.gartenberatung.de/gemuese/blattgemuese/Kultur-Anzuchtdaten-Mangold.htm)
 - [Plantura - Mangold anbauen](https://www.plantura.garden/gemuese/mangold/mangold-anbauen)
@@ -195,6 +199,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review; type-split question is open; yield is an
   uncertain derived value; sowing depth and nutrient demand are now decided
   with sources.

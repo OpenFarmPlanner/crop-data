@@ -40,6 +40,9 @@
 - Germination time: 10-15 days
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (row for tomato; applies to all tomato types).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau -
+  Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -179,6 +182,7 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [Sativa Rheinau - Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
 - [Hortipendium - Tomate (Erwerbsanbau)](https://www.hortipendium.de/Tomate_Erwerbsanbau)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [ReinSaat - Tomatoes/Paradeiser category page](https://www.reinsaat.at/shop/EN/tomaten_paradeiser/)
@@ -218,4 +222,6 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: ready

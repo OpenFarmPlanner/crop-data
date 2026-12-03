@@ -13,6 +13,9 @@
 - Optimal germination temperature: 15-25 °C; minimum: 6 °C
 - Germination time: 21-28 days (slow); seed loses viability quickly
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2 cm deep
+  ([Sativa Rheinau -
+  Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade, from [NaturaDB - Echter
@@ -75,6 +78,7 @@ Bad neighbours:
   soils or a hard frozen ground shorten it.
 
 ## Sources
+- [Sativa Rheinau - Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Echter Pastinak](https://www.naturadb.de/pflanzen/pastinaca-sativa/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
@@ -94,4 +98,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review (partial note).

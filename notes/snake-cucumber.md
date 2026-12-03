@@ -62,6 +62,9 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Gurke`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau -
+  Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -210,6 +213,7 @@ Bad neighbours:
   90-100 days.
 
 ## Sources
+- [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
@@ -246,6 +250,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review; wider spacing conflict remains open (a
   planning-value compromise is now set); calendar values, yield, spacing and
   thousand kernel weight are documented planning values above.

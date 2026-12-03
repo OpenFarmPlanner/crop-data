@@ -38,6 +38,9 @@
 - Source conflict: this note earlier gave about 10-20 days at 16-20 °C
   without a recorded source. Both agree on a slow start; the
   ProSpecieRara values are used because they are traceable.
+- Light requirement: dark germinator (`Dunkelkeimer`), sown 1-2 cm deep
+  ([Sativa Rheinau -
+  Lauch](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lauch.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -173,6 +176,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [Sativa Rheinau - Lauch](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lauch.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Hortipendium - Porree (Erwerbsanbau)](https://www.hortipendium.de/Porree_Erwerbsanbau)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
@@ -216,5 +220,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Germination light requirement added on 2026-12-03 from the Sativa Rheinau
+  culture sheet.
 - Public-readiness: needs review; calendar values are inferred compromise
   values; yield is not from a fully verified authoritative source.
