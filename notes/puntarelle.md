@@ -23,6 +23,15 @@
 - Site: sun to light shade; deep, moisture-retentive soil. Winter protection
   lets the shoot harvest continue into early spring.
 
+## Germination
+- Optimal germination temperature: 23-25 °C
+- Germination time: 8-10 days
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep.
+- Source: [Sativa Rheinau -
+  Zichoriensalate](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html),
+  the sheet for chicory salads; applied because puntarelle (`Catalogna`) is a
+  leaf chicory (`Cichorium intybus`).
+
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
@@ -41,6 +50,25 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
+
+## Companion Planting
+Evidence: from the [Sativa Rheinau -
+Zichoriensalate](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html)
+cultivation sheet (gardening guidance without reasons or trials), so the
+reason is "other". The [Bayerische Gartenakademie - Mischkulturen im
+Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove; treat these entries as
+gardening tradition. The sheet covers chicory salads in general.
+
+Good neighbours:
+- Beans (`Bohnen`): other.
+- Florence fennel (`Fenchel`): other.
+- Cabbage crops (`Kohlarten`): other.
+- Leek (`Lauch`): other.
+
+Bad neighbours:
+- none listed
 
 ## Harvest & Use
 - Cut tender leaves from about 6 weeks after sowing. The inner flowering shoots
@@ -69,6 +97,8 @@
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Zichoriensalate](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html)
 - [NaturaDB - Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
 - [Plantura - Puntarelle anbauen](https://www.plantura.garden/gemuese/puntarelle/puntarelle-anbauen)
 - [Plantura - Puntarelle Pflanzenportrait](https://www.plantura.garden/gemuese/puntarelle/puntarelle-pflanzenportrait)
@@ -83,10 +113,7 @@
   link or display language is set.
 - Harvest duration reviewed on 2026-12-03 (30 -> 14 days; see
   `docs/harvest-duration-audit.md`).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
+- Companion planting added on 2026-12-03 from the Sativa chicory sheet.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

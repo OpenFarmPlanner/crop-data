@@ -2,11 +2,18 @@
 - Zucchini (`Zucchini`, `Zucchetti`) is `Cucurbita pepo` subsp. `pepo`, picked
   repeatedly as immature fruit.
 
+## Sowing & Planting
+- Sowing depth: 2-3 cm ([Sativa Rheinau -
+  Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)).
+
 ## Germination
 - Optimal germination temperature: 20-25 °C; minimum: 10 °C
 - Germination time: 7-14 days
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Zucchetti`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2-3 cm deep
+  ([Sativa Rheinau -
+  Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade, from [NaturaDB -
@@ -69,6 +76,7 @@ Bad neighbours:
   not a range across sowings.
 
 ## Sources
+- [Sativa Rheinau - Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)
 - [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
@@ -80,7 +88,7 @@ Bad neighbours:
 - Growth duration: not yet researched.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists. Not yet researched: sowing depth, seed requirement,
+  a source exists. Not yet researched: seed requirement,
   thousand kernel weight and yield, spacing. Region-dependent sowing windows
   are out of scope.
 - Open source conflicts: none beyond those named above.

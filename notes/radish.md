@@ -18,6 +18,9 @@
 - Optimal germination temperature: 15-22 °C; minimum: 3 °C
 - Germination time: 6-12 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1-2 cm deep
+  ([Sativa Rheinau - Radies und
+  Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)).
 
 ## Site & Plant Health
 - Light: full sun, from [NaturaDB -
@@ -91,6 +94,7 @@ Bad neighbours:
   sowings, not a longer window, give a continuous supply.
 
 ## Sources
+- [Sativa Rheinau - Radies und Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)
 - [NaturaDB - Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)

@@ -23,8 +23,10 @@
 ## Germination
 - Optimal germination temperature: 18-25 °C; minimum: 8 °C
 - Germination time: 8-14 days
-- Light requirement: not stated by the source; the seed is covered only
-  thinly. Seedlings do not tolerate frost.
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2-3 cm deep
+  ([Sativa Rheinau -
+  Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)).
+  Seedlings do not tolerate frost.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (row for bush and pole beans).
 
 ## Site & Plant Health
@@ -153,6 +155,7 @@ Bad neighbours:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [Sativa Rheinau - Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
 - [NaturaDB - Buschbohnen](https://www.naturadb.de/pflanzen/phaseolus-vulgaris-var-nanus/)
 - [Hortipendium - Buschbohne](https://www.hortipendium.de/Buschbohne)
 - [pflanzen-deutschland - Phaseolus vulgaris](https://www.pflanzen-deutschland.de/Phaseolus_vulgaris.html)

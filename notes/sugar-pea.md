@@ -25,6 +25,9 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Erbse/Kefe`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2-3 cm deep
+  ([Sativa Rheinau - Erbsen und
+  Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -123,6 +126,7 @@ Bad neighbours:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [Sativa Rheinau - Erbsen und Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)

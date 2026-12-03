@@ -5,6 +5,8 @@
   Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
 ## Sowing & Planting
+- Sowing depth: about 1 cm ([Sativa Rheinau -
+  Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)).
 - Spacing: about 35 cm between rows and 35 cm within the row ([Biogemüse
   Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
@@ -13,6 +15,9 @@
 - Optimal germination temperature: 18-22 °C; minimum: 8 °C
 - Germination time: 6-12 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Blumenkohl und Brokkoli`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau -
+  Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)).
 
 ## Site & Plant Health
 - Light: full sun, from [NaturaDB -
@@ -42,6 +47,27 @@
   a break of 3. The longer, explicit break is used; the wording conflict is
   documented here. After clubroot, at least 7 years.
 
+## Companion Planting
+Evidence: from the [Sativa Rheinau -
+Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
+cultivation sheet (gardening guidance without reasons or trials), so the
+reason is "other" unless stated. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove; treat these entries as
+gardening tradition.
+
+Good neighbours:
+- Celery or celeriac (`Sellerie`): other.
+- Potato (`Kartoffel`): other.
+- Lettuce (`Salat`): other.
+- Tomato: other.
+- Eggplant (`Aubergine`): other.
+
+Bad neighbours:
+- Onion (`Zwiebel`): other.
+- Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets. The sheet phrases this warning for broccoli, apparently a copy slip on the cauliflower sheet.
+
 ## Harvest & Use
 - Harvest duration: 14 days per planting. Curds of one planting mature
   unevenly, so fresh-market stands are cut in several passes; for processing,
@@ -59,6 +85,8 @@
   Processing stands cleared in one or two passes are shorter.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
@@ -70,13 +98,11 @@
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: sowing depth, seed
+  a source exists, spacing. Not yet researched: seed
   requirement, thousand kernel weight and yield. Region-dependent sowing
   windows are out of scope.
 - Open source conflicts: none beyond those named above.
-- Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
-  and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
-  the broad group to this crop would be a silent mapping, so it is left open.
+- Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

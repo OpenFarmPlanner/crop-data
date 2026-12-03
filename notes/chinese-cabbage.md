@@ -70,6 +70,8 @@ Bad neighbours:
 - Leek (`Lauch`): other; DLR row.
 
 ## Sowing & Planting
+- Sowing depth: about 2 cm ([Sativa Rheinau -
+  Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)).
 - Spacing: about 40 cm between rows and 40 cm within the row ([Biogemüse
   Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
@@ -97,7 +99,7 @@ Bad neighbours:
 - Germination: not covered by the sources used; left open.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: sowing depth, seed
+  a source exists, spacing. Not yet researched: seed
   requirement, thousand kernel weight and yield. Region-dependent sowing
   windows are out of scope.
 - Open source conflicts: none beyond those named above.

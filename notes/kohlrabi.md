@@ -38,6 +38,9 @@
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf). The minimum is higher than the 8 °C the same
   table gives for head cabbage; the source value is kept as given and not
   explained further.
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1-2 cm deep
+  ([Sativa Rheinau -
+  Kohlrabi](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -136,6 +139,7 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [Sativa Rheinau - Kohlrabi](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)

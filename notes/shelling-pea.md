@@ -33,6 +33,9 @@
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (row for pea and snow pea; direct sowing). Wrinkled-seed
   `Markerbse` types need warmer soil than this minimum (see `Sowing &
   Planting`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2-3 cm deep
+  ([Sativa Rheinau - Erbsen und
+  Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)).
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -139,6 +142,7 @@ Bad neighbours:
   falsely precise general figure.
 
 ## Sources
+- [Sativa Rheinau - Erbsen und Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)
 - [Samen.de - Markerbsen im Jahresverlauf: Aussaat- und Erntekalender](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html)
