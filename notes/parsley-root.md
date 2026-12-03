@@ -72,6 +72,25 @@
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
 
+## Companion Planting
+Evidence: from the [BUND - Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, row `Petersilie` (gardening experience without reasons), so
+the reason is "other". The table does not say which parsley; it is applied to
+all parsley crops in this repository because they are one species
+(`Petroselinum crispum`). The [Bayerische Gartenakademie - Mischkulturen im
+Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that neighbour effects are hard to prove.
+
+Good neighbours:
+- Tomato: other; both rows.
+- Radish (`Radieschen`, `Rettich`): other; both rows.
+- Strawberry (`Erdbeere`): other; both rows.
+
+Bad neighbours:
+- Head lettuce (`Kopfsalat`): other; both rows.
+
 ## Harvest & Use
 - Harvest from about October to December when roots are fully developed; roots
   are frost-hardy and may be lifted as needed (field storage) or lifted before
@@ -122,6 +141,8 @@
   Wikipedia gives 15-20 days.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie)
@@ -148,8 +169,7 @@
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from the BUND `Petersilie` row, applied by species.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

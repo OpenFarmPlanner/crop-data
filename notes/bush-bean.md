@@ -81,6 +81,11 @@ Good neighbours:
 - Leaf lettuce (`Pflücksalat`): other; both rows.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open, see
   `Research Status`.
+- Summer savory (`Bohnenkraut`): repels or lures away pests; the [Sativa
+  Rheinau -
+  Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
+  sheet says it promotes beans and counters the black bean aphid (gardening
+  guidance, not trial evidence).
 
 Bad neighbours:
 - Leek (`Lauch`, `Porree`): other; both rows.

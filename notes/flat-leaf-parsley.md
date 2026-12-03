@@ -90,6 +90,25 @@
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
 
+## Companion Planting
+Evidence: from the [BUND - Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, row `Petersilie` (gardening experience without reasons), so
+the reason is "other". The table does not say which parsley; it is applied to
+all parsley crops in this repository because they are one species
+(`Petroselinum crispum`). The [Bayerische Gartenakademie - Mischkulturen im
+Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that neighbour effects are hard to prove.
+
+Good neighbours:
+- Tomato: other; both rows.
+- Radish (`Radieschen`, `Rettich`): other; both rows.
+- Strawberry (`Erdbeere`): other; both rows.
+
+Bad neighbours:
+- Head lettuce (`Kopfsalat`): other; both rows.
+
 ## Harvest & Use
 - Cut the leaves and stalks by hand or machine; the first cut comes about
   80-92 days after direct sowing, follow-up cuts about 5 weeks later for the
@@ -232,6 +251,8 @@
 - Crop family: Apiaceae (all sources).
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/)
 - [GRAB 2019 - Persil plat et frisé, essai variétal sous abris (organic field trial)](https://www.grab.fr/wp-content/uploads/2020/02/5-compte-rendu-vari%C3%A9t%C3%A9s-persil-plat-et-fris%C3%A9-abris-GRAB-2019.pdf)
@@ -276,9 +297,7 @@
   partly modelled.
 - Germination added on 2026-12-03; temperature values taken from the
   root-parsley row by species identity.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it. Both tables list `Petersilie` without
-  saying which parsley; see `notes/head-lettuce.md`.
+- Companion planting added on 2026-12-03 from the BUND `Petersilie` row, applied by species.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

@@ -56,6 +56,22 @@
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
 
+## Companion Planting
+Evidence: the [Sativa Rheinau -
+Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
+sheet states that summer savory promotes the growth of beans and counters
+the black bean aphid. This is gardening guidance, not a trial result; the
+[Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove.
+
+Good neighbours:
+- Bush bean (`Buschbohne`): repels or lures away pests (black bean aphid, per
+  the source); also traditionally grown next to broad beans (see `Notes`).
+
+Bad neighbours:
+- none listed
+
 ## Harvest & Use
 - Harvest from about July to September, cutting shoots and leaves as needed;
   cutting before flowering gives the best aroma.
@@ -119,6 +135,8 @@
   was found.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
 - [NaturaDB - Echtes Bohnenkraut](https://www.naturadb.de/pflanzen/satureja-hortensis/)
 - [kraeuter-buch.de - Bohnenkraut (Satureja spec.)](https://www.kraeuter-buch.de/kraeuter/Bohnenkraut.html)
 - [GartenVielfalt - Satureja hortensis, Sommer-Bohnenkraut](https://www.garten-vielfalt.de/de-de/gartenwelt/pflanzeninfothek/pflanzen/1313/satureja-hortensis)
@@ -144,8 +162,7 @@
   remain open; no source with a usable figure was found for either.
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from the Sativa bush-bean sheet.
 - Germination: light requirement documented in `Planning Value Derivations`
   (light germinator per most seed suppliers); germination temperature and time
   are still open (the ProSpecieRara table has no row for this crop).
