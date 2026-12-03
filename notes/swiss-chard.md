@@ -49,7 +49,10 @@
   the subsoil and bridge dry spells of several weeks ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: not hardy; semi-hardy, tolerating only light frost
+  ([Purdue Extension - Indiana Vegetable Planting Calendar
+  (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)).
+  Garden sources report regrowth in spring after milder winters.
 - Pests and diseases: the [Hortipendium - Mangold
   Erwerbsanbau](https://www.hortipendium.de/Mangold_Erwerbsanbau) page names
   Cercospora leaf spot (`Cercospora beticola`), downy mildew, and bacterial
@@ -157,6 +160,7 @@ Bad neighbours:
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [Gartenberatung - Kultur- und Anzuchtdaten Mangold](https://www.gartenberatung.de/gemuese/blattgemuese/Kultur-Anzuchtdaten-Mangold.htm)
 - [Plantura - Mangold anbauen](https://www.plantura.garden/gemuese/mangold/mangold-anbauen)
 - [Kiepenkerl - Mangold Kulturanleitung](https://www.kiepenkerl.de/kulturanleitungen/mangold/)

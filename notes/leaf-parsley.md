@@ -56,8 +56,9 @@
 - Water need: medium, from [NaturaDB -
   Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/)
   (`frisch`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy ([Gartenakademie Rheinland-Pfalz -
+  Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases: the [Hortipendium - Petersilie
   Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau) page
   names powdery and downy mildew, Septoria leaf spot, and Sclerotinia. Listed
@@ -76,6 +77,25 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
+
+## Companion Planting
+Evidence: from the [BUND - Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, row `Petersilie` (gardening experience without reasons), so
+the reason is "other". The table does not say which parsley; it is applied to
+all parsley crops in this repository because they are one species
+(`Petroselinum crispum`). The [Bayerische Gartenakademie - Mischkulturen im
+Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that neighbour effects are hard to prove.
+
+Good neighbours:
+- Tomato: other; both rows.
+- Radish (`Radieschen`, `Rettich`): other; both rows.
+- Strawberry (`Erdbeere`): other; both rows.
+
+Bad neighbours:
+- Head lettuce (`Kopfsalat`): other; both rows.
 
 ## Harvest & Use
 - Cut leaves once the plant is well established, always leaving the growing
@@ -167,6 +187,9 @@
   batch were decided.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau)
 - [Hortipendium - Petersilie im Hausgarten](https://www.hortipendium.de/Petersilie_im_Hausgarten)
@@ -191,9 +214,7 @@
   separate Kulturen. Root parsley is explicitly out of scope for this note.
 - Germination added on 2026-12-03; temperature values taken from the
   root-parsley row by species identity.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it. Both tables list `Petersilie` without
-  saying which parsley; see `notes/head-lettuce.md`.
+- Companion planting added on 2026-12-03 from the BUND `Petersilie` row, applied by species.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

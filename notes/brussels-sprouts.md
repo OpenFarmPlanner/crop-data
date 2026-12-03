@@ -33,14 +33,18 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Rosenkohl`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1-2 cm deep
+  ([Sativa Rheinau -
+  Rosenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
   Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
   profile; applies to the species as a whole) (`frisch`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy, down to about -10 °C ([Gartenakademie
+  Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases named elsewhere in this note: aphids, cabbage fly,
   cabbage white, clubroot. Structured catalogue links wait for crop-data issue
   #8.
@@ -58,6 +62,28 @@
   sheet also says crucifers should be grown only every 4 years, which would be
   a break of 3. The longer, explicit break is used; the wording conflict is
   documented here. After clubroot, at least 7 years.
+
+## Companion Planting
+Evidence: from the [Sativa Rheinau -
+Rosenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
+cultivation sheet (gardening guidance without reasons or trials), so the
+reason is "other" unless stated. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove; treat these entries as
+gardening tradition.
+
+Good neighbours:
+- Celery or celeriac (`Sellerie`): other.
+- Spinach (`Spinat`): other.
+- Sweet pepper (`Paprika`): other.
+- Beans (`Bohnen`): other.
+- Potato (`Kartoffel`): other.
+- Eggplant (`Aubergine`): other.
+
+Bad neighbours:
+- Onion (`Zwiebel`): other.
+- Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
 
 ## Harvest & Use
 - Harvest sprouts progressively from the bottom of the stem upward as they
@@ -111,6 +137,9 @@
   range for Brussels sprouts; not previously stated in this note.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Rosenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Wurzelwerk - Rosenkohl pflanzen](https://www.wurzelwerk.net/gemuesegarten/gemueseportraits/rosenkohl/)
 - [Land-Wissen - Rosenkohl](https://www.landservice.de/regionale-lebensmittel/gemuese/rosenkohl)
@@ -131,9 +160,7 @@
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
-- Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
-  and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
-  the broad group to this crop would be a silent mapping, so it is left open.
+- Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

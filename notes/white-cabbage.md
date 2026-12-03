@@ -26,13 +26,18 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Kopfkohl (Rot, Weiss, Wirz)`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1-2 cm deep
+  ([Sativa Rheinau - Weiss- und
+  Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
   Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
   profile; applies to the species as a whole) (`frisch`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: not hardy; late cabbage tolerates light frost to about -4
+  °C ([Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases named elsewhere in this note: aphids, cabbage fly,
   cabbage white, clubroot. Structured catalogue links wait for crop-data issue
   #8.
@@ -50,6 +55,31 @@
   sheet also says crucifers should be grown only every 4 years, which would be
   a break of 3. The longer, explicit break is used; the wording conflict is
   documented here. After clubroot, at least 7 years.
+
+## Companion Planting
+Evidence: from the [Sativa Rheinau - Weiss- und
+Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+cultivation sheet (gardening guidance without reasons or trials), so the
+reason is "other" unless stated. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove; treat these entries as
+gardening tradition.
+
+Good neighbours:
+- Tomato: other.
+- Celery or celeriac (`Sellerie`): other.
+- Pea (`Erbse`): other.
+- Cucumber (`Gurke`): other.
+- Lettuce (`Salat`): other.
+- Beans (`Bohnen`): other.
+- Swiss chard (`Mangold`): other.
+- Large radish (`Rettich`): other.
+
+Bad neighbours:
+- Onion (`Zwiebel`): other.
+- Garlic (`Knoblauch`): other.
+- Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
 
 ## Harvest & Use
 - Cut heads when firm. Storage types are harvested in a short autumn window
@@ -77,6 +107,9 @@
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Weiss- und Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Gartenjournal - Weißkohl anbauen](https://www.gartenjournal.net/weisskohl-anbauen)
 - [Plantura - Weißkohl pflanzen](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)
@@ -92,9 +125,7 @@
 - Harvest duration reviewed on 2026-12-03 (45 -> 21 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
-- Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
-  and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
-  the broad group to this crop would be a silent mapping, so it is left open.
+- Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

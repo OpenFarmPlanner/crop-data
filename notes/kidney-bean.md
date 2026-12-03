@@ -25,6 +25,9 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Busch- und Stangenbohne`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 2-3 cm deep
+  ([Sativa Rheinau - Stangen- und
+  Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -51,6 +54,31 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
+
+## Companion Planting
+Evidence: from the [Sativa Rheinau - Stangen- und
+Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)
+cultivation sheet (gardening guidance without reasons or trials), so the
+reason is "other". The [Bayerische Gartenakademie - Mischkulturen im
+Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove; treat these entries as
+gardening tradition. The bush-bean sheet ([Sativa Rheinau -
+Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html))
+gives the same lists, so they are applied to kidney beans as `Phaseolus
+vulgaris` dry beans.
+
+Good neighbours:
+- Cucumber (`Gurke`): other.
+- Cabbage crops (`Kohlarten`): other.
+- Lettuce (`Salate`): other.
+- Tomato: other.
+
+Bad neighbours:
+- Pea (`Erbse`): other.
+- Florence fennel (`Fenchel`): other.
+- Leek (`Lauch`): other.
+- Onion (`Zwiebel`): other.
 
 ## Harvest & Use
 - Leave pods on the plant until they are brown and dry, then thresh out the
@@ -84,6 +112,8 @@
 - Propagation duration: left empty. Kidney beans are direct sown.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Stangen- und Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)
 - [Hortipendium - Bohnen Erwerbsanbau](https://www.hortipendium.de/Bohnen_Erwerbsanbau)
 - [Der kleine Garten - Kidneybohnen anbauen](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/huelsenfruechte/kidneybohnen-anbauen.html)
 - [Plantura - Bohnen ernten](https://www.plantura.garden/gemuese/bohnen/bohnen-ernten)
@@ -98,8 +128,7 @@
 - Harvest duration reviewed on 2026-12-03 (60 -> 14 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from the Sativa bean sheets.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

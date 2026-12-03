@@ -3,11 +3,18 @@
   hand as unripe cobs at milk ripeness
   ([Hortipendium](https://www.hortipendium.de/Zuckermais_Erwerbsanbau)).
 
+## Sowing & Planting
+- Sowing depth: 3-4 cm ([Sativa Rheinau -
+  Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)).
+
 ## Germination
 - Optimal germination temperature: 18-20 °C; minimum: 10 °C
 - Germination time: 14-21 days
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Mais`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 3-4 cm deep
+  ([Sativa Rheinau -
+  Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)).
 
 ## Site & Plant Health
 - Light: full sun, from [NaturaDB -
@@ -72,6 +79,7 @@ Bad neighbours:
   of one planting. Extra-sweet hybrids keep their quality somewhat longer.
 
 ## Sources
+- [Sativa Rheinau - Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)
 - [NaturaDB - Mais](https://www.naturadb.de/pflanzen/zea-mays/)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Zuckermais Erwerbsanbau](https://www.hortipendium.de/Zuckermais_Erwerbsanbau)
@@ -83,7 +91,7 @@ Bad neighbours:
 - Growth duration: not yet researched.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists. Not yet researched: sowing depth, seed requirement,
+  a source exists. Not yet researched: seed requirement,
   thousand kernel weight and yield, spacing. Region-dependent sowing windows
   are out of scope.
 - Open source conflicts: none beyond those named above.

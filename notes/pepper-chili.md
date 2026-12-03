@@ -64,11 +64,17 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Paprika, Chili`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau - Paprika und
+  Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: open; no class is given. The [Bingenheimer Saatgut
+  Gemüsebauportal -
+  Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika) page asks
+  for even watering over the whole surface and names scarce or uneven watering
+  as a cause of blossom-end rot.
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
@@ -89,6 +95,26 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
+
+## Companion Planting
+Evidence: from the [Sativa Rheinau - Paprika und
+Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
+cultivation sheet (gardening guidance without reasons or trials), so the
+reason is "other". The [Bayerische Gartenakademie - Mischkulturen im
+Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove; treat these entries as
+gardening tradition. The sheet covers sweet and hot peppers (`Paprika und
+Peperoni`).
+
+Good neighbours:
+- Cabbage (`Kohl`): other.
+- Cucumber (`Gurke`): other.
+
+Bad neighbours:
+- Eggplant (`Aubergine`): other.
+- Tomato: other.
+- Potato (`Kartoffel`): other.
 
 ## Harvest & Use
 - Harvest from summer into late autumn as pods ripen; pungency and color
@@ -179,6 +205,9 @@
   with variety-specific figures where available.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
+- [Bingenheimer Saatgut Gemüsebauportal - Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
 - [Hortipendium - Chili](https://www.hortipendium.de/Chili)
 - [SRF Kassensturz - Peperoni, Paprika, Peperoncini und Chili](https://www.srf.ch/sendungen/kassensturz-espresso/services/espresso-aha/schlauer-i-d-wuche-peperoni-paprika-peperoncini-und-chili-was-ist-was)
 - [magicgardenseeds.de - Chili-Aussaat](https://www.magicgardenseeds.de/Chili-Aussaat)
@@ -212,8 +241,7 @@
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from the Sativa pepper sheet.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

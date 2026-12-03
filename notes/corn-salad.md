@@ -36,14 +36,18 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Nüsslisalat, Feldsalat`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau -
+  Nüsslisalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/nuesslisalatfeldsalatackersalat.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
   Feldsalat](https://www.naturadb.de/pflanzen/valerianella-locusta/) (`frisch
   bis trocken`). The source range spans two classes; the middle class is used.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy ([Gartenakademie Rheinland-Pfalz -
+  Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases: the [Hortipendium - Feldsalat
   Erwerbsanbau](https://www.hortipendium.de/Feldsalat_Erwerbsanbau) page names
   grey mould (Botrytis) and bacterial diseases. Listed as named by the source;
@@ -62,6 +66,24 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
+
+## Companion Planting
+Evidence: from the [Sativa Rheinau -
+Nüsslisalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/nuesslisalatfeldsalatackersalat.html)
+cultivation sheet (gardening guidance without reasons or trials), so the
+reason is "other". The [Bayerische Gartenakademie - Mischkulturen im
+Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove; treat these entries as
+gardening tradition.
+
+Good neighbours:
+- Leek (`Lauch`), as an undersown crop: other.
+- Winter onion (`Winterzwiebel`), as an undersown crop: other.
+- Strawberry (`Erdbeere`), as an undersown crop: other.
+
+Bad neighbours:
+- none listed
 
 ## Harvest & Use
 - Harvest whole rosettes once filled; frost-tolerant varieties can be
@@ -145,6 +167,9 @@
   "low" classification; documented as a deliberate change, not a silent one.
 
 ## Sources
+- [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Sativa Rheinau - Nüsslisalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/nuesslisalatfeldsalatackersalat.html)
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Feldsalat](https://www.naturadb.de/pflanzen/valerianella-locusta/)
 - [Hortipendium - Feldsalat Erwerbsanbau](https://www.hortipendium.de/Feldsalat_Erwerbsanbau)
 - [Hortipendium - Feldsalat](https://hortipendium.de/Feldsalat)
@@ -173,8 +198,7 @@
 - Harvest duration reviewed on 2026-12-03 (60 -> 30 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from the Sativa corn salad sheet (undersowing partners only).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

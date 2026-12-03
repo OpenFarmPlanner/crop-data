@@ -24,7 +24,13 @@
   the subsoil and bridge dry spells of several weeks ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: hardy for late carrots, which can stay in the ground over
+  winter ([Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse-
+  und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=));
+  early carrots are only semi-hardy, tolerating light frost ([Purdue Extension
+  - Indiana Vegetable Planting Calendar
+  (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)).
 - Pests and diseases: the [Hortipendium - Möhren
   Erwerbsanbau](https://www.hortipendium.de/Möhren_Erwerbsanbau) page names
   carrot fly (`Psila rosae`), Alternaria leaf blight, powdery mildew, and
@@ -88,6 +94,8 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
+- [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)
 - [Hortipendium - Möhren Erwerbsanbau](https://www.hortipendium.de/Möhren_Erwerbsanbau)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)

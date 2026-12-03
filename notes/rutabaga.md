@@ -26,8 +26,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Kohlrübe](https://www.naturadb.de/pflanzen/brassica-napus-subsp-rapifera/)
+  (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: cabbage fly, clubroot, flea
   beetles. Structured catalogue links wait for crop-data issue #8.
@@ -107,6 +108,7 @@
   (350-400 seeds per gram, cross-checking to about 2.5-2.9 g).
 
 ## Sources
+- [NaturaDB - Kohlrübe](https://www.naturadb.de/pflanzen/brassica-napus-subsp-rapifera/)
 - [Bio-Gärtner - Steckrübe](https://www.bio-gaertner.de/Pflanzen/Steckruebe)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [nutzpflanzenvielfalt.de - Steckrübe, Kohlrübe](https://www.nutzpflanzenvielfalt.de/steckr%C3%BCbe)

@@ -7,11 +7,24 @@
   days in a market-garden table ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Germination
+- Optimal germination temperature: 18-22 °C
+- Germination time: 4-6 days
+- Light requirement: dark germinator (`Dunkelkeimer`); the source states this
+  for cabbage in general and gives a sowing depth of about 2 cm.
+- Source: [Sativa Rheinau -
+  Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html).
+
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
-- Winter hardiness: open; no explicit statement found.
+- Light: full sun, from [NaturaDB -
+  Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
+  (`Sonne`).
+- Water need: medium, from [NaturaDB -
+  Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
+  (`frisch`).
+- Winter hardiness: not hardy; tolerates light frost to about -4 °C
+  ([Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
 
@@ -57,6 +70,8 @@ Bad neighbours:
 - Leek (`Lauch`): other; DLR row.
 
 ## Sowing & Planting
+- Sowing depth: about 2 cm ([Sativa Rheinau -
+  Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)).
 - Spacing: about 40 cm between rows and 40 cm within the row ([Biogemüse
   Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
@@ -72,6 +87,9 @@ Bad neighbours:
   faster in warm weather. No source gives a day count.
 
 ## Sources
+- [Sativa Rheinau - Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)
+- [NaturaDB - Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Hortipendium - Chinakohl Erwerbsanbau](https://www.hortipendium.de/Chinakohl_Erwerbsanbau)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 
@@ -81,15 +99,13 @@ Bad neighbours:
 - Germination: not covered by the sources used; left open.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists, spacing. Not yet researched: sowing depth, seed
+  a source exists, spacing. Not yet researched: seed
   requirement, thousand kernel weight and yield. Region-dependent sowing
   windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from one source (DLR row
   `Chinakohl`); the other side is not recorded in partner notes because the
   BUND table has no Chinese cabbage row.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

@@ -38,6 +38,14 @@
 - Site: full sun, loose, well-drained, humus-rich soil; heavy clay or very
   sandy soils are unsuitable.
 
+## Germination
+- Optimal germination temperature: 15-20 °C
+- Germination time: 15-20 days
+- Source: [beetfreunde - Winterheckzwiebel
+  'Satschen'](https://www.beetfreunde.de/produkt/winterheckzwiebel-satschen/),
+  a seed retailer's data for a `Allium fistulosum` variety; treat as variety
+  guidance until a cultivation source confirms it.
+
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
@@ -132,6 +140,7 @@
   confirmed value; this is an open mapping question, not a resolved fact.
 
 ## Sources
+- [beetfreunde - Winterheckzwiebel 'Satschen'](https://www.beetfreunde.de/produkt/winterheckzwiebel-satschen/)
 - [NaturaDB - Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [derkleinegarten.de - Frühlingszwiebel Anbau](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/wurzelgemuese-und-zwiebelgemuese/fruehlingszwiebel.html)
@@ -157,8 +166,6 @@
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it. The BUND `Zwiebeln` row is for bulb
   onions and is not applied to spring onions.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

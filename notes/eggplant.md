@@ -27,6 +27,9 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Aubergine`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 0.5 cm deep
+  ([Sativa Rheinau -
+  Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -77,6 +80,7 @@
   general crop.
 
 ## Sources
+- [Sativa Rheinau - Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
 - [NaturaDB - Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/)
 - [Hortipendium - Aubergine](https://www.hortipendium.de/Aubergine)
 - [Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)

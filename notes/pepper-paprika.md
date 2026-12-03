@@ -49,11 +49,17 @@
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Paprika, Chili`).
+- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep
+  ([Sativa Rheinau - Paprika und
+  Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)).
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: open; no class is given. The [Bingenheimer Saatgut
+  Gemüsebauportal -
+  Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika) page asks
+  for even watering over the whole surface and names scarce or uneven watering
+  as a cause of blossom-end rot.
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
@@ -188,6 +194,8 @@ Bad neighbours:
   guidance.
 
 ## Sources
+- [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
+- [Bingenheimer Saatgut Gemüsebauportal - Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
 - [Hortipendium - Paprika Erwerbsanbau](https://www.hortipendium.de/Paprika_Erwerbsanbau)
 - [Plantura - Paprika anbauen: Aussaat, Pflege und Erntezeit](https://www.plantura.garden/gemuese/paprika/paprika-pflanzenportrait)
 - [kraut&rüben - Paprika im Freiland anbauen](https://www.krautundrueben.de/paprika-im-freiland-anbauen)
