@@ -42,8 +42,9 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB - Pak
+  Choi](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-chinensis/)
+  (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
@@ -133,6 +134,7 @@
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [NaturaDB - Pak Choi](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-chinensis/)
 - [Plantura - Pak Choi Pflanzenportrait](https://www.plantura.garden/gemuese/pak-choi/pak-choi-pflanzenportrait)
 - [Plantura - Pak-Choi-Anbau im Garten](https://www.plantura.garden/gemuese/pak-choi/pak-choi-anbauen)
 - [LWG Bayern - Pak Choi (Merkblatt 2156)](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2156_pak_choi.pdf)

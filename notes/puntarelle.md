@@ -26,8 +26,9 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
+  (leaf chicory group profile) (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases: open; not yet researched for this crop.
@@ -68,6 +69,7 @@
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [NaturaDB - Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
 - [Plantura - Puntarelle anbauen](https://www.plantura.garden/gemuese/puntarelle/puntarelle-anbauen)
 - [Plantura - Puntarelle Pflanzenportrait](https://www.plantura.garden/gemuese/puntarelle/puntarelle-pflanzenportrait)
 - [biogartenversand - Blattzichorie Catalogna Puntarelle di Galatina](https://biogartenversand.de/biosaatgut/salat/blattzichorie-catalogna-puntarelle-di-galatina)

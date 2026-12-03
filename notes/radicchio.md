@@ -29,8 +29,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
+  (leaf chicory group profile) (`frisch`).
 - Winter hardiness: hardy for suitable varieties, down to about -15 °C; 'Palla
   Rossa' types only to about -4 °C ([Gartenakademie Rheinland-Pfalz -
   Frostverträglichkeit von Gemüse- und
@@ -119,6 +120,7 @@ Bad neighbours:
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [NaturaDB - Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [meine-ernte - Radicchio](https://www.meine-ernte.de/pflanzen-a-z/gemuese/radicchio/)
 - [Plantura - Radicchio Pflanzenportrait](https://www.plantura.garden/gemuese/radicchio/radicchio-pflanzenportrait)

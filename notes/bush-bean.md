@@ -29,8 +29,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Buschbohnen](https://www.naturadb.de/pflanzen/phaseolus-vulgaris-var-nanus/)
+  (`frisch`).
 - Winter hardiness: not hardy; beans do not tolerate frost ([ProSpecieRara -
   Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
@@ -152,6 +153,7 @@ Bad neighbours:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [NaturaDB - Buschbohnen](https://www.naturadb.de/pflanzen/phaseolus-vulgaris-var-nanus/)
 - [Hortipendium - Buschbohne](https://www.hortipendium.de/Buschbohne)
 - [pflanzen-deutschland - Phaseolus vulgaris](https://www.pflanzen-deutschland.de/Phaseolus_vulgaris.html)
 - [LWG Bayern - Buschbohnen Infoschrift](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php)
