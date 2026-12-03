@@ -91,6 +91,8 @@ Good neighbours:
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
 - White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
   (partner side added 2026-12-03).
+- Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; both rows.
@@ -149,6 +151,7 @@ Bad neighbours:
   falsely precise general figure.
 
 ## Sources
+- [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Sativa Rheinau - Erbsen und Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)

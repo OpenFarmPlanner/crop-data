@@ -103,6 +103,8 @@ Good neighbours:
   only (partner side added 2026-12-03).
 - Cauliflower (`Karfiol`): other; Sativa Rheinau cauliflower sheet only
   (partner side added 2026-12-03).
+- Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 Bad neighbours:
 - Potato (`Kartoffel`): other; both rows.
@@ -163,6 +165,7 @@ Bad neighbours:
   commercial 5-6 plants/m².
 
 ## Sources
+- [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/)
 - [ISIP - Gemüse-Broschüre 2026, Kapitel 9 Wurzelgemüse](https://www.isip.de/resource/blob/858120/9c6e50a42b4508f871c956b0a787bf89/isip-gemuese-broschuere-2026-kapitel09-wurzelgemuese-data.pdf)

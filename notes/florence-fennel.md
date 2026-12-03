@@ -94,6 +94,10 @@ Bad neighbours:
 - Sweet pepper (`Paprika`): other; pepper row only.
 - Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
   side added 2026-12-03).
+- Coriander (`Koriander`): shares pests or diseases; Plantura coriander page
+  only (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
+
 ## Harvest & Use
 - Cut bulbs from about fist size. Early sowings are harvested before flowering;
   late sowings can be lifted with the root from October/November and tolerate
@@ -133,6 +137,7 @@ Bad neighbours:
   other varieties.
 
 ## Sources
+- [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Bayerische Gartenakademie - Bewässerung im Haus- und Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Hortipendium - Knollenfenchel im Hausgarten](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten)

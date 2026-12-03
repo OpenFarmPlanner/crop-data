@@ -103,6 +103,8 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Parsley root (`Wurzelpetersilie`): other; BUND `Petersilie` row only
   (partner side added 2026-12-03).
+- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 Bad neighbours:
 - Potato (`Kartoffel`): shares pests or diseases; both rows. Late blight
@@ -177,6 +179,7 @@ Bad neighbours:
   variety-specific figure is found.
 
 ## Sources
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Dürr Samen - Ochsenherz-Tomaten Rugantino RZ F1](https://shop.duerr-samen.de/ochsenherz-tomaten/ochsenherz-tomaten-rugantino-rz-f1.html)
 - [Saat & Gut - Ochsenherz-Tomaten Rugantino RZ F1](https://www.saat-und-gut.de/ochsenherz-tomaten-rugantino-rz-f1.html)
 - [Tomaten.de - Ochsenherztomate](https://www.tomaten.de/ochsenherztomate/)

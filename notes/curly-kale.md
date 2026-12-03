@@ -81,7 +81,8 @@ Good neighbours:
 - The DLR table lists curly kale (`Grünkohl`) with the same neighbours as Chinese cabbage ("wie Chinakohl"); see `notes/chinese-cabbage.md` for the list.
 
 Bad neighbours:
-- none listed
+- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
 - Harvest from October through winter into spring; leaves are commonly
@@ -150,6 +151,7 @@ Bad neighbours:
   value.
 
 ## Sources
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Grünkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gruenkohl.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)

@@ -95,6 +95,8 @@ Good neighbours:
 
 Bad neighbours:
 - Endive (`Endivie`): other; endive row only.
+- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
 - Harvest as soon as the bulb reaches usable size (roughly tennis-ball size
@@ -139,6 +141,7 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Kohlrabi](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)

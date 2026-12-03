@@ -92,6 +92,8 @@ Good neighbours:
 
 Bad neighbours:
 - Cucumber (`Gurke`): other; both rows.
+- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
 - Harvest duration: 7 days per sowing. Radishes turn pithy and woody soon
@@ -108,6 +110,7 @@ Bad neighbours:
   sowings, not a longer window, give a continuous supply.
 
 ## Sources
+- [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Radies und Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)

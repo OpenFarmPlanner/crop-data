@@ -79,6 +79,8 @@ Good neighbours:
 - Dill: other; DLR row; also on the BUND pea and dill rows.
 - White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
   (partner side added 2026-12-03).
+- Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
+  added 2026-12-03; retailer garden magazine, gardening tradition).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; DLR row; also on the BUND pea and tomato rows.
@@ -133,6 +135,7 @@ Bad neighbours:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Sativa Rheinau - Erbsen und Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)

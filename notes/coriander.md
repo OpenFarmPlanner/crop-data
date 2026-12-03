@@ -62,6 +62,29 @@
   Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)
   sheet gives 4-5 years without Apiaceae; the lower end is used.
 
+## Companion Planting
+Evidence: every entry comes from the [Plantura - Koriander
+pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
+page of a garden-products retailer's magazine. It gives neighbours from
+gardening experience, mostly without reasons and without trial data; the
+[Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove. Treat the entries as gardening
+tradition.
+
+Good neighbours:
+- Cucumber (`Gurke`): repels or lures away pests; coriander is said to keep
+  aphids and cabbage white butterflies away and to attract hoverflies.
+- Beetroot (`Rote Bete`): repels or lures away pests; coriander is said to
+  keep aphids and cabbage white butterflies away and to attract hoverflies.
+- Borage (`Borretsch`): repels or lures away pests; coriander is said to keep
+  aphids and cabbage white butterflies away and to attract hoverflies.
+
+Bad neighbours:
+- Carrot family (Apiaceae, for example Florence fennel, carrot and celery):
+  shares pests or diseases; pests such as carrot fly spread quickly between
+  closely planted umbellifers.
+
 ## Harvest & Use
 - Cut leaves from about 4-5 weeks after sowing, always before flowering.
   Cut-and-come-again is possible for a few weeks until the plant bolts.
@@ -107,8 +130,9 @@
 - Harvest duration re-researched on 2026-12-03 (60 -> 14 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03 (DLR coriander sheet).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from a Plantura page (retailer
+  magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
+  have no row for this crop.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
