@@ -126,5 +126,10 @@
   remain open; no source with a usable figure was found for either.
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
+- Germination: light requirement documented in `Planning Value Derivations`
+  (light germinator per most seed suppliers); germination temperature and time
+  are still open (the ProSpecieRara table has no row for this crop).
 - Public-readiness: needs review; identity assumption must be confirmed before
   any live sync. Yield and thousand kernel weight remain open.

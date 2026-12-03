@@ -20,6 +20,13 @@
 - Site: full sun, nutrient-rich soil, firm seedbed. Net cover against cabbage
   fly and caterpillars.
 
+## Germination
+- Optimal germination temperature: 18-22 °C; minimum: 8 °C
+- Germination time: 6-12 days
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Kopfkohl (Rot, Weiss, Wirz)`).
+
 ## Harvest & Use
 - Cut heads from autumn onward as they firm up. Winter types are harvested
   gradually through the cold season and are frost-hardy.
@@ -61,4 +68,8 @@
   duration.
 - Harvest duration reviewed on 2026-12-03 (60 -> 30 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
+- Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
+  and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
+  the broad group to this crop would be a silent mapping, so it is left open.
 - Public-readiness: growth duration inferred for the autumn/winter type.

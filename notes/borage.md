@@ -19,4 +19,8 @@
 - General crop note exists: not applicable (this is the general crop note)
 - All planning values: not yet researched beyond this harvest-duration check.
 - Open source conflicts: none beyond those named above.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
+- Germination: open; no traceable source with germination temperature or time
+  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Public-readiness: needs review (partial note).

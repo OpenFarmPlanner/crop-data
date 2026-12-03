@@ -7,6 +7,33 @@
   days in a market-garden table ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Companion Planting
+Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
+Kultur verschiedener Gemüsearten im
+Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
+table (2006, gardening experience without reasons), so the reason is "other"
+throughout. The [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten,
+Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Tomato (`Tomate`): other; DLR row.
+- Pole bean (`Stangenbohne`): other; DLR row.
+- Spinach (`Spinat`): other; DLR row.
+- Celery or celeriac (`Sellerie`): other; DLR row.
+- Radish (`Radieschen`, `Rettich`): other; DLR row.
+- Lettuce (`Salat`): other; DLR row.
+- Pea (`Erbse`): other; DLR row.
+
+Bad neighbours:
+- Garlic (`Knoblauch`): other; DLR row.
+- Potato (`Kartoffel`): other; DLR row.
+- Cabbage crops (`Kohl`): other; DLR row; shared pests and diseases of Brassicaceae are a likely reason, but the source gives none.
+- Onion (`Zwiebel`): other; DLR row.
+- Leek (`Lauch`): other; DLR row.
+
 ## Harvest & Use
 - Harvest duration: 14 days per planting (see derivations).
 - Before harvest, check head weight, pests and internal tipburn in the stand.
@@ -29,4 +56,9 @@
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
+- Companion planting added on 2026-12-03 from one source (DLR row
+  `Chinakohl`); the other side is not recorded in partner notes because the
+  BUND table has no Chinese cabbage row.
+- Germination: open; no traceable source with germination temperature or time
+  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Public-readiness: needs review (partial note).

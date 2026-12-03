@@ -42,6 +42,36 @@
   benefiting from compost or well-rotted manure worked in before planting;
   matches the general warmth/nutrient needs of `Pfefferoni` and `Chili`.
 
+## Germination
+- Optimal germination temperature: 25-28 °C; minimum: 16 °C
+- Germination time: 10-20 days
+- Young plants should never be exposed to less than about 10 °C.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Paprika, Chili`).
+
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Strawberry (`Erdbeere`): other; Paprika row only.
+- Cucumber (`Gurke`): other; Paprika row only.
+- Leek (`Lauch`, `Porree`): other; Paprika row only.
+- Carrot (`Möhre`, `Karotte`): other; Paprika row only.
+- Onion (`Zwiebel`): other; Paprika row only.
+
+Bad neighbours:
+- Endive (`Endivie`): other; Endivien row only.
+- Florence fennel (`Fenchel`): other; Paprika row only.
+
 ## Harvest & Use
 - Harvest from August into October depending on variety and fruit type
   ([Plantura - Paprika](https://www.plantura.garden/gemuese/paprika/paprika-pflanzenportrait)).
@@ -162,6 +192,9 @@
 - Yield and spacing values researched on: 2026-09-22
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Companion mapping notes: The table says `Paprika`; it is applied to sweet
+  pepper only, not to chili or Pfefferoni.
+- Germination and companion planting added on 2026-12-03.
 - Public-readiness: needs review (calendar values inferred; identity/
   crop-species link is a known open question shared with `Pfefferoni` and
   `Chili`).

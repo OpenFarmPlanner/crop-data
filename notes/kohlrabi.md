@@ -136,7 +136,7 @@ Bad neighbours:
 - Companion mapping questions: the kohlrabi row lists no bad
   neighbours, but the BUND cabbage-crop row lists other cabbage crops
   as bad. Whether that covers kohlrabi is open; kohlrabi and the other
-  cabbages are Brassicaceae, so rotation already keeps them apart. The
-  other side is not yet recorded for endive and pumpkin.
+  cabbages are Brassicaceae, so rotation already keeps them apart. The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: needs review (calendar values inferred; yield and
   thousand kernel weight now source-backed; no live sync performed).

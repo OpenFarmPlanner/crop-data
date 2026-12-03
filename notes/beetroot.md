@@ -48,6 +48,7 @@ Good neighbours:
 - Leaf lettuce (`Pflücksalat`): other; both rows.
 - Strawberry (`Erdbeere`): other; both rows.
 - Dill: other; both rows.
+- Zucchini: other; DLR zucchini row only.
 
 Bad neighbours:
 - Leek (`Lauch`, `Porree`): other; both rows.
@@ -118,6 +119,7 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Ackerhelden - Rote Bete: Anbau, Pflege, Ernte](https://ackerhelden.de/blogs/bio-garten-blog/rote-bete-anbau-pflege-ernte)
 - [erntefibel - Aussaat Rote Beete](https://www.erntefibel.de/gem%C3%BCse-a-z/rote-beete-1/aussaat-rote-beete/)
 - [ReinSaat - Tonda di Chioggia](https://www.reinsaat.at/shop/EN/rote_ruebe/tonda_di_chioggia/)
@@ -143,8 +145,8 @@ Bad neighbours:
 - Germination and companion planting researched on: 2026-11-26
 - Companion conflict: the BUND beetroot row lists potato as both a
   good and a bad neighbour, and the potato row lists beetroot as bad.
-  The pair is left out until another source resolves it. The other
-  side is not yet recorded for kohlrabi and cucumber.
+  The pair is left out until another source resolves it. The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: needs review (calendar values inferred, yield now a
   single documented planning value with a noted source conflict; no live
   sync performed).

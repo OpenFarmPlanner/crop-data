@@ -44,6 +44,9 @@
   ([Indian Spices Board](https://www.indianspices.com/sites/default/files/cultivation_practices-TURMERIC-1.pdf)).
 - Site: brightest, warmest position, permeable substrate, evenly moist.
 
+## Germination
+- Not applicable: the crop is propagated from rhizome pieces, not from seed.
+
 ## Harvest & Use
 - Harvest in October when leaves yellow and die back and tunnel temperatures
   stay below about 18-20 °C for a longer period, before cold (Austrian
@@ -168,4 +171,7 @@
   extension trials in a warmer climate; the Austrian producer gives only
   per-plant yield. Calendar values are inferred from dates, though now
   supported by two tunnel examples.
+- Germination section added on 2026-12-03 (not applicable).
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: needs review.

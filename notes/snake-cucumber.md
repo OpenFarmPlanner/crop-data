@@ -53,6 +53,44 @@
   consistently moist soil; cucumbers do not tolerate peat moss or chlorinated
   water in the irrigation.
 
+## Germination
+- Optimal germination temperature: 20-30 °C; minimum: 13 °C
+- Germination time: 5-15 days
+- Young plants should never be exposed to less than about 10 °C.
+- This note's sowing guidance gives at least 14 °C and ideally 20-25 °C, close
+  to the ProSpecieRara values.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Gurke`).
+
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Bush bean (`Buschbohne`): other; both rows.
+- Dill: other; both rows.
+- Florence fennel (`Fenchel`): other; both rows.
+- Garlic (`Knoblauch`): other; both rows.
+- Head lettuce (`Kopfsalat`): other; both rows.
+- Sweet corn (`Mais`): other; Mais row only.
+- Sweet pepper (`Paprika`): other; Paprika row only.
+- Beetroot (`Rote Bete`): other; both rows.
+- Celery or celeriac (`Sellerie`): other; both rows.
+- Pole bean (`Stangenbohne`): other; both rows.
+- Onion (`Zwiebel`): other; both rows.
+
+Bad neighbours:
+- Pumpkin (`Kürbis`): other; Kürbis row only.
+- Radish (`Radieschen`, `Rettich`): other; both rows.
+
 ## Harvest & Use
 - Harvest continuously through summer into early autumn once fruits reach
   usable length; frequent picking encourages further fruit set.
@@ -155,6 +193,10 @@
   direct sown and uses sowing-based values (see `pickling-cucumber.md`).
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Companion mapping notes: The table says `Gurken`; it is applied to pickling
+  and snake cucumber alike. Ambiguous table groups left out: `Kohlgewächse`
+  (broad groups or unclear identity; see `notes/bush-bean.md`).
+- Germination and companion planting added on 2026-12-03.
 - Public-readiness: needs review; wider spacing conflict remains open (a
   planning-value compromise is now set); calendar values, yield, spacing and
   thousand kernel weight are documented planning values above.

@@ -20,6 +20,33 @@
 - Site: full sun, deep moisture-retentive soil. Winter types with protection
   can stand into February.
 
+## Germination
+- Optimal germination temperature: 22-28 °C; minimum: 12 °C
+- Germination time: not given by the source.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Radicchio`).
+
+## Companion Planting
+Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
+Kultur verschiedener Gemüsearten im
+Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
+table (2006, gardening experience without reasons), so the reason is "other"
+throughout. The [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten,
+Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Tomato (`Tomate`): other; DLR row.
+- Florence fennel (`Fenchel`): other; DLR row.
+- Carrot (`Möhre`): other; DLR row.
+- Lettuce (`Salat`): other; DLR row.
+
+Bad neighbours:
+- none listed
+
 ## Harvest & Use
 - Cut heads once the heart has fully coloured and feels firm, from autumn
   onward. Winter types are harvested gradually through the cold season.
@@ -81,5 +108,8 @@
   not a direct source figure.
 - Harvest duration re-researched on 2026-12-03 (30 -> 21 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
+- Companion planting added on 2026-12-03 from the DLR row `Radicchio`;
+  `Bohnen` (beans, also good) is left out because it does not say which bean.
 - Public-readiness: calendar values inferred and seed weight set;
   yield is now a derived planning value with a documented basis.

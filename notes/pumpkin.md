@@ -56,6 +56,35 @@
 - Site: full sun, warm, wind-sheltered; nutrient-rich, well-drained soil with
   high water demand during fruit development.
 
+## Germination
+- Optimal germination temperature: 20-25 °C; minimum: 15 °C
+- Germination time: 8-12 days
+- Young plants should never be exposed to less than about 10 °C.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Kürbis`).
+
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Pea (`Erbse`): other; Kürbis row only.
+- Kohlrabi: other; Kürbis row only.
+- Sweet corn (`Mais`): other; both rows.
+- Onion (`Zwiebel`): other; Kürbis row only.
+
+Bad neighbours:
+- Cucumber (`Gurke`): other; Kürbis row only.
+- Tomato (`Tomate`): other; Kürbis row only.
+
 ## Harvest & Use
 - Harvest from late summer into autumn once fruits are fully ripe (skin
   hardened, stem corked); most types store well after full ripening and
@@ -150,6 +179,10 @@
   weight varies hugely by species/type (`Hokkaido` alone measures 224.64 g,
   see `pumpkin-hokkaido.md`; `C. moschata` and `C. pepo` types are not
   measured here); no single figure would be meaningful across the Kultur.
+- Companion mapping notes: The table says `Kürbis` without separating squash
+  types; ornamental pumpkin is not covered. Ambiguous table groups left out:
+  `Bohnen` (broad groups or unclear identity; see `notes/bush-bean.md`).
+- Germination and companion planting added on 2026-12-03.
 - Public-readiness: needs review; calendar values, yield and spacing are
   documented planning compromises given type diversity; thousand kernel
   weight is intentionally left open.

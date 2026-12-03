@@ -17,6 +17,15 @@
 - Spacing: about 40 cm between rows, 5-8 cm within the row, or in clusters.
 - Site: full sun, warm, well-drained soil, sheltered from wind.
 
+## Germination
+- Optimal germination temperature: 18-25 °C; minimum: 8 °C
+- Germination time: 8-14 days
+- The row covers bush and pole beans of `Phaseolus vulgaris`, including
+  dry-bean types. Seedlings do not tolerate frost.
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Busch- und Stangenbohne`).
+
 ## Harvest & Use
 - Leave pods on the plant until they are brown and dry, then thresh out the
   seeds and dry them further airy and cool.
@@ -61,5 +70,8 @@
 - Open mapping questions: a firmer dry-seed yield value still needs a source.
 - Harvest duration reviewed on 2026-12-03 (60 -> 14 days; see
   `docs/harvest-duration-audit.md`).
+- Germination added on 2026-12-03.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: growth duration and seed weight set; yield needs
   review.

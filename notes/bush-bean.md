@@ -154,7 +154,7 @@ Bad neighbours:
   table lists kohlrabi and radish separately. `Rüben` (good) is ambiguous
   (beets or turnips) and was left out. Tomato applies to every tomato
   crop identity in this repository (beefsteak, cherry, salad, sauce).
-  The other side of each pair is not yet recorded in the notes for
-  tomato, cucumber, kohlrabi, Swiss chard and Florence fennel.
+  The other side of each pair is now recorded in the partner notes
+  (2026-12-03).
 - Public-readiness: seed weight added; the rest of the record was already
   complete.

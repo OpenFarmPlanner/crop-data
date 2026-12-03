@@ -10,6 +10,34 @@
 - Germination time: 15-25 days (slow)
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Karotte, Rüebli`; direct sowing).
 
+## Companion Planting
+Evidence: unless stated otherwise, every entry comes from the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+neighbour table, a list of gardening experience without reasons or trial data,
+so the reason is "other" throughout. The [Bayerische Gartenakademie -
+Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+states that neighbour effects are hard to prove and that reported observations
+often contradict each other. Treat these entries as gardening tradition.
+
+Good neighbours:
+- Dill: other; both rows.
+- Pea (`Erbse`): other; both rows.
+- Garlic (`Knoblauch`): other; both rows.
+- Leek (`Lauch`, `Porree`): other; both rows.
+- Swiss chard (`Mangold`): other; both rows.
+- Sweet pepper (`Paprika`): other; Paprika row only.
+- Peppermint (`Pfefferminze`): other; Pfefferminze row only.
+- Radish (`Radieschen`, `Rettich`): other; both rows.
+- Black salsify (`Schwarzwurzel`): other; both rows.
+- Tomato (`Tomate`): other; both rows.
+- Onion (`Zwiebel`): other; both rows.
+- Zucchini: other; DLR zucchini row only.
+
+Bad neighbours:
+- none listed
+
 ## Harvest & Use
 - Harvest duration: 30 days per sowing (see derivations).
 - Harvest window (calendar, Central Europe): bunching carrots from early
@@ -27,6 +55,7 @@
   sowings and must not be used.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 
@@ -37,4 +66,8 @@
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
+- Companion mapping notes: The table says `Möhren`; it applies to carrot in
+  general. Ambiguous table groups left out: `Zichoriensalat` (broad groups or
+  unclear identity; see `notes/bush-bean.md`).
+- Companion planting added on 2026-12-03.
 - Public-readiness: needs review (partial note).

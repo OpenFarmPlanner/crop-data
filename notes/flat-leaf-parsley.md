@@ -53,6 +53,17 @@
 - Site: sun to partial shade; humus-rich, evenly moist soil; avoid overhead
   irrigation late in the day because of downy mildew.
 
+## Germination
+- Optimal germination temperature: 18-25 °C; minimum: 3 °C
+- Germination time: about 12-45 days depending on soil temperature: about 45
+  days at 5 °C, 25 days at 12 °C and 12 days at 20 °C.
+- Sources: [Hortipendium - Petersilie](https://www.hortipendium.de/Petersilie)
+  for the temperature-dependent times; [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  gives 15-25 days, minimum 3 °C and optimum 18-25 °C in its root-parsley row,
+  used here because leaf and root parsley are the same species (`Petroselinum
+  crispum`).
+
 ## Harvest & Use
 - Cut the leaves and stalks by hand or machine; the first cut comes about
   80-92 days after direct sowing, follow-up cuts about 5 weeks later for the
@@ -235,5 +246,10 @@
   window and yield depend on the number of cuts, so a fixed value is an
   inferred planning value; overwintering and transplant variants are only
   partly modelled.
+- Germination added on 2026-12-03; temperature values taken from the
+  root-parsley row by species identity.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it. Both tables list `Petersilie` without
+  saying which parsley; see `notes/head-lettuce.md`.
 - Public-readiness: needs review (harvest duration and yield inferred; no LfL,
   Bio Austria or KTBL source read; POWO rank unverified).

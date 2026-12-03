@@ -25,6 +25,13 @@
 - Site: full sun, heavy nutrient-rich soil with reliable moisture; avoid fresh
   manure.
 
+## Germination
+- Optimal germination temperature: 15-20 °C; minimum: 6 °C
+- Germination time: 8-14 days
+- Source: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  (row `Puffbohne`).
+
 ## Harvest & Use
 - Garden/vegetable use: pick pods once fully developed but while the seeds are
   still soft and green, for shelling as a green vegetable.
@@ -128,6 +135,9 @@
   silently. Thousand kernel weight remains open because the sourced range
   (350 g field type to 1900+ g large garden type) is too wide for one
   planning value.
+- Germination added on 2026-12-03.
+- Companion planting: no source covers this crop yet; the BUND and DLR
+  neighbour tables have no row for it.
 - Public-readiness: needs review; thousand kernel weight remains open, and the
   identity question above is still open. Growth duration, harvest duration and
   yield are set as planning values for the green-shell form.
