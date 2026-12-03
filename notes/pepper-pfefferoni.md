@@ -41,8 +41,7 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
 ## Planning Value Derivations
 
 - Harvest duration review (2026-12-03): Repeated picking of one planting from
-  August until the first cold nights, as for sweet pepper (see `pepper-
-  paprika.md`). 90 days, inferred by analogy.
+  August until the first cold nights, as for sweet pepper (see `pepper-paprika.md`). 90 days, inferred by analogy.
 - No structured values are set from this note. The live `Pfefferoni` records
   already carry a complete field set; only the official crop-species link is
   open.

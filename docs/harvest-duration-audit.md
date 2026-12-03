@@ -86,6 +86,26 @@ Verdicts:
 | turmeric | 30 | single lift | ok | Inferred. |
 | strawflower | none -> 90 | repeated cutting of flowers | filled 2026-12-03 |  |
 
+## New Notes (2026-12-03)
+
+Crops that existed only as live records got a first, partial note focused on
+calendar values, so their harvest duration has a documented basis.
+
+| Note | Value (days) | Harvest logic | Verdict | Reason |
+|---|---|---|---|---|
+| carrot | 30 | single pull or field holding | new, inferred | Bunching carrots over a few weeks; storage carrots held until lifting. |
+| parsnip | 120 | field storage over winter | new, inferred | Lifted as needed from late autumn through winter. |
+| radish | 7 | single pull | new, sourced | About 4 days in summer, about 10 in spring and autumn before roots turn pithy. |
+| large-radish | 14 | single pull | new, inferred | Summer types turn pithy; winter types hold longer (identity question). |
+| cauliflower | 14 | several passes | new, inferred | Curds mature unevenly and lose quality quickly. |
+| chinese-cabbage | 14 | single harvest | new, inferred | Heads bolt or develop tipburn within one to two weeks. |
+| zucchini | 75 | repeated picking until frost | new, inferred | Picked every one to two days until early frost. |
+| sweet-corn | 7 | single harvest at milk ripeness | new, inferred | Milk ripeness is a short stage. |
+| marjoram | 60 | up to three cuts | new, inferred | Hortipendium: up to three cuts before flowering. |
+| borage | none | leaves and flowers | gap | No per-planting source found. |
+| buckwheat | none | depends on use | gap | Grain vs. green manure is an open mapping question. |
+| winter-cress | none | winter field storage | gap | Only retail sources found. |
+
 ## Next steps
 
 1. Re-research every "wrong basis" row first, then the "plausible, recheck

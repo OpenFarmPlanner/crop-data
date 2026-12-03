@@ -82,8 +82,7 @@
 - Harvest duration review (2026-12-03): Kept: a summer leek planted in spring
   is harvested over mid-July to August, and summer types are not meant to
   stand into winter. The catalogue range here describes one planting window
-  rather than successive sowings, so the season length is used as the per-
-  planting duration. Inferred.
+  rather than successive sowings, so the season length is used as the per-planting duration. Inferred.
 - Definitions: growth duration counts from transplanting; propagation duration
   from sowing to transplanting; harvest duration is the harvest period of one
   planting. All three are inferred, not direct variety figures.

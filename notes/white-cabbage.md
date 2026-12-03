@@ -28,8 +28,7 @@
 
 - Harvest duration review (2026-12-03): Single harvest with some field
   holding: market cabbage is cut when the heads are firm, and the first split
-  heads mark the end of the window ([BLE](https://ble-medienservice.de/simpled
-  ownloadable/freedownload/link/hash/d958c7619f468b18f08def228176f90f), as
+  heads mark the end of the window ([BLE](https://ble-medienservice.de/simpledownloadable/freedownload/link/hash/d958c7619f468b18f08def228176f90f), as
   summarised in search results; not verified in full). Early types split
   within days to a week or two, storage types hold a few weeks. 21 days is an
   inferred middle value; the earlier 45 days was an unsourced stored value.

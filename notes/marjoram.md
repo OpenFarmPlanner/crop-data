@@ -1,0 +1,26 @@
+## Short Description
+- Marjoram (`Majoran`) is `Origanum majorana`, grown as an annual herb in
+  Central Europe and cut before flowering.
+
+## Harvest & Use
+- Harvest duration: 60 days per planting. Early plantings for the fresh market
+  give up to three cuts, each before flower buds open, about 5 cm above the
+  ground ([Hortipendium - Majoran](https://www.hortipendium.de/Majoran)).
+
+## Planning Value Derivations
+- Harvest duration: 60 days, inferred: three cuts with regrowth of roughly
+  four to five weeks between them give about two intervals, or 60 days. Later
+  plantings give fewer cuts.
+
+## Sources
+- [Hortipendium - Majoran](https://www.hortipendium.de/Majoran)
+
+## Research Status
+- Researched on: 2026-12-03
+- General crop note exists: not applicable (this is the general crop note)
+- Germination and growth duration: not yet researched.
+- Scope: calendar values and germination only. Sowing and planting, site and
+  plant health, rotation, companion planting, spacing, seed and yield are not
+  yet researched for this note.
+- Open source conflicts: none beyond those named above.
+- Public-readiness: needs review (partial note).

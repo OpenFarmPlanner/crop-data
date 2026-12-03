@@ -69,8 +69,7 @@ derived.
 ## Planning Value Derivations
 
 - Harvest duration review (2026-12-03): Reuses the general crop's 45 days
-  (repeated cutting until bolting or hard frost); no variety-specific per-
-  sowing figure.
+  (repeated cutting until bolting or hard frost); no variety-specific per-sowing figure.
 - Crop identity: map to `Mustard greens` (`Blattsenf`). ReinSaat's product
   page gives `Brassica juncea var. multiceps`, while Hof Jeebel and
   Naturgarten-Samen give `Brassica juncea`. The wider ReinSaat category is too
