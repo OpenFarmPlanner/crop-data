@@ -39,6 +39,13 @@
 - Site: sun to partial shade; nutrient-rich, evenly moist soil. As a heavy
   feeder, poor soil should be enriched with mature compost before sowing.
 
+## Germination
+- Germination time: 5-12 days at a soil temperature of 15-20 °C.
+- Source: [Floragard - Brassica rapa var.
+  chinensis](https://www.floragard.de/de-de/pflanzeninfothek/pflanze/gemuese/brassica-rapa-var-chinensis).
+  The soil temperature range is recorded as the optimal range; no minimum is
+  given.
+
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
@@ -134,6 +141,7 @@
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [Floragard - Brassica rapa var. chinensis](https://www.floragard.de/de-de/pflanzeninfothek/pflanze/gemuese/brassica-rapa-var-chinensis)
 - [NaturaDB - Pak Choi](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-chinensis/)
 - [Plantura - Pak Choi Pflanzenportrait](https://www.plantura.garden/gemuese/pak-choi/pak-choi-pflanzenportrait)
 - [Plantura - Pak-Choi-Anbau im Garten](https://www.plantura.garden/gemuese/pak-choi/pak-choi-anbauen)
@@ -162,8 +170,6 @@
   directly read primary source.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

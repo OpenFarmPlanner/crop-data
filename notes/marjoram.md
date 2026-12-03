@@ -2,6 +2,15 @@
 - Marjoram (`Majoran`) is `Origanum majorana`, grown as an annual herb in
   Central Europe and cut before flowering.
 
+## Germination
+- Optimal germination temperature: 16-20 °C
+- Germination time: 10-15 days
+- Light requirement: light germinator (`Lichtkeimer`); cover with at most 0.5
+  cm of substrate.
+- Source: [Kiepenkerl -
+  Majoran](https://www.kiepenkerl.de/kulturanleitungen/majoran/) (seed company
+  cultivation guide).
+
 ## Site & Plant Health
 - Light: full sun, from [NaturaDB -
   Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) (`Sonne`).
@@ -42,6 +51,7 @@
   plantings give fewer cuts.
 
 ## Sources
+- [Kiepenkerl - Majoran](https://www.kiepenkerl.de/kulturanleitungen/majoran/)
 - [NaturaDB - Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/)
 - [Hortipendium - Majoran](https://www.hortipendium.de/Majoran)
 
@@ -57,8 +67,6 @@
 - Open source conflicts: none beyond those named above.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

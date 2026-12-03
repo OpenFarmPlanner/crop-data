@@ -7,6 +7,14 @@
   days in a market-garden table ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Germination
+- Optimal germination temperature: 18-22 °C
+- Germination time: 4-6 days
+- Light requirement: dark germinator (`Dunkelkeimer`); the source states this
+  for cabbage in general and gives a sowing depth of about 2 cm.
+- Source: [Sativa Rheinau -
+  Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html).
+
 ## Site & Plant Health
 - Light: full sun, from [NaturaDB -
   Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
@@ -77,6 +85,7 @@ Bad neighbours:
   faster in warm weather. No source gives a day count.
 
 ## Sources
+- [Sativa Rheinau - Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)
 - [NaturaDB - Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Hortipendium - Chinakohl Erwerbsanbau](https://www.hortipendium.de/Chinakohl_Erwerbsanbau)
@@ -95,8 +104,6 @@ Bad neighbours:
 - Companion planting added on 2026-12-03 from one source (DLR row
   `Chinakohl`); the other side is not recorded in partner notes because the
   BUND table has no Chinese cabbage row.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
