@@ -31,7 +31,11 @@
   note).
 - Water need: medium, from [NaturaDB -
   Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) (`frisch`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
+  Calendar
+  (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
+  peas as hardy against hard frost at spring planting; winter survival is not
+  stated.
 - Pests and diseases named elsewhere in this note: fusarium, mildew.
   Structured catalogue links wait for crop-data issue #8.
 
@@ -119,6 +123,7 @@ Bad neighbours:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bobby-Seeds - Erbse Ambrosia BIO Zuckererbse](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/582/erbse-ambrosia-bio-zuckererbse)

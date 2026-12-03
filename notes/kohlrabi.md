@@ -44,7 +44,11 @@
 - Water need: medium, from [NaturaDB -
   Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
   profile; applies to the species as a whole) (`frisch`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
+  Calendar
+  (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
+  kohlrabi as hardy against hard frost at spring planting; winter survival is
+  not stated.
 - Pests and diseases named elsewhere in this note: cabbage fly, clubroot, flea
   beetles. Structured catalogue links wait for crop-data issue #8.
 
@@ -132,6 +136,7 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [Lubera - Kohlrabi pflanzen](https://www.lubera.com/de/gartenbuch/kohlrabi-anbauen-pflanzen-p2589)

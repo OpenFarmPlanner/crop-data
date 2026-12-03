@@ -26,7 +26,11 @@
 - Water need: medium, from [NaturaDB -
   Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
   (`frisch`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
+  Calendar
+  (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
+  radish as hardy against hard frost at spring planting; winter survival is
+  not stated.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
 
@@ -87,6 +91,7 @@ Bad neighbours:
   sowings, not a longer window, give a continuous supply.
 
 ## Sources
+- [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)
 - [NaturaDB - Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)

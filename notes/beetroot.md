@@ -36,7 +36,9 @@
   the subsoil and bridge dry spells of several weeks ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: not hardy; harvest before frost ([Gartenakademie
+  Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases: the [ISIP - Gemüse-Broschüre 2026, Kapitel 9
   Wurzelgemüse](https://www.isip.de/resource/blob/858120/9c6e50a42b4508f871c956b0a787bf89/isip-gemuese-broschuere-2026-kapitel09-wurzelgemuese-data.pdf)
   lists Pythium damping-off and root rot (`Wurzelbrand`), downy mildew,
@@ -146,6 +148,7 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [ISIP - Gemüse-Broschüre 2026, Kapitel 9 Wurzelgemüse](https://www.isip.de/resource/blob/858120/9c6e50a42b4508f871c956b0a787bf89/isip-gemuese-broschuere-2026-kapitel09-wurzelgemuese-data.pdf)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Ackerhelden - Rote Bete: Anbau, Pflege, Ernte](https://ackerhelden.de/blogs/bio-garten-blog/rote-bete-anbau-pflege-ernte)

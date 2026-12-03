@@ -22,7 +22,9 @@
   weeks in the field, and the curd stage is critical ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: not hardy; semi-hardy, tolerating only light frost
+  ([Purdue Extension - Indiana Vegetable Planting Calendar
+  (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)).
 - Pests and diseases named elsewhere in this note: botrytis, clubroot.
   Structured catalogue links wait for crop-data issue #8.
 
@@ -57,6 +59,7 @@
   Processing stands cleared in one or two passes are shorter.
 
 ## Sources
+- [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)

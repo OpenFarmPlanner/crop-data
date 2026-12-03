@@ -32,7 +32,9 @@
 - Water need: medium, from [NaturaDB -
   Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
   profile; applies to the species as a whole) (`frisch`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: not hardy; late cabbage tolerates light frost to about -4
+  °C ([Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases named elsewhere in this note: aphids, cabbage fly,
   cabbage white, clubroot. Structured catalogue links wait for crop-data issue
   #8.
@@ -77,6 +79,7 @@
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Gartenjournal - Weißkohl anbauen](https://www.gartenjournal.net/weisskohl-anbauen)
 - [Plantura - Weißkohl pflanzen](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)

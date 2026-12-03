@@ -39,7 +39,11 @@
   note).
 - Water need: medium, from [NaturaDB -
   Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) (`frisch`).
-- Winter hardiness: open; no explicit statement found.
+- Winter hardiness: open. The [Purdue Extension - Indiana Vegetable Planting
+  Calendar
+  (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf) classes
+  peas as hardy against hard frost at spring planting; winter survival is not
+  stated.
 - Pests and diseases named elsewhere in this note: anthracnose, ascochyta,
   fusarium, leaf spot, powdery mildew. Structured catalogue links wait for
   crop-data issue #8.
@@ -135,6 +139,7 @@ Bad neighbours:
   falsely precise general figure.
 
 ## Sources
+- [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
 - [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)
 - [Samen.de - Markerbsen im Jahresverlauf: Aussaat- und Erntekalender](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html)
 - [Samen.de - Anleitung zum Anbau und zur Pflege von Markerbsen](https://samen.de/blog/anleitung-zum-anbau-und-zur-pflege-von-markerbsen.html)
