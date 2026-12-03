@@ -37,7 +37,7 @@ Verdicts:
 | head-lettuce | 7 | single harvest | ok | |
 | pak-choi | 10 | single harvest | ok | |
 | endive | 18 | single harvest | ok | |
-| radicchio | 30 | single harvest | wrong basis, re-research | Copied from a stored value without a source. |
+| radicchio | 30 -> 21 | two to three harvest passes | fixed 2026-12-03 | FiBL: two to three passes per planting are normal. |
 | puntarelle | 30 | single harvest | wrong basis, re-research | Copied from a stored value without a source. |
 | corn-salad | 60 | single cut or field storage over winter | plausible, recheck source | Inferred; autumn sowings stand in the bed over winter, summer sowings bolt quickly. |
 | corn-salad (Vit) | 90 | field storage over winter | wrong basis, re-research | Read off an October-to-March harvest chart spanning sowings. |
@@ -76,7 +76,7 @@ Verdicts:
 | pepper-chili | 100 | repeated picking until frost | plausible, recheck source | As above. |
 | pepper-pfefferoni | none | repeated picking | gap | |
 | eggplant | none | repeated picking | gap | Variety note uses 75 days. |
-| pickling-cucumber | 45 | repeated picking | wrong basis, re-research | Derived from a general cucumber season; the planting declines earlier. |
+| pickling-cucumber | 45 -> 75 | repeated picking | fixed 2026-12-03 | LWG trial: 23 picks over 92 days from one planting; the old value was too short. |
 | snake-cucumber | 60 | repeated picking | plausible, recheck source | Conservative per-planting value, documented. |
 | snake-cucumber (Arola) | 75 | repeated picking | wrong basis, re-research | Lengthened from a "harvest into autumn" remark. |
 | melon | 28 | repeated picking | ok | Inferred per planting. |
