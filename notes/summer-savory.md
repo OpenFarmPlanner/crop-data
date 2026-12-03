@@ -39,6 +39,16 @@
   `Planning Value Derivations`).
 - Site: full sun, permeable, nutrient-rich but not heavily fertilized soil.
 
+## Germination
+- Optimal germination temperature: 16-20 °C
+- Germination time: about 18-24 days
+- Light requirement: light germinator (`Lichtkeimer`), per most seed suppliers
+  (see `Planning Value Derivations`).
+- Source: [Kiepenkerl -
+  Bohnenkraut](https://www.kiepenkerl.de/kulturanleitungen/bohnenkraut/) (seed
+  company cultivation guide). Retail listings give a shorter 7-14 days; the
+  cultivation guide is used.
+
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB - Echtes
@@ -135,6 +145,7 @@ Bad neighbours:
   was found.
 
 ## Sources
+- [Kiepenkerl - Bohnenkraut](https://www.kiepenkerl.de/kulturanleitungen/bohnenkraut/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
 - [NaturaDB - Echtes Bohnenkraut](https://www.naturadb.de/pflanzen/satureja-hortensis/)
@@ -163,9 +174,6 @@ Bad neighbours:
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
 - Companion planting added on 2026-12-03 from the Sativa bush-bean sheet.
-- Germination: light requirement documented in `Planning Value Derivations`
-  (light germinator per most seed suppliers); germination temperature and time
-  are still open (the ProSpecieRara table has no row for this crop).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
