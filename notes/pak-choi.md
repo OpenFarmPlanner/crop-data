@@ -13,6 +13,9 @@
 - Expected yield: 3.0 kg/m² for a normal/standard head as a general planning
   value (source range about 2.4-4.7 kg/m² across variety trials); see
   `Planning Value Derivations`.
+- Life cycle: biennial grown as an annual ([NaturaDB - Pak
+  Choi](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-chinensis/):
+  biennial).
 
 ## Sowing & Planting
 
@@ -76,6 +79,9 @@
   documented here. After clubroot, at least 7 years.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads). [Hortipendium - Pak Choi
+  Erwerbsanbau](https://www.hortipendium.de/Pak_Choi_Erwerbsanbau) shows pak
+  choi sold as heads on the fresh market. No head weight is given.
 - Mini/small pak choi types are harvested about 50-60 days after sowing;
   larger types take about 70 days. A baby-leaf harvest is possible about 4
   weeks after transplanting.
@@ -190,5 +196,8 @@
 - Companion planting, checked again on 2026-12-03: the LWG Merkblatt 2156 and
   the Plantura pak choi pages give only rotation advice (no crucifers before
   pak choi), no neighbours.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; calendar values are inferred; yield is an
   uncertain derived value.

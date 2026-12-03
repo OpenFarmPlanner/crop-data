@@ -4,6 +4,9 @@
   daikon and black winter radish.
 - Growth duration from sowing to harvest: about 50-80 days ([Biogemüse
   Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+- Life cycle: annual ([NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/), which
+  adds that the species can also grow as a biennial).
 
 ## Sowing & Planting
 - Sowing depth: 1-2 cm ([Sativa Rheinau - Radies und
@@ -97,6 +100,10 @@ Bad neighbours:
 - Cucumber (`Gurke`): other; both rows.
 
 ## Harvest & Use
+- Usual harvest unit: pieces. [Hortipendium - Rettich
+  Erwerbsanbau](https://www.hortipendium.de/Rettich_Erwerbsanbau) says washed
+  radishes are sold either with leaves as bunched radish or without leaves as
+  single pieces; pieces are used here. No piece weight is given.
 - Harvest duration: 14 days per sowing for summer types (see derivations).
 - Late types are lifted in late autumn and can be stored for several months in
   field clamps or stores ([Hortipendium - Rettich
@@ -162,4 +169,7 @@ Bad neighbours:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (partial note).

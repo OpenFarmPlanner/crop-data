@@ -22,6 +22,8 @@
   variety-level conflict (the `Laura` source states a medium nitrogen need).
   Loose, well-drained, nutrient-rich soil is preferred
   ([Plantura - Kartoffeln pflanzen](https://www.plantura.garden/gemuese/kartoffeln/kartoffeln-pflanzen)).
+- Life cycle: annual in cultivation, propagated from tubers ([NaturaDB -
+  Kartoffel](https://www.naturadb.de/pflanzen/solanum-tuberosum/)).
 
 ## Sowing & Planting
 
@@ -260,6 +262,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (yield and calendar values are
   representative planning values for a mid-early garden crop; two source
   conflicts documented; seed-tuber planting framing is a documented template

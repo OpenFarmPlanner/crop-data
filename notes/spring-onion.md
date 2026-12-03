@@ -111,6 +111,10 @@ named as good without saying head or leaf lettuce; that mapping is open, so it
 is not listed.
 
 ## Harvest & Use
+- Usual harvest unit: bunches. [Hortipendium - Bundzwiebeln
+  Erwerbsanbau](https://www.hortipendium.de/Bundzwiebel) says bunching onions
+  are sold as bunches, usually trimmed to about 35 cm. No bunch weight is
+  given.
 - Harvest by pulling or cutting once shafts reach usable size; `Allium
   fistulosum` types regrow from an intact growing point after cutting,
   allowing repeat harvests from the same planting.
@@ -215,6 +219,8 @@ is not listed.
   keywords in this note, not from a source statement.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

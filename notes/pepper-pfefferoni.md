@@ -10,6 +10,12 @@
 - Very hot chilies from other species do exist - `Capsicum chinense`
   (Habanero), `C. baccatum` (Ají), `C. frutescens` (Tabasco) - but the
   project's `Pfefferoni` and its variety `Milder Spiral` are `C. annuum`.
+- Life cycle: annual in cultivation. [NaturaDB -
+  Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/) lists the plant
+  as an annual and says the perennial plants are usually grown for one season
+  only. Mapping question: the plant is botanically perennial, but recording it
+  as perennial would trigger the planner's perennial logic (recurring harvest,
+  standing time), so the cultivation cycle is used.
 
 ## Identity And Official Crop Species (Mapping Question)
 
@@ -142,5 +148,6 @@ Bad neighbours:
 - Water need added on 2026-12-03 from NaturaDB.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Life cycle added on 2026-12-03.
 - Public-readiness: identity clarified; the structured record is already
   complete, only the crop-species link is open.

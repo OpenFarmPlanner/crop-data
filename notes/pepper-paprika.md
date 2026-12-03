@@ -18,6 +18,12 @@
   days (sowing to transplanting). These are representative planning values;
   fruit type (blocky vs. pointed) and cultivation form (greenhouse vs. open
   field) shift them (see `Planning Value Derivations`).
+- Life cycle: annual in cultivation. [NaturaDB -
+  Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/) lists the plant
+  as an annual and says the perennial plants are usually grown for one season
+  only. Mapping question: the plant is botanically perennial, but recording it
+  as perennial would trigger the planner's perennial logic (recurring harvest,
+  standing time), so the cultivation cycle is used.
 
 ## Sowing & Planting
 
@@ -249,6 +255,7 @@ Bad neighbours:
 - Water need added on 2026-12-03 from NaturaDB.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (calendar values inferred; identity/
   crop-species link is a known open question shared with `Pfefferoni` and
   `Chili`).

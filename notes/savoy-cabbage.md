@@ -80,6 +80,9 @@ Bad neighbours:
 - Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads). [Hortipendium - Wirsing
+  Erwerbsanbau](https://www.hortipendium.de/Wirsing_Erwerbsanbau) says the
+  leaves formed into a head are sold. No head weight is given.
 - Cut heads from autumn onward as they firm up. Winter types are harvested
   gradually through the cold season and are frost-hardy.
 
@@ -142,4 +145,6 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
 - Public-readiness: growth duration inferred for the autumn/winter type.

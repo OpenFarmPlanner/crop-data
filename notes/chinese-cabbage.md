@@ -6,6 +6,9 @@
   Erwerbsanbau](https://www.hortipendium.de/Chinakohl_Erwerbsanbau)); about 60
   days in a market-garden table ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+- Life cycle: biennial grown as an annual ([NaturaDB -
+  Rübsen](https://www.naturadb.de/pflanzen/brassica-rapa/) lists `Brassica
+  rapa` as biennial, growing as an annual or biennial).
 
 ## Germination
 - Optimal germination temperature: 18-22 °C
@@ -79,6 +82,9 @@ Bad neighbours:
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads). [Hortipendium - Chinakohl
+  Erwerbsanbau](https://www.hortipendium.de/Chinakohl_Erwerbsanbau) says the
+  trimmed heads are sold at market. No head weight is given.
 - Harvest duration: 14 days per planting (see derivations).
 - Before harvest, check head weight, pests and internal tipburn in the stand.
 
@@ -107,6 +113,7 @@ Bad neighbours:
   faster in warm weather. No source gives a day count.
 
 ## Sources
+- [NaturaDB - Rübsen](https://www.naturadb.de/pflanzen/brassica-rapa/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
 - [Sativa Rheinau - Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)
@@ -134,4 +141,7 @@ Bad neighbours:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (partial note).

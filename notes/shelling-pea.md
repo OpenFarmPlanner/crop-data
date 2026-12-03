@@ -9,6 +9,8 @@
 - Growth duration: about 73 days from sowing to first pods; harvest duration
   about 21 days per sowing (planning values for a mid-season main type, see
   `Planning Value Derivations`).
+- Life cycle: annual ([NaturaDB -
+  Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)).
 
 ## Sowing & Planting
 
@@ -207,6 +209,7 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Winter hardiness added on 2026-12-03 from NaturaDB.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; thousand kernel weight is intentionally left
   open pending variety-level data. Growth duration, harvest duration and yield
   are set as mid-season planning values.

@@ -13,6 +13,8 @@
 - Propagation duration: 28 days of pre-cultivation.
 - Expected yield: 4.0 kg/m² as a derived general planning value (see
   `Planning Value Derivations`).
+- Life cycle: annual ([NaturaDB - Grüner
+  Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/)).
 
 ## Sowing & Planting
 
@@ -127,6 +129,11 @@ sheet calls celery unsuitable next to head lettuce. The pair between head
 lettuce and celery or celeriac stays out until the conflict is resolved.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads); average piece weight about 400 g.
+  [Hortipendium - Kopfsalat
+  Erwerbsanbau](https://www.hortipendium.de/Kopfsalat_Erwerbsanbau) gives
+  culture durations for heads of about 400 g and says quality-minded growers
+  wait until heads reach 400 g.
 - Cut heads once firm; a self-sown/self-thinned stand can be ready in about
   8 weeks under favourable conditions, but this varies by season and type.
 
@@ -281,5 +288,8 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; calendar values are inferred; yield is a
   derived planning value.

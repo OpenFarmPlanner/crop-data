@@ -12,6 +12,10 @@
 - Growth duration: 80 days from planting (transplanting) to harvest; harvest
   window 21 days; propagation duration 56 days (8 weeks from sowing to
   planting). Planning values, see Planning Value Derivations.
+- Life cycle: biennial grown as an annual, like celeriac (`celeriac.md`),
+  which is the same species. Source conflict: [NaturaDB -
+  Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/) lists the
+  species as annual or perennial.
 
 ## Sowing & Planting
 
@@ -103,6 +107,10 @@ sheet calls celery unsuitable next to head lettuce. The pair between head
 lettuce and this crop stays out until the conflict is resolved.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (whole plants). [Hortipendium - Stangensellerie
+  Erwerbsanbau](https://www.hortipendium.de/Stangensellerie_Erwerbsanbau) says
+  celery is usually sold as the whole plant without roots and outer leaves,
+  with shortened foliage. No weight is given.
 - Cut whole plants or outer stalks once stalks are full length; harvest from
   about June to October depending on type and planting date.
 - Fresh, cooked, juice; leaves as seasoning.
@@ -166,6 +174,7 @@ lettuce and this crop stays out until the conflict is resolved.
   conflict is documented there.
 
 ## Sources
+- [NaturaDB - Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
@@ -197,5 +206,8 @@ lettuce and this crop stays out until the conflict is resolved.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; calendar values are planning values; yield,
   sowing depth and thousand kernel weight now source-backed.

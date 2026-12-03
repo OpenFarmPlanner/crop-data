@@ -1,6 +1,9 @@
 ## Short Description
 - Winter cress (`Winterkresse`, `Barbarakraut`) is `Barbarea verna`, a hardy
   leafy green sown in late summer and harvested through the cold season.
+- Life cycle: biennial ([NaturaDB -
+  Winterkresse](https://www.naturadb.de/pflanzen/barbarea-vulgaris/): forms a
+  rosette in the first year and usually flowers in the second).
 
 ## Germination
 - Optimal germination temperature: 10-18 °C (retailer seed-packet data)
@@ -47,6 +50,7 @@
   source no value is set.
 
 ## Sources
+- [NaturaDB - Winterkresse](https://www.naturadb.de/pflanzen/barbarea-vulgaris/)
 - [HORNBACH - FloraSelf Winterkresse 'Barbarakraut'](https://www.hornbach.at/p/kraeutersamen-floraself-winterkresse-barbarakraut/12011276/)
 - [NaturaDB - Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
 
@@ -65,4 +69,5 @@
 - Companion planting, checked again on 2026-12-03: no neighbour source found
   (Kiepenkerl, Plantura and the Bingenheimer portal have no winter cress
   page).
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (partial note).

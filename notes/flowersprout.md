@@ -23,6 +23,9 @@
 - Planning values: growth duration 135 days from transplanting, harvest duration
   60 days, propagation 45 days (see `Planning Value Derivations`); growth
   duration is variety-dependent within the Kalettes series.
+- Life cycle: biennial grown as an annual, inferred from its parent species
+  `Brassica oleracea` (kale x Brussels sprouts); no Kohlröschen-specific
+  source states it.
 
 ## Sowing & Planting
 
@@ -231,6 +234,7 @@
   this note; open items are marked in the section.
 - Companion planting and germination, checked again on 2026-12-03: no
   Kohlröschen page at Kiepenkerl, Plantura or the Bingenheimer portal.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (spacing, sowing depth, nutrient demand and
   thousand kernel weight now source-backed; yield left open because no
   verifiable source gave a figure; nutrient-demand classification is a

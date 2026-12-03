@@ -20,6 +20,8 @@
 - Growth duration: 63 days from sowing to first harvest in commercial field
   cultivation ([Hortigate](https://www.hortigate.de/publikation/97356/Einlegegurke-Anbau-und-Sortenhinweise-fuer-den-Anbau-in-RheinlandPfalz/)); harvest duration 75 days (inferred, see
   `Planning Value Derivations`). No propagation: direct sown.
+- Life cycle: annual ([NaturaDB -
+  Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)).
 
 ## Sowing & Planting
 
@@ -201,6 +203,7 @@ Bad neighbours:
   harvest types within the same species.
 
 ## Sources
+- [NaturaDB - Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
@@ -247,6 +250,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; growth duration rests on a single regional
   source; harvest duration is an inferred planning value; nutrient demand and
   thousand kernel weight are cross-crop reuses.

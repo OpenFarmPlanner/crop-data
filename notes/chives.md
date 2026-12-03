@@ -99,6 +99,9 @@ Bad neighbours:
   reason.
 
 ## Harvest & Use
+- Usual harvest unit: bunches. [Hortipendium - Schnittlauch
+  Erwerbsanbau](https://www.hortipendium.de/Schnittlauch_Erwerbsanbau) names
+  bunches and pots as the market forms. No bunch weight is given.
 - Cut leaves to about 2 cm above ground; harvest possible outdoors from about
   March/April to November. In the sowing year, usually only one cut is taken;
   from the second year, three to five cuts per season are typical
@@ -192,5 +195,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is now a direct DLR Rheinpfalz source figure per cut.

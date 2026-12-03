@@ -11,6 +11,8 @@
   `Planning Value Derivations`).
 - Botanical family: `Caprifoliaceae` (honeysuckle family), subfamily
   Valerianoideae, under current (APG-based) taxonomy; see `Notes`.
+- Life cycle: annual ([NaturaDB -
+  Feldsalat](https://www.naturadb.de/pflanzen/valerianella-locusta/)).
 
 ## Sowing & Planting
 
@@ -216,6 +218,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is an uncertain derived value; seed weight open at the
   general level; nutrient demand and botanical family are now decided with

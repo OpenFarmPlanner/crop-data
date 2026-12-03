@@ -18,6 +18,9 @@
   Derivations.
 - Expected yield: 6 kg/m² per season with three cuts (inferred planning
   value from a fertilization-yield level; see Planning Value Derivations).
+- Life cycle: biennial grown as an annual for leaf harvest ([NaturaDB -
+  Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/):
+  biennial).
 
 ## Sowing & Planting
 
@@ -308,5 +311,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (harvest duration and yield inferred; no LfL,
   Bio Austria or KTBL source read; POWO rank unverified).

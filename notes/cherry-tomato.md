@@ -19,6 +19,10 @@
   These are representative planning values for a staked crop planted out
   in mid-May; earlier, heated or later plantings shift them (see `Planning
   Value Derivations`). Variety notes state whether they deviate.
+- Life cycle: annual in cultivation. [NaturaDB -
+  Tomate](https://www.naturadb.de/pflanzen/solanum-lycopersicum/) lists tomato
+  as an annual and notes that plants could grow for two or more years but are
+  kept as annuals.
 
 ## Sowing & Planting
 
@@ -189,6 +193,7 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [NaturaDB - Tomate](https://www.naturadb.de/pflanzen/solanum-lycopersicum/)
 - [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
 - [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
 - [Sativa Rheinau - Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
@@ -233,4 +238,5 @@ Bad neighbours:
   cultivation data.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Life cycle added on 2026-12-03.
 - Public-readiness: ready

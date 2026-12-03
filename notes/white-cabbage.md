@@ -82,6 +82,12 @@ Bad neighbours:
 - Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads) for the fresh market. [Hortipendium -
+  Weißkohl
+  Erwerbsanbau](https://www.hortipendium.de/Wei%C3%9Fkohl_Erwerbsanbau) says
+  white cabbage is mostly sold as a head without outer leaves, with smaller
+  heads for the fresh market and large heads for processing. No head weight is
+  given.
 - Cut heads when firm. Storage types are harvested in a short autumn window
   before hard frost and keep for weeks to months in a cool cellar.
 
@@ -117,6 +123,7 @@ Bad neighbours:
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [Hortipendium - Weißkohl Erwerbsanbau](https://www.hortipendium.de/Wei%C3%9Fkohl_Erwerbsanbau)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Weißkohl (Erwerbsanbau)](https://www.hortipendium.de/Weißkohl_Erwerbsanbau)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
@@ -143,4 +150,6 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
 - Public-readiness: growth duration set for the storage type.

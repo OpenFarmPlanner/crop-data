@@ -3,6 +3,8 @@
   a cool-season legume; fixes nitrogen, so nutrient demand is low.
 - Prefers cool moist conditions; suffers in heat and drought.
 - Growth duration: about 12-14 weeks from sowing to the first pods.
+- Life cycle: annual ([NaturaDB -
+  Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)).
 
 ## Sowing & Planting
 
@@ -173,5 +175,6 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Winter hardiness added on 2026-12-03 from NaturaDB.
+- Life cycle added on 2026-12-03.
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

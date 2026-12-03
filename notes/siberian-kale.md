@@ -12,6 +12,11 @@
   spring sowing, and a much longer effective duration for overwintered crops.
   55 days is used as the general planning value for developed-leaf harvest
   (see `Planning Value Derivations`).
+- Life cycle: biennial grown for leaves. The [VEN - Steckrübe, Gemüse des
+  Jahres 2017/2018
+  (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
+  leaflet describes Schnittkohl as harvested in late autumn and early spring
+  before the rosettes bolt to flower.
 
 ## Sowing & Planting
 
@@ -156,5 +161,6 @@
   transfer flagged).
 - Companion planting and germination, checked again on 2026-12-03: no
   Schnittkohl page at Kiepenkerl, Plantura or the Bingenheimer portal.
+- Life cycle added on 2026-12-03.
 - Public-readiness: identity and calendar values researched; yield
   and the crop-species link still need review.
