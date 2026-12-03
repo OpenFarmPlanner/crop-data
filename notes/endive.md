@@ -17,6 +17,9 @@
   planning value, averaged).
 - Expected yield: 4.75 kg/m² (planning value, averaged; see "Planning Value
   Derivations" for why this figure is uncertain).
+- Life cycle: biennial grown as an annual ([NaturaDB -
+  Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/): biennial in
+  its original form, sown as an annual crop).
 
 ## Sowing & Planting
 
@@ -113,6 +116,10 @@ Bad neighbours:
 - Tomato (`Tomate`): other; Endivien row only.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads). [Hortipendium - Endivien
+  Erwerbsanbau](https://www.hortipendium.de/Endivie) says endive is sold as
+  freshly harvested heads. No standard head weight is given (one early season
+  started harvest at about 500 g).
 - Cut whole heads/rosettes once filled. Smooth-leaved heads are often
   blanched or self-blanch with age to reduce bitterness; curly-leaved
   rosettes are also commonly blanched to enlarge the pale heart.
@@ -360,6 +367,9 @@ merge.
   keywords in this note, not from a source statement.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review before a Phase 2 sync; see
   [the merge migration note](../docs/endive-merge-2026-09-28.md) for the
   required live-record changes (existing separate live records for Glatte

@@ -13,6 +13,8 @@
 - Growth duration: 84 days from planting out to first ripe fruit; harvest
   window 28 days; propagation duration 35 days. These are representative
   planning values across both types (see `Planning Value Derivations`).
+- Life cycle: annual ([NaturaDB -
+  Zuckermelone](https://www.naturadb.de/pflanzen/cucumis-melo/)).
 
 ## Sowing & Planting
 
@@ -85,6 +87,10 @@ Bad neighbours:
   gardening tradition).
 
 ## Harvest & Use
+- Usual harvest unit: pieces (fruits); average piece weight about 1.5 kg, the
+  middle of the usual 1-2 kg fruit weight [Hortipendium - Melonen
+  Erwerbsanbau](https://www.hortipendium.de/Melone) gives. By type: cantaloupe
+  0.8-1.0 kg, honeydew and net melons up to 2 kg.
 - Cantaloup-Typ: typically detaches ("slips") from the stem at full ripeness
   and develops a strong, sweet aroma; harvest duration from late summer into
   autumn.
@@ -151,6 +157,7 @@ Bad neighbours:
   type-specific yield split was found.
 
 ## Sources
+- [Hortipendium - Melonen Erwerbsanbau](https://www.hortipendium.de/Melone)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [NaturaDB - Zuckermelone](https://www.naturadb.de/pflanzen/cucumis-melo/)
 - [ReinSaat - Sugar melons/Honey melons category](https://www.reinsaat.at/shop/EN/melone/zuckermelone_honigmelone/)
@@ -182,6 +189,9 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: identity and grouping decision documented; growth
   duration, harvest duration, propagation duration and yield are set as
   representative planning values (types differ, see `Planning Value

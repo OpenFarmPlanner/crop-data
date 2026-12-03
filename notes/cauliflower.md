@@ -3,6 +3,10 @@
   `botrytis`, harvested as a single curd per plant.
 - Growth duration from planting to harvest: about 70-100 days ([Biogemüse
   Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+- Life cycle: biennial grown as an annual, like the other `Brassica oleracea`
+  crops in this repository. Source conflict: [NaturaDB -
+  Blumenkohl](https://www.naturadb.de/pflanzen/brassica-oleracea-var-botrytis/)
+  calls cauliflower an annual.
 
 ## Sowing & Planting
 - Sowing depth: about 1 cm ([Sativa Rheinau -
@@ -69,6 +73,10 @@ Bad neighbours:
 - Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets. The sheet phrases this warning for broccoli, apparently a copy slip on the cauliflower sheet.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads). [Hortipendium - Blumenkohl
+  Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau) grades
+  heads by how many fit in a crate (for example `6er`); no head weight is
+  given.
 - Harvest duration: 14 days per planting. Curds of one planting mature
   unevenly, so fresh-market stands are cut in several passes; for processing,
   the
@@ -107,6 +115,7 @@ Bad neighbours:
   Processing stands cleared in one or two passes are shorter.
 
 ## Sources
+- [NaturaDB - Blumenkohl](https://www.naturadb.de/pflanzen/brassica-oleracea-var-botrytis/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
@@ -132,4 +141,7 @@ Bad neighbours:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (partial note).

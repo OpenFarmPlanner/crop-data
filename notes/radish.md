@@ -5,6 +5,9 @@
   table ([Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)); garden sources describe about
   eight weeks in spring and autumn and much less in summer ([OBI - Radieschen
   pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
+- Life cycle: annual ([NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/), which
+  adds that the species can also grow as a biennial).
 
 ## Sowing & Planting
 - Sowing depth: 1-1.5 cm ([Sächsische Gartenakademie - Zeitige Gemüseaussaaten
@@ -96,6 +99,10 @@ Bad neighbours:
   added 2026-12-03; retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
+- Usual harvest unit: bunches. [Hortipendium - Radieschen
+  Erwerbsanbau](https://www.hortipendium.de/Radieschen_Erwerbsanbau) says more
+  than 90 % of radishes are sold in bunches with their leaves. No bunch weight
+  is given.
 - Harvest duration: 7 days per sowing. Radishes turn pithy and woody soon
   after they are ready: about 4 days in summer and about 10 days in spring and
   autumn ([OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
@@ -161,4 +168,7 @@ Bad neighbours:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (partial note).

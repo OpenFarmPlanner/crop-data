@@ -86,6 +86,10 @@ Bad neighbours:
   closely planted umbellifers.
 
 ## Harvest & Use
+- Usual harvest unit: bunches, for the fresh herb. [Hortipendium - Koriander
+  Erwerbsanbau](https://www.hortipendium.de/Koriander_Erwerbsanbau) shows
+  fresh coriander sold as a bunch of stems with leaves; the seed is a separate
+  product. No bunch weight is given.
 - Cut leaves from about 4-5 weeks after sowing, always before flowering.
   Cut-and-come-again is possible for a few weeks until the plant bolts.
 
@@ -145,4 +149,6 @@ Bad neighbours:
   contradict each other.
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
 - Public-readiness: calendar values inferred; yield open.

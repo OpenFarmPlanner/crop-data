@@ -102,6 +102,9 @@ Bad neighbours:
   tradition).
 
 ## Harvest & Use
+- Usual harvest unit: pieces (bulbs). [Hortipendium - Knollenfenchel
+  Erwerbsanbau](https://www.hortipendium.de/Knollenfenchel_Erwerbsanbau) says
+  fennel is mainly sold as fresh bulbs. No bulb weight is given.
 - Cut bulbs from about fist size. Early sowings are harvested before flowering;
   late sowings can be lifted with the root from October/November and tolerate
   light frost.
@@ -187,5 +190,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
 - Public-readiness: general crop created; seed weight now
   source-backed.

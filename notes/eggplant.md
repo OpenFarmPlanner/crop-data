@@ -6,6 +6,8 @@
   fruiting.
 - Growth duration is long: roughly 60-90 days from transplant to first fruit,
   plus a long pre-cultivation phase.
+- Life cycle: annual ([NaturaDB -
+  Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/)).
 
 ## Sowing & Planting
 
@@ -118,5 +120,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Life cycle added on 2026-12-03.
 - Public-readiness: seed weight added; the rest of the record was already
   complete.

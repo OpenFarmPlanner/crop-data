@@ -24,6 +24,9 @@
   planting out and represent a mid-season compromise between `Hokkaido` type
   (100 days) and `Butternut` type (110 days); see `Planning Value
   Derivations`.
+- Life cycle: annual ([NaturaDB -
+  Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/); [NaturaDB
+  - Riesenkürbis](https://www.naturadb.de/pflanzen/cucurbita-maxima/)).
 
 ## Sowing & Planting
 
@@ -188,6 +191,8 @@ Bad neighbours:
   gives a window in days. Four weeks is a plausible planning value.
 
 ## Sources
+- [NaturaDB - Riesenkürbis](https://www.naturadb.de/pflanzen/cucurbita-maxima/)
+- [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kürbis](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kuerbis.html)
 - [LfL Bayern - Gurken und Zucchini: Krankheiten und Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
@@ -227,6 +232,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; calendar values, yield and spacing are
   documented planning compromises given type diversity; thousand kernel
   weight is intentionally left open.

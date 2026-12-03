@@ -21,6 +21,9 @@
 - Growth duration: 100 days from planting out to first harvest; harvest
   window 28 days; propagation duration 28 days. Planning values for the
   carving/`Cucurbita pepo` type (see `Planning Value Derivations`).
+- Life cycle: annual ([NaturaDB -
+  Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/), species
+  `Cucurbita pepo`).
 
 ## Sowing & Planting
 
@@ -190,5 +193,6 @@ other because they cross.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; yield and thousand kernel weight open;
   nutrient demand and sowing depth are now documented.

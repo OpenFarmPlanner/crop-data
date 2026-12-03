@@ -1,6 +1,9 @@
 ## Short Description
 - Zucchini (`Zucchini`, `Zucchetti`) is `Cucurbita pepo` subsp. `pepo`, picked
   repeatedly as immature fruit.
+- Life cycle: annual ([NaturaDB -
+  Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/), species
+  `Cucurbita pepo`).
 
 ## Sowing & Planting
 - Sowing depth: 2-3 cm ([Sativa Rheinau -
@@ -131,4 +134,5 @@ Bad neighbours:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (partial note).

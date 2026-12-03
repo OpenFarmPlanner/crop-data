@@ -15,6 +15,8 @@
 - Propagation duration: not applicable; direct sown.
 - Expected yield: 4.0 kg/m² for the cut/leaf-chard harvest form, as an
   uncertain general planning value (see `Planning Value Derivations`).
+- Life cycle: biennial grown as an annual for leaf harvest ([NaturaDB -
+  Rübe](https://www.naturadb.de/pflanzen/beta-vulgaris/): biennial).
 
 ## Sowing & Planting
 
@@ -174,6 +176,7 @@ Bad neighbours:
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [NaturaDB - Rübe](https://www.naturadb.de/pflanzen/beta-vulgaris/)
 - [Sativa Rheinau - Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)
 - [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
@@ -211,6 +214,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; type-split question is open; yield is an
   uncertain derived value; sowing depth and nutrient demand are now decided
   with sources.

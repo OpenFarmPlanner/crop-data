@@ -6,6 +6,11 @@
   Bitter flavour softens after cold.
 - Growth duration: about 6 weeks to a tender leaf cut, about 70 days from
   planting to the shoot harvest.
+- Life cycle: biennial grown as an annual ([NaturaDB -
+  Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/):
+  biennial, usually harvested in the first year). The wild chicory is a
+  perennial ([NaturaDB -
+  Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)).
 
 ## Sowing & Planting
 
@@ -100,6 +105,7 @@ Bad neighbours:
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [NaturaDB - Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Zichoriensalate](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html)
 - [NaturaDB - Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
@@ -122,4 +128,5 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Life cycle added on 2026-12-03.
 - Public-readiness: calendar values and seed weight set; yield open.

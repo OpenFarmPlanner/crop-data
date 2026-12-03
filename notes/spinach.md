@@ -4,6 +4,8 @@
 - Moderate nutrient demand; even moisture. Often direct sown in successions.
 - Growth duration: about 6-8 weeks to a leaf harvest in the main season,
   longer for late autumn sowings that overwinter.
+- Life cycle: annual ([NaturaDB -
+  Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)).
 
 ## Sowing & Planting
 
@@ -176,5 +178,6 @@ Bad neighbours:
   added on 2026-12-03 from the Sativa Rheinau spinach sheet, which also names
   beans and cabbages as good neighbours (broad groups, not listed) and
   confirms chard and beetroot as bad neighbours.
+- Life cycle added on 2026-12-03.
 - Public-readiness: calendar values inferred; seed weight set from a
   seed-count chart.

@@ -14,6 +14,8 @@
 - Growth duration: 50 days from planting out to first harvest; harvest
   window 60 days; propagation duration 21 days. These are planning values for
   transplanted open-field cultivation (see `Planning Value Derivations`).
+- Life cycle: annual ([NaturaDB -
+  Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)).
 
 ## Sowing & Planting
 
@@ -214,6 +216,7 @@ Bad neighbours:
   90-100 days.
 
 ## Sources
+- [NaturaDB - Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)
 - [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
@@ -253,6 +256,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review; wider spacing conflict remains open (a
   planning-value compromise is now set); calendar values, yield, spacing and
   thousand kernel weight are documented planning values above.

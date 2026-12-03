@@ -8,6 +8,8 @@
   form and season. An inferred planning value of 50 days is stored for a
   developed-leaf harvest so the crop can be published (see
   `Planning Value Derivations`).
+- Life cycle: annual ([NaturaDB - Brauner
+  Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)).
 
 ## Sowing & Planting
 
@@ -166,5 +168,6 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
   keywords in this note, not from a source statement.
 - Winter hardiness added on 2026-12-03 from the Bingenheimer winter-vegetable
   article (seed company, protected cultivation; flagged).
+- Life cycle added on 2026-12-03.
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

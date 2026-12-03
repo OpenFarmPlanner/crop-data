@@ -6,6 +6,11 @@
   moisture.
 - Growth duration: about 60-100 days depending on type, roughly 10-12 weeks
   from germination for autumn types.
+- Life cycle: biennial grown as an annual ([NaturaDB -
+  Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/):
+  biennial, usually harvested in the first year). The wild chicory is a
+  perennial ([NaturaDB -
+  Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)).
 
 ## Sowing & Planting
 
@@ -77,6 +82,11 @@ Bad neighbours:
 - none listed
 
 ## Harvest & Use
+- Usual harvest unit: pieces (heads); average piece weight about 350 g.
+  [Hortipendium - Radicchio
+  Erwerbsanbau](https://www.hortipendium.de/Radicchio_Erwerbsanbau) says
+  radicchio is sold as a firm head without outer leaves and names about 350 g
+  per trimmed head as the target.
 - Cut heads once the heart has fully coloured and feels firm, from autumn
   onward. Winter types are harvested gradually through the cold season.
 
@@ -126,6 +136,7 @@ Bad neighbours:
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [NaturaDB - Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [NaturaDB - Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
@@ -152,5 +163,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: calendar values inferred and seed weight set;
   yield is now a derived planning value with a documented basis.

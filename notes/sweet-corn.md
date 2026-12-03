@@ -2,6 +2,8 @@
 - Sweet corn (`Zuckermais`) is `Zea mays` convar. `saccharata`, harvested by
   hand as unripe cobs at milk ripeness
   ([Hortipendium](https://www.hortipendium.de/Zuckermais_Erwerbsanbau)).
+- Life cycle: annual ([NaturaDB -
+  Mais](https://www.naturadb.de/pflanzen/zea-mays/)).
 
 ## Sowing & Planting
 - Sowing depth: 3-4 cm ([Sativa Rheinau -
@@ -76,6 +78,9 @@ Bad neighbours:
 - Celery or celeriac (`Sellerie`): other; both rows.
 
 ## Harvest & Use
+- Usual harvest unit: pieces (cobs). [Hortipendium - Zuckermais
+  Erwerbsanbau](https://www.hortipendium.de/Zuckermais_Erwerbsanbau) says
+  sweet corn is sold as freshly harvested cobs. No cob weight is given.
 - Harvest duration: 7 days per planting. Cobs are picked at milk ripeness,
   when a pricked kernel gives milky sap and the silks have turned brown
   ([Gesundheit.gv.at - Mais im Saisonkalender](https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender/alle/mais.html)); sugar turns to starch soon
@@ -136,4 +141,7 @@ Bad neighbours:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
+- Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
+  page.
+- Life cycle added on 2026-12-03.
 - Public-readiness: needs review (partial note).
