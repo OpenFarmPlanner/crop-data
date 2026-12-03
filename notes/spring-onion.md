@@ -44,7 +44,13 @@
   class.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Bundzwiebeln
+  Erwerbsanbau](https://www.hortipendium.de/Bundzwiebeln_Erwerbsanbau) page
+  names grey mould (Botrytis), leaf spots, downy mildew, Fusarium basal rot
+  (`Fusarium oxysporum`), rust, root rot, thrips, and leaf miners. The page
+  covers bunching onions in general; whether it describes `Allium fistulosum`
+  or bunching forms of `Allium cepa` is not separated. Local relevance depends
+  on site and season. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Amaryllidaceae

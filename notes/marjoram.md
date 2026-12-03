@@ -7,7 +7,12 @@
 - Water need: open; the note describes soil moisture but gives no water-need
   class.
 - Winter hardiness: open; no explicit statement found.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium -
+  Majoran](https://www.hortipendium.de/Majoran) page names Alternaria leaf
+  spot, grey mould (Botrytis), Fusarium wilt, Pythium and Rhizoctonia root
+  rot, bacterial diseases (Pseudomonas), rust, aphids, and slugs. Listed as
+  named by the source; local relevance depends on site and season. Structured
+  catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Lamiaceae

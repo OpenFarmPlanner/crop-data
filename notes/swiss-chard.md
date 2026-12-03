@@ -50,7 +50,11 @@
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: open; no explicit statement found.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Mangold
+  Erwerbsanbau](https://www.hortipendium.de/Mangold_Erwerbsanbau) page names
+  Cercospora leaf spot (`Cercospora beticola`), downy mildew, and bacterial
+  leaf spot (Pseudomonas). Local relevance depends on site and season.
+  Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Amaranthaceae (formerly Chenopodiaceae, `Gänsefußgewächse`)

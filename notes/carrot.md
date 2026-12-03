@@ -17,7 +17,11 @@
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: open; no explicit statement found.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Möhren
+  Erwerbsanbau](https://www.hortipendium.de/Möhren_Erwerbsanbau) page names
+  carrot fly (`Psila rosae`), Alternaria leaf blight, powdery mildew, and
+  nematodes. Listed as named by the source; local relevance depends on site
+  and season. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae
@@ -76,6 +80,7 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Hortipendium - Möhren Erwerbsanbau](https://www.hortipendium.de/Möhren_Erwerbsanbau)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)

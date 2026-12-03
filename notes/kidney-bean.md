@@ -32,7 +32,12 @@
 - Winter hardiness: not hardy; beans do not tolerate frost ([ProSpecieRara -
   Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Bohnen
+  Erwerbsanbau](https://www.hortipendium.de/Bohnen_Erwerbsanbau) page names
+  grey mould (Botrytis), Cercospora leaf spot, bacterial diseases
+  (Pseudomonas, Xanthomonas), bean rust, and Sclerotinia. The page covers
+  `Phaseolus` beans in general. Local relevance depends on site and season.
+  Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Fabaceae
@@ -79,6 +84,7 @@
 - Propagation duration: left empty. Kidney beans are direct sown.
 
 ## Sources
+- [Hortipendium - Bohnen Erwerbsanbau](https://www.hortipendium.de/Bohnen_Erwerbsanbau)
 - [Der kleine Garten - Kidneybohnen anbauen](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/huelsenfruechte/kidneybohnen-anbauen.html)
 - [Plantura - Bohnen ernten](https://www.plantura.garden/gemuese/bohnen/bohnen-ernten)
 - [inhortas - Buschbohnen Aussaat und Ernte in Tagen](https://inhortas.de/buschbohnen-aussaatdatum-und-ernte/)

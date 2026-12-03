@@ -17,7 +17,11 @@
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium -
+  Pastinake](https://www.hortipendium.de/Pastinake) page names grey mould
+  (Botrytis), leaf miners, and carrot fly. Listed as named by the source;
+  local relevance depends on site and season. Structured catalogue links wait
+  for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae

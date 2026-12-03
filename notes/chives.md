@@ -45,7 +45,11 @@
   class.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium -
+  Schnittlauch](https://www.hortipendium.de/Schnittlauch) page names rust,
+  downy mildew, grey mould (Botrytis), Alternaria, thrips, spider mites, and
+  nematodes. Listed as named by the source; local relevance depends on site
+  and season. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Amaryllidaceae
@@ -112,6 +116,7 @@
   the same DLR Rheinpfalz source (1 g = 650-1000 seeds).
 
 ## Sources
+- [Hortipendium - Schnittlauch](https://www.hortipendium.de/Schnittlauch)
 - [LWG Bayern - Kräuter zum Frischverzehr aus dem eigenen Garten](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/157754/index.php)
 - [Hortipendium - Schnittlauch Erwerbsanbau](https://www.hortipendium.de/Schnittlauch_Erwerbsanbau)
 - [LKO - Schnittlauch Kulturanleitung](https://www.lko.at/media.php?filename=download%3D/2018.07.04/1530702112082987.pdf&rn=Schnittlauch_Kulturanleitung_W_02_2018.pdf)

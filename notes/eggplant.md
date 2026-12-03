@@ -35,7 +35,11 @@
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium -
+  Aubergine](https://www.hortipendium.de/Aubergine) page names Cercospora leaf
+  spot (`Cercospora melongenae`). Listed as named by the source; local
+  relevance depends on site and season. Structured catalogue links wait for
+  crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Solanaceae
@@ -72,6 +76,7 @@
   general crop.
 
 ## Sources
+- [Hortipendium - Aubergine](https://www.hortipendium.de/Aubergine)
 - [Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)
 
 ## Research Status

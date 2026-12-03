@@ -37,7 +37,12 @@
   class.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Knollenfenchel
+  Erwerbsanbau](https://www.hortipendium.de/Knollenfenchel_Erwerbsanbau) page
+  names Alternaria (`Alternaria dauci`), grey mould (Botrytis), Pythium,
+  Rhizoctonia, Sclerotinia, bacterial diseases, thrips, carrot fly, plant
+  bugs, and slugs. Local relevance depends on site and season. Structured
+  catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae

@@ -43,7 +43,11 @@
   class.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Feldsalat
+  Erwerbsanbau](https://www.hortipendium.de/Feldsalat_Erwerbsanbau) page names
+  grey mould (Botrytis) and bacterial diseases. Listed as named by the source;
+  local relevance depends on site and season. Structured catalogue links wait
+  for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Caprifoliaceae (formerly Valerianaceae; the LKSH sheet still
@@ -140,6 +144,7 @@
   "low" classification; documented as a deliberate change, not a silent one.
 
 ## Sources
+- [Hortipendium - Feldsalat Erwerbsanbau](https://www.hortipendium.de/Feldsalat_Erwerbsanbau)
 - [Hortipendium - Feldsalat](https://hortipendium.de/Feldsalat)
 - [Bio-Gärtner - Feldsalat](https://www.bio-gaertner.de/Pflanzen/Feldsalat)
 - [ReinSaat - Vit](https://www.reinsaat.at/shop/EN/salate/feldsalat/vit/)

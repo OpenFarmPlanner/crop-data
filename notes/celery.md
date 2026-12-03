@@ -40,7 +40,11 @@
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: high (stated elsewhere in this note).
 - Winter hardiness: not hardy (stated elsewhere in this note).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Stangensellerie
+  Erwerbsanbau](https://www.hortipendium.de/Stangensellerie_Erwerbsanbau) page
+  names Septoria leaf spot (the source mentions Septoria-tolerant varieties).
+  Listed as named by the source; local relevance depends on site and season.
+  Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae
