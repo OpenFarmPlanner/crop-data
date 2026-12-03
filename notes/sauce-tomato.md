@@ -94,6 +94,18 @@ Good neighbours:
 - Parsley (`Petersilie`): other; both rows. Which parsley is open.
 - Peppermint (`Pfefferminze`): other; both rows.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
+- Cauliflower (`Karfiol`): other; Sativa Rheinau cauliflower sheet only
+  (partner side added 2026-12-03).
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
+- Curly parsley (`Krause Petersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
+- Flat-leaf parsley (`Glatte Petersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
+- Parsley root (`Wurzelpetersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Potato (`Kartoffel`): shares pests or diseases; both rows. Late blight
@@ -108,7 +120,10 @@ Bad neighbours:
 - Endive (`Endivie`): other; endive row only. The tomato row lists
   chicory salads (`Zichoriensalat`) as good, which may include endive;
   see `Research Status`.
-
+- Chili: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
+- Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
 ## Harvest & Use
 - Harvest when fully colored and firm; fruit is typically picked loose
   rather than on the truss for processing.

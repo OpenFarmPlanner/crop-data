@@ -95,6 +95,14 @@ Good neighbours:
 - Cucumber (`Gurke`): other; both rows.
 - Head lettuce (`Kopfsalat`): other; celery row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
+- Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
+  side added 2026-12-03).
+- Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
+  only (partner side added 2026-12-03).
+- Cauliflower (`Karfiol`): other; Sativa Rheinau cauliflower sheet only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Potato (`Kartoffel`): other; both rows.

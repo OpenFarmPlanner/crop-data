@@ -73,6 +73,8 @@ Good neighbours:
 - Carrot (`Möhre`): other; DLR row; also on the BUND pea and carrot rows.
 - Florence fennel (`Fenchel`): other; DLR row; also on the BUND pea and fennel rows.
 - Dill: other; DLR row; also on the BUND pea and dill rows.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; DLR row; also on the BUND pea and tomato rows.
@@ -80,7 +82,8 @@ Bad neighbours:
 - Leek (`Lauch`): other; DLR row; also on the BUND pea and leek rows.
 - Garlic (`Knoblauch`): other; DLR row; also on the BUND rows.
 - Potato (`Kartoffel`): other; DLR row; also on the BUND pea and potato rows.
-
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
 ## Harvest & Use
 - Pick pods young while flat and tender (snow pea) or just as peas swell (snap
   pea), repeatedly over a few weeks.

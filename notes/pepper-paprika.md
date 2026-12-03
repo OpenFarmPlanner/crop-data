@@ -98,6 +98,10 @@ Good neighbours:
 - Leek (`Lauch`, `Porree`): other; Paprika row only.
 - Carrot (`Möhre`, `Karotte`): other; Paprika row only.
 - Onion (`Zwiebel`): other; Paprika row only.
+- Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
+  side added 2026-12-03).
+- Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
+  only (partner side added 2026-12-03).
 
 Bad neighbours:
 - Endive (`Endivie`): other; Endivien row only.

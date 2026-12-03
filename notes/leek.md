@@ -90,13 +90,16 @@ Good neighbours:
 - Strawberry (`Erdbeere`): other; both rows.
 - Sweet pepper (`Paprika`): other; pepper row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
+- Puntarelle: other; Sativa Rheinau chicory sheet only (partner side added
+  2026-12-03).
 
 Bad neighbours:
 - Bush bean (`Buschbohne`): other; both rows.
 - Pole bean (`Stangenbohne`): other; both rows.
 - Shelling pea (`Erbse`): other; both rows.
 - Beetroot (`Rote Bete`): other; both rows.
-
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
 ## Harvest & Use
 - Early/summer types are harvested mid-July through August; late/winter types
   are harvested from October through the following spring, often directly

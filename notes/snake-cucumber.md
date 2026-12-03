@@ -110,6 +110,14 @@ Good neighbours:
 - Celery or celeriac (`Sellerie`): other; both rows.
 - Pole bean (`Stangenbohne`): other; both rows.
 - Onion (`Zwiebel`): other; both rows.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
+- Chili: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
+- Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
 
 Bad neighbours:
 - Pumpkin (`Kürbis`): other; Kürbis row only.

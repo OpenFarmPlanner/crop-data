@@ -97,12 +97,23 @@ Good neighbours:
 - Peppermint (`Pfefferminze`): other; both rows.
 - Celeriac (`Sellerie`): other; celery row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
+- White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
+  (partner side added 2026-12-03).
+- Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
+  side added 2026-12-03).
+- Cauliflower (`Karfiol`): other; Sativa Rheinau cauliflower sheet only
+  (partner side added 2026-12-03).
+- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
+  side added 2026-12-03).
 
 Bad neighbours:
 - Parsley (`Petersilie`): other; both rows. The source does not say
   which parsley; this repository has curly, flat-leaf and leaf parsley
   and parsley root as separate crops.
-
+- Curly parsley (`Krause Petersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
+- Flat-leaf parsley (`Glatte Petersilie`): other; BUND `Petersilie` row only
+  (partner side added 2026-12-03).
 ## Harvest & Use
 - Cut heads once firm; a self-sown/self-thinned stand can be ready in about
   8 weeks under favourable conditions, but this varies by season and type.

@@ -102,6 +102,12 @@ Good neighbours:
 - Dill: other; potato row only.
 - Peppermint (`Pfefferminze`): other; potato row only.
 - Sweet corn (`Mais`): other; corn row only.
+- Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
+  side added 2026-12-03).
+- Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
+  only (partner side added 2026-12-03).
+- Cauliflower (`Karfiol`): other; Sativa Rheinau cauliflower sheet only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Tomato (`Tomate`): shares pests or diseases; both rows. Late blight
@@ -114,7 +120,10 @@ Bad neighbours:
 - Strawberry (`Erdbeere`): other; strawberry row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open; the
   same table lists kohlrabi, itself a cabbage crop, as good.
-
+- Chili: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
+- Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
+  2026-12-03).
 ## Harvest & Use
 - Harvest timing depends on maturity group: very early varieties from about
   mid-June, mid-early varieties from about late August, with late varieties
