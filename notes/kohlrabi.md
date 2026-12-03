@@ -41,8 +41,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
+  profile; applies to the species as a whole) (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: cabbage fly, clubroot, flea
   beetles. Structured catalogue links wait for crop-data issue #8.
@@ -131,6 +132,7 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [Lubera - Kohlrabi pflanzen](https://www.lubera.com/de/gartenbuch/kohlrabi-anbauen-pflanzen-p2589)
 - [Plantura - Kohlrabi pflanzen](https://www.plantura.garden/gemuese/kohlrabi/kohlrabi-pflanzen)

@@ -52,7 +52,11 @@
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Petersilie
+  Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau) page
+  names powdery and downy mildew, Septoria leaf spot, and Sclerotinia. The
+  page covers leaf and root parsley together. Local relevance depends on site
+  and season. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae
@@ -117,6 +121,7 @@
   Wikipedia gives 15-20 days.
 
 ## Sources
+- [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie)
 - [ReinSaat - Wurzelpetersilie](https://www.reinsaat.at/shop/DE/wurzelpetersilie_1/)
 - [Wikipedia - Wurzelpetersilie](https://de.wikipedia.org/wiki/Wurzelpetersilie)

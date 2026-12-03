@@ -33,8 +33,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB - Brauner
+  Senf](https://www.naturadb.de/pflanzen/brassica-juncea/) (`feucht bis
+  frisch`). The source range spans two classes; the middle class is used.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
@@ -96,6 +97,7 @@
   set.
 
 ## Sources
+- [NaturaDB - Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)
 - [ReinSaat - Green in Snow](https://www.reinsaat.at/shop/EN/salate/asiasalate/gruen_im_schnee/)
 - [ReinSaat - Asian greens category](https://www.reinsaat.at/shop/DE/salate/asiasalate/)
 - [Hof Jeebel - Green in Snow](https://biogartenversand.de/biosaatgut/blattgemuese/blattgemuese-gruen-im-schnee)

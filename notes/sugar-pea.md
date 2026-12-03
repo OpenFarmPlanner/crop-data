@@ -29,8 +29,8 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/) (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: fusarium, mildew.
   Structured catalogue links wait for crop-data issue #8.
@@ -119,6 +119,7 @@ Bad neighbours:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [NaturaDB - Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bobby-Seeds - Erbse Ambrosia BIO Zuckererbse](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/582/erbse-ambrosia-bio-zuckererbse)
 - [Bobby-Seeds - Erbse Sweet Horizon, Zuckererbse](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2409/erbse-sweet-horizon-zuckererbse)

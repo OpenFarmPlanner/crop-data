@@ -53,11 +53,16 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/)
+  (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Petersilie
+  Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau) page
+  names powdery and downy mildew, Septoria leaf spot, and Sclerotinia. Listed
+  as named by the source; local relevance depends on site and season.
+  Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae
@@ -162,6 +167,7 @@
   batch were decided.
 
 ## Sources
+- [NaturaDB - Garten-Petersilie](https://www.naturadb.de/pflanzen/petroselinum-crispum/)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau)
 - [Hortipendium - Petersilie im Hausgarten](https://www.hortipendium.de/Petersilie_im_Hausgarten)
 - [LWG Bayern - Gartenakademie Infoschriften (index)](https://www.lwg.bayern.de/gartenakademie-infoschriften)

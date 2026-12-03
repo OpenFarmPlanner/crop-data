@@ -3,10 +3,16 @@
   leafy green sown in late summer and harvested through the cold season.
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
-- Winter hardiness: open; no explicit statement found.
+- Light: full sun, partial shade, from [NaturaDB -
+  Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
+  (`Sonne bis Halbschatten`).
+- Water need: medium, from [NaturaDB -
+  Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
+  (`feucht bis frisch`). The source range spans two classes; the moister end
+  is used.
+- Winter hardiness: hardy; [NaturaDB -
+  Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
+  gives frost tolerance down to about -23 °C.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
 
@@ -32,6 +38,7 @@
   source no value is set.
 
 ## Sources
+- [NaturaDB - Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
 
 ## Research Status
 - Researched on: 2026-12-03

@@ -25,11 +25,15 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/) (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Spinat
+  Erwerbsanbau](https://www.hortipendium.de/Spinat_Erwerbsanbau) page names
+  downy mildew, Rhizoctonia, and beet fly (leaf miner). Listed as named by the
+  source; local relevance depends on site and season. Structured catalogue
+  links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Amaranthaceae (formerly Chenopodiaceae, `Gänsefußgewächse`)
@@ -108,6 +112,8 @@ Bad neighbours:
 - Propagation duration: left empty. Spinach is direct sown.
 
 ## Sources
+- [NaturaDB - Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)
+- [Hortipendium - Spinat Erwerbsanbau](https://www.hortipendium.de/Spinat_Erwerbsanbau)
 - [meine-ernte - Spinat](https://www.meine-ernte.de/pflanzen-a-z/gemuese/spinat/)
 - [Plantura - Spinat anbauen](https://www.plantura.garden/gemuese/spinat/spinat-anbauen)
 - [Kiepenkerl - Spinat Kulturanleitung](https://www.kiepenkerl.de/kulturanleitungen/spinat/)

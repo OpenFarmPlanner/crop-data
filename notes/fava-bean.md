@@ -34,8 +34,8 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: high, from [NaturaDB -
+  Ackerbohne](https://www.naturadb.de/pflanzen/vicia-faba/) (`feucht`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases named elsewhere in this note: aphid. Structured catalogue
@@ -132,6 +132,7 @@
   not used here.
 
 ## Sources
+- [NaturaDB - Ackerbohne](https://www.naturadb.de/pflanzen/vicia-faba/)
 - [nutzpflanzenvielfalt.org - Dicke Bohne/Puffbohne](https://nutzpflanzenvielfalt.org/dicke-bohne-puffbohne/)
 - [Landberatung - Aussaat Ackerbohnen](https://landberatung.de/fachartikel/detailansicht/article/aussaat-ackerbohnen.html)
 - [LTZ Augustenberg - Hinweise zum Pflanzenbau: Ackerbohne](https://ltz.landwirtschaft-bw.de/site/pbs-bw-new/get/documents/MLR.LEL/PB5Documents/ltz_ka/Service/Schriftenreihen/Hinweise%20zum%20Pflanzenbau/Hinweise%20zum%20Pflanzenbau_Ackerbohne.pdf?attachment=true)

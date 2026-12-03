@@ -52,8 +52,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Zuckermelone](https://www.naturadb.de/pflanzen/cucumis-melo/) (`feucht bis
+  frisch`). The source range spans two classes; the middle class is used.
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
@@ -148,6 +149,7 @@ Bad neighbours:
   type-specific yield split was found.
 
 ## Sources
+- [NaturaDB - Zuckermelone](https://www.naturadb.de/pflanzen/cucumis-melo/)
 - [ReinSaat - Sugar melons/Honey melons category](https://www.reinsaat.at/shop/EN/melone/zuckermelone_honigmelone/)
 - [Plantura - Melonen pflanzen](https://www.plantura.garden/gemuese/melonen/melonen-pflanzen)
 - [einrichtungsbeispiele.de - Cucumis melo](https://www.einrichtungsbeispiele.de/teich-pflanzen/diverse-biotope/cucumis-melo-slnk.html)

@@ -40,11 +40,18 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
+  (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Bundzwiebeln
+  Erwerbsanbau](https://www.hortipendium.de/Bundzwiebeln_Erwerbsanbau) page
+  names grey mould (Botrytis), leaf spots, downy mildew, Fusarium basal rot
+  (`Fusarium oxysporum`), rust, root rot, thrips, and leaf miners. The page
+  covers bunching onions in general; whether it describes `Allium fistulosum`
+  or bunching forms of `Allium cepa` is not separated. Local relevance depends
+  on site and season. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Amaryllidaceae
@@ -125,6 +132,7 @@
   confirmed value; this is an open mapping question, not a resolved fact.
 
 ## Sources
+- [NaturaDB - Winterheckenzwiebel](https://www.naturadb.de/pflanzen/allium-fistulosum/)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [derkleinegarten.de - Frühlingszwiebel Anbau](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/wurzelgemuese-und-zwiebelgemuese/fruehlingszwiebel.html)
 - [Coras Garten - Zwiebeln Kulturdaten](http://coras-garten.de/kulturanleitung-samenbauer/kulturdaten/zwiebeln/)

@@ -40,8 +40,9 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
+  profile; applies to the species as a whole) (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
 - Pests and diseases named elsewhere in this note: cabbage fly, caterpillars,
@@ -145,6 +146,7 @@ Bad neighbours:
   value.
 
 ## Sources
+- [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Treppens - Grünkohl 'Winterbor F1'](https://www.treppens.de/Saatgut/Gemuesesaatgut/Kohlgemuese/Gruenkohl-Winterbor-F1-Brassica-oleracea-var-sabellica::2353.html)
 - [ReinSaat - Grünkohl/Schnittkohl category](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/)
 - [Gartenfreunde - Grünkohl anbauen](https://www.gartenfreunde.de/gartenpraxis/gartengenuss/gruenkohl-anbauen/)

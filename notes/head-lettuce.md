@@ -44,8 +44,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB - Grüner
+  Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/) (`frisch bis
+  trocken`). The source range spans two classes; the moister end is used.
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: bacterial. Structured
   catalogue links wait for crop-data issue #8.
@@ -202,6 +203,7 @@ Bad neighbours:
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [NaturaDB - Grüner Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/)
 - [Das Grüne Archiv - Kopfsalat](https://www.gruenes-archiv.de/kopfsalat-aussaat-pflege-sorten/)
 - [Plantura - Kopfsalat pflanzen & ernten](https://www.plantura.garden/gemuese/salat/kopfsalat)
 - [Hortipendium - Kopfsalat Erwerbsanbau](https://www.hortipendium.de/Kopfsalat_Erwerbsanbau)

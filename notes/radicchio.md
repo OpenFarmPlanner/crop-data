@@ -33,7 +33,12 @@
   class.
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Radicchio
+  Erwerbsanbau](https://www.hortipendium.de/Radicchio_Erwerbsanbau) page names
+  grey mould (Botrytis), black rot, Rhizoctonia, Sclerotinia, aphids, and the
+  physiological disorders tipburn and inner leaf necrosis. Listed as named by
+  the source; local relevance depends on site and season. Structured catalogue
+  links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Asteraceae

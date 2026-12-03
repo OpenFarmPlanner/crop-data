@@ -4,20 +4,31 @@
 - Growth duration from sowing to first harvest: about 180-200 days ([Biogemüse
   Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Sowing & Planting
+- Spacing: about 35 cm between rows and 10 cm within the row ([Biogemüse
+  Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Germination
 - Optimal germination temperature: 15-25 °C; minimum: 6 °C
 - Germination time: 21-28 days (slow); seed loses viability quickly
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
+- Light: full sun, partial shade, from [NaturaDB - Echter
+  Pastinak](https://www.naturadb.de/pflanzen/pastinaca-sativa/) (`Sonne bis
+  Halbschatten`).
 - Water need: low. Deep taproot crops sown in early spring reach water deep in
   the subsoil and bridge dry spells of several weeks ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium -
+  Pastinake](https://www.hortipendium.de/Pastinake) page names grey mould
+  (Botrytis), leaf miners, and carrot fly. Listed as named by the source;
+  local relevance depends on site and season. Structured catalogue links wait
+  for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae
@@ -63,6 +74,7 @@ Bad neighbours:
   soils or a hard frozen ground shorten it.
 
 ## Sources
+- [NaturaDB - Echter Pastinak](https://www.naturadb.de/pflanzen/pastinaca-sativa/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Pastinake](https://www.hortipendium.de/Pastinake)
@@ -70,9 +82,11 @@ Bad neighbours:
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Scope: calendar values and germination only. Sowing and planting, site and
-  plant health, rotation, companion planting, spacing, seed and yield are not
-  yet researched for this note.
+- Scope: partial note. Covered: harvest duration and other calendar values,
+  germination, crop rotation, site and plant health, companion planting where
+  a source exists, spacing. Not yet researched: sowing depth, seed
+  requirement, thousand kernel weight and yield. Region-dependent sowing
+  windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from the DLR row `Pastinake`.
 - Crop rotation section added on 2026-12-03.

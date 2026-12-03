@@ -34,7 +34,12 @@
 - Winter hardiness: not hardy; beans do not tolerate frost ([ProSpecieRara -
   Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium -
+  Buschbohne](https://www.hortipendium.de/Buschbohne) page names viruses,
+  bacterial diseases (Pseudomonas), grey mould (Botrytis), Rhizoctonia root
+  and stem rot, Sclerotinia white mould, and slugs. Listed as named by the
+  source; local relevance depends on site and season. Structured catalogue
+  links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Fabaceae
@@ -147,6 +152,7 @@ Bad neighbours:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [Hortipendium - Buschbohne](https://www.hortipendium.de/Buschbohne)
 - [pflanzen-deutschland - Phaseolus vulgaris](https://www.pflanzen-deutschland.de/Phaseolus_vulgaris.html)
 - [LWG Bayern - Buschbohnen Infoschrift](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php)
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)

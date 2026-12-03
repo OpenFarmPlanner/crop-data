@@ -50,10 +50,16 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/) (`frisch`).
 - Winter hardiness: not hardy (stated elsewhere in this note).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [ISIP - Gemüse-Broschüre 2026, Kapitel 9
+  Wurzelgemüse](https://www.isip.de/resource/blob/858120/9c6e50a42b4508f871c956b0a787bf89/isip-gemuese-broschuere-2026-kapitel09-wurzelgemuese-data.pdf)
+  lists Pythium, Septoria leaf spot, Sclerotinia, Cercospora leaf spot, rust,
+  Mycocentrospora rot and celery scab for celery, larvae of the carrot fly
+  attacking young celery plants from June, and aphids such as `Myzus persicae`
+  and `Cavariella aegopodii`. Structured catalogue links wait for crop-data
+  issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae
@@ -147,6 +153,8 @@ Bad neighbours:
   commercial 5-6 plants/m².
 
 ## Sources
+- [NaturaDB - Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/)
+- [ISIP - Gemüse-Broschüre 2026, Kapitel 9 Wurzelgemüse](https://www.isip.de/resource/blob/858120/9c6e50a42b4508f871c956b0a787bf89/isip-gemuese-broschuere-2026-kapitel09-wurzelgemuese-data.pdf)
 - [Hortipendium - Knollensellerie und Bundsellerie Erwerbsanbau](https://www.hortipendium.de/Knollensellerie_und_Bundsellerie_Erwerbsanbau)
 - [Sativa Rheinau - Knollensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/knollensellerie.html)
 - [Plantura - Knollensellerie](https://www.plantura.garden/gemuese/sellerie/knollensellerie)

@@ -44,8 +44,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
+  profile; applies to the species as a whole) (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
@@ -182,6 +183,7 @@
   repository's read-the-source rule.
 
 ## Sources
+- [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [FreshPlaza - Europe says hello to Kalettes](https://www.freshplaza.com/north-america/article/2153495/europe-says-hello-to-kalettes-r/) (2026-10-02 research: Tozer Seeds' worldwide brand-name decision)
 - [FreshPlaza - Kalettes thriving particularly well in the Seeland area](https://www.freshplaza.com/europe/article/9037310/kalettes-thriving-particularly-well-in-the-seeland-area/) (2026-10-02 research: Swiss market, no distinct regional name)
 - [yumda.com - Kalettes](https://www.yumda.com/de/lexikon/Kalettes.html) (2026-10-02 research: name list, no Swiss-specific term)

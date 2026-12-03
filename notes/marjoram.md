@@ -3,11 +3,21 @@
   Central Europe and cut before flowering.
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
-- Winter hardiness: open; no explicit statement found.
-- Pests and diseases: open; not yet researched for this crop.
+- Light: full sun, from [NaturaDB -
+  Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) (`Sonne`).
+- Water need: low, from [NaturaDB -
+  Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) (`trocken`).
+- Winter hardiness: open, source conflict. [NaturaDB -
+  Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/) rates the
+  species as a conditionally hardy perennial down to about -17 °C, while the
+  [Hortipendium - Majoran](https://www.hortipendium.de/Majoran) page calls the
+  seedlings frost-sensitive; in Central Europe marjoram is grown as an annual.
+- Pests and diseases: the [Hortipendium -
+  Majoran](https://www.hortipendium.de/Majoran) page names Alternaria leaf
+  spot, grey mould (Botrytis), Fusarium wilt, Pythium and Rhizoctonia root
+  rot, bacterial diseases (Pseudomonas), rust, aphids, and slugs. Listed as
+  named by the source; local relevance depends on site and season. Structured
+  catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Lamiaceae
@@ -32,15 +42,18 @@
   plantings give fewer cuts.
 
 ## Sources
+- [NaturaDB - Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/)
 - [Hortipendium - Majoran](https://www.hortipendium.de/Majoran)
 
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Germination and growth duration: not yet researched.
-- Scope: calendar values and germination only. Sowing and planting, site and
-  plant health, rotation, companion planting, spacing, seed and yield are not
-  yet researched for this note.
+- Scope: partial note. Covered: harvest duration and other calendar values,
+  germination, crop rotation, site and plant health, companion planting where
+  a source exists. Not yet researched: sowing depth, seed requirement,
+  thousand kernel weight and yield, spacing. Region-dependent sowing windows
+  are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.

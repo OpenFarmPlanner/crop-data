@@ -53,7 +53,12 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Paprika
+  Erwerbsanbau](https://www.hortipendium.de/Paprika_Erwerbsanbau) page names
+  viruses, bacterial spot (Xanthomonas), grey mould (Botrytis), Rhizoctonia,
+  and spider mites. The page covers `Capsicum annuum` peppers in general,
+  sweet and hot. Local relevance depends on site and season. Structured
+  catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Solanaceae
@@ -76,6 +81,7 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
   open.
 
 ## Sources
+- [Hortipendium - Paprika Erwerbsanbau](https://www.hortipendium.de/Paprika_Erwerbsanbau)
 - [SRF Kassensturz - Peperoni, Paprika, Peperoncini und Chili](https://www.srf.ch/sendungen/kassensturz-espresso/services/espresso-aha/schlauer-i-d-wuche-peperoni-paprika-peperoncini-und-chili-was-ist-was)
 - [capsup.at - Paprika, Chili, Pfefferoni ... verschiedene Wörter](https://www.capsup.at/blogs/news/paprika-chili-pfefferoni-pepperoni-peperoncini-hot-peppers-verschiedene-worter-mit-der-selben-bedeutung)
 - [Wikipedia - Liste der Paprika- und Chilisorten](https://de.wikipedia.org/wiki/Liste_der_Paprika-_und_Chilisorten)

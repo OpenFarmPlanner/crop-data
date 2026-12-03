@@ -5,6 +5,14 @@
   types and 100-150 days for late types ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Sowing & Planting
+- Sowing depth: 1-2 cm ([Sächsische Gartenakademie - Zeitige Gemüseaussaaten
+  im
+  Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)).
+- Spacing: about 35 cm between rows; 2 cm within the row for early carrots and
+  5 cm for late carrots ([Biogemüse Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Germination
 - Optimal germination temperature: 18-25 °C; minimum: 3 °C
 - Germination time: 15-25 days (slow)
@@ -17,7 +25,11 @@
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: open; no explicit statement found.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Möhren
+  Erwerbsanbau](https://www.hortipendium.de/Möhren_Erwerbsanbau) page names
+  carrot fly (`Psila rosae`), Alternaria leaf blight, powdery mildew, and
+  nematodes. Listed as named by the source; local relevance depends on site
+  and season. Structured catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Apiaceae
@@ -76,6 +88,8 @@ Bad neighbours:
   sowings and must not be used.
 
 ## Sources
+- [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)
+- [Hortipendium - Möhren Erwerbsanbau](https://www.hortipendium.de/Möhren_Erwerbsanbau)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
@@ -83,9 +97,11 @@ Bad neighbours:
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Scope: calendar values and germination only. Sowing and planting, site and
-  plant health, rotation, companion planting, spacing, seed and yield are not
-  yet researched for this note.
+- Scope: partial note. Covered: harvest duration and other calendar values,
+  germination, crop rotation, site and plant health, companion planting where
+  a source exists, spacing. Not yet researched: seed
+  requirement, thousand kernel weight and yield. Region-dependent sowing
+  windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table says `Möhren`; it applies to carrot in
   general. Ambiguous table groups left out: `Zichoriensalat` (broad groups or

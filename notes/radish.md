@@ -6,15 +6,26 @@
   eight weeks in spring and autumn and much less in summer ([OBI - Radieschen
   pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
 
+## Sowing & Planting
+- Sowing depth: 1-1.5 cm ([Sächsische Gartenakademie - Zeitige Gemüseaussaaten
+  im
+  Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)).
+- Spacing: about 20 cm between rows and 5 cm within the row ([Biogemüse
+  Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Germination
 - Optimal germination temperature: 15-22 °C; minimum: 3 °C
 - Germination time: 6-12 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Light: full sun, from [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
+  (`Sonne`).
+- Water need: medium, from [NaturaDB -
+  Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
+  (`frisch`).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: clubroot. Structured
   catalogue links wait for crop-data issue #8.
@@ -76,6 +87,8 @@ Bad neighbours:
   sowings, not a longer window, give a continuous supply.
 
 ## Sources
+- [Sächsische Gartenakademie - Zeitige Gemüseaussaaten im Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)
+- [NaturaDB - Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)
@@ -83,9 +96,11 @@ Bad neighbours:
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Scope: calendar values and germination only. Sowing and planting, site and
-  plant health, rotation, companion planting, spacing, seed and yield are not
-  yet researched for this note.
+- Scope: partial note. Covered: harvest duration and other calendar values,
+  germination, crop rotation, site and plant health, companion planting where
+  a source exists, spacing. Not yet researched: seed
+  requirement, thousand kernel weight and yield. Region-dependent sowing
+  windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table combines small radish and large radish in
   one row; it is applied to both. Ambiguous table groups left out:

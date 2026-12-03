@@ -41,8 +41,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB - Echtes
+  Bohnenkraut](https://www.naturadb.de/pflanzen/satureja-hortensis/) (`frisch
+  bis trocken`). The source range spans two classes; the moister end is used.
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases: open; not yet researched for this crop.
 
@@ -118,6 +119,7 @@
   was found.
 
 ## Sources
+- [NaturaDB - Echtes Bohnenkraut](https://www.naturadb.de/pflanzen/satureja-hortensis/)
 - [kraeuter-buch.de - Bohnenkraut (Satureja spec.)](https://www.kraeuter-buch.de/kraeuter/Bohnenkraut.html)
 - [GartenVielfalt - Satureja hortensis, Sommer-Bohnenkraut](https://www.garten-vielfalt.de/de-de/gartenwelt/pflanzeninfothek/pflanzen/1313/satureja-hortensis)
 - [naturadb.de - Satureja montana, Winter-Bohnenkraut](https://www.naturadb.de/pflanzen/satureja-montana/)

@@ -4,13 +4,20 @@
 - Growth duration from planting to harvest: about 70-100 days ([Biogemüse
   Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Sowing & Planting
+- Spacing: about 35 cm between rows and 35 cm within the row ([Biogemüse
+  Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Germination
 - Optimal germination temperature: 18-22 °C; minimum: 8 °C
 - Germination time: 6-12 days
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (`Blumenkohl und Brokkoli`).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
+- Light: full sun, from [NaturaDB -
+  Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
+  profile; applies to the species as a whole) (`Sonne`).
 - Water need: high. Cauliflower uses over 300 mm of water during about 12
   weeks in the field, and the curd stage is critical ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
@@ -50,6 +57,7 @@
   Processing stands cleared in one or two passes are shorter.
 
 ## Sources
+- [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Blumenkohl Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau)
@@ -57,9 +65,11 @@
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Scope: calendar values and germination only. Sowing and planting, site and
-  plant health, rotation, companion planting, spacing, seed and yield are not
-  yet researched for this note.
+- Scope: partial note. Covered: harvest duration and other calendar values,
+  germination, crop rotation, site and plant health, companion planting where
+  a source exists, spacing. Not yet researched: sowing depth, seed
+  requirement, thousand kernel weight and yield. Region-dependent sowing
+  windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
   and the DLR table only rows for Chinese cabbage, kale and broccoli; applying

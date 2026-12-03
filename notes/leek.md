@@ -41,11 +41,15 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Lauch](https://www.naturadb.de/pflanzen/allium-porrum/) (`frisch`).
 - Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
   frost limit depends on type and climate, see the note.
-- Pests and diseases: open; not yet researched for this crop.
+- Pests and diseases: the [Hortipendium - Porree
+  Erwerbsanbau](https://www.hortipendium.de/Porree_Erwerbsanbau) page names
+  leek moth, onion fly, rust, Alternaria leaf spot, and slugs. Listed as named
+  by the source; local relevance depends on site and season. Structured
+  catalogue links wait for crop-data issue #8.
 
 ## Crop Rotation
 - Plant family: Amaryllidaceae
@@ -156,6 +160,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [NaturaDB - Lauch](https://www.naturadb.de/pflanzen/allium-porrum/)
 - [Kiepenkerl - Porree Kulturanleitung](https://www.kiepenkerl.de/kulturanleitungen/porree/)
 - [Plantura - Lauch anbauen, ernten und verwenden](https://www.plantura.garden/gemuese/lauch/lauch-pflanzenportrait)
 - [meine-ernte - Porree](https://www.meine-ernte.de/gemuese-abc/porree/)

@@ -3,9 +3,12 @@
   leaves and flowers are used.
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Light: full sun, partial shade, from [NaturaDB -
+  Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/) (`Sonne bis
+  Halbschatten`).
+- Water need: medium, from [NaturaDB -
+  Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/) (`feucht
+  bis frisch`). The source range spans two classes; the moister end is used.
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases: open; not yet researched for this crop.
 
@@ -28,6 +31,7 @@
   yields usable leaves or flowers.
 
 ## Sources
+- [NaturaDB - Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/)
 
 ## Research Status
 - Researched on: 2026-12-03
