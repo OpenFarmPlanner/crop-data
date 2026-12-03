@@ -80,7 +80,9 @@ Good neighbours:
 - Sweet corn (`Mais`): other; Mais row only.
 
 Bad neighbours:
-- none listed
+- Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
+  pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
+  gardening tradition).
 
 ## Harvest & Use
 - Cantaloup-Typ: typically detaches ("slips") from the stem at full ripeness
@@ -149,6 +151,7 @@ Bad neighbours:
   type-specific yield split was found.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [NaturaDB - Zuckermelone](https://www.naturadb.de/pflanzen/cucumis-melo/)
 - [ReinSaat - Sugar melons/Honey melons category](https://www.reinsaat.at/shop/EN/melone/zuckermelone_honigmelone/)
 - [Plantura - Melonen pflanzen](https://www.plantura.garden/gemuese/melonen/melonen-pflanzen)

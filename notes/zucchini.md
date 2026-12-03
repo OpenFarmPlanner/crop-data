@@ -62,6 +62,9 @@ Good neighbours:
 
 Bad neighbours:
 - Cabbage crops (`Kohlgewächse`): other; DLR row only; broad group, mapping open.
+- Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
+  pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
+  gardening tradition).
 
 ## Harvest & Use
 - Harvest duration: 75 days per planting. One planting is picked every one to
@@ -76,6 +79,7 @@ Bad neighbours:
   not a range across sowings.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Sativa Rheinau - Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)
 - [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)

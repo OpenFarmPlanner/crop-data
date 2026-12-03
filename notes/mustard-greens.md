@@ -69,6 +69,28 @@
   a break of 3. The longer, explicit break is used; the wording conflict is
   documented here. After clubroot, at least 7 years.
 
+## Companion Planting
+Evidence: every entry comes from the [Plantura - Senf
+pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen) page of a
+garden-products retailer's magazine. It gives neighbours from gardening
+experience, mostly without reasons and without trial data; the [Bayerische
+Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove. Treat the entries as gardening
+tradition.
+
+Good neighbours:
+- none listed
+
+Bad neighbours:
+- Cabbage family (Brassicaceae, other crucifers): shares pests or diseases;
+  the source advises against mixing mustard with other crucifers because
+  diseases can pass between them.
+
+The same page says almost any other vegetable can grow next to mustard. It
+covers white, brown and black mustard together and mainly as a green manure,
+so the entry above is a transfer to leaf mustard (`Brassica juncea`).
+
 ## Harvest & Use
 - Harvest leaves young for salads or as a cooked leafy vegetable, depending on
   variety and pungency.
@@ -114,6 +136,7 @@
   set.
 
 ## Sources
+- [Plantura - Senf pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen)
 - [Bingenheimer Saatgut Gemüsebauportal - Wintergemüse im geschützten Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
 - [Gartenversandhaus - Blattsenf Red Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant)
 - [NaturaDB - Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)
@@ -132,8 +155,9 @@
   inferred; spacing and yield still need more mustard-greens-specific sources.
 - Harvest duration reviewed on 2026-12-03 (90 -> 45 days; see
   `docs/harvest-duration-audit.md`).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from a Plantura page (retailer
+  magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
+  have no row for this crop.
 - Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in

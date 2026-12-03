@@ -78,6 +78,9 @@ Good neighbours:
   side added 2026-12-03).
 - Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
   only (partner side added 2026-12-03).
+- Spring onion (`Lauchzwiebel`): other; Plantura spring onion page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Beetroot (`Rote Bete`): other; spinach row only.
@@ -118,6 +121,7 @@ Bad neighbours:
 - Propagation duration: left empty. Spinach is direct sown.
 
 ## Sources
+- [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [NaturaDB - Spinat](https://www.naturadb.de/pflanzen/spinacia-oleracea/)
 - [Hortipendium - Spinat Erwerbsanbau](https://www.hortipendium.de/Spinat_Erwerbsanbau)
 - [meine-ernte - Spinat](https://www.meine-ernte.de/pflanzen-a-z/gemuese/spinat/)

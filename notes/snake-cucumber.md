@@ -129,6 +129,9 @@ Good neighbours:
 Bad neighbours:
 - Pumpkin (`Kürbis`): other; Kürbis row only.
 - Radish (`Radieschen`, `Rettich`): other; both rows.
+- Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
+  pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
+  gardening tradition).
 
 ## Harvest & Use
 - Harvest continuously through summer into early autumn once fruits reach
@@ -207,6 +210,7 @@ Bad neighbours:
   90-100 days.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)

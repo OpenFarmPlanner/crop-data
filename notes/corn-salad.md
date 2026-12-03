@@ -83,6 +83,9 @@ Good neighbours:
 - Strawberry (`Erdbeere`), as an undersown crop: other.
 - Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
+- Spring onion (`Lauchzwiebel`): other; Plantura spring onion page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - none listed
@@ -169,6 +172,7 @@ Bad neighbours:
   "low" classification; documented as a deliberate change, not a silent one.
 
 ## Sources
+- [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Nüsslisalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/nuesslisalatfeldsalatackersalat.html)

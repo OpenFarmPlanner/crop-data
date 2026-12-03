@@ -81,6 +81,9 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
+- Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; DLR row; also on the BUND pea and tomato rows.
@@ -90,6 +93,10 @@ Bad neighbours:
 - Potato (`Kartoffel`): other; DLR row; also on the BUND pea and potato rows.
 - Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
   side added 2026-12-03).
+- Spring onion (`Lauchzwiebel`): competition for space, light, water or
+  nutrients; Plantura spring onion page only (partner side added 2026-12-03;
+  retailer garden magazine, gardening tradition).
+
 ## Harvest & Use
 - Pick pods young while flat and tender (snow pea) or just as peas swell (snap
   pea), repeatedly over a few weeks.
@@ -135,6 +142,8 @@ Bad neighbours:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
+- [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Sativa Rheinau - Erbsen und Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)

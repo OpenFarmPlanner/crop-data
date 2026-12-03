@@ -79,6 +79,45 @@
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
 
+## Companion Planting
+Evidence: every entry comes from the [Plantura - Kürbis
+pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen) page
+of a garden-products retailer's magazine. It gives neighbours from gardening
+experience, mostly without reasons and without trial data; the [Bayerische
+Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
+2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+notes that such effects are hard to prove. Treat the entries as gardening
+tradition.
+
+Good neighbours:
+- Pea (`Erbse`): other; no reason given.
+- Leek (`Lauch`): other; no reason given.
+- Sweet corn (`Mais`): other; maize can serve as a climbing support, and the
+  pumpkin covers the ground against weeds (the traditional milpa bed of maize,
+  beans and squash).
+- Pot marigold (`Ringelblume`, *Calendula officinalis*): other; no reason
+  given.
+- Onion (`Zwiebel`, *Allium cepa*): other; no reason given.
+
+Bad neighbours:
+- Gourd family (Cucurbitaceae, for example zucchini, melon and cucumber):
+  shares pests or diseases; the risk of disease passing between cucurbits
+  rises.
+- Potato (`Kartoffel`): competition for space, light, water or nutrients; both
+  are heavy feeders; the source advises against growing heavy feeders
+  together.
+- Celeriac (`Knollensellerie`): competition for space, light, water or
+  nutrients; both are heavy feeders; the source advises against growing heavy
+  feeders together.
+
+The Plantura page covers pumpkins (`Kürbis`, *Cucurbita*) in general and does
+not separate ornamental from edible pumpkins; its neighbours are transferred
+to ornamental pumpkin. It also names beans (*Phaseolus vulgaris*) and broccoli
+as good neighbours; beans are not listed because the page does not say bush or
+climbing bean, and broccoli has no general crop note yet. When seed is saved,
+ornamental pumpkins, edible pumpkins and zucchini must not flower next to each
+other because they cross.
+
 ## Harvest & Use
 - Harvest September to October when fully ripe.
 - Decoration and carving; flesh of the carving type is edible but the general
@@ -124,6 +163,7 @@
   pumpkin planning value of 28 days.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)
 - [LfL Bayern - Gurken und Zucchini: Krankheiten und Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
 - [ReinSaat - Ornamental pumpkins](https://www.reinsaat.at/shop/EN/kuerbis/zierkuerbis/)
@@ -144,8 +184,9 @@
   search; nutrient demand and sowing depth are now sourced. Calendar values
   follow the carving `C. pepo` type and may not fit all ornamental gourds.
 - Germination added on 2026-12-03 by analogy with the pumpkin row.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from a Plantura page (retailer
+  magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
+  have no row for this crop.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

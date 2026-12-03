@@ -124,6 +124,10 @@ Bad neighbours:
   2026-12-03).
 - Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
   2026-12-03).
+- Ornamental pumpkin (`Zierkürbis`): competition for space, light, water or
+  nutrients; Plantura pumpkin page only (partner side added 2026-12-03;
+  retailer garden magazine, gardening tradition).
+
 ## Harvest & Use
 - Harvest timing depends on maturity group: very early varieties from about
   mid-June, mid-early varieties from about late August, with late varieties
@@ -206,6 +210,7 @@ Bad neighbours:
   reuse.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [NaturaDB - Kartoffel](https://www.naturadb.de/pflanzen/solanum-tuberosum/)
 - [Plantura - Kartoffeln pflanzen: Richtig vorkeimen & setzen](https://www.plantura.garden/gemuese/kartoffeln/kartoffeln-pflanzen)
 - [Plantura - Frühkartoffeln: Sorten, Anbau & Ernte](https://www.plantura.garden/gemuese/kartoffeln/fruehkartoffeln)

@@ -109,6 +109,9 @@ Good neighbours:
 Bad neighbours:
 - Potato (`Kartoffel`): other; both rows.
 - Sweet corn (`Mais`): other; both rows.
+- Ornamental pumpkin (`Zierkürbis`): competition for space, light, water or
+  nutrients; Plantura pumpkin page only (partner side added 2026-12-03;
+  retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
 - Harvest from about September to October before hard frost; well-formed
@@ -165,6 +168,7 @@ Bad neighbours:
   commercial 5-6 plants/m².
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/)

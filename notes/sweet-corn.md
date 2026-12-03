@@ -60,6 +60,9 @@ Good neighbours:
 - Head lettuce (`Kopfsalat`): other; both rows.
 - Pumpkin (`Kürbis`): other; both rows.
 - Melon (`Melone`): other; Mais row only.
+- Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Beetroot (`Rote Bete`): other; both rows.
@@ -79,6 +82,7 @@ Bad neighbours:
   of one planting. Extra-sweet hybrids keep their quality somewhat longer.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Sativa Rheinau - Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)
 - [NaturaDB - Mais](https://www.naturadb.de/pflanzen/zea-mays/)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)

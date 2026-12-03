@@ -93,6 +93,9 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
+- Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
+  (partner side added 2026-12-03; retailer garden magazine, gardening
+  tradition).
 
 Bad neighbours:
 - Tomato (`Tomate`): other; both rows.
@@ -102,6 +105,10 @@ Bad neighbours:
 - Bush bean (`Buschbohne`): other; bean row only.
 - Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
   side added 2026-12-03).
+- Spring onion (`Lauchzwiebel`): competition for space, light, water or
+  nutrients; Plantura spring onion page only (partner side added 2026-12-03;
+  retailer garden magazine, gardening tradition).
+
 ## Harvest & Use
 - Pick pods once the seeds have filled out but are still tender, roughly 60-70
   days after sowing for early varieties; shell for fresh use, freezing, or
@@ -151,6 +158,8 @@ Bad neighbours:
   falsely precise general figure.
 
 ## Sources
+- [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
+- [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Sativa Rheinau - Erbsen und Kefen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/erbsen-und-kefen.html)
 - [Purdue Extension - Indiana Vegetable Planting Calendar (HO-186)](https://www.extension.purdue.edu/extmedia/HO/HO-186-W.pdf)
