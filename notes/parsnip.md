@@ -59,6 +59,7 @@ often contradict each other. Treat these entries as gardening tradition.
 
 Good neighbours:
 - Onion (`Zwiebel`): other; DLR row.
+- Swiss chard (`Mangold`): other; Sativa Rheinau parsnip sheet.
 
 Bad neighbours:
 - none listed

@@ -84,6 +84,7 @@ Good neighbours:
 - Coriander (`Koriander`): repels or lures away pests; Plantura coriander page
   only (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+- Tomato (`Tomate`): other; Sativa Rheinau beetroot sheet.
 
 Bad neighbours:
 - Leek (`Lauch`, `Porree`): other; both rows.
@@ -91,6 +92,11 @@ Bad neighbours:
 - Spinach (`Spinat`): other; spinach row only. Spinach and beetroot
   are both Amaranthaceae; the source gives no reason, so a
   shared-pest reason is not assumed.
+- Carrot (`Möhre`, `Karotte`): other; Sativa Rheinau carrot sheet only
+  (partner side added 2026-12-03).
+- Swiss chard (`Mangold`): other; Sativa Rheinau chard sheet only (partner
+  side added 2026-12-03).
+- Potato (`Kartoffel`): other; Sativa Rheinau beetroot sheet.
 
 ## Harvest & Use
 - Harvest from about 5-6 weeks after sowing for baby beets, through 3-4 months
@@ -154,6 +160,8 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
+- [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
 - [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)

@@ -73,6 +73,8 @@ Good neighbours:
 Bad neighbours:
 - Sweet pepper, chili and Pfefferoni (`Paprika und Peperoni`): other; pepper
   sheet only.
+- Potato (`Kartoffel`): other; Sativa Rheinau potato sheet only (partner side
+  added 2026-12-03).
 
 ## Harvest & Use
 - Pick fruit while the skin is still glossy, over a long summer-to-autumn
@@ -97,6 +99,7 @@ Bad neighbours:
   general crop.
 
 ## Sources
+- [Sativa Rheinau - Kartoffel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kartoffel.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Sativa Rheinau - Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
 - [NaturaDB - Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/)

@@ -115,6 +115,8 @@ Good neighbours:
 - Coriander (`Koriander`): repels or lures away pests; Plantura coriander page
   only (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+- Celery (`Stangensellerie`): other; Sativa Rheinau celery sheet only (partner
+  side added 2026-12-03).
 
 Bad neighbours:
 - Radish (`Radieschen`, `Rettich`): other; both rows.
@@ -123,6 +125,7 @@ Bad neighbours:
 - Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
   pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
   gardening tradition).
+- Tomato (`Tomate`): other; Sativa Rheinau cucumber sheet.
 
 ## Harvest & Use
 - Harvest young, small fruits (typically a few cm to about 10 cm depending on
@@ -192,6 +195,7 @@ Bad neighbours:
   harvest types within the same species.
 
 ## Sources
+- [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)

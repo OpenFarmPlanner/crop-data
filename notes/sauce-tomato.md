@@ -111,6 +111,10 @@ Good neighbours:
   (partner side added 2026-12-03).
 - Chives (`Schnittlauch`): other; Plantura chives page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
+- Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau beetroot sheet only
+  (partner side added 2026-12-03).
+- Basil (`Basilikum`): other; Sativa Rheinau tomato sheet.
+- Sweet corn (`Mais`): other; Sativa Rheinau tomato sheet.
 
 Bad neighbours:
 - Potato (`Kartoffel`): shares pests or diseases; both rows. Late blight
@@ -129,6 +133,9 @@ Bad neighbours:
   2026-12-03).
 - Pfefferoni: other; Sativa Rheinau pepper sheet only (partner side added
   2026-12-03).
+- Cucumber (`Gurke`): other; Sativa Rheinau cucumber sheet only (partner side
+  added 2026-12-03).
+
 ## Harvest & Use
 - Harvest when fully colored and firm; fruit is typically picked loose
   rather than on the truss for processing.
@@ -187,6 +194,8 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
+- [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
 - [Sativa Rheinau - Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
 - [Hortipendium - Tomate (Erwerbsanbau)](https://www.hortipendium.de/Tomate_Erwerbsanbau)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)

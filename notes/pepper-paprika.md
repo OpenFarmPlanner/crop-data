@@ -107,6 +107,8 @@ Good neighbours:
 Bad neighbours:
 - Endive (`Endivie`): other; Endivien row only.
 - Florence fennel (`Fenchel`): other; Paprika row only.
+- Potato (`Kartoffel`): other; Sativa Rheinau potato sheet only (partner side
+  added 2026-12-03).
 
 ## Harvest & Use
 - Harvest from August into October depending on variety and fruit type
@@ -203,6 +205,7 @@ Bad neighbours:
   guidance.
 
 ## Sources
+- [Sativa Rheinau - Kartoffel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kartoffel.html)
 - [Hortipendium - Paprika (Erwerbsanbau)](https://www.hortipendium.de/Paprika_Erwerbsanbau)
 - [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)

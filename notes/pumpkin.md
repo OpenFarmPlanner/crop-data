@@ -112,6 +112,8 @@ Good neighbours:
 Bad neighbours:
 - Cucumber (`Gurke`): other; Kürbis row only.
 - Tomato (`Tomate`): other; Kürbis row only.
+- Potato (`Kartoffel`): other; Sativa Rheinau pumpkin sheet.
+- Zucchini (`Zucchetti`): other; Sativa Rheinau pumpkin sheet.
 
 ## Harvest & Use
 - Harvest from late summer into autumn once fruits are fully ripe (skin

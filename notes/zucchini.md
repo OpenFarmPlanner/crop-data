@@ -59,6 +59,8 @@ Good neighbours:
 - Carrot (`Möhre`): other; DLR row only.
 - Florence fennel (`Fenchel`): other; DLR row only.
 - Dill: other; DLR row only.
+- Celery (`Stangensellerie`): other; Sativa Rheinau celery sheet only (partner
+  side added 2026-12-03).
 
 Bad neighbours:
 - Cabbage crops (`Kohlgewächse`): other; DLR row only; broad group, mapping open.
@@ -79,6 +81,7 @@ Bad neighbours:
   not a range across sowings.
 
 ## Sources
+- [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Sativa Rheinau - Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)
 - [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)

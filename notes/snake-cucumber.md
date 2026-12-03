@@ -135,6 +135,7 @@ Bad neighbours:
 - Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
   pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
   gardening tradition).
+- Tomato (`Tomate`): other; Sativa Rheinau cucumber sheet.
 
 ## Harvest & Use
 - Harvest continuously through summer into early autumn once fruits reach

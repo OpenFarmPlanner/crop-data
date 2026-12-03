@@ -93,7 +93,6 @@ Good neighbours:
 - Pole bean (`Stangenbohne`): other; both rows.
 - Kohlrabi: other; both rows.
 - Cucumber (`Gurke`): other; both rows.
-- Head lettuce (`Kopfsalat`): other; celery row only.
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
 - White cabbage (`Weißkraut`): other; Sativa Rheinau white cabbage sheet only
   (partner side added 2026-12-03).
@@ -112,6 +111,13 @@ Bad neighbours:
 - Ornamental pumpkin (`Zierkürbis`): competition for space, light, water or
   nutrients; Plantura pumpkin page only (partner side added 2026-12-03;
   retailer garden magazine, gardening tradition).
+
+Left out, source conflict: the BUND table lists head lettuce and celery
+(`Sellerie`) as good neighbours in the celery row only, while the [Sativa
+Rheinau -
+Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
+sheet calls celery unsuitable next to head lettuce. The pair between head
+lettuce and this crop stays out until the conflict is resolved.
 
 ## Harvest & Use
 - Harvest from about September to October before hard frost; well-formed
@@ -168,6 +174,7 @@ Bad neighbours:
   commercial 5-6 plants/m².
 
 ## Sources
+- [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)

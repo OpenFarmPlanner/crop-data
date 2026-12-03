@@ -100,6 +100,8 @@ Good neighbours:
   tradition).
 - Spinach (`Spinat`): other; Sativa Rheinau spinach sheet only (partner side
   added 2026-12-03).
+- Celery (`Stangensellerie`): other; Sativa Rheinau celery sheet only (partner
+  side added 2026-12-03).
 
 Bad neighbours:
 - Bush bean (`Buschbohne`): other; both rows.
@@ -176,6 +178,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Sativa Rheinau - Lauch](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lauch.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Hortipendium - Porree (Erwerbsanbau)](https://www.hortipendium.de/Porree_Erwerbsanbau)

@@ -61,6 +61,8 @@ Good neighbours:
 - Radish (`Radieschen`, `Rettich`): other; DLR row.
 - Lettuce (`Salat`): other; DLR row.
 - Pea (`Erbse`): other; DLR row.
+- Carrot (`Möhre`, `Karotte`): other; Sativa Rheinau carrot sheet only
+  (partner side added 2026-12-03).
 
 Bad neighbours:
 - Garlic (`Knoblauch`): other; DLR row.
@@ -87,6 +89,7 @@ Bad neighbours:
   faster in warm weather. No source gives a day count.
 
 ## Sources
+- [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
 - [Sativa Rheinau - Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)
 - [NaturaDB - Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
