@@ -39,7 +39,9 @@
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: high (stated elsewhere in this note).
-- Winter hardiness: not hardy (stated elsewhere in this note).
+- Winter hardiness: not hardy; harvest before frost ([Gartenakademie
+  Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases: the [Hortipendium - Stangensellerie
   Erwerbsanbau](https://www.hortipendium.de/Stangensellerie_Erwerbsanbau) page
   names Septoria leaf spot (the source mentions Septoria-tolerant varieties).
@@ -138,6 +140,7 @@ Bad neighbours:
   conflict is documented there.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Hortipendium - Stangensellerie](https://www.hortipendium.de/Stangensellerie)
 - [Hortipendium - Stangensellerie Erwerbsanbau](https://www.hortipendium.de/Stangensellerie_Erwerbsanbau)
 - [Hortipendium - Stangensellerie im Hausgarten](https://www.hortipendium.de/Stangensellerie_im_Hausgarten)

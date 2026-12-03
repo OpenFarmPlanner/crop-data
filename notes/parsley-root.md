@@ -50,8 +50,9 @@
   the subsoil and bridge dry spells of several weeks ([Bayerische
   Gartenakademie - Bewässerung im Haus- und
   Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy ([Gartenakademie Rheinland-Pfalz -
+  Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases: the [Hortipendium - Petersilie
   Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau) page
   names powdery and downy mildew, Septoria leaf spot, and Sclerotinia. The
@@ -121,6 +122,7 @@
   Wikipedia gives 15-20 days.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie_Erwerbsanbau)
 - [Hortipendium - Petersilie Erwerbsanbau](https://www.hortipendium.de/Petersilie)
 - [ReinSaat - Wurzelpetersilie](https://www.reinsaat.at/shop/DE/wurzelpetersilie_1/)

@@ -42,8 +42,9 @@
 - Water need: medium, from [NaturaDB -
   Feldsalat](https://www.naturadb.de/pflanzen/valerianella-locusta/) (`frisch
   bis trocken`). The source range spans two classes; the middle class is used.
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy ([Gartenakademie Rheinland-Pfalz -
+  Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases: the [Hortipendium - Feldsalat
   Erwerbsanbau](https://www.hortipendium.de/Feldsalat_Erwerbsanbau) page names
   grey mould (Botrytis) and bacterial diseases. Listed as named by the source;
@@ -145,6 +146,7 @@
   "low" classification; documented as a deliberate change, not a silent one.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Feldsalat](https://www.naturadb.de/pflanzen/valerianella-locusta/)
 - [Hortipendium - Feldsalat Erwerbsanbau](https://www.hortipendium.de/Feldsalat_Erwerbsanbau)
 - [Hortipendium - Feldsalat](https://hortipendium.de/Feldsalat)

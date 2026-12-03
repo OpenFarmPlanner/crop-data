@@ -39,8 +39,9 @@
 - Water need: medium, from [NaturaDB -
   Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
   profile; applies to the species as a whole) (`frisch`).
-- Winter hardiness: hardy or partly hardy (stated elsewhere in this note); the
-  frost limit depends on type and climate, see the note.
+- Winter hardiness: hardy, down to about -10 °C ([Gartenakademie
+  Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
 - Pests and diseases named elsewhere in this note: aphids, cabbage fly,
   cabbage white, clubroot. Structured catalogue links wait for crop-data issue
   #8.
@@ -111,6 +112,7 @@
   range for Brussels sprouts; not previously stated in this note.
 
 ## Sources
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/)
 - [Wurzelwerk - Rosenkohl pflanzen](https://www.wurzelwerk.net/gemuesegarten/gemueseportraits/rosenkohl/)
 - [Land-Wissen - Rosenkohl](https://www.landservice.de/regionale-lebensmittel/gemuese/rosenkohl)
