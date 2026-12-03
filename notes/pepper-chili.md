@@ -70,8 +70,9 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; no class is given. The [Bingenheimer Saatgut
-  Gemüsebauportal -
+- Water need: medium, from [NaturaDB -
+  Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/) (`frisch`, for
+  `Capsicum annuum`). The [Bingenheimer Saatgut Gemüsebauportal -
   Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika) page asks
   for even watering over the whole surface and names scarce or uneven watering
   as a cause of blossom-end rot.
@@ -205,6 +206,7 @@ Bad neighbours:
   with variety-specific figures where available.
 
 ## Sources
+- [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
 - [Bingenheimer Saatgut Gemüsebauportal - Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
@@ -245,6 +247,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Water need added on 2026-12-03 from NaturaDB.
 - Public-readiness: needs review (spacing conflicts open; yield left open;
   calendar values inferred; identity/crop-species link is a known open
   question shared with `Pfefferoni`).

@@ -45,8 +45,11 @@
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: medium, from [NaturaDB -
+  Raps](https://www.naturadb.de/pflanzen/brassica-napus/) (`frisch`). That
+  page covers the species `Brassica napus` as oilseed rape, not Schnittkohl
+  specifically; the class is used because no Schnittkohl-specific source gives
+  one.
 - Winter hardiness: open, depends on the variety. Smaller plants from later
   sowings overwinter better under mulch (see above). The [VEN - Steckrübe,
   Gemüse des Jahres 2017/2018
@@ -116,6 +119,7 @@
   lighter at about 2.86 g.
 
 ## Sources
+- [NaturaDB - Raps](https://www.naturadb.de/pflanzen/brassica-napus/)
 - [VEN - Steckrübe, Gemüse des Jahres 2017/2018 (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
 - [ReinSaat - Grünkohl/Schnittkohl category](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/)
 - [ReinSaat - Winter Red](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/winter_red/)
@@ -148,5 +152,7 @@
   this note; open items are marked in the section.
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
+- Water need added on 2026-12-03 from the NaturaDB species page (oilseed rape;
+  transfer flagged).
 - Public-readiness: identity and calendar values researched; yield
   and the crop-species link still need review.

@@ -53,8 +53,9 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
 - Light: full sun, as for sweet pepper of the same species (see
   `pepper-paprika.md`); the cultivation guidance there asks for a sunny, warm
   site.
-- Water need: open; no class is given. The [Bingenheimer Saatgut
-  Gemüsebauportal -
+- Water need: medium, from [NaturaDB -
+  Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/) (`frisch`, for
+  `Capsicum annuum`). The [Bingenheimer Saatgut Gemüsebauportal -
   Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika) page asks
   for even watering over the whole surface and names scarce or uneven watering
   as a cause of blossom-end rot.
@@ -109,6 +110,7 @@ Bad neighbours:
   open.
 
 ## Sources
+- [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
 - [Bingenheimer Saatgut Gemüsebauportal - Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
@@ -131,5 +133,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Water need added on 2026-12-03 from NaturaDB.
 - Public-readiness: identity clarified; the structured record is already
   complete, only the crop-species link is open.
