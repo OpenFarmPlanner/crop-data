@@ -139,6 +139,10 @@ Bad neighbours:
 - Long fruit clusters (trusses of 7-12 fruits) are typical for this class.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 3.25 g, the midpoint of the 2.5-4.0 g thousand
+  kernel mass (350-500 seeds per gram) given by [Hortipendium - Tomate
+  (Erwerbsanbau)](https://www.hortipendium.de/Tomate_Erwerbsanbau) for tomato
+  in general; no type-specific figure was found.
 
 - Harvest duration review (2026-12-03): One planting is picked from the first
   ripe fruit until frost; paste types concentrate ripening, so the shorter
@@ -180,6 +184,7 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [Hortipendium - Tomate (Erwerbsanbau)](https://www.hortipendium.de/Tomate_Erwerbsanbau)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [ReinSaat - Tomatoes/Paradeiser category page](https://www.reinsaat.at/shop/EN/tomaten_paradeiser/)
 - [saemereien.ch - Romatomate Bolstar Sensatica](https://www.saemereien.ch/tomatensamen-kaufen-roma-tomate-bolstar-sensatica-lycopersicon-esculentum-tomatensamen)
@@ -223,4 +228,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: ready

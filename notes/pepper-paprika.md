@@ -126,6 +126,10 @@ Bad neighbours:
   allows, rather than relying on this general note's representative values.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 7 g, the midpoint of the 6-8 g thousand kernel mass
+  (125-166 seeds per gram) given by [Hortipendium - Paprika
+  (Erwerbsanbau)](https://www.hortipendium.de/Paprika_Erwerbsanbau) for sweet
+  pepper (`Capsicum annuum`).
 
 - Harvest duration review (2026-12-03): One planting is picked from August
   until cold nights stop ripening, so the season length is the per-planting
@@ -199,6 +203,7 @@ Bad neighbours:
   guidance.
 
 ## Sources
+- [Hortipendium - Paprika (Erwerbsanbau)](https://www.hortipendium.de/Paprika_Erwerbsanbau)
 - [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
 - [Bingenheimer Saatgut Gemüsebauportal - Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
@@ -239,6 +244,8 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Water need added on 2026-12-03 from NaturaDB.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: needs review (calendar values inferred; identity/
   crop-species link is a known open question shared with `Pfefferoni` and
   `Chili`).

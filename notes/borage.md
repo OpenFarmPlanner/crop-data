@@ -59,11 +59,15 @@ Bad neighbours:
   season-long value read off a catalogue would repeat the old error.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 19 g, the midpoint of the about 18-20 g thousand
+  kernel mass given by [Hortipendium - Borretsch
+  (Erwerbsanbau)](https://www.hortipendium.de/Borretsch_Erwerbsanbau).
 - Harvest duration: left open. Leaves are best young; flowers are picked over
   the summer, and the plant self-seeds. Needs a source on how long one sowing
   yields usable leaves or flowers.
 
 ## Sources
+- [Hortipendium - Borretsch (Erwerbsanbau)](https://www.hortipendium.de/Borretsch_Erwerbsanbau)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [LfULG Sachsen, Gartenakademie - Krankheiten und Schädlinge beim Anbau von Küchenkräutern im Garten (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
 - [HORNBACH - FloraSelf Boretsch einjährig](https://www.hornbach.at/p/kraeutersamen-floraself-boretsch-einjaehrig/12011204/)
@@ -85,4 +89,6 @@ Bad neighbours:
   leaflet; winter hardiness left open as a mapping question.
 - Companion planting, checked again on 2026-12-03: the Plantura borage page
   has no neighbour statement of its own.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: needs review (partial note).

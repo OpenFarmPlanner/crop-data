@@ -102,6 +102,11 @@ Bad neighbours:
 - Potato (`Kartoffel`): other.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 7 g, the midpoint of the 6-8 g thousand kernel mass
+  (125-166 seeds per gram) given by [Hortipendium - Chili
+  (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau). The table
+  covers all five cultivated `Capsicum` species together; the sweet pepper
+  page gives the same range.
 
 - Harvest duration review (2026-12-03): Repeated picking of one planting from
   August until the first cold nights, as for sweet pepper (see `pepper-paprika.md`). 90 days, inferred by analogy.
@@ -110,6 +115,7 @@ Bad neighbours:
   open.
 
 ## Sources
+- [Hortipendium - Chili (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau)
 - [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
@@ -134,5 +140,7 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Water need added on 2026-12-03 from NaturaDB.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: identity clarified; the structured record is already
   complete, only the crop-species link is open.

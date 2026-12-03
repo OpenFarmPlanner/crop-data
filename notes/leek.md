@@ -118,6 +118,9 @@ Bad neighbours:
   Concrete values are assigned at the variety level.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 3.0 g, the midpoint of the 2.5-3.5 g thousand kernel
+  mass (300-400 seeds per gram) given by [Hortipendium - Porree
+  (Erwerbsanbau)](https://www.hortipendium.de/Porree_Erwerbsanbau).
 
 - Harvest duration review (2026-12-03): Compromise between summer and winter
   types; each planting stands in the bed and is harvested over weeks to months
@@ -168,6 +171,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [Hortipendium - Porree (Erwerbsanbau)](https://www.hortipendium.de/Porree_Erwerbsanbau)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [NaturaDB - Lauch](https://www.naturadb.de/pflanzen/allium-porrum/)
@@ -207,5 +211,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: needs review; calendar values are inferred compromise
   values; yield is not from a fully verified authoritative source.

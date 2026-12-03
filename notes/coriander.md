@@ -90,6 +90,9 @@ Bad neighbours:
   Cut-and-come-again is possible for a few weeks until the plant bolts.
 
 ## Planning Value Derivations
+- Thousand kernel weight: 10 g, the midpoint of the 8-12 g thousand kernel
+  mass given by [Hortipendium - Koriander
+  (Erwerbsanbau)](https://www.hortipendium.de/Koriander_Erwerbsanbau).
 - Growth duration: 30 days as a planning value for a first leaf cut. Garden
   sources give about 4-5 weeks (roughly 28-35 days) to leaf harvest
   ([meine-ernte](https://www.meine-ernte.de/pflanzen-a-z/kraeuter/koriander/),
@@ -110,6 +113,7 @@ Bad neighbours:
 - Propagation duration: left empty. Coriander is direct sown.
 
 ## Sources
+- [Hortipendium - Koriander (Erwerbsanbau)](https://www.hortipendium.de/Koriander_Erwerbsanbau)
 - [Bingenheimer Saatgut Gemüsebauportal - Topfkräuterproduktion mit Saatscheiben](https://gemuesebauportal.bingenheimersaatgut.de/topfkraeuter-aus-saatscheiben-produzieren)
 - [Kiepenkerl - Koriander](https://www.kiepenkerl.de/kulturanleitungen/koriander/)
 - [NaturaDB - Koriander](https://www.naturadb.de/pflanzen/coriandrum-sativum/)
@@ -139,4 +143,6 @@ Bad neighbours:
 - Germination temperature added on 2026-12-03 from seed company data
   (flagged); the light requirement stays open because two seed companies
   contradict each other.
+- Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
+  cultivation data.
 - Public-readiness: calendar values inferred; yield open.
