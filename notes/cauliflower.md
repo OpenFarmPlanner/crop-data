@@ -65,9 +65,11 @@
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Scope: calendar values, germination and spacing. Sowing dates, site and
-  plant health, rotation, companion planting, spacing, seed and yield are not
-  yet researched for this note.
+- Scope: partial note. Covered: harvest duration and other calendar values,
+  germination, crop rotation, site and plant health, companion planting where
+  a source exists, spacing. Not yet researched: sowing depth, seed
+  requirement, thousand kernel weight and yield. Region-dependent sowing
+  windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
   and the DLR table only rows for Chinese cabbage, kale and broccoli; applying

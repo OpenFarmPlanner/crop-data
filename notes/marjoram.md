@@ -49,9 +49,11 @@
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Germination and growth duration: not yet researched.
-- Scope: calendar values and germination only. Sowing and planting, site and
-  plant health, rotation, companion planting, spacing, seed and yield are not
-  yet researched for this note.
+- Scope: partial note. Covered: harvest duration and other calendar values,
+  germination, crop rotation, site and plant health, companion planting where
+  a source exists. Not yet researched: sowing depth, seed requirement,
+  thousand kernel weight and yield, spacing. Region-dependent sowing windows
+  are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
