@@ -26,6 +26,18 @@
   Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf).
   No germination temperature is given.
 
+## Crop Rotation
+- Plant family: Apiaceae
+- Nutrient demand: medium, as documented elsewhere in this note. Source
+  conflict: the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im
+  Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list classes it as low.
+- Rotation break: 4 years between two crops of this family on the same bed.
+  The [DLR Rheinland-Pfalz - Anbau- und Sortenhinweise Koriander,
+  Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)
+  sheet gives 4-5 years without Apiaceae; the lower end is used.
+
 ## Harvest & Use
 - Cut leaves from about 4-5 weeks after sowing, always before flowering.
   Cut-and-come-again is possible for a few weeks until the plant bolts.
@@ -51,6 +63,7 @@
 - Propagation duration: left empty. Coriander is direct sown.
 
 ## Sources
+- [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 - [DLR Rheinland-Pfalz - Anbau- und Sortenhinweise Koriander, Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)
 - [meine-ernte - Koriander](https://www.meine-ernte.de/pflanzen-a-z/kraeuter/koriander/)
 - [Plantura - Koriander ernten](https://www.plantura.garden/kraeuter/koriander/koriander-ernten)
@@ -68,4 +81,5 @@
 - Germination added on 2026-12-03 (DLR coriander sheet).
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: calendar values inferred; yield open.

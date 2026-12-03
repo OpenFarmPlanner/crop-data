@@ -52,6 +52,18 @@
   (row `Kürbis`, applied because ornamental pumpkins are the same genus and
   grown like edible pumpkins).
 
+## Crop Rotation
+- Plant family: Cucurbitaceae
+- Nutrient demand: high, as documented elsewhere in this note; consistent with
+  the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Harvest September to October when fully ripe.
 - Decoration and carving; flesh of the carving type is edible but the general
@@ -117,5 +129,6 @@
 - Germination added on 2026-12-03 by analogy with the pumpkin row.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: needs review; yield and thousand kernel weight open;
   nutrient demand and sowing depth are now documented.

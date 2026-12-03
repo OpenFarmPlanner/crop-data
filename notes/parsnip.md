@@ -9,6 +9,18 @@
 - Germination time: 21-28 days (slow); seed loses viability quickly
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (direct sowing).
 
+## Crop Rotation
+- Plant family: Apiaceae
+- Nutrient demand: medium, from the [BUND Region Hannover - Stark-, Mittel-
+  und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Companion Planting
 Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
 Kultur verschiedener Gemüsearten im
@@ -53,4 +65,5 @@ Bad neighbours:
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03 from the DLR row `Pastinake`.
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: needs review (partial note).

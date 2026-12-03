@@ -38,6 +38,19 @@
 - Site: full sun, loose, well-drained, humus-rich soil; heavy clay or very
   sandy soils are unsuitable.
 
+## Crop Rotation
+- Plant family: Amaryllidaceae
+- Nutrient demand: medium, as documented elsewhere in this note; consistent
+  with the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im
+  Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Harvest by pulling or cutting once shafts reach usable size; `Allium
   fistulosum` types regrow from an intact growing point after cutting,
@@ -130,6 +143,7 @@
   onions and is not applied to spring onions.
 - Germination: open; no traceable source with germination temperature or time
   was found in this pass (the ProSpecieRara table has no row for this crop).
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

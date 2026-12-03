@@ -39,6 +39,15 @@
   `Planning Value Derivations`).
 - Site: full sun, permeable, nutrient-rich but not heavily fertilized soil.
 
+## Crop Rotation
+- Plant family: Lamiaceae
+- Nutrient demand: low, as documented elsewhere in this note.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Harvest from about July to September, cutting shoots and leaves as needed;
   cutting before flowering gives the best aroma.
@@ -131,5 +140,6 @@
 - Germination: light requirement documented in `Planning Value Derivations`
   (light germinator per most seed suppliers); germination temperature and time
   are still open (the ProSpecieRara table has no row for this crop).
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: needs review; identity assumption must be confirmed before
   any live sync. Yield and thousand kernel weight remain open.

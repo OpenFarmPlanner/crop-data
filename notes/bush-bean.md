@@ -27,6 +27,18 @@
   thinly. Seedlings do not tolerate frost.
 - Source: [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf) (row for bush and pole beans).
 
+## Crop Rotation
+- Plant family: Fabaceae
+- Nutrient demand: low, as documented elsewhere in this note. Source conflict:
+  the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list classes it as medium.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Companion Planting
 Evidence: unless stated otherwise, every entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
@@ -156,5 +168,6 @@ Bad neighbours:
   crop identity in this repository (beefsteak, cherry, salad, sauce).
   The other side of each pair is now recorded in the partner notes
   (2026-12-03).
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: seed weight added; the rest of the record was already
   complete.

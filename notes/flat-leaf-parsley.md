@@ -64,6 +64,19 @@
   used here because leaf and root parsley are the same species (`Petroselinum
   crispum`).
 
+## Crop Rotation
+- Plant family: Apiaceae
+- Nutrient demand: high, as documented elsewhere in this note. Source
+  conflict: the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im
+  Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list classes it as medium.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Harvest & Use
 - Cut the leaves and stalks by hand or machine; the first cut comes about
   80-92 days after direct sowing, follow-up cuts about 5 weeks later for the
@@ -251,5 +264,6 @@
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it. Both tables list `Petersilie` without
   saying which parsley; see `notes/head-lettuce.md`.
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: needs review (harvest duration and yield inferred; no LfL,
   Bio Austria or KTBL source read; POWO rank unverified).

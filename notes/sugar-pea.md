@@ -26,6 +26,19 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Erbse/Kefe`).
 
+## Crop Rotation
+- Plant family: Fabaceae
+- Nutrient demand: low, as documented elsewhere in this note; consistent with
+  the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 6 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 6 to 7 years for peas because of soil-borne Fusarium wilt; also
+  phrased as "not more often than every 6 to 7 years" (a break of 5 to 6). 6
+  years is used.
+
 ## Companion Planting
 Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
 Kultur verschiedener Gemüsearten im
@@ -118,5 +131,6 @@ Bad neighbours:
   cross-checked with the BUND `Erbsen` rows. `Rüben`, `Salat` and
   `Kohlgewächse` (also good in the DLR row) are broad groups; `Rüben` and
   `Kohlgewächse` are not resolved, `Salat` is read as lettuce in general.
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

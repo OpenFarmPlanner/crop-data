@@ -63,6 +63,18 @@ replaces the template's sowing framing.)*
 - Not applicable: the crop is planted from seed tubers, not sown. True
   potato seed is not covered by this note.
 
+## Crop Rotation
+- Plant family: Solanaceae
+- Nutrient demand: high, as documented elsewhere in this note; consistent with
+  the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Companion Planting
 Evidence: unless stated otherwise, every entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
@@ -215,6 +227,7 @@ Bad neighbours:
   Tomato applies to every tomato crop identity in this repository;
   The other side of each pair is now recorded in the partner notes
   (2026-12-03).
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: needs review (yield and calendar values are
   representative planning values for a mid-early garden crop; two source
   conflicts documented; seed-tuber planting framing is a documented template

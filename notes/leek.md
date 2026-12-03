@@ -39,6 +39,18 @@
   without a recorded source. Both agree on a slow start; the
   ProSpecieRara values are used because they are traceable.
 
+## Crop Rotation
+- Plant family: Amaryllidaceae
+- Nutrient demand: high, as documented elsewhere in this note; consistent with
+  the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet gives 3 years as the minimum break before the same species returns to
+  a bed; no longer crop-specific break was found.
+
 ## Companion Planting
 Evidence: unless stated otherwise, every entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
@@ -169,5 +181,6 @@ Bad neighbours:
   (2026-12-03).
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: needs review; calendar values are inferred compromise
   values; yield is not from a fully verified authoritative source.

@@ -27,6 +27,20 @@
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Kopfkohl (Rot, Weiss, Wirz)`).
 
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: high, as documented elsewhere in this note; consistent with
+  the [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  list.
+- Rotation break: 4 years between two crops of this family on the same bed.
+  The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet names cabbage crops as needing a longer break of 4 years; the same
+  sheet also says crucifers should be grown only every 4 years, which would be
+  a break of 3. The longer, explicit break is used; the wording conflict is
+  documented here. After clubroot, at least 7 years.
+
 ## Harvest & Use
 - Cut heads from autumn onward as they firm up. Winter types are harvested
   gradually through the cold season and are frost-hardy.
@@ -72,4 +86,5 @@
 - Companion planting: open. The BUND table has only a broad `Kohlgewächse` row
   and the DLR table only rows for Chinese cabbage, kale and broccoli; applying
   the broad group to this crop would be a silent mapping, so it is left open.
+- Crop rotation section added on 2026-12-03.
 - Public-readiness: growth duration inferred for the autumn/winter type.
