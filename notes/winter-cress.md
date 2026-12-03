@@ -2,6 +2,15 @@
 - Winter cress (`Winterkresse`, `Barbarakraut`) is `Barbarea verna`, a hardy
   leafy green sown in late summer and harvested through the cold season.
 
+## Germination
+- Optimal germination temperature: 10-18 °C (retailer seed-packet data)
+- Germination time: 7-14 days (retailer seed-packet data)
+- Sowing depth: 0-0.5 cm (retailer seed-packet data)
+- Source: [HORNBACH - FloraSelf Winterkresse
+  'Barbarakraut'](https://www.hornbach.at/p/kraeutersamen-floraself-winterkresse-barbarakraut/12011276/).
+  Retailer data, not a cultivation or trial source; replace when a better
+  source is found.
+
 ## Site & Plant Health
 - Light: full sun, partial shade, from [NaturaDB -
   Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
@@ -38,6 +47,7 @@
   source no value is set.
 
 ## Sources
+- [HORNBACH - FloraSelf Winterkresse 'Barbarakraut'](https://www.hornbach.at/p/kraeutersamen-floraself-winterkresse-barbarakraut/12011276/)
 - [NaturaDB - Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
 
 ## Research Status
@@ -48,8 +58,7 @@
 - All planning values: not yet researched beyond this harvest-duration check.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
+- Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

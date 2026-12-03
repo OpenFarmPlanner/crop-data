@@ -2,6 +2,15 @@
 - Borage (`Borretsch`) is `Borago officinalis`, an annual herb and bee plant;
   leaves and flowers are used.
 
+## Germination
+- Optimal germination temperature: 15-20 °C (retailer seed-packet data)
+- Germination time: 7-14 days (retailer seed-packet data)
+- Sowing depth: 0.5-1 cm (retailer seed-packet data)
+- Source: [HORNBACH - FloraSelf Boretsch
+  einjährig](https://www.hornbach.at/p/kraeutersamen-floraself-boretsch-einjaehrig/12011204/).
+  Retailer data, not a cultivation or trial source; replace when a better
+  source is found.
+
 ## Site & Plant Health
 - Light: full sun, partial shade, from [NaturaDB -
   Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/) (`Sonne bis
@@ -31,6 +40,7 @@
   yields usable leaves or flowers.
 
 ## Sources
+- [HORNBACH - FloraSelf Boretsch einjährig](https://www.hornbach.at/p/kraeutersamen-floraself-boretsch-einjaehrig/12011204/)
 - [NaturaDB - Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/)
 
 ## Research Status
@@ -40,8 +50,7 @@
 - Open source conflicts: none beyond those named above.
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
+- Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
