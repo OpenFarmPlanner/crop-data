@@ -46,8 +46,10 @@
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: high. Fruiting crops that set fruit over a long period need a
+  good water supply until the last harvest ([Bayerische Gartenakademie -
+  Bewässerung im Haus- und
+  Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).

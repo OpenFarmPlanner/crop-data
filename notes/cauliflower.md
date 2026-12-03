@@ -11,8 +11,10 @@
 
 ## Site & Plant Health
 - Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Water need: high. Cauliflower uses over 300 mm of water during about 12
+  weeks in the field, and the curd stage is critical ([Bayerische
+  Gartenakademie - Bewässerung im Haus- und
+  Kleingarten](https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/bewaesserung_bericht_4.pdf)).
 - Winter hardiness: open; no explicit statement found.
 - Pests and diseases named elsewhere in this note: botrytis, clubroot.
   Structured catalogue links wait for crop-data issue #8.
