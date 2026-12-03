@@ -91,14 +91,19 @@ Bad neighbours:
   planting table gives 35-38 days for plantings from May to August and 43 days
   for an early April planting under cover; direct sowings take 40-45 days from
   sowing.
-- Yield: still open. Hortipendium uses 600 dt/ha removed from the field as a
-  fertiliser planning basis for a planted crop, not as a measured yield.
+- Yield: 6.5 kg/m², from the yield level of 650 dt/ha that the
+  [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
+  zucchini. The ordinance states the yield level its nitrogen demand values
+  refer to; it is a reference for commercial field production, not a measured
+  garden yield, and garden yields are often lower.
 - Harvest duration: 75 days, inferred: a mid-May planting starts bearing in
   late June or July and is picked until about late September, when cool
   nights, mildew or early frost end it. This is a genuine per-planting season,
   not a range across sowings.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Sativa Rheinau - Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)
@@ -113,7 +118,7 @@ Bad neighbours:
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
   a source exists. Seed weight, seed requirement and spacing added on
-  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  2026-12-03 from Hortipendium and Sativa Rheinau; yield added from the fertiliser ordinance reference level.
   Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03.
@@ -123,4 +128,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Yield added on 2026-12-03 from the reference yield level in the German
+  fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
+  a garden yield.
 - Public-readiness: needs review (partial note).

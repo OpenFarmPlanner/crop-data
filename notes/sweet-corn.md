@@ -95,13 +95,19 @@ Bad neighbours:
   the seed weight of the type.
 - Growth duration: still open. Hortipendium gives only dates (sowing under
   cover from mid April, harvest from mid July), no day count.
-- Yield: still open. Hortipendium uses 200 dt/ha removed from the field as a
-  fertiliser planning basis, not as a measured yield.
+- Yield: 2.0 kg/m², from the yield level of 200 dt/ha that the
+  [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
+  sweet corn (`Zuckermais`), the same figure Hortipendium uses. The ordinance
+  states the yield level its nitrogen demand values refer to; it is a
+  reference for commercial field production, not a measured garden yield, and
+  garden yields are often lower.
 - Harvest duration: 7 days, inferred. The sources describe milk ripeness as a
   short stage but give no day count; about one week covers the uneven ripening
   of one planting. Extra-sweet hybrids keep their quality somewhat longer.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Sativa Rheinau - Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)
@@ -116,9 +122,8 @@ Bad neighbours:
 - Growth duration: not yet researched.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
-  a source exists. Seed weight, seed requirement and spacing added on
-  2026-12-03 from Hortipendium and Sativa Rheinau; still open: growth
-  duration, yield, thousand kernel weight and seed requirement
+  a source exists. Spacing added on 2026-12-03 from Sativa Rheinau; still
+  open: growth duration, thousand kernel weight and seed requirement
   (type-dependent). Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table says `Mais`; in a vegetable table this is
@@ -128,4 +133,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Yield added on 2026-12-03 from the reference yield level in the German
+  fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
+  a garden yield.
 - Public-readiness: needs review (partial note).

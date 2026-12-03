@@ -115,8 +115,12 @@ Bad neighbours:
 - Hortipendium also gives greenhouse culture durations from 21 days (May to
   August sowings) to 62-68 days (January sowings), which supports leaving the
   growth duration as a seasonal range.
-- Yield: still open. Neither source gives a yield per area or bunches per
-  area.
+- Yield: 3.0 kg/m², from the yield level of 300 dt/ha that the
+  [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
+  radish (`Radies`). The ordinance states the yield level its nitrogen demand
+  values refer to; it is a reference for commercial field production, not a
+  measured garden yield, and garden yields are often lower.
 - Growth duration: left as a source range; it depends strongly on season. A
   planning value per season or variety is needed.
 - Harvest duration: 7 days, the middle of the 4-day summer and about 10-day
@@ -124,6 +128,7 @@ Bad neighbours:
   sowings, not a longer window, give a continuous supply.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Radieschen (Erwerbsanbau)](https://www.hortipendium.de/Radieschen_Erwerbsanbau)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Radies und Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
@@ -140,7 +145,7 @@ Bad neighbours:
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
   a source exists, spacing. Seed weight, seed requirement and spacing added on
-  2026-12-03 from Hortipendium and Sativa Rheinau; still open: yield.
+  2026-12-03 from Hortipendium and Sativa Rheinau; yield added from the fertiliser ordinance reference level.
   Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table combines small radish and large radish in
@@ -153,4 +158,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Pests and diseases expanded on 2026-12-03 from NaturaDB; winter hardiness
   left open (species-level rating only).
+- Yield added on 2026-12-03 from the reference yield level in the German
+  fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
+  a garden yield.
 - Public-readiness: needs review (partial note).
