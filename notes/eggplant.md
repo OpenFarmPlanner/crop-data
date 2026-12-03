@@ -57,6 +57,21 @@
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
 
+## Companion Planting
+Evidence: the [Sativa Rheinau -
+Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
+sheet gives no neighbours for eggplant itself. The entries below come from
+other Sativa Rheinau sheets that name eggplant (gardening guidance without
+reasons), so they are one-sided and the reason is "other".
+
+Good neighbours:
+- Brussels sprouts (`Rosenkohl`): other; Brussels sprouts sheet only.
+- Cauliflower (`Karfiol`): other; cauliflower sheet only.
+
+Bad neighbours:
+- Sweet pepper, chili and Pfefferoni (`Paprika und Peperoni`): other; pepper
+  sheet only.
+
 ## Harvest & Use
 - Pick fruit while the skin is still glossy, over a long summer-to-autumn
   window under good conditions.
@@ -93,8 +108,7 @@
 - Harvest duration reviewed on 2026-12-03 (added: 75 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- Companion planting added on 2026-12-03 from partner entries on other Sativa sheets (one-sided).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
