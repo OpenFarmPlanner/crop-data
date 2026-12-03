@@ -4,6 +4,11 @@
 - Growth duration from planting to harvest: about 70-100 days ([Biogemüse
   Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Sowing & Planting
+- Spacing: about 35 cm between rows and 35 cm within the row ([Biogemüse
+  Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Germination
 - Optimal germination temperature: 18-22 °C; minimum: 8 °C
 - Germination time: 6-12 days
@@ -60,7 +65,7 @@
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Scope: calendar values and germination only. Sowing and planting, site and
+- Scope: calendar values, germination and spacing. Sowing dates, site and
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.

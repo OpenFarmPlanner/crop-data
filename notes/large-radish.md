@@ -5,6 +5,11 @@
 - Growth duration from sowing to harvest: about 50-80 days ([Biogemüse
   Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Sowing & Planting
+- Spacing: about 25 cm between rows and 15 cm within the row ([Biogemüse
+  Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Germination
 - Optimal germination temperature: 18-25 °C; minimum: 8 °C
 - Germination time: 6-12 days
@@ -91,7 +96,7 @@ Bad neighbours:
 - General crop note exists: not applicable (this is the general crop note)
 - Open mapping question: summer and winter radish types are covered by one
   general crop; their growth and harvest durations differ strongly.
-- Scope: calendar values and germination only. Sowing and planting, site and
+- Scope: calendar values, germination and spacing. Sowing dates, site and
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.

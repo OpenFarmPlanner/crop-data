@@ -5,6 +5,11 @@
   types and 100-150 days for late types ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+## Sowing & Planting
+- Spacing: about 35 cm between rows; 2 cm within the row for early carrots and
+  5 cm for late carrots ([Biogemüse Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Germination
 - Optimal germination temperature: 18-25 °C; minimum: 3 °C
 - Germination time: 15-25 days (slow)
@@ -88,7 +93,7 @@ Bad neighbours:
 ## Research Status
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Scope: calendar values and germination only. Sowing and planting, site and
+- Scope: calendar values, germination and spacing. Sowing dates, site and
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.

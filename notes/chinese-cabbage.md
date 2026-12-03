@@ -56,6 +56,11 @@ Bad neighbours:
 - Onion (`Zwiebel`): other; DLR row.
 - Leek (`Lauch`): other; DLR row.
 
+## Sowing & Planting
+- Spacing: about 40 cm between rows and 40 cm within the row ([Biogemüse
+  Augsburg - Kulturdaten
+  Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
+
 ## Harvest & Use
 - Harvest duration: 14 days per planting (see derivations).
 - Before harvest, check head weight, pests and internal tipburn in the stand.
@@ -74,7 +79,7 @@ Bad neighbours:
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Germination: not covered by the sources used; left open.
-- Scope: calendar values and germination only. Sowing and planting, site and
+- Scope: calendar values, germination and spacing. Sowing dates, site and
   plant health, rotation, companion planting, spacing, seed and yield are not
   yet researched for this note.
 - Open source conflicts: none beyond those named above.
