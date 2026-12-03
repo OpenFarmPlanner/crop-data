@@ -92,6 +92,12 @@ Bad neighbours:
 - Eaten cooked.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 250 dt/ha (2.5 kg/m²) for `Rosenkohl` in commercial
+  field production. The yield value of this note comes from its own sources
+  and is not changed; a large gap usually reflects garden versus commercial
+  conditions or a different harvest form.
 
 - Harvest duration review (2026-12-03): One planting is picked from the bottom
   upward over several weeks; maturity groups are staggered, but each group is
@@ -137,6 +143,7 @@ Bad neighbours:
   range for Brussels sprouts; not previously stated in this note.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Rosenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)

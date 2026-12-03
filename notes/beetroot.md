@@ -115,6 +115,12 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 600 dt/ha (6 kg/m²) for `Rote Rüben` in commercial
+  field production. The yield value of this note comes from its own sources
+  and is not changed; a large gap usually reflects garden versus commercial
+  conditions or a different harvest form.
 - Definitions used for all calendar values of beetroot (general and
   varieties): beetroot is direct sown, so growth duration is counted from
   sowing to first harvest of full-size roots; propagation duration is left
@@ -164,6 +170,7 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
 - [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
 - [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)

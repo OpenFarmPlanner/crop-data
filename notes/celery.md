@@ -118,6 +118,12 @@ lettuce and this crop stays out until the conflict is resolved.
   revisit if blanching changes the calendar significantly.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 500 dt/ha (5 kg/m²) for `Sellerie, Stangen-` in
+  commercial field production. The yield value of this note comes from its own
+  sources and is not changed; a large gap usually reflects garden versus
+  commercial conditions or a different harvest form.
 - Growth duration: 80 days, counted from transplanting, not from sowing.
   Source basis: [Hortipendium](https://www.hortipendium.de/Stangensellerie_Erwerbsanbau)
   gives about 80 days from planting; the garden article
@@ -160,6 +166,7 @@ lettuce and this crop stays out until the conflict is resolved.
   conflict is documented there.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)

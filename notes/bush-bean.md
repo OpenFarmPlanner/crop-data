@@ -138,6 +138,12 @@ Bad neighbours:
   (160.72 g); green bush-bean seed is far lighter than large kidney-bean seed.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 120 dt/ha (1.2 kg/m²) for `Buschbohnen` in
+  commercial field production. The yield value of this note comes from its own
+  sources and is not changed; a large gap usually reflects garden versus
+  commercial conditions or a different harvest form.
 - Thousand kernel weight: 160 g as a planning value for a green bush bean.
   `Phaseolus vulgaris` seed spans about 250-530 g per thousand across all types
   ([pflanzen-deutschland](https://www.pflanzen-deutschland.de/Phaseolus_vulgaris.html)),
@@ -171,6 +177,7 @@ Bad neighbours:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Sativa Rheinau - Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
 - [NaturaDB - Buschbohnen](https://www.naturadb.de/pflanzen/phaseolus-vulgaris-var-nanus/)

@@ -136,6 +136,12 @@ Bad neighbours:
   should give more specific values where available.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 400 dt/ha (4 kg/m²) for `Kürbis` in commercial
+  field production. The yield value of this note comes from its own sources
+  and is not changed; a large gap usually reflects garden versus commercial
+  conditions or a different harvest form.
 - Yield: 7 kg/m² (`per_sqm`), used as a general garden/field planning value.
   Source basis: [onfarming.at](https://www.onfarming.at/inhalt/sortiment-ratgeber/ratgeber/landwirte/ackerbau/aussaat/kurbis-sorten-anbau-und-kulturfuhrung)
   gives about 5-15 kg/m² in commercial field cultivation, and a separate
@@ -182,6 +188,7 @@ Bad neighbours:
   gives a window in days. Four weeks is a plausible planning value.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kürbis](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kuerbis.html)
 - [LfL Bayern - Gurken und Zucchini: Krankheiten und Schädlinge](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/gurken-zucchini_krankheiten-schaedlinge_lfl-merkblatt.pdf)
 - [ReinSaat - Edible Pumpkins/Squash (category)](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/)

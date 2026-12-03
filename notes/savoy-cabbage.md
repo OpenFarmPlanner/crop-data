@@ -84,6 +84,12 @@ Bad neighbours:
   gradually through the cold season and are frost-hardy.
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 400 dt/ha (4 kg/m²) for `Wirsing` in commercial
+  field production. The yield value of this note comes from its own sources
+  and is not changed; a large gap usually reflects garden versus commercial
+  conditions or a different harvest form.
 - Thousand kernel weight: 4.0 g, the midpoint of the 3-5 g thousand kernel
   mass (200-330 seeds per gram) given by [Hortipendium - Wirsing
   (Erwerbsanbau)](https://www.hortipendium.de/Wirsing_Erwerbsanbau).
@@ -111,6 +117,7 @@ Bad neighbours:
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Wirsing (Erwerbsanbau)](https://www.hortipendium.de/Wirsing_Erwerbsanbau)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Wirsing](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)

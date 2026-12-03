@@ -184,6 +184,12 @@ Bad neighbours:
   session (see Research Status).
 
 ## Planning Value Derivations
+- Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
+  reference yield level of 240 dt/ha (2.4 kg/m²) for `Petersilie, Blatt-, bis
+  1. Schnitt` in commercial field production. The yield value of this note
+  comes from its own sources and is not changed; a large gap usually reflects
+  garden versus commercial conditions or a different harvest form.
 - Growth duration: 85 days from direct sowing to first cut. Source basis: the
   DLR Rheinpfalz table lists 92 days (March), 91 (April), 80 (May) and 92 days
   (July) for field or film sowings, referring to a curly reference variety
@@ -251,6 +257,7 @@ Bad neighbours:
 - Crop family: Apiaceae (all sources).
 
 ## Sources
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
