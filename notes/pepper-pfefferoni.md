@@ -47,9 +47,14 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
   (row `Paprika, Chili`).
 
 ## Site & Plant Health
-- Light: open; the note has no explicit light statement.
-- Water need: open; the note describes soil moisture but gives no water-need
-  class.
+- Light: full sun, as for sweet pepper of the same species (see
+  `pepper-paprika.md`); the cultivation guidance there asks for a sunny, warm
+  site.
+- Water need: open; no class is given. The [Bingenheimer Saatgut
+  Gemüsebauportal -
+  Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika) page asks
+  for even watering over the whole surface and names scarce or uneven watering
+  as a cause of blossom-end rot.
 - Winter hardiness: not hardy; young plants should never be exposed to less
   than about 10 °C ([ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)).
@@ -81,6 +86,7 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
   open.
 
 ## Sources
+- [Bingenheimer Saatgut Gemüsebauportal - Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
 - [Hortipendium - Paprika Erwerbsanbau](https://www.hortipendium.de/Paprika_Erwerbsanbau)
 - [SRF Kassensturz - Peperoni, Paprika, Peperoncini und Chili](https://www.srf.ch/sendungen/kassensturz-espresso/services/espresso-aha/schlauer-i-d-wuche-peperoni-paprika-peperoncini-und-chili-was-ist-was)
 - [capsup.at - Paprika, Chili, Pfefferoni ... verschiedene Wörter](https://www.capsup.at/blogs/news/paprika-chili-pfefferoni-pepperoni-peperoncini-hot-peppers-verschiedene-worter-mit-der-selben-bedeutung)
