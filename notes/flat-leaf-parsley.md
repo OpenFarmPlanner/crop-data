@@ -113,6 +113,11 @@ Bad neighbours:
 - Head lettuce (`Kopfsalat`): other; both rows.
 
 ## Harvest & Use
+- Usual harvest unit: bunches. The [DLR Rheinland-Pfalz - Anbau- und
+  Sortenhinweise Petersilie, Blatt
+  (2024)](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf)
+  sheet says leaf parsley is sold loose in 5 kg crates or in bunches; bunches
+  fit garden and direct-market use. No bunch weight is given.
 - Cut the leaves and stalks by hand or machine; the first cut comes about
   80-92 days after direct sowing, follow-up cuts about 5 weeks later for the
   smooth type (about 6 weeks for the curly type). Up to 4 cuts per year are
@@ -312,5 +317,7 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Life cycle added on 2026-12-03.
+- Usual harvest unit added on 2026-12-04 from the DLR Rheinland-Pfalz parsley
+  sheet.
 - Public-readiness: needs review (harvest duration and yield inferred; no LfL,
   Bio Austria or KTBL source read; POWO rank unverified).
