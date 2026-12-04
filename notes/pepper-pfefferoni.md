@@ -44,6 +44,9 @@ Recommended handling:
 The crop-species link cannot be set through the sync API token (it is ignored
 on PATCH); this step has to be done in the OpenFarmPlanner UI.
 
+## Sowing & Planting
+- Sowing depth: about 1 cm, as stated with its source under `Germination`.
+
 ## Germination
 - Optimal germination temperature: 25-28 °C; minimum: 16 °C
 - Germination time: 10-20 days

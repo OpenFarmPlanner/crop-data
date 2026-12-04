@@ -26,6 +26,8 @@
 - Outdoor planting: transplant at a young seedling stage; exact timing
   depends on the sowing batch and season.
 
+- Sowing depth: 0-0.5 cm (light germinator, covered only lightly), as stated
+  with its source under `Germination`.
 - Spacing: at least 25 x 25 cm.
 - Site: sunny, to form firm heads; permeable, humus- and nutrient-rich soil.
   Plant shallowly - deep planting prevents proper heading and increases risk

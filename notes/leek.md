@@ -27,6 +27,7 @@
 - Outdoor planting: early types are transplanted late March to end of April;
   late types are transplanted mid-June to end of July.
 
+- Sowing depth: 1-2 cm, as stated with its source under `Germination`.
 - Spacing: about 15 cm within the row, about 50 cm between rows.
 - Site: full sun, deep, fertile, well-drained soil; consistent moisture
   supports shaft development.

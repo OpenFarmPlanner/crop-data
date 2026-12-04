@@ -18,6 +18,7 @@
 - Outdoor / tunnel planting: after the crop is well established and nights are
   warm, about 8-10 weeks after sowing.
 
+- Sowing depth: about 0.5 cm, as stated with its source under `Germination`.
 - Spacing: about 50-60 cm each way.
 - Site: full sun, warm, wind-sheltered, ideally under cover; rich, well-drained
   soil.
