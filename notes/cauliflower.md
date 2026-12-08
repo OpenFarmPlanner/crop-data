@@ -77,12 +77,11 @@ Bad neighbours:
   Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau) grades
   heads by how many fit in a crate (for example `6er`); no head weight is
   given.
-- Harvest duration: 14 days per planting. Curds of one planting mature
-  unevenly, so fresh-market stands are cut in several passes; for processing,
-  the
-  [Hortipendium - Blumenkohl
-  Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau) describes
-  clearing a stand in one or two passes.
+- Harvest duration: 14 days per planting. [Hortipendium - Blumenkohl im
+  Hausgarten](https://www.hortipendium.de/Blumenkohl_im_Hausgarten): plants of
+  one stand do not mature on the same day, and the harvest period usually
+  lasts 10-14 days; the upper value is used because the curds of one planting
+  are cut over that period.
 - Curds lose quality quickly once ready (loosening, discoloration), so the
   window is short.
 
@@ -111,8 +110,11 @@ Bad neighbours:
   production, not a measured garden yield, and garden yields are often lower.
 - Growth duration: 85 days from planting, the middle of the 70-100 day source
   range.
-- Harvest duration: 14 days, inferred from several selective passes every few days for the fresh market.
-  Processing stands cleared in one or two passes are shorter.
+- Harvest duration: 14 days per planting. [Hortipendium - Blumenkohl im
+  Hausgarten](https://www.hortipendium.de/Blumenkohl_im_Hausgarten): plants of
+  one stand do not mature on the same day, and the harvest period usually
+  lasts 10-14 days; the upper value is used because the curds of one planting
+  are cut over that period.
 
 ## Sources
 - [NaturaDB - Blumenkohl](https://www.naturadb.de/pflanzen/brassica-oleracea-var-botrytis/)
@@ -144,4 +146,6 @@ Bad neighbours:
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (14 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review (partial note).

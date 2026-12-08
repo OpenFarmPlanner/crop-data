@@ -17,7 +17,9 @@
 - Growth duration: 70 days from direct sowing to a usable harvest as a general
   planning value; the source range is about 50-90 days (see `Planning Value
   Derivations`).
-- Harvest duration: 30 days of pulling/cutting per sowing (inferred).
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: not applicable; direct sown.
 - Expected yield: 3.5 kg/m² as a general planning value for a bunching/pulled
   harvest (see `Planning Value Derivations`).
@@ -141,11 +143,9 @@ is not listed.
   leaf cutting is possible at about 5-6 weeks. Derivation: the middle of the
   overlapping 56-84 day range, rounded to 70 days (10 weeks). This is an
   inferred planning value, not a direct single source figure.
-- Harvest duration: 30 days. No source gives a per-sowing figure. Shafts can be
-  pulled from about pencil thickness onward and stay usable for several weeks
-  before they lignify or bolt; 30 days was inferred as a succession-sowing
-  planning value. Long overwintering harvests (autumn sowing, harvest through
-  winter) are far longer and are not covered by this value.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Situation fit: spring to summer direct sowings. Autumn sowings of
   hardy types overwinter and take much longer in calendar terms; cool early
   sowings sit at the long end (about 12 weeks), warm summer sowings at the
@@ -221,6 +221,8 @@ is not listed.
   cultivation data.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; species scope is open; the harvest duration
   is an inferred planning value; yield (3.5 kg/m²) is a garden-source
   planning value without a verified commercial-trial figure; nutrient demand

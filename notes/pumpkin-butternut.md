@@ -74,9 +74,9 @@
 - Growth duration deviates slightly from the general crop: 110 days versus
   105 days, because `Butternut` needs a longer warm period than `Hokkaido`
   and is the later-maturing type.
-- Propagation duration (28 days) and harvest duration (28 days) are
-  intentionally reused from the general crop; no variety-specific source
-  contradicts them.
+- Propagation duration (28 days) is intentionally reused from the general
+  crop, and the harvest duration is left open as there; no variety-specific
+  source contradicts this.
 - Yield: no reliable kg/m² figure specific to `Butternut` was found. Several
   gardening-blog sources give per-plant fruit counts and weights (e.g. "3-5
   fruits x 0.5-1 kg" or "up to 15 kg per plant"), but they conflict heavily
@@ -99,8 +99,8 @@
   calendar, and stays 10 days above the `Hokkaido` value. Inferred, not a
   direct source value. Uncertainty: about +/- 15 days; fruit must be fully
   ripe and harvested before the first frost.
-- Harvest duration: 28 days, reused from the general crop (September to
-  October, one or two harvest passes before frost).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 7 kg/m², reused unchanged from the general crop's 2026-09-22 planning
   value (see `pumpkin.md`); conflicting, unreliable per-plant blog figures
   were found but not used (see `Comparison With General Crop Data`).
@@ -125,6 +125,8 @@
   vs. `C. maxima`) despite shared shop category - see general `Kürbis` note.
   Thousand kernel weight remains open (no source-backed figure found for this
   variety).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield is an intentional reuse of the general
   crop; thousand kernel weight remains open; calendar values are documented
   planning values.

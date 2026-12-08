@@ -88,8 +88,8 @@
   earlier-maturing type.
 - Propagation duration deviates: 21 days versus 28 days, based on
   [Plantura](https://www.plantura.garden/gemuese/kuerbis/hokkaido-kuerbis) (seedlings planted out about 3 weeks after sowing).
-- Harvest duration: 28 days, intentionally reused from the general crop; no
-  variety-specific source contradicts it.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: no reliable kg/m² figure specific to `Hokkaido` was found. Fruit
   weight is 2-3 kg per source ([ReinSaat](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)),
   and generic garden sources mention 0.5-1.5 kg fruits with 4 or more fruits
@@ -117,9 +117,8 @@
   the sowing-based range, rounded to 100 days, is used. Inferred, not a
   direct source value. Uncertainty: about +/- 15 days with summer warmth; a
   cool year delays ripeness.
-- Harvest duration: 28 days, reused from the general crop (September to
-  October or November per [Plantura](https://www.plantura.garden/gemuese/kuerbis/hokkaido-kuerbis), one or two harvest passes before
-  frost).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 7 kg/m², reused unchanged from the general crop's 2026-09-22 planning
   value (see `pumpkin.md`); see `Comparison With General Crop Data` for the
   lower informal per-plant cross-check that is documented but not used.
@@ -145,6 +144,8 @@
   (7 kg/m²); documented as an open uncertainty rather than silently resolved.
 - Open mapping questions: species difference from `Butternut` (`C. maxima` vs.
   `C. moschata`) despite shared shop category - see general `Kürbis` note.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield is an intentional reuse of the general
   crop with a documented lower cross-check; row spacing has now been
   independently verified as plausible; calendar values are documented

@@ -70,7 +70,11 @@ Bad neighbours:
 - none listed
 
 ## Harvest & Use
-- Harvest duration: 120 days per sowing (field storage, see derivations).
+- Harvest duration: 130 days per planting. [Hortipendium - Pastinaken im
+  Hausgarten](https://www.hortipendium.de/Pastinaken_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives harvest from mid
+  October to mid November (by sowing date) "until the end of winter"; from
+  about 20 October to the end of February this is about 130 days.
 - Harvest window (calendar): late autumn through winter; the [Hortipendium -
   Pastinake](https://www.hortipendium.de/Pastinake) favours light, well-draining soils because roots are lifted in late autumn and winter.
 
@@ -97,12 +101,11 @@ Bad neighbours:
 - Spacing, cross-check: the Sativa sheet gives 30-40 cm between rows and 10-20
   cm in the row.
 - Growth duration: 190 days, the middle of the 180-200 day source range.
-- Harvest duration: 120 days, inferred as field storage. One sowing reaches
-  harvest size in late autumn and is lifted as needed through winter while the
-  soil is workable ([Hortipendium -
-  Pastinake](https://www.hortipendium.de/Pastinake)); roots are frost-hardy.
-  About October to February gives roughly four months. Uncertainty: wet heavy
-  soils or a hard frozen ground shorten it.
+- Harvest duration: 130 days per planting. [Hortipendium - Pastinaken im
+  Hausgarten](https://www.hortipendium.de/Pastinaken_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives harvest from mid
+  October to mid November (by sowing date) "until the end of winter"; from
+  about 20 October to the end of February this is about 130 days.
 
 ## Sources
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -129,4 +132,6 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Harvest duration re-sourced on 2026-12-08 (130 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review (partial note).

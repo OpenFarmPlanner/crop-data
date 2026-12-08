@@ -81,10 +81,9 @@ Bad neighbours:
 - Usual harvest unit: pieces (cobs). [Hortipendium - Zuckermais
   Erwerbsanbau](https://www.hortipendium.de/Zuckermais_Erwerbsanbau) says
   sweet corn is sold as freshly harvested cobs. No cob weight is given.
-- Harvest duration: 7 days per planting. Cobs are picked at milk ripeness,
-  when a pricked kernel gives milky sap and the silks have turned brown
-  ([Gesundheit.gv.at - Mais im Saisonkalender](https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender/alle/mais.html)); sugar turns to starch soon
-  afterwards.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Most plants carry one or two usable cobs, so one planting is picked over a
   short period.
 
@@ -107,9 +106,9 @@ Bad neighbours:
   states the yield level its nitrogen demand values refer to; it is a
   reference for commercial field production, not a measured garden yield, and
   garden yields are often lower.
-- Harvest duration: 7 days, inferred. The sources describe milk ripeness as a
-  short stage but give no day count; about one week covers the uneven ripening
-  of one planting. Extra-sweet hybrids keep their quality somewhat longer.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -144,4 +143,6 @@ Bad neighbours:
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (partial note).

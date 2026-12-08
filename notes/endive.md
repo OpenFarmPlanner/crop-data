@@ -12,7 +12,9 @@
   about 25-28 °C.
 - Growth duration: 60 days from transplanting to harvest (planning value,
   averaged across both leaf types; see "Planning Value Derivations").
-- Harvest duration: 18 days per planting (planning value, averaged).
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 27 days (pre-cultivation, sowing to transplanting;
   planning value, averaged).
 - Expected yield: 4.75 kg/m² (planning value, averaged; see "Planning Value
@@ -370,6 +372,8 @@ merge.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review before a Phase 2 sync; see
   [the merge migration note](../docs/endive-merge-2026-09-28.md) for the
   required live-record changes (existing separate live records for Glatte

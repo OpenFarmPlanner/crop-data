@@ -8,22 +8,20 @@
 - Growth duration: 125-130 days (Hof Jeebel).
 
 ## Harvest & Use
-- Harvest duration of one planting: 28 days, the general pumpkin value.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Harvest window (calendar): early August to the end of October, as given by
   Hof Jeebel across sowing dates.
 
 ## Comparison With General Crop Data
-- Harvest duration: the general pumpkin note uses 28 days (one or two passes
-  once fruits are ripe, before frost). Hof Jeebel's August-to-October range is
-  a calendar season across plantings; a late-maturing planting ripens towards
-  its end. No source gives a per-planting harvest period for this variety, so
-  the general value is reused.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Species: `Nutterbutter` is `Cucurbita moschata`; whether the general pumpkin
   note covers this species for all values is an open mapping question.
 
 ## Planning Value Derivations
-- Harvest duration: 28 days, reused from `pumpkin.md`. The earlier 90 days
-  was read off the August-to-October calendar range.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sources
 - [Hof Jeebel - Kürbis Nutterbutter](https://biogartenversand.de/biosaatgut/kuerbisse/kuerbis-nutterbutter)
@@ -36,4 +34,6 @@
   growth duration and fruit size.
 - Open mapping questions: species (`Cucurbita moschata`) versus the general
   pumpkin note.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (partial variety note).

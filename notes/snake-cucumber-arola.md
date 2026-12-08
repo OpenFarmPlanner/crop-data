@@ -12,7 +12,7 @@
   after fruiting rather than removed early
   ([ReinSaat - Arola](https://www.reinsaat.at/shop/DE/gurken/salatgurken/arola/)).
 - Growth duration: 50 days from planting out (reused from the general crop);
-  harvest duration 60 days is reused from the general crop; propagation
+  harvest duration 56 days is reused from the general crop; propagation
   duration 30 days is a variety-specific inference (see `Planning Value
   Derivations`).
 
@@ -61,9 +61,8 @@
 - Sowing depth (about 2 cm) matches the general crop's 2-3 cm guidance.
 - Growth duration (50 days) is intentionally reused from the general crop; no
   `Arola`-specific day count was found and nothing contradicts it.
-- Harvest duration: 60 days, reused from the general crop. The source's remark
-  that the robust variety can be harvested into autumn describes the season,
-  not one planting, so it no longer justifies a longer value.
+- Harvest duration: 56 days, reused from `snake-cucumber.md`; no
+  variety-specific source gives the harvest period of one planting.
 - Propagation duration deviates: 30 days versus 21 days, from the ReinSaat
   sowing and planting dates (see `Planning Value Derivations`).
 - Yield: no kg/m² or piece-count figure given by the source beyond the
@@ -95,8 +94,8 @@
   greenhouse variant with cooler early-season conditions takes about 40 days.
 - Growth duration: 50 days, reused from the general crop (planting out to
   first harvest).
-- Harvest duration: 60 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: 56 days, reused from `snake-cucumber.md`; no
+  variety-specific source gives the harvest period of one planting.
 
 ## Sources
 - [ReinSaat - Arola](https://www.reinsaat.at/shop/DE/gurken/salatgurken/arola/)
@@ -112,6 +111,8 @@
   `snake-cucumber.md`.
 - Harvest duration reviewed on 2026-12-03 (75 -> 60 days; see
   `docs/harvest-duration-audit.md`).
+- Harvest duration aligned on 2026-12-08 with the re-sourced general crop
+  value (56 days).
 - Public-readiness: needs review; yield is now an intentional reuse of the
   general crop's 2.0 kg/m² planning value; harvest duration and propagation
   duration are documented inferences.

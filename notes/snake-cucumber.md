@@ -208,12 +208,11 @@ Bad neighbours:
   as a mid-season open-field planning value; greenhouse cultivation starts
   earlier but has similar plant-age timing. Uncertainty: about +/- 10 days
   with weather and variety.
-- Harvest duration: 60 days. Inferred: sources describe continuous harvest from
-  late June/July to mid October under favorable conditions
-  ([grove.eco](https://www.grove.eco/pflanzen/cucumis-sativus/)), but a single planting of an open-field slicing cucumber
-  usually declines earlier because of mildew and cooler nights; 60 days is a
-  conservative planning value, and healthy protected crops can crop for
-  90-100 days.
+- Harvest duration: 56 days per planting. [Hortipendium - Gurken im
+  Hausgarten](https://www.hortipendium.de/Gurken_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of "8 weeks
+  or longer, if the plants stay healthy" for plantings in May and early June;
+  the stated minimum of 56 days is used.
 
 ## Sources
 - [NaturaDB - Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)
@@ -257,6 +256,8 @@ Bad neighbours:
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (56 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review; wider spacing conflict remains open (a
   planning-value compromise is now set); calendar values, yield, spacing and
   thousand kernel weight are documented planning values above.

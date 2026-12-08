@@ -114,12 +114,9 @@ Bad neighbours:
   represents a mid-early variety planted in late May to June with harvest from
   October; earlier and later groups deviate by up to about 40 days. Selected,
   not a direct single-source value.
-- Harvest duration: 60 days, inferred. `Nautic` (early) is picked early October
-  to mid-November (about 6 weeks); the main season runs from late autumn into
-  January and later types into February
-  ([landservice.de](https://www.landservice.de/regionale-lebensmittel/gemuese/rosenkohl)).
-  60 days is a representative single-planting window; late types extend
-  longer.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 49 days, the midpoint of the 6-8 weeks after sowing
   given in `Transplants` (42-56 days, rounded to 7 weeks).
 - Field/form constraint: whole days.
@@ -171,6 +168,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (calendar values inferred; yield, thousand
   kernel weight and sowing depth now source-backed, with the yield conflict
   documented above; no live sync performed).

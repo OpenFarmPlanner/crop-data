@@ -20,8 +20,7 @@
   head) and its own named varieties/harvest logic, so merging it into either
   parent crop's Kultur would misrepresent both the plant form and the
   crop-calendar logic. See `Notes` for the reasoning in more detail.
-- Planning values: growth duration 135 days from transplanting, harvest duration
-  60 days, propagation 45 days (see `Planning Value Derivations`); growth
+- Planning values: growth duration 135 days from transplanting, harvest duration open, propagation 45 days (see `Planning Value Derivations`); growth
   duration is variety-dependent within the Kalettes series.
 - Life cycle: biennial grown as an annual, inferred from its parent species
   `Brassica oleracea` (kale x Brussels sprouts); no Kohlröschen-specific
@@ -147,9 +146,9 @@
   value for the early main crop; later varieties (`Mistletoe`, `Snowdrop`)
   need several weeks more. Selected value, not a direct value for the crop as
   a whole.
-- Harvest duration: 60 days, inferred. `Autumn Star` is picked October to
-  November (about 45 days); the three varieties are staggered through autumn
-  and early winter, so 60 days is a representative single-planting window.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 45 days, from the difference between 180 days from
   seed and 135 days from transplant at Harris Seeds; consistent with the 4-6
   weeks of indoor sowing before planting at Rural Sprout.
@@ -235,6 +234,8 @@
 - Companion planting and germination, checked again on 2026-12-03: no
   Kohlröschen page at Kiepenkerl, Plantura or the Bingenheimer portal.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (spacing, sowing depth, nutrient demand and
   thousand kernel weight now source-backed; yield left open because no
   verifiable source gave a figure; nutrient-demand classification is a

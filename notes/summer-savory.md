@@ -123,12 +123,9 @@ Bad neighbours:
   to June) take about 60 days from sowing to first cut instead, so a
   direct-sown crop is ready earlier relative to its planting date; the value
   is defined for the transplant variant.
-- Harvest duration: 90 days. Inferred, not a direct source value: the source
-  allows cutting from early July to late October (about 110 days), but
-  [Floragard](https://www.floragard.de/de-de/pflanzeninfothek/pflanze/kraeuter/satureja-hortensis)
-  lists harvest as July to September and aroma is best before flowering, so
-  about 3 months (rounded to 90 days) is used as the planning window. A second
-  sowing in June or July gives younger, more aromatic shoots.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Identity caveat: the values apply to annual `Satureja hortensis` only, not
   to perennial winter savory.
 - Row spacing: 25 cm, used as a general-crop planning value. Source basis:
@@ -194,5 +191,7 @@ Bad neighbours:
 - Pests and diseases added on 2026-12-03 from the Saxon herb leaflet.
 - Winter hardiness added on 2026-12-03 from the Kiepenkerl guide (seed
   company).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; identity assumption must be confirmed before
   any live sync. Yield and thousand kernel weight remain open.

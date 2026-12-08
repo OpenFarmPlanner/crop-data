@@ -13,7 +13,7 @@
   intensely red, firm fruit described as having "gardener resistance" - i.e.
   fruit holds well on the plant if picking is delayed.
 - F1 hybrid; commonly sold as grafted ("veredelt") young plants.
-- Growth duration: 70 days from transplanting; harvest duration 70 days;
+- Growth duration: 70 days from transplanting; harvest duration open;
   propagation duration 49 days. No variety-specific figure was found, so the
   general `Salattomate` planning values are intentionally reused (see `Comparison
   With General Crop Data`).
@@ -57,7 +57,7 @@
   variety-specific source was found.
 - Growth duration, harvest duration and propagation duration: no
   `Rougella`-specific day counts were found. The general `Salattomate` note gives
-  70 days (transplanting to first harvest), 70 days (harvest duration) and 49
+  70 days (transplanting to first harvest), open harvest duration and 49
   days (sowing to transplanting); these are intentionally reused, and no
   variety-specific source contradicts them. Qualitative wording about
   earliness or vigor in the sources was not converted into a number. This is a
@@ -70,7 +70,7 @@
   `Rougella`-specific source was found.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest duration 70 days, propagation duration
+- Growth duration 70 days, harvest duration open, propagation duration
   49 days: reused from the general `Salattomate` note, where the source basis and
   derivation are documented. No `Rougella` day count was found.
 - Field/form constraint: whole integer days.

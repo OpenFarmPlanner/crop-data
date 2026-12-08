@@ -117,8 +117,9 @@ Bad neighbours:
   [Plantura](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)).
   The stored crop is the storage type, so the late-type value is used; early
   types deviate strongly. The live variety record `Türkis` also stores 120 days.
-- Harvest duration: 21 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: about 5.0 kg/m² is the stored general value (heavy heads); not
   re-derived here.
 - Propagation duration: about 42 days (pre-cultivation), already stored.
@@ -153,4 +154,6 @@ Bad neighbours:
   cultivation data.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: growth duration set for the storage type.

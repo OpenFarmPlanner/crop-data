@@ -58,9 +58,8 @@
   after planting out. The general `Paprika` note uses 70 days; this variety
   uses 74 days, the midpoint of its own source range, as a small
   variety-specific deviation (see `Planning Value Derivations`).
-- Harvest duration: `Pallodio` sources give August-October, matching the
-  general `Paprika` note's August-to-October guidance; the general value of 90
-  days is intentionally reused.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: no `Pallodio`-specific figure; the general 70 days is
   intentionally reused.
 - Spacing and early sowing timing: reused from the general `Paprika` note (40
@@ -95,9 +94,8 @@
   Derivation: midpoint 73.5 days, rounded up to 74. The reading matches the
   stated harvest period (planting in May/June plus 9-12 weeks lands in
   July-September). Inferred, not a direct source value.
-- Harvest duration: 90 days from the August, September and October harvest
-  months named by the source (about 92 days, rounded down to 90; equals the
-  general value).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 70 days, reused from the general `Paprika` note; no
   variety source.
 - Yield: 5.5 kg/m², reused from the general `Paprika` note; the LWG Bamberg
@@ -134,6 +132,8 @@
 - Propagation duration (70 days) re-checked against LWG and other sources on 2026-09-21; the general
   `Paprika` rationale (see `pepper-paprika.md`) still applies and no variety-specific source contradicts it.
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; growth duration is inferred (range midpoint), yield and sowing depth are reused from
   the general crop, and the variety-name spelling conflict is
   unresolved.

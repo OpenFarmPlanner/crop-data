@@ -20,7 +20,7 @@
   does **not** silently assume `Deltastat` = `Deltastar`; the possible
   connection is documented here as an open question rather than decided.
 - Calendar values: growth duration 63 days (from sowing) and harvest duration
-  75 days, both reused from the general crop; no propagation (direct sown).
+  56 days, both reused from the general crop; no propagation (direct sown).
 - Because no confirmed variety-specific source was found, all cultivation
   guidance below is inherited from the general `Einlegegurke` crop note
   (`pickling-cucumber.md`) rather than stated as `Deltastat`-specific; see
@@ -58,7 +58,7 @@
   intentional reuse of the general `Einlegegurke` crop note's values, because
   no variety-specific source contradicts them and no reliable
   variety-specific value exists.
-- Growth duration (63 days from sowing) and harvest duration (75 days) are
+- Growth duration (63 days from sowing) and harvest duration (56 days) are
   intentionally reused from the general crop; not confirmed for `Deltastat`.
   If `Deltastat` turns out to be the greenhouse hybrid `Deltastar F1`, these
   values (a field pickling crop) would not apply.
@@ -73,7 +73,7 @@
 
 ## Planning Value Derivations
 
-- Growth duration and harvest duration: 63 days and 75 days, reused unchanged
+- Growth duration and harvest duration: 63 days and 56 days, reused unchanged
   from `pickling-cucumber.md` and defined identically (growth duration from
   direct sowing). No variety-specific source exists, so nothing can contradict
   the general values. Uncertainty: identity unresolved (see `Research
@@ -104,6 +104,8 @@
   resolved and is documented here explicitly rather than silently assumed.
   All cultivation values are reused from the general crop note pending
   identity resolution.
+- Harvest duration aligned on 2026-12-08 with the re-sourced general crop
+  value (56 days).
 - Public-readiness: blocked; variety identity is unconfirmed and needs
   resolution (correct spelling/source, or explicit confirmation that only
   general-crop values should be used) before live sync.

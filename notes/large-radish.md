@@ -104,7 +104,10 @@ Bad neighbours:
   Erwerbsanbau](https://www.hortipendium.de/Rettich_Erwerbsanbau) says washed
   radishes are sold either with leaves as bunched radish or without leaves as
   single pieces; pieces are used here. No piece weight is given.
-- Harvest duration: 14 days per sowing for summer types (see derivations).
+- Harvest duration: 14 days per planting. [Hortipendium - Rettich im
+  Hausgarten](https://www.hortipendium.de/Rettich_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of 14 days
+  for every sowing date of normal radish types.
 - Late types are lifted in late autumn and can be stored for several months in
   field clamps or stores ([Hortipendium - Rettich
   Erwerbsanbau](https://www.hortipendium.de/Rettich_Erwerbsanbau)); storage is
@@ -130,11 +133,10 @@ Bad neighbours:
   lower.
 - Growth duration: 65 days, the middle of the 50-80 day source range; summer
   types are faster, winter types slower.
-- Harvest duration: 14 days, inferred. Summer radishes turn pithy and bolt
-  soon after reaching size, like small radishes but somewhat slower; winter
-  types hold longer in the field. Identity note: this general crop mixes
-  summer and winter types; a split into separate crops may be needed if their
-  calendar values differ too much.
+- Harvest duration: 14 days per planting. [Hortipendium - Rettich im
+  Hausgarten](https://www.hortipendium.de/Rettich_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of 14 days
+  for every sowing date of normal radish types.
 
 ## Sources
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -172,4 +174,6 @@ Bad neighbours:
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (14 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review (partial note).

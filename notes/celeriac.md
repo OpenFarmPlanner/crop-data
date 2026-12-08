@@ -13,7 +13,7 @@
   `high`-demand crops in this repository (see `Planning Value Derivations`
   for the reasoning); no source gives a lower categorical classification.
 - Growth duration: 135 days from planting (planning value; source range about
-  120-150 days from planting; harvest duration 28 days; propagation duration 63
+  120-150 days from planting; harvest duration open; propagation duration 63
   days). Range per
   [Hortipendium](https://www.hortipendium.de/Knollensellerie_und_Bundsellerie_Erwerbsanbau),
   roughly 6-7 months from sowing according to garden guidance.
@@ -162,14 +162,9 @@ lettuce and this crop stays out until the conflict is resolved.
 - Sowing depth: 0.5 cm (5 mm), taken directly from
   [Hortipendium](https://www.hortipendium.de/Knollensellerie_und_Bundsellerie_Erwerbsanbau),
   consistent with the light-germinator description already in this note.
-- Harvest duration: 28 days, inferred. No source gives a per-planting window.
-  Basis: planting April to May plus 135 days gives first harvest from about
-  mid-August (early plantings) to mid-October (late plantings), while sources
-  put the harvest between September and November before hard frost
-  ([Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/knollensellerie.html)
-  lists August to October). Tubers can stay in the ground until frost, so
-  about 4 weeks per planting is used. Not a source claim; uncertainty by
-  weeks, and shorter for very late plantings.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 63 days, midpoint (9 weeks) of the 8-10 weeks nursery
   time in Hortipendium, cross-checked with the January-March sowing and
   April-May planting windows. Counted separately from the 135-day growth
@@ -220,5 +215,7 @@ lettuce and this crop stays out until the conflict is resolved.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (harvest duration inferred; yield, sowing
   depth and nutrient demand now source-backed).

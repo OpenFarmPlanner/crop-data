@@ -10,7 +10,7 @@
 - Soil and site: loose, humus-rich, evenly moist soil; sun to partial shade.
   Keep a wide crop rotation (more than 3 years) against soil-borne diseases.
 - Growth duration: 90 days from direct sowing to first cut (planning value);
-  harvest duration: 84 days for repeated cuts. See Planning Value Derivations.
+  harvest duration open. See Planning Value Derivations.
 - Expected yield: 5.6 kg/m² per crop cycle (about three cuts; planning value).
 
 ## Sowing & Planting
@@ -183,10 +183,9 @@ Bad neighbours:
   from pot sowing to planting for a mid-March planting and 59 days for a
   January sowing. Derivation: about 7 weeks, rounded to 50 days. Only for
   the pre-cultivated variant; direct sowing is the standard.
-- Harvest duration: 84 days. Source basis: up to four cuts per year, about 6
-  weeks between cuts for curly parsley. Derivation: first cut plus two
-  follow-up cuts at 42 days = 84 days. Inferred planning value, not a direct
-  source value; the season can be longer with a fourth cut or overwintering.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Sowing windows: direct sowing 2026-04-01 to 2026-07-15. Source basis:
   [Kiepenkerl](https://www.kiepenkerl.de/kulturanleitungen/petersilie/) says
   as soon as the soil is frost free until mid-June; [ReinSaat](https://www.biogartenbedarf.de/bio-saatgut/kr%C3%A4uter-saatgut/petersilie-gr%C3%BCne-perle/)
@@ -274,5 +273,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Usual harvest unit added on 2026-12-04 from the DLR Rheinland-Pfalz parsley
   sheet.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (inferred harvest duration, yield not
   type-specific, botanical rank unverified).

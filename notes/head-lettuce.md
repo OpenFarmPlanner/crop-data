@@ -9,7 +9,14 @@
 - Growth duration: 50 days from transplanting to harvest as a general
   planning value; it varies strongly with season and head type (about 36-60
   days). See `Planning Value Derivations`.
-- Harvest duration: 7 days per planting.
+- Harvest duration: 14 days per planting. [Hortipendium - Kopfsalat im
+  Hausgarten](https://www.hortipendium.de/Kopfsalat_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
+  about 2 weeks for every planting date, and the text says the harvest of one
+  planting lasts one to two weeks. Commercial production cuts a field within
+  3-4 days ([Land schafft
+  Leben](https://www.landschafftleben.at/lebensmittel/salat/herstellung/ernte-und-verkauf));
+  the garden value is used.
 - Propagation duration: 28 days of pre-cultivation.
 - Expected yield: 4.0 kg/m² as a derived general planning value (see
   `Planning Value Derivations`).
@@ -193,38 +200,14 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
   seedlings and about 70 days for the first sowings under cold conditions;
   a commercial source gives about 30 days. 28 days (four weeks) was chosen as
   a value for the main season.
-- Harvest duration: 7 days (was 10). Source basis: [Land schafft Leben](https://www.landschafftleben.at/lebensmittel/salat/herstellung/ernte-und-verkauf)
-  (page read directly) states that lettuce has a harvest duration of only three
-  to four days in commercial production, which is why plantings are made
-  weekly. Home-garden sources recommend successive plantings every 2-3 weeks
-  (see [Lubera](https://www.lubera.com/de/gartenbuch/salat-saeen-p5339) and
-  [Compo](https://www.compo.de/ratgeber/pflanzen/kraeuter-obst-gemuese/kopfsalat),
-  read via search summaries) and say that uncut heads bolt under long days
-  ([IVA](https://www.iva.de/iva-magazin/schule-wissen/kopfsalat-rechtzeitig-ernten-sonst-schiesst-er),
-  read via a search summary). [Hortipendium](https://www.hortipendium.de/Kopfsalat_Erwerbsanbau)
-  (read directly) gives no harvest-window figure. Additional sources read
-  in the 2026-09-21 re-check: [IVA](https://www.iva.de/iva-magazin/schule-wissen/kopfsalat-rechtzeitig-ernten-sonst-schiesst-er)
-  (fetched directly) says head lettuce has only a window of a few days
-  depending on variety and that heads left standing bolt under summer long
-  days; it also gives 4-10 weeks from planting to harvest depending on
-  season and recommends successive plantings every 2-4 weeks. [BZL](https://www.landwirtschaft.de/garten/selbst-anbauen/rund-ums-jahr-salat-ernten)
-  (fetched directly) recommends staggering every 10-14 days. Derivation: the
-  only day count is the commercial 3-4 days (single cut, uniform stand,
-  weekly plantings). A garden or mixed-type stand ripens less evenly and
-  can be picked over about a week, so 7 days was kept as an inferred
-  compromise; it is roughly half of the 10-14 day garden succession
-  interval, which is consistent with plantings that do not overlap much.
-  Season: the window is shorter in summer (long days and heat trigger
-  bolting soon after heads are firm, so use nearer the commercial 3-4
-  days) and longer in cool spring or autumn (about 7-10 days). The general
-  value is therefore intended for a mid-season (spring/early autumn)
-  planting and is not split by season type here; a summer-specific
-  value of 4 days would be defensible if the crop were split by season.
-  Unresolved: no LfL, LWG, DLR, Bio Austria, KTBL, Agroscope or extension
-  source with a day count was found (the UC Davis pages and the
-  Rhineland-Palatinate Gartenakademie lettuce leaflet returned errors;
-  search summaries only mention that heads past the firm stage become
-  over-mature). Plausible range 3-10 days.
+- Harvest duration: 14 days per planting. [Hortipendium - Kopfsalat im
+  Hausgarten](https://www.hortipendium.de/Kopfsalat_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
+  about 2 weeks for every planting date, and the text says the harvest of one
+  planting lasts one to two weeks. Commercial production cuts a field within
+  3-4 days ([Land schafft
+  Leben](https://www.landschafftleben.at/lebensmittel/salat/herstellung/ernte-und-verkauf));
+  the garden value is used.
 - Field/form constraint: whole integer days.
 - Yield: 4.0 kg/m², a derived value, not a direct source figure. Source
   basis: [Hortipendium - Kopfsalat Erwerbsanbau](https://www.hortipendium.de/Kopfsalat_Erwerbsanbau)
@@ -293,5 +276,7 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (14 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review; calendar values are inferred; yield is a
   derived planning value.

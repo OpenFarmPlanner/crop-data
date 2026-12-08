@@ -165,9 +165,9 @@ Bad neighbours:
   (early types) to early-to-late July (mid-season types); [Kiepenkerl - Tomaten](https://www.kiepenkerl.de/kulturanleitungen/tomaten/) gives planting
   from mid to late May. Derivation: about 60-80 days from a mid-May planting
   to the first ripe fruit; small fruit ripen faster than large ones, so a value at the lower end of the range was chosen. Inferred, not a direct source value.
-- Harvest duration: 80 days. Source basis: field tomatoes ripen from about
-  July and must be picked before the first frost in October ([Hausgarten.net - Tomatenanbau](https://www.hausgarten.net/tomatenanbau-tipps/)); long trusses ripen continuously and are picked repeatedly, so the harvest lasts longer than for large-fruited types, about 11-12 weeks.
-  Inferred from the calendar wording, not a direct source value.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 49 days (7 weeks), the midpoint of the 6-8 weeks
   between sowing and outdoor planting given in the sowing section above.
   [Kiepenkerl - Tomaten](https://www.kiepenkerl.de/kulturanleitungen/tomaten/) gives a longer calendar span (February sowing, mid-to-late May
@@ -239,4 +239,6 @@ Bad neighbours:
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: ready

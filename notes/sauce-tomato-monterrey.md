@@ -13,7 +13,7 @@
   to about 10 cm long, indeterminate to about 150 cm tall, up to 5 kg fruit
   per plant) rather than the `Monterrey` cultivar specifically by name; see
   the open source-conflict note below.
-- Growth duration: 70 days from transplanting; harvest duration 60 days;
+- Growth duration: 70 days from transplanting; harvest duration open;
   propagation duration 49 days. No variety-specific figure was found, so the
   general `Soßentomate` planning values are intentionally reused (see `Comparison
   With General Crop Data`).
@@ -62,7 +62,7 @@
   `Monterrey`-specific source was found.
 - Growth duration, harvest duration and propagation duration: no
   `Monterrey`-specific day counts were found. The general `Soßentomate` note gives
-  70 days (transplanting to first harvest), 60 days (harvest duration) and 49
+  70 days (transplanting to first harvest), open harvest duration and 49
   days (sowing to transplanting); these are intentionally reused, and no
   variety-specific source contradicts them. Qualitative wording about
   earliness or vigor in the sources was not converted into a number. This is a
@@ -71,7 +71,7 @@
   found. Yield: left open, see `Planning Value Derivations`.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest duration 60 days, propagation duration
+- Growth duration 70 days, harvest duration open, propagation duration
   49 days: reused from the general `Soßentomate` note, where the source basis and
   derivation are documented. No `Monterrey` day count was found.
 - Field/form constraint: whole integer days.

@@ -54,7 +54,7 @@
 ## Comparison With General Crop Data
 - Growth duration, harvest duration and propagation duration: no
   `Sven`-specific figures were found. The general `Paprika` note gives 70
-  days (transplanting to first harvest), 90 days (harvest duration) and 70 days
+  days (transplanting to first harvest), open harvest duration and 70 days
   (sowing to transplanting); these are intentionally reused for `Sven`, and
   no variety-specific source contradicts them. Yellow blocky types ripen
   fully through green to yellow, which fits the general value. This is a
@@ -79,7 +79,7 @@
   not track fruit weight.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest duration 90 days, propagation duration 70
+- Growth duration 70 days, harvest duration open, propagation duration 70
   days: reused from the general `Paprika` note (`pepper-paprika.md`), where
   the source basis and derivation are documented. No `Sven` figure was found.
 - Yield: 5.5 kg/m², reused from the general `Paprika` note; no `Sven`-specific

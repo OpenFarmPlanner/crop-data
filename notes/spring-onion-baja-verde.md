@@ -12,7 +12,8 @@
 - Growth duration: 70 days from direct sowing, reused from the general crop.
   A supplier page claims about 10 days earlier maturity than "standard
   varieties", but without a defined baseline; see `Planning Value Derivations`.
-- Harvest duration: 30 days, reused from the general crop.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Expected yield: 3.5 kg/m², reused from the general crop; no variety-specific
   yield figure was found.
 
@@ -74,10 +75,8 @@
   days, i.e. a full-maturity count that is not comparable with the general
   first-usable-harvest value. No variety-specific figure that fits the general
   value's definition exists, and none contradicts it.
-- Harvest duration: no variety-specific figure found; the general 30-day value
-  is intentionally reused. The heat tolerance and low bulbing tendency could
-  extend usable time in summer, but no source quantifies this, and no
-  contradicting variety-specific source was found.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: no variety-specific figure was found; the general crop's 3.5 kg/m²
   is intentionally reused because no `Baja Verde`-specific source
   contradicts it. No reliable variety-specific yield source found; the
@@ -102,8 +101,8 @@
   an undefined baseline cannot be applied to the general value, the claim is
   dropped as a calculation basis; it is not contradicted, only not usable.
   Reuse of the general value is intentional.
-- Harvest duration: 30 days, reused from `spring-onion.md` (same derivation and
-  uncertainty; no variety-specific source).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole integer days.
 - Propagation duration: not applicable; direct sown.
 - Yield: 3.5 kg/m², reused from `spring-onion.md`; no variety-specific figure
@@ -132,5 +131,7 @@
   70-day growth duration and the 30-day harvest duration are reused general
   planning values; neither is a direct variety source figure. The 10-day
   earliness claim exists but has no defined baseline.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; species identity is open and calendar
   values are inferred.

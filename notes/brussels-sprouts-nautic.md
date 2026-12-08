@@ -7,7 +7,7 @@
   to white rust (`Weißer Rost`), powdery mildew, and `Mycosphaerella` leaf
   spot.
 - Growth duration: 155 days from transplanting (variety-specific source);
-  harvest duration 42 days; propagation 49 days (see `Planning Value
+  harvest duration open; propagation 49 days (see `Planning Value
   Derivations`).
 
 ## Sowing & Planting
@@ -35,8 +35,8 @@
   are `Brassica oleracea var. gemmifera`.
 - Growth duration: 155 days vs. 160 days in the general note; nearly equal,
   variety value taken from a variety-specific source.
-- Harvest duration: 42 days vs. 60 days in the general note; shorter because
-  `Nautic` is an early type with an early October to mid-November harvest.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 49 days, intentionally reused from the general note;
   the planting period (early to late May) fits sowing from March to April and
   no variety-specific source contradicts it.
@@ -65,11 +65,8 @@
   days gives mid-October, matching the early-October harvest start, whereas a
   sowing-based count would give a September start. The source does not state
   the reference point explicitly, so this reading is an inference.
-- Harvest duration: 42 days, inferred from the "early October to mid-November"
-  harvest description at
-  [Beringmeier](https://www.beringmeier.de/kohl-saatgut/oeko-kohl/Rosenkohl-Nautic-F1-oeko.html)
-  and [Bejo](https://www.bejosamen.de/rosenkohl/nautic-f1) (about 6 weeks).
-  Calendar reading, not a direct single-day source figure.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 49 days, reused from the general note.
 - Field/form constraint: whole days.
 - Yield, thousand kernel weight and sowing depth: reused from the general
@@ -93,6 +90,8 @@
   vs. sowing) is not stated by the source; planting-based reading used.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (growth duration source-backed; harvest
   window inferred; yield, thousand kernel weight and sowing depth reused from
   the general crop; no live sync performed).

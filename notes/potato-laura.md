@@ -66,8 +66,8 @@
   the two figures are not in real conflict. The variety uses 110 days, 10
   days below the general `Kartoffel` value of 120 days (a real deviation
   reflecting the mid-early group).
-- Harvest duration: no variety-specific figure; the general 30 days is
-  intentionally reused.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: not applicable (seed tubers are planted directly).
 - Spacing and planting depth: no `Laura`-specific source was found, so the
   general `Kartoffel` note's values are intentionally reused. No
@@ -92,7 +92,8 @@
   midpoint of the 100-120 day range; cross-checked against 90 days plus about
   14 days emergence time (about 104 days), which is inside the range. The
   emergence allowance is an assumption, not a source value.
-- Harvest duration: 30 days, reused from the general crop; inferred.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 3.5 kg/m², reused from the general `Kartoffel` note; no
   `Laura`-specific kg/m² figure was found.
 - Planting depth: 10 cm, reused from the general `Kartoffel` note; no
@@ -120,6 +121,8 @@
   intentionally reused from the general crop.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; growth duration is a reconciled inferred
   value and the nutrient-demand conflict with the general crop should be
   reviewed before structured sync.

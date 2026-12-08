@@ -12,7 +12,7 @@
   [Territorial Seed](https://territorialseed.com/products/pea-sweet-horizon)).
 - Growth duration: 90 days from sowing to first pods, intentionally reused
   from the general `Zuckererbse` crop; sources for this variety conflict (see
-  `Comparison With General Crop Data`). Harvest duration 30 days, also reused.
+  `Comparison With General Crop Data`). Harvest duration open, also reused.
 
 ## Sowing & Planting
 
@@ -88,11 +88,8 @@
   June/July implies roughly 75-100 days. The general value of 90 days lies
   inside the plausible spread and no variety-specific source contradicts it
   reliably, so it is reused rather than picking one source silently.
-- Harvest duration: no `Sweet Horizon`-specific day-count source was found.
-  Multiple sources describe an extended, repeated-picking harvest, consistent
-  with (not contradicting) the general crop's 30-day harvest duration planning
-  value; that general value is intentionally reused here because no reliable
-  variety-specific figure was found and nothing contradicts it.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: no `Sweet Horizon`-specific kg/m² figure was found. The general
   crop's planning value, corrected on 2026-09-22 from 1.5 kg/m² to 1.0 kg/m²
   (see `sugar-pea.md`), is intentionally reused; no variety-specific source
@@ -114,7 +111,7 @@
   intentional general planning value. Uncertainty: about +/- 15 days
   depending on sowing date; an early cold-soil sowing is at the upper end.
 - Harvest duration and yield: both reused directly from the general crop note
-  (30 days; 1.0 kg/m², corrected from 1.5 kg/m² on 2026-09-22) as intentional
+  (harvest duration open since 2026-12-08; 1.0 kg/m², corrected from 1.5 kg/m² on 2026-09-22) as intentional
   general planning values; no variety-specific source was found for either,
   and no variety-specific source contradicts the general values.
 
@@ -141,6 +138,8 @@
     different regional strain under the same trade name.
 - Open mapping questions: none beyond the general crop note's existing open
   items; calendar values are intentional reuses of the general crop.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; the plant-height conflict should be resolved
   (or explicitly accepted) and the reused growth duration confirmed before any
   Phase 2 sync of those values.

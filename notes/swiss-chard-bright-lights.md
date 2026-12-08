@@ -8,8 +8,8 @@
   hold up during cooking. Plants reach about 80 cm in height.
 - Growth duration: 75 days from direct sowing to the first cut, inferred from
   a 60-90 day retailer range; see `Planning Value Derivations`.
-- Harvest duration: 120 days (cutting period until frost), reused from the
-  general crop.
+- Harvest duration: 20 days, reused from `swiss-chard.md`; no variety-specific
+  source gives the harvest period of one planting.
 - Propagation duration: not applicable; direct sown.
 
 ## Sowing & Planting
@@ -67,10 +67,8 @@
   dual-purpose and its stalk use needs longer, so it is set deliberately
   above the general cut-leaf value. Both count from direct sowing to the first
   cut.
-- Harvest duration: general 120 days, `Bright Lights` 120 days, intentionally
-  reused. Sowing runs April to July, the source describes repeated cutting,
-  and no variety-specific harvest-window source was found or contradicts the
-  general value. Counted as the cutting period, as in `swiss-chard.md`.
+- Harvest duration: 20 days, reused from `swiss-chard.md`; no variety-specific
+  source gives the harvest period of one planting.
 - Yield: no variety-specific figure was found; the general crop's 4.0 kg/m²
   is intentionally reused. No reliable variety-specific yield source found;
   the general crop planning value was intentionally reused, understanding
@@ -88,9 +86,8 @@
   ([Samen Fetzer - Mangold Bio Bright Lights](https://samen-fetzer.de/mangold-bio-bright-lights/91509)).
   Documented as inferred, and flagged as uncertain for the stalk-harvest use
   case, which likely needs longer than a leaf-harvest-oriented mid-value.
-- Harvest duration: 120 days, reused from `swiss-chard.md` (cutting period from
-  first cut to first frost, about mid-June to mid-October); no
-  variety-specific source. Sowing in July would shorten it.
+- Harvest duration: 20 days, reused from `swiss-chard.md`; no variety-specific
+  source gives the harvest period of one planting.
 - Field/form constraint: whole integer days. Propagation duration is left
   empty (direct sown).
 - Spacing: 25 x 30 cm, a direct source value from the same retailer source;
@@ -116,5 +113,7 @@
   leaf-harvest, stalk-harvest, or both is unclear and left open; thousand
   kernel weight remains open; yield and sowing depth are reused general
   values, not variety-specific.
+- Harvest duration aligned on 2026-12-08 with the re-sourced general crop
+  value (20 days).
 - Public-readiness: needs review; naming discrepancy and single-source
   status should be resolved before wider use.

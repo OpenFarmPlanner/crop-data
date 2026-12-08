@@ -8,7 +8,8 @@
   catalog ([Nunhems - Porree Sortiment](https://www.yumpu.com/de/document/view/18962169/porree-sortiment-nunhems)).
 - Growth duration: 100 days from transplanting to the start of harvest
   (inferred; see `Planning Value Derivations`).
-- Harvest duration: 45 days (mid-July to end of August).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 84 days (12 weeks) of pre-cultivation.
 - A commercial planting-window listing places transplanting around calendar
   weeks 21-27 (late May to early July)
@@ -60,8 +61,8 @@
   a summer type, so the shorter value follows the general note's statement
   that summer types are about 10 days shorter than the autumn-type
   compromise. Both count from transplanting.
-- Harvest duration: general 90 days, `Krypton` 45 days, because early/summer
-  types are harvested mid-July through August only.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: general 75 days, `Krypton` 84 days, because January
   sowings for early planting need about 12 weeks.
 - Yield: no confirmed variety-specific figure; the general crop's 3.5 kg/m²
@@ -93,8 +94,8 @@
   days (see `Notes`) is consistent. Derivation: rounded to 100 days. Trials
   with later planting (weeks 21-27) would give a shorter calendar time under
   warmer conditions.
-- Harvest duration: 45 days, from the Kiepenkerl statement that summer leek is
-  harvested from mid-July to August (about 6-7 weeks), rounded down to 45.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 84 days, from Kiepenkerl's roughly 12 weeks to
   pencil-thick seedlings for a January sowing. Later succession plantings
   would need fewer days.
@@ -129,5 +130,7 @@
   measurements.
 - Harvest duration reviewed on 2026-12-03 (kept at 45 days; see
   `docs/harvest-duration-audit.md`).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield is a reused general value with an
   unverified corroborating lead, and calendar values are inferred.

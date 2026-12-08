@@ -43,7 +43,8 @@ the matching values of the new note.
   `Gigante d'Italia` day counts found. The DLR table's speed score of 8 out of
   9 does not contradict it; "fast-growing" supplier text is not converted into
   a shorter duration.
-- Harvest duration: 70 days (previous 105), intentional reuse.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation (45 days), sowing depth, spacing (25 x 3 cm): intentional reuse.
 - Sowing window: reused; the July autumn recommendation is a variety-sourced
   refinement inside it, not a deviation.
@@ -61,7 +62,7 @@ the matching values of the new note.
 - Frost: no variety data; general note applies.
 
 ## Planning Value Derivations
-- Growth duration 85 days, harvest duration 70 days, yield 6 kg/m²: reused from
+- Growth duration 85 days, harvest duration open, yield 6 kg/m²: reused from
   `flat-leaf-parsley.md` (85 = rounded midpoint of 80-92 days; 70 = first cut
   plus two regrowth cuts at 35 days; 3.0 + 1.6 + 1.6 rounded), based on the
   [DLR Rheinpfalz sheet](https://www.bbs-landwirtschaft.de/Internet/global/themen.nsf/0/1ef319fcf05534dbc125876e002d5a6f/$FILE/Petersilie,%20Blatt.pdf)
@@ -88,4 +89,6 @@ the matching values of the new note.
 - Open mapping questions: no variety-specific growth duration, harvest duration
   or yield; confirm correspondence with the "Typ glatt" Gigante entries of the
   LWG Veitshöchheim/DLR trial tables.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; agronomic values are reused general values.

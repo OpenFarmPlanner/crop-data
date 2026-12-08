@@ -7,7 +7,8 @@
 - Growth duration: about 12 weeks (84 days) total culture duration is given
   by the source for autumn/winter cultivation; see
   `Planning Value Derivations`.
-- Harvest duration: 90 days (inferred from the October to March harvest chart).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: not applicable; direct sown.
 
 ## Sowing & Planting
@@ -52,10 +53,8 @@
   derived from this variety's ~12-week (84-day) figure, so the two are
   intentionally close by construction; documented explicitly rather than
   presented as two independent confirmations.
-- Harvest duration: general 60 days, `Vit` 90 days. `Vit` is frost-hardy and
-  marketed for winter harvest through March, so the value is longer than the
-  general compromise. Documented as a deliberate variety deviation, inferred
-  from a chart, not a direct day count.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Thousand kernel weight: 1.83 g is a variety-specific source value from
   ReinSaat; the general crop note leaves this open at the general level, so
   no comparison value exists yet.
@@ -79,14 +78,8 @@
   duration of 12 weeks" for autumn/winter cultivation
   ([ReinSaat](https://www.reinsaat.at/shop/EN/salate/feldsalat/vit/)). This
   is a direct source value, not inferred.
-- Harvest duration: 90 days. Source basis: the
-  [ReinSaat](https://www.reinsaat.at/shop/EN/salate/feldsalat/vit/) cultivation
-  chart shows harvest from October to March (about 5-6 months across all
-  sowing dates), and a search summary states that September sowings are
-  harvested November to March. A single sowing with an 84-day growth duration
-  from mid-September is ready in December; harvest until March would be about
-  100 days. 90 days was chosen as a rounded, cautious planning value because
-  quality falls in late winter. Inferred, not a direct source value.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Thousand kernel weight: 1.83 g, a direct source value from ReinSaat.
 - Sowing depth: 1 cm, a direct source value from ReinSaat.
 - Row spacing: 10-15 cm, taken from the parseable part of the source's
@@ -115,5 +108,7 @@
   variety-specific; the 90-day harvest duration is inferred from a chart.
 - Harvest duration reviewed on 2026-12-03 (kept at 90 days; see
   `docs/harvest-duration-audit.md`).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield and within-row spacing are reused
   general values, not variety-specific.

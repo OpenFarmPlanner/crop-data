@@ -49,9 +49,8 @@
 - Growth duration (90-100 days, taken as 95 days) is documented directly from
   a variety-specific source and matches the general crop's inferred midpoint
   closely; no meaningful deviation.
-- Harvest duration: 60 days, intentionally reused from the general note; the
-  variety sources only say to harvest after at least two good frosts, so no
-  variety-specific day count exists and none contradicts the general value.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Spacing deviates from the general crop's guidance: the general note gives
   40-50 x 30-40 cm from German garden sources, while this variety's US
   breeder source gives a wider 45-60 x 15 cm (converted from inches). Both are
@@ -83,8 +82,8 @@
   ("100 Days"). 95 is used as a whole-day midpoint between two directly
   source-stated values; documented as a small inferred adjustment, not a pure
   single-source copy.
-- Harvest duration: 60 days, reused from the general note (see Comparison).
-  Growth duration is counted from direct sowing, as in the general note.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole days.
 - Spacing: sowing depth (3/8 in -> about 1 cm), row spacing (18-24 in -> about
   45-60 cm), and in-row spacing (6 in -> 15 cm) are unit conversions from
@@ -117,6 +116,8 @@
   spacing and sowing-date guidance.
 - Yield and spacing values researched on: 2026-09-22 (yield reuse flagged as
   uncertain due to the tighter variety spacing, documented above)
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (identity confirmed with high confidence;
   growth duration source-backed; spacing sourced from a non-German source and
   flagged for a follow-up check; yield, nutrient demand and thousand kernel

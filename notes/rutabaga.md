@@ -109,13 +109,9 @@ Bad neighbours:
   for this crop type (see `notes/rutabaga-helenor.md` for a variety-specific
   100-day source value). Documented as inferred rather than a single direct
   source figure for the general crop.
-- Harvest duration: 60 days, inferred. Roots are harvestable from late September
-  and are commonly lifted in October and November (regionally mid-September to
-  end of November) and should be out by about Christmas because they turn
-  woody ([Gartenjournal](https://www.gartenjournal.net/steckrueben-anbau),
-  [samen.de](https://samen.de/blog/kohlrueben-ernten-richtiger-zeitpunkt-und-beste-qualitaet.html)).
-  60 days (about October to November) is a representative window for one
-  planting; storage practice allows a single lift.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - The same sources give a vegetation period of 90-120 days from sowing, which
   is consistent with the 95-day planning value at its lower end.
 - Field/form constraint: whole days.
@@ -183,6 +179,8 @@ Bad neighbours:
   leaflet also gives sowing from mid May to mid June, 4-5 seeds per station
   at 30-40 x 40 cm, and the main harvest in October, consistent with this
   note.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (calendar values inferred; yield derived,
   not directly source-stated; nutrient demand has a documented source
   conflict; no live sync performed).

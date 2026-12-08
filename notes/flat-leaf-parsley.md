@@ -13,8 +13,8 @@
   of soil-borne diseases. Sun to partial shade, evenly moist, well prepared
   and firmly settled seedbed.
 - Growth duration: 85 days from direct sowing to the first cut (planning
-  value; 80-92 days depending on sowing date). Harvest duration: 70 days (first
-  cut plus two regrowth cuts). Both are planning values; see Planning Value
+  value; 80-92 days depending on sowing date). Harvest duration: open (see
+  `Planning Value Derivations`). Both are planning values; see Planning Value
   Derivations.
 - Expected yield: 6 kg/m² per season with three cuts (inferred planning
   value from a fertilization-yield level; see Planning Value Derivations).
@@ -212,13 +212,9 @@ Bad neighbours:
   in 3-4 cm pots (Hortipendium), 40-59 days in the DLR table (47 days for
   Jan-March pots). Derivation: about 45 days from the middle of the ranges.
   Uncertainty: cool winter pre-cultivation takes longer; commercial method.
-- Harvest duration: 70 days. Source basis: DLR table (up to 4 cuts per year,
-  follow-up cuts after about 5 weeks for smooth parsley; the table shows a
-  second harvest for every listed sowing). Derivation: first cut plus two
-  regrowth cuts at 35-day intervals = 70 days, an inferred planning value, not
-  a source value. Uncertainty: a fourth cut in a long season would extend it to
-  105 days; outdoor plantings from July sowings usually give only two cuts (35
-  days).
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Sowing window (direct): 2026-03-01 to 2026-07-31. Source basis: Hortipendium
   lists direct sowing from 1 March to 1 September in the crop table, DLR from
   1 March (film) to 1 July for the first-year crop, ReinSaat's flat-leaf
@@ -319,5 +315,7 @@ Bad neighbours:
 - Life cycle added on 2026-12-03.
 - Usual harvest unit added on 2026-12-04 from the DLR Rheinland-Pfalz parsley
   sheet.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (harvest duration and yield inferred; no LfL,
   Bio Austria or KTBL source read; POWO rank unverified).

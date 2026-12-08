@@ -85,7 +85,11 @@ Bad neighbours:
 - Usual harvest unit: pieces (heads). [Hortipendium - Chinakohl
   Erwerbsanbau](https://www.hortipendium.de/Chinakohl_Erwerbsanbau) says the
   trimmed heads are sold at market. No head weight is given.
-- Harvest duration: 14 days per planting (see derivations).
+- Harvest duration: 10 days per planting. [Hortipendium - Chinakohl im
+  Hausgarten](https://www.hortipendium.de/Chinakohl_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives 10-15 days per
+  planting, 10 days for plantings in June and July, 12-15 days in spring and
+  August; the main-season value is used.
 - Before harvest, check head weight, pests and internal tipburn in the stand.
 
 ## Planning Value Derivations
@@ -108,9 +112,11 @@ Bad neighbours:
   measured garden yield, and garden yields are often lower. The 1000 dt/ha
   Hortipendium uses for its fertiliser example is higher and is not used.
 - Growth duration: 60 days from planting, consistent with both sources.
-- Harvest duration: 14 days, inferred. Heads of one planting are cut once they
-  are firm; they then bolt or develop tipburn and rot within one to two weeks,
-  faster in warm weather. No source gives a day count.
+- Harvest duration: 10 days per planting. [Hortipendium - Chinakohl im
+  Hausgarten](https://www.hortipendium.de/Chinakohl_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives 10-15 days per
+  planting, 10 days for plantings in June and July, 12-15 days in spring and
+  August; the main-season value is used.
 
 ## Sources
 - [NaturaDB - Rübsen](https://www.naturadb.de/pflanzen/brassica-rapa/)
@@ -144,4 +150,6 @@ Bad neighbours:
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (10 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review (partial note).

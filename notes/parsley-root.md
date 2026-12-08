@@ -122,9 +122,11 @@ Bad neighbours:
   shops) and 180-210 days (Hortipendium). The overlap point 180 is used;
   later harvests simply extend the harvest duration. Uncertainty about +/- 20
   days by sowing date and harvest date.
-- Harvest duration: 60 days, inferred. Sources give a harvest from about October
-  to November/December, and roots can stay in the ground. About two months
-  from earliest usable size is used; not a direct source value.
+- Harvest duration: 140 days per planting. [Hortipendium - Petersilie im
+  Hausgarten](https://www.hortipendium.de/Petersilie_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) for root parsley gives
+  harvest from early to late October "until the end of winter"; from about 10
+  October to the end of February this is about 140 days.
 - Sowing depth: 1 cm, lower bound of the 1-2 cm range, consistent with
   ReinSaat's "up to about 1 cm"; rounded to a whole centimeter.
 - Spacing: 30 cm x 9 cm (about 37 plants/m²). Decision 2026-09-25: the
@@ -180,4 +182,6 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Harvest duration re-sourced on 2026-12-08 (140 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review

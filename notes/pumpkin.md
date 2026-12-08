@@ -185,10 +185,9 @@ Bad neighbours:
   compromise leaning to the calendar since fruits should be fully ripe, skin
   hardened and stem corked. The variety values are 100 (`Hokkaido`) and 110
   (`Butternut`). Uncertainty: about +/- 15 days, mainly with summer warmth.
-- Harvest duration: 28 days. Inferred: sources give September to October (or
-  to November for Hokkaido) as the harvest season, but pumpkins are harvested
-  in one or two passes before the first frost after curing, and no source
-  gives a window in days. Four weeks is a plausible planning value.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
 - [NaturaDB - Riesenkürbis](https://www.naturadb.de/pflanzen/cucurbita-maxima/)
@@ -233,6 +232,8 @@ Bad neighbours:
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; calendar values, yield and spacing are
   documented planning compromises given type diversity; thousand kernel
   weight is intentionally left open.

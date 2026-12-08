@@ -5,7 +5,7 @@
 - Thick, round leaves with notably uniform plant development; relatively
   late bolting for its maturity class; good post-harvest shelf life; bred
   for resistance to powdery mildew (pathotypes Pfs 1-15+17).
-- Growth duration: 50 days from direct sowing and harvest duration 21 days;
+- Growth duration: 50 days from direct sowing and harvest duration open;
   both are intentionally reused from the general crop because no variety-specific
   day count was found (see `Comparison With General Crop Data`). No
   propagation duration; direct sown.
@@ -52,7 +52,7 @@
   day count was found, and the variety's "early to mid-early maturing"
   classification does not contradict the general value, so no reliable
   variety-specific value exists to override it.
-- Harvest duration (21 days) is intentionally reused from the general crop for
+- Harvest duration is left open, as for the general crop, for
   the same reason: no variety-specific figure was found, and nothing
   contradicts the general planning value.
 - Sowing depth (2-3 cm) and spacing (20-25 cm rows) are intentionally reused
@@ -75,7 +75,8 @@
 - Growth duration: 50 days, reused from the general crop (`spinach.md`); no
   reliable `Melville F1`-specific value found, and no variety-specific
   source contradicts it.
-- Harvest duration: 21 days, reused from the general crop for the same reason.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Thousand kernel weight: 12 g, reused from the general crop for the same
   reason.
 - Yield: 2.5 kg/m², reused from the general crop for the same reason.
@@ -98,6 +99,8 @@
   reviewed, and it did not contradict any general crop value.
 - Open mapping questions: none beyond those already open in the general crop
   note (overwintering duration, type-vs-measured seed weight).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; based on a single variety-specific source
   with all planning values reused from the general crop rather than
   independently confirmed.

@@ -12,7 +12,8 @@
   autumn-to-winter harvest.
 - Growth duration: 120 days from transplanting to the start of harvest
   (inferred; see `Planning Value Derivations`).
-- Harvest duration: 180 days (October to April).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 70 days of pre-cultivation.
 
 ## Sowing & Planting
@@ -61,8 +62,8 @@
   types are transplanted mid-June to July and harvested from October. Both
   count from transplanting. No variety-specific day count exists; the value
   is the winter-group value.
-- Harvest duration: general 90 days, `Pluston` 180 days (October to April, a
-  winter-group range, not a variety claim).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: general 75 days, `Pluston` 70 days (April to mid-May
   sowing, mid-June to July planting).
 - Yield: no variety-specific numeric source; "very high yield" is qualitative
@@ -91,9 +92,8 @@
   planting to mid-October harvest is about 120 days; late-July plantings need
   about 80-90 days to first harvest. 120 days is used as the value for
   first harvest, with uncertainty of 30 days either way.
-- Harvest duration: 180 days, October to April (about 6 months), rounded from
-  the winter-leek season. A mild-winter or autumn-only harvest would be
-  shorter (see the autumn/winter classification conflict).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 70 days. Sowing from April to mid-May and transplanting
   from mid-June to July give about 9-10 weeks (63-70 days), matching the
   8-10 weeks in [meine-ernte](https://www.meine-ernte.de/gemuese-abc/porree/)
@@ -122,4 +122,6 @@
   are winter-group inferences, not variety-specific.
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; variety-specific source data is thin.

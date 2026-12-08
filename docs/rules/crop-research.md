@@ -131,11 +131,20 @@ Find the window from the harvest logic of one planting:
 - **Perennials:** use the recurring annual harvest period instead (see
   below), not a day count.
 
+Only record a harvest duration that a source states for one planting. If no
+source does, leave the value open instead of estimating it from the harvest
+logic or a season, and say so in the note (decision of 2026-12-08). Useful
+per-planting sources are the planning tables on the Hortipendium "... im
+Hausgarten" pages (column `Erntedauer in Tage`, by J. Schlaghecken, DLR
+Rheinpfalz). Where a table gives "X days or longer", use the stated minimum;
+where it gives "until the end of winter", count to the end of February and
+document the conversion. Where a table varies by planting date, use the value
+for the main season and name the range.
+
 Good sources state this directly: "Erntedauer je Satz", "Erntezeitraum pro
 Pflanzung", "Ernteperiode", picking frequency and number of picks, or how long
-a ready crop keeps in the field. When only a season is available, derive the
-window explicitly (for example season length minus the spread of sowing
-dates), mark it as inferred, and document why the season itself is not used.
+a ready crop keeps in the field. When only a season is available, leave the value open; do not derive a
+window from the season.
 
 Perennials are planned differently: a recurring yearly harvest period (for
 example early May to mid-June for asparagus), the number of years from
