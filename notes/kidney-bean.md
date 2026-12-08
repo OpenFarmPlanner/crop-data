@@ -100,8 +100,9 @@ Bad neighbours:
   100 days is a whole-day value between the ~90-day fast dry types and the
   ~120-day slow ones; documented as inferred, not a direct source value.
   The live variety record `Canadian Wonder` stores 110 days, a late type.
-- Harvest duration: 14 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: about 0.23 kg/m² dry seed is the stored general value; dry-bean yields
   are far lower than green-bean yields. Not re-derived here.
 - Thousand kernel weight: 470 g as a planning value for a large red-seeded
@@ -132,5 +133,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: growth duration and seed weight set; yield needs
   review.

@@ -195,10 +195,9 @@ Bad neighbours:
   Chili pods usually need to reach full color and are slower than sweet
   pepper, so 80 days was chosen as an inferred value slightly above the
   `Pfefferoni` figure. Not a direct source value.
-- Harvest duration: 100 days. Sources describe harvest from summer into late
-  autumn ("summer to late autumn"); roughly mid-July to end of October is
-  about 100 days. Inferred from that calendar wording; fits plants in a
-  tunnel or warm site, shorter outdoors in cool years.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 84 days (12 weeks). Chili is sown earliest of the
   pepper crops (mid-January to March per the sources above) and needs a long
   warm pre-cultivation; [Kiepenkerl - Paprika](https://www.kiepenkerl.de/kulturanleitungen/paprika/)
@@ -262,6 +261,8 @@ Bad neighbours:
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (spacing conflicts open; yield left open;
   calendar values inferred; identity/crop-species link is a known open
   question shared with `Pfefferoni`).

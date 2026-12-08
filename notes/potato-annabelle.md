@@ -57,10 +57,8 @@
   range; this is documented as a source conflict. The variety uses 100 days,
   20 days below the general `Kartoffel` value of 120 days, a real
   variety-specific deviation reflecting the very early maturity group.
-- Harvest duration: no variety-specific figure for a single planting; the
-  general 30 days is intentionally reused. The sourced June-to-September
-  period reflects different planting dates and leaving tubers in the ground,
-  not one lifting window.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: not applicable (seed tubers are planted directly).
 - Planting: `Annabelle`'s March-to-May planting window starts earlier than
   the general `Kartoffel` note's "early April to late May" window; consistent
@@ -87,8 +85,8 @@
   and 80-90 days in another source. Derivation: midpoint of 90-110 days; the
   80-90 day figure is treated as an outlier and noted, not averaged in. Fits
   pre-sprouted tubers planted in April for a mid-June to early-July harvest.
-- Harvest duration: 30 days, reused from the general crop; inferred, not a
-  source value.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 3.5 kg/m², reused from the general `Kartoffel` note; no
   `Annabelle`-specific kg/m² figure was found. Uncertainty: very-early
   varieties typically yield somewhat less per plant than mid-late storage
@@ -118,6 +116,8 @@
   reused yield figure may be an overestimate.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; the growth duration source conflict should
   be resolved before structured sync, and the reused yield value carries the
   very-early-variety uncertainty noted above.

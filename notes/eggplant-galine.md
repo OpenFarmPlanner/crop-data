@@ -64,11 +64,8 @@
   variety-specific source contradicts it.
 - Propagation duration: no variety-specific figure; the general crop's 70
   days (sowing to planting out) is intentionally reused.
-- Harvest duration: the general crop describes a "long summer-to-autumn window";
-  `Galine`'s sourced harvest period (July-September) fits inside that general
-  description. The general planning value of 75 days is intentionally reused
-  for `Galine`: July to September spans roughly 75-90 days, and no
-  variety-specific source gives a tighter figure.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Planning Value Derivations
 - Growth duration (75 days, from transplanting to first fruit),
@@ -96,4 +93,6 @@
   values because no variety-specific numeric source was found (see
   `Comparison With General Crop Data`).
 - Calendar values researched on: 2026-09-21
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: ready.

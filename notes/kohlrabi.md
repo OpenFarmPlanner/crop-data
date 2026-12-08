@@ -7,7 +7,7 @@
   about 8-10 weeks from sowing, while giant/late storage types (for example
   `Superschmelz`) need considerably longer.
 - Planning values for standard types: growth duration 70 days from
-  transplanting, harvest duration 14 days, propagation 42 days (see `Planning
+  transplanting, harvest duration 10 days, propagation 42 days (see `Planning
   Value Derivations`).
 
 ## Sowing & Planting
@@ -129,10 +129,11 @@ Bad neighbours:
   and some sources up to 12 weeks after planting. 70 days is the inferred
   representative value; it deviates for giant/late storage types (16-30 weeks
   from sowing) and for cool-season crops.
-- Harvest duration: 14 days, inferred. No source gives a day count; the
-  guidance is to harvest at tennis-ball size before bulbs turn woody, which
-  in warm weather is a matter of one to two weeks. Giant types stay usable
-  much longer.
+- Harvest duration: 10 days per planting. [Hortipendium - Kohlrabi im
+  Hausgarten](https://www.hortipendium.de/Kohlrabi_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives 10-15 days per
+  planting, 10-12 days for plantings from mid April to mid July and longer in
+  early spring and autumn; the main-season value is used.
 - Propagation duration: 42 days, from the roughly 6 weeks of young-plant
   development given by garden guides ([Bingenheimer Saatgut](https://blog.bingenheimersaatgut.de/kohlrabi-standard-kultur-im-gemuesegarten),
   [Plantura](https://www.plantura.garden/gemuese/kohlrabi/kohlrabi-pflanzen));
@@ -186,5 +187,7 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Harvest duration re-sourced on 2026-12-08 (10 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review (calendar values inferred; yield and
   thousand kernel weight now source-backed; no live sync performed).

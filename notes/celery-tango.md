@@ -5,7 +5,7 @@
   medium-green, long smooth stalks, high yielding, very resistant to bolting
   and heart rot, few side shoots, frost-sensitive, moderate nutrient need.
 - Growth duration: 80 days from planting (supplier figure; 150-170 days total
-  from sowing is the supplier's culture length); harvest duration 21 days;
+  from sowing is the supplier's culture length); harvest duration open;
   propagation duration 56 days (general).
 
 ## Sowing & Planting
@@ -28,9 +28,8 @@
   open. `Conga` about 75 days: the five-day difference is small, so "early vs
   late" refers mainly to the sowing/harvest season, not to a large duration
   gap. Noted as a weak distinction.
-- Harvest duration: season July to October; per-planting window 21 days
-  inferred (equals the general value; `Conga` uses 14 days, see
-  `celery-conga.md`), not a source figure.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Early vs late: an additional check of Hortipendium, Sativa Rheinau, Bejo and
   the suppliers found no source that states a larger duration gap; the 5-day
   difference (75 vs 80 days from planting) is kept. The season differs more:
@@ -70,11 +69,8 @@
   treated as settled.
 
 ## Planning Value Derivations
-- Harvest duration: 21 days, inferred: for planting April to early July plus 80
-  days, the stated harvest end in late October leaves about 30 days beyond
-  the last planting's harvest start (source-start gap about 11 days); 21 days
-  is the middle of that range and equals the general value. Not a source
-  claim.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 56 days from the supplier's about 8 weeks.
 - Seed weight: 0.1 g / 370 seeds is about 0.27 g per 1000 seeds; derived from
   supplier count, not a certified TKG; conflicts with the general note's
@@ -99,5 +95,7 @@
 - Yield and spacing values researched on: 2026-09-22 (yield and sowing depth
   reused from the general note; nutrient-demand and thousand-kernel-weight
   conflicts documented above)
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; nutrient-demand conflict flagged for a
   future research pass.

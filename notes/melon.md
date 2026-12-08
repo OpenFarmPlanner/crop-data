@@ -128,11 +128,9 @@ Bad neighbours:
   84 days is a mid-season compromise for open-field or tunnel cultivation in
   Central Europe. Uncertainty: about +/- 14 days depending on type, summer
   weather and variety.
-- Harvest duration: 28 days. Inferred: sources give harvest from late August
-  "into autumn" and 6-8 fruits per plant that ripen one after another, but no
-  window in days. Four weeks is used as a plausible per-planting window;
-  late honeydew types and cold autumns can shorten it because harvest must
-  end before frost.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Spacing: sources give a wide, partly conflicting range - about 60-80 cm
   between plants
   ([einrichtungsbeispiele.de](https://www.einrichtungsbeispiele.de/teich-pflanzen/diverse-biotope/cucumis-melo-slnk.html)),
@@ -192,6 +190,8 @@ Bad neighbours:
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: identity and grouping decision documented; growth
   duration, harvest duration, propagation duration and yield are set as
   representative planning values (types differ, see `Planning Value

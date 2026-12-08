@@ -6,7 +6,9 @@
   undemanding overall.
 - Growth duration: about 10-12 weeks from sowing to harvest as a general
   planning value; see `Planning Value Derivations`.
-- Harvest duration: 30 days per sowing (inferred). No propagation; direct sown.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Expected yield: 1.0 kg/m² as an uncertain general planning value (see
   `Planning Value Derivations`).
 - Botanical family: `Caprifoliaceae` (honeysuckle family), subfamily
@@ -139,8 +141,9 @@ Bad neighbours:
   dedicated general-crop day count, rounded down slightly to 80 days as a
   whole-day mid-season value. Documented as inferred, not a direct general
   crop source figure.
-- Harvest duration: 30 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Growth duration situation: the 80-day value fits an autumn sowing in
   September; summer-to-early-autumn sowings can be ready after about 8 weeks
   (56 days), winter sowings take up to 18 weeks (126 days) per the Plantura
@@ -219,6 +222,8 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; growth duration and harvest duration
   inferred; yield is an uncertain derived value; seed weight open at the
   general level; nutrient demand and botanical family are now decided with

@@ -7,7 +7,7 @@
   lavender stalk; earliest of the three named Kalettes varieties
   (`Autumn Star`, `Mistletoe`, `Snowdrop`), which mature in that order through
   the season.
-- Growth duration: 135 days from transplanting; harvest duration 45 days;
+- Growth duration: 135 days from transplanting; harvest duration open;
   propagation 45 days (see `Planning Value Derivations`). One other source
   lists 110 days; see the source conflict there.
 
@@ -41,8 +41,8 @@
 - Growth duration: 135 days, equal to the general note's representative value
   (which was itself derived from this variety's source); later varieties
   (`Mistletoe`, `Snowdrop`) need longer.
-- Harvest duration: 45 days vs. 60 days in the general note; `Autumn Star` has
-  a harvest period of October to November.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 45 days, equal to the general note.
 - Spacing and sowing depth: no variety-specific source was found; the general
   note now has source-backed planning values (0.6 x 0.5 m spacing, 2 cm
@@ -85,8 +85,8 @@
   June transplant with fast growth.
 - Propagation duration: 45 days, the difference between 180 days from seed
   and 135 days from transplant at Harris Seeds.
-- Harvest duration: 45 days, inferred from the October-November harvest
-  described by Harris Seeds; calendar reading, not a direct day count.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole days.
 
 ## Sources
@@ -114,6 +114,8 @@
 - Naming resolved on: 2026-10-02, matching the general note's `Kohlröschen`
   decision (see `notes/flowersprout.md`, `Naming`).
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (calendar values source-backed or inferred;
   spacing, sowing depth, nutrient demand and thousand kernel weight now
   reused from the general crop; yield left open at both levels; exact

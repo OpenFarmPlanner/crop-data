@@ -27,9 +27,8 @@
 ## Comparison With General Crop Data
 - Growth duration: variety 75 days from planting; general crop left open.
   Variety value is source-backed.
-- Harvest duration: source gives a season (mid-June to mid-October) but no
-  per-planting window; 14 days is an inferred planning value (general crop
-  21), see derivations, not a source claim.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 56 days (8 weeks), general value reused; no
   variety-specific figure found.
 - All durations are counted from transplanting, as in `celery.md`.
@@ -40,11 +39,8 @@
   figures found for any of these.
 
 ## Planning Value Derivations
-- Harvest duration: 14 days, inferred. Planting late March to mid-July plus 75
-  days gives first harvest from mid-June (matches the source) to about
-  end of September; the stated harvest end in mid-October leaves about 2 weeks
-  beyond that, which is used as the per-planting window. Shorter than the
-  general 21 days because the supplier season is tight. Uncertain by weeks.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: 56 days, general value reused.
 - Yield, sowing depth, thousand kernel weight and nutrient demand: all
   reused from the general note; see `Comparison With General Crop Data`.
@@ -63,4 +59,6 @@
   window ambiguous.
 - Yield and spacing values researched on: 2026-09-22 (yield, sowing depth,
   thousand kernel weight and nutrient demand reused from the general note)
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review.

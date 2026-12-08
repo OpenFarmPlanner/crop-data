@@ -7,7 +7,7 @@
   temperatures should not fall below about 15 °C outdoors
   ([Plantura](https://www.plantura.garden/gemuese/kurkuma/kurkuma-pflanzenportrait)).
 - Growth duration: 170 days from planting out to first harvest, propagation
-  140 days, harvest duration 30 days; planning values for an unheated Central
+  140 days, harvest duration open; planning values for an unheated Central
   European tunnel with an early start (see `Planning Value Derivations`).
   Total about 10 months, as reported by an Austrian organic producer. Tropical
   field values (7-9 months from planting) are a different regime.
@@ -126,8 +126,9 @@
   was 56.
 - Total of 310 days matches the roughly 10 months of the producer report and
   the garden sources' 7-10 months only at the upper end.
-- Harvest duration: 30 days, inferred; harvest from October when leaves yellow
-  and die back, before cold. No source gives a day count.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Start date conflict: December/January (Austrian commercial example) versus
   March (garden sources). Because the tunnel season from end of April to
   October gives only about 170 days, and tropical crops need 7-9 months in
@@ -219,4 +220,6 @@
 - Companion planting, checked again on 2026-12-03: the Plantura turmeric page
   has no neighbour statement; the ICAR-IISR guide covers only tropical field
   intercropping (maize, chillies, castor) and is not transferred.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review.

@@ -7,7 +7,7 @@
 - Prefers cool, moist conditions and struggles in summer heat; `Markerbse`
   types are more cold-sensitive at sowing than `Palerbse` types.
 - Growth duration: about 73 days from sowing to first pods; harvest duration
-  about 21 days per sowing (planning values for a mid-season main type, see
+  12 days per sowing (planning values for a mid-season main type, see
   `Planning Value Derivations`).
 - Life cycle: annual ([NaturaDB -
   Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)).
@@ -137,10 +137,13 @@ Bad neighbours:
   73 as the representative general value. It fits a mid-season `Markerbse`
   sown in April; early `Palerbse` types are up to about 2 weeks quicker and
   late types (such as `Maxigold`, 85 days) about 2 weeks slower.
-- Harvest duration: 21 days. The same source reports about 2-3 weeks of
-  continuous picking from one sowing when pods are picked every 2-3 days; the
-  lower-middle value of 21 days is used. Season-long harvest comes from
-  successive sowings, not from a longer window per sowing.
+- Harvest duration: 12 days per planting. [Hortipendium - Erbsen im
+  Hausgarten](https://www.hortipendium.de/Erbsen_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) for shelling peas (variety
+  `Maxigold`) gives 9-14 days per sowing, 12 days for sowings in April; the
+  April value is used. A seed retailer's guide gives 2-3 weeks
+  ([Samen.de](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html));
+  the extension table is preferred.
 - Yield: 0.8 kg/m² (`per_sqm`), used as a mid-season general planning value.
   Source basis: a 2024 variety-trial series at the Saxon state institute
   ([gartenbau.sachsen.de - Markerbsen](https://www.gartenbau.sachsen.de/markerbsen-41106.html))
@@ -210,6 +213,8 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Winter hardiness added on 2026-12-03 from NaturaDB.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (12 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review; thousand kernel weight is intentionally left
   open pending variety-level data. Growth duration, harvest duration and yield
   are set as mid-season planning values.

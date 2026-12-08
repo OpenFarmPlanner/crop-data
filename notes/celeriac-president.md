@@ -7,7 +7,7 @@
   [Wunderlich Bio-Jungpflanzen](https://www.bio-jungpflanzen.com/Bio-Selleriepflanze-President-im-3-8-cm-Erdballen/41956-3-8).
   The same source recommends planting from mid-May and 25-30 cm spacing.
 - Growth duration: 135 days from planting, general value reused (no
-  variety-specific day count found); harvest duration 28 days and propagation
+  variety-specific day count found); harvest duration open and propagation
   duration 63 days, also reused (see below).
 
 ## Sowing & Planting
@@ -31,8 +31,8 @@
 ## Comparison With General Crop Data
 - Growth duration: general 135 days reused; no variety-specific source found,
   no contradiction found.
-- Harvest duration: general 28 days reused; no variety-specific source found
-  and none contradicts it.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: general 63 days reused; the supplier's mid-May planting
   recommendation fits sowing in mid-March with 9 weeks pre-culture, so no
   contradiction. Durations are counted from transplanting, as in the general
@@ -68,4 +68,6 @@
   day counts found none); a breeder/seed-company datasheet would improve this.
 - Yield and spacing values researched on: 2026-09-22 (yield, sowing depth and
   nutrient demand all reused from the updated general note)
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; values rely on general-crop reuse.

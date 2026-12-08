@@ -115,8 +115,9 @@ Bad neighbours:
   whole-day mid value; early types are faster, hard winter types slower.
   Documented as inferred. The live variety record `Vertus 3`, a late winter
   type, stores 85 days.
-- Harvest duration: 30 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: about 4.0 kg/m² is the stored general value; not re-derived here.
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
@@ -148,4 +149,6 @@ Bad neighbours:
   cultivation data.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: growth duration inferred for the autumn/winter type.

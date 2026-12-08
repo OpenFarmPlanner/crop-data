@@ -141,13 +141,9 @@ lettuce and this crop stays out until the conflict is resolved.
   green-stemmed type planted in spring or early summer; blanched types add
   about 3 weeks of light exclusion before harvest, and cool or late plantings
   take longer. Uncertainty about +/- 10 days.
-- Harvest duration: 21 days, inferred. No source states a per-planting window.
-  Cross-check: for `Conga` the season (planting late March to mid-July,
-  harvest mid-June to mid-October) implies about 15 days of harvest beyond
-  the last planting's 75-day duration; for `Tango` (planting April to early
-  July, harvest July to late October) about 11-30 days. 21 days is a
-  planning value in that range, not a source claim; stalks lose quality when
-  left too long. Uncertainty by weeks.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 56 days, from the garden guidance of 8 weeks between
   sowing and planting (Hortipendium garden article; Hortipendium commercial
   plantings ranging from mid-March). Uncertain by about +/- 1-2 weeks with
@@ -209,5 +205,7 @@ lettuce and this crop stays out until the conflict is resolved.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; calendar values are planning values; yield,
   sowing depth and thousand kernel weight now source-backed.

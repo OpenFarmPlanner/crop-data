@@ -18,7 +18,7 @@
   feeders in German horticultural sources, and this project's `Schlangengurke`
   (same species) is also classed `high`.
 - Growth duration: 63 days from sowing to first harvest in commercial field
-  cultivation ([Hortigate](https://www.hortigate.de/publikation/97356/Einlegegurke-Anbau-und-Sortenhinweise-fuer-den-Anbau-in-RheinlandPfalz/)); harvest duration 75 days (inferred, see
+  cultivation ([Hortigate](https://www.hortigate.de/publikation/97356/Einlegegurke-Anbau-und-Sortenhinweise-fuer-den-Anbau-in-RheinlandPfalz/)); harvest duration 56 days (inferred, see
   `Planning Value Derivations`). No propagation: direct sown.
 - Life cycle: annual ([NaturaDB -
   Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)).
@@ -160,17 +160,13 @@ Bad neighbours:
   sowing to first harvest (commercial field cultivation in Rheinland-Pfalz);
   the midpoint 62.5 is rounded up to 63. Single regional commercial
   source; garden sowings in cooler soil may need 10-14 days longer.
-- Harvest duration: 75 days, inferred from per-planting evidence. In the
-  [LWG Bayern - Exaktversuch Einlegegurken 2025](https://lwg.bayern.de/mam/cms06/gartenbau/dateien/exaktversuch_einlegegurken_2025.pdf) one direct-sown planting was picked 23 times, about every 4 days,
-  from 16 June to 16 September (92 days, early sowing, with downy mildew
-  pressure later in the season). 75 days is used as a conservative planning
-  value below that trial season, because later sowings start picking later
-  and usually end at the same time, when mildew and cool nights stop
-  growth.
-  The earlier 45 days was set between hand-picking and a once-over harvest,
-  but commercial pickling cucumbers are picked repeatedly, not once.
-  Uncertainty: downy mildew or cold weather can end a planting weeks
-  earlier.
+- Harvest duration: 56 days per planting. [Hortipendium - Gurken im
+  Hausgarten](https://www.hortipendium.de/Gurken_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of "8 weeks
+  or longer, if the plants stay healthy"; the stated minimum of 56 days is
+  used. In the [LWG Bayern - Exaktversuch Einlegegurken
+  2025](https://lwg.bayern.de/mam/cms06/gartenbau/dateien/exaktversuch_einlegegurken_2025.pdf)
+  one planting was picked for 92 days, so 56 days is conservative.
 - Spacing: 100 cm between rows, 35 cm within the row (midpoint of 30-40 cm),
   used as the garden planning value. Source basis: home-garden guidance
   consulted 2026-09-22 gives "Pflanzabstand mind. 30-40 cm, Reihenabstand
@@ -251,6 +247,8 @@ Bad neighbours:
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (56 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review; growth duration rests on a single regional
   source; harvest duration is an inferred planning value; nutrient demand and
   thousand kernel weight are cross-crop reuses.

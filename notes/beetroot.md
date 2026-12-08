@@ -8,7 +8,7 @@
 - Growth duration: about 120-150 days from sowing to full-size harvest is a
   commonly cited general range; early bunching types and baby-beet harvest are
   much faster (see variety notes for concrete values).
-- Planning values: growth duration 130 days and harvest duration 30 days, both
+- Planning values: growth duration 130 days and harvest duration open, both
   from sowing (direct sown; no propagation).
 
 ## Sowing & Planting
@@ -139,11 +139,9 @@ Bad neighbours:
   `Chioggia`) describe earlier first harvests of medium roots and are
   documented in the variety notes; US catalog figures of 55-65 days count to
   small harvest size and were not used.
-- Harvest duration: 30 days, inferred. Roots can be pulled from baby size to
-  full size over several weeks and left in the ground into autumn, but
-  quality declines with size, so about one month per sowing is used; no
-  source gives a day count. Storage types lifted once before frost need a
-  shorter window.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Field/form constraint: whole days.
 - Yield: 2.7 kg/m² (`per_sqm`) is used as the planning value, taken from a
   2016 variety trial by the North Rhine-Westphalia Chamber of Agriculture
@@ -210,6 +208,8 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (calendar values inferred, yield now a
   single documented planning value with a noted source conflict; no live
   sync performed).

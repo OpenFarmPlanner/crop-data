@@ -109,11 +109,9 @@
   developed-leaf range, documented as inferred, not a direct source value.
   Baby-leaf (about 30 days) and overwintered crops deviate strongly; the
   OpenFarmPlanner publish form nonetheless requires one mandatory value.
-- Harvest duration: 120 days as a planning value for a long cut-and-come-again
-  winter harvest. The
-  [ReinSaat category](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/)
-  gives a November-to-March harvest range for this kale group; 120 days is a
-  conservative selection inside that range for repeated leaf picking.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: 1.5 kg/m² as a conservative planning value. This is borrowed from the
   curly-kale figures at
   [Open Organic Farm](https://openorganic.farm/plants/30) (organic average about
@@ -162,5 +160,7 @@
 - Companion planting and germination, checked again on 2026-12-03: no
   Schnittkohl page at Kiepenkerl, Plantura or the Bingenheimer portal.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: identity and calendar values researched; yield
   and the crop-species link still need review.

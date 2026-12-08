@@ -48,8 +48,8 @@ matching values of the new curly note (which already includes the curly delta).
 - Growth duration: 90 days, intentional reuse (previous 97 days = 90 + 7 was
   a double count now that the general note is curly-specific). No
   `Mooskrause`-specific source.
-- Harvest duration: 84 days, intentional reuse (previous 126 days was an
-  inference for four cuts). No deviation.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation: no variety data; the general 50 days applies only to the
   optional pre-cultivated variant (intentional reuse, not modelled here).
 - Sowing windows: reused (direct 2026-04-01 to 2026-07-15).
@@ -90,5 +90,7 @@ matching values of the new curly note (which already includes the curly delta).
   moss-curled term (re-check if a source separates "Mooskrause" from
   "Mooskrause 2" or similar). No variety-specific growth duration, harvest
   window or yield source was found.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; all agronomic values are reused general
   values; identity caveat above.

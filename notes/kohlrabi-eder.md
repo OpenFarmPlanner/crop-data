@@ -7,7 +7,7 @@
   vigor, upright growth habit that makes harvest easy, flat-round bulb with
   good internal quality (low tendency to internal hollowing/woodiness).
 - Growth duration: 60 days from transplanting, derived from the breeder's
-  sowing/planting/harvest calendar; harvest duration 14 days; propagation 56
+  sowing/planting/harvest calendar; harvest duration 10 days; propagation 56
   days (see `Planning Value Derivations`).
 
 ## Sowing & Planting
@@ -43,8 +43,8 @@
   which the general note only describes as a type category, not a fixed value.
 - Growth duration: 60 days (from transplanting) vs. 70 days in the general
   note; deviation based on the breeder calendar for spring cultivation.
-- Harvest duration: 14 days, intentionally reused from the general note; no
-  variety-specific source and none contradicting.
+- Harvest duration: 10 days, reused from `kohlrabi.md`; no variety-specific
+  source gives the harvest period of one planting.
 - Propagation duration: 56 days vs. 42 days in the general note; deviation
   because the breeder's early-season calendar sows in mid-January to mid-March
   (cold season) and plants out mid-March to mid-April.
@@ -75,9 +75,8 @@
   (warmer) plantings would be similar or slightly faster.
 - Propagation duration: 56 days, midpoint reading of the sowing-to-planting
   gap in that calendar (about 8 weeks in winter). Inferred.
-- Harvest duration: 14 days, reused from the general note (see Comparison). The
-  one-month harvest span in the breeder calendar covers staggered plantings
-  and is not a single-planting window.
+- Harvest duration: 10 days, reused from `kohlrabi.md`; no variety-specific
+  source gives the harvest period of one planting.
 - Yield and thousand kernel weight: reused from the general note (see
   `Comparison With General Crop Data`); no variety-specific source found.
 - Field/form constraint: whole days.
@@ -97,6 +96,8 @@
   breeder calendar (no stated day counts). Yield open.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration aligned on 2026-12-08 with the re-sourced general crop
+  value (10 days).
 - Public-readiness: needs review (calendar values inferred; yield, sowing
   depth and thousand kernel weight reused from the general crop; no live
   sync performed).

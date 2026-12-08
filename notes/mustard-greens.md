@@ -131,8 +131,9 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
   record (45 days) and with general `Brassica juncea` leaf-harvest timing of
   roughly 40-60 days. Documented as inferred, not a direct source value;
   baby-leaf (about 3 weeks) and overwintered crops deviate strongly.
-- Harvest duration: 45 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Spacing: no single general planning value. Dense baby-leaf spacing, row
   sowing, broadcast sowing, and wider rosette spacing all appear in the source
   set.
@@ -169,5 +170,7 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 - Winter hardiness added on 2026-12-03 from the Bingenheimer winter-vegetable
   article (seed company, protected cultivation; flagged).
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: identity mapped; calendar values inferred,
   spacing and yield need review.

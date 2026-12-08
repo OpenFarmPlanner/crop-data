@@ -113,3 +113,37 @@ calendar values, so their harvest duration has a documented basis.
 2. Fill the gaps.
 3. Live records may hold calendar-season values that never came from these
    notes; they are checked privately before any sync.
+
+## Review of 2026-12-08: sourced values only
+
+After the owner decided to keep only harvest durations that a source states for
+one planting, every value was checked again. Values that were estimated or read
+off a calendar season are now open. Re-sourced values come mostly from the
+Hortipendium home-garden planning tables (J. Schlaghecken, DLR Rheinpfalz).
+
+| Note | Value (days) | Basis |
+|---|---|---|
+| radish | 7 | Hortipendium table: 7 days in the main season, 8-10 in spring and autumn |
+| bush-bean | 11 | LWG Bayern: 8-14 days per sowing |
+| shelling-pea (and `Maxigold`) | 12 | Hortipendium table for `Maxigold`: 9-14 days, 12 for April sowings |
+| florence-fennel | 14 | Hortipendium: about 14-17 days per sowing |
+| head-lettuce | 14 | Hortipendium table: about 2 weeks per planting |
+| kohlrabi (and `Eder`) | 10 | Hortipendium table: 10-15 days, 10 in the main season |
+| cauliflower | 14 | Hortipendium: harvest period of one stand usually 10-14 days |
+| chinese-cabbage | 10 | Hortipendium table: 10-15 days, 10 for June and July plantings |
+| radicchio | 21 | Hortipendium: two to three weeks; FiBL: two to three passes |
+| large-radish | 14 | Hortipendium table: 14 days for every sowing date |
+| zucchini | 56 | Hortipendium table: "8 weeks or longer" |
+| snake-cucumber, pickling-cucumber (and varieties) | 56 | Hortipendium table: "8 weeks or longer, if the plants stay healthy" |
+| swiss-chard (and `Bright Lights`) | 20 | Hortipendium table: "20 days or longer" |
+| curly-kale (and `Winterbor`) | 60 | Hortipendium table: "60 days or longer" for 1 June plantings |
+| parsnip | 130 | Hortipendium table: from mid/late October "until the end of winter" |
+| parsley-root | 140 | Hortipendium table: from October "until the end of winter" |
+
+Now open (no per-planting source): all tomatoes, peppers and eggplant,
+pumpkin, ornamental pumpkin, melon, beetroot, carrot, celeriac, celery, potato,
+kidney bean, fava bean, sugar pea, spinach, endive, Brussels sprouts,
+Kohlröschen, Siberian kale, leek, rutabaga, spring onion, mustard greens,
+coriander, marjoram, summer savory, strawflower, ginger, turmeric, sweet corn,
+puntarelle, white cabbage, savoy, pak choi, corn salad, the three leaf
+parsleys, and their varieties.

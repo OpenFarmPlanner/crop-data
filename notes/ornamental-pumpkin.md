@@ -160,10 +160,9 @@ other because they cross.
   100 days is used. This is 5 days below the edible `Kürbis` general value,
   reflecting the earlier-ripening `C. pepo` type; other ornamental gourds
   (mixed species) may differ. Uncertainty: about +/- 15 days.
-- Harvest duration: 28 days. Inferred: harvest runs from late summer through
-  autumn until before the first frost, with fruits fully hardened and cured
-  ([Samen.de](https://samen.de/blog/zierkuerbisse-anbauen-von-der-aussaat-zur-ernte.html)); no window in days is given. Reuses the general edible
-  pumpkin planning value of 28 days.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
@@ -194,5 +193,7 @@ other because they cross.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield and thousand kernel weight open;
   nutrient demand and sowing depth are now documented.

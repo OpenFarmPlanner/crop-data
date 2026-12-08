@@ -47,7 +47,7 @@
   which gives about 20 plants/m2.
 - Sowing depth deviates on purpose: 1 cm is the variety-specific value; the
   general crop keeps the 1-2 cm range.
-- Harvest duration (120 days) is reused from the general crop. No reliable
+- Harvest duration is left open, as for the general crop. No reliable
   variety-specific harvest-duration value was found; the general winter
   cut-and-come-again planning value was intentionally reused and no
   variety-specific source contradicts it.
@@ -73,9 +73,8 @@
   55-day value was intentionally reused rather than inventing a variety value.
   The previous live record stored 75 days, an older project value without a
   source; it was replaced with 55 during the 2026-09-04 sync.
-- Harvest duration: 120 days, reused from the general crop as a winter
-  cut-and-come-again planning value; ReinSaat gives a November-to-March range
-  for the kale group and an overwintering slot for `Winter Red`.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 1.5 kg/m2 (`per_sqm`), reused from the general crop; species-transferred
   from curly-kale figures at [Open Organic Farm](https://openorganic.farm/plants/30)
   because no Siberian-kale-specific source was found. Flagged uncertain.
@@ -100,5 +99,7 @@
 - Open mapping questions: `crop_display_language_code` and
   `crop_species_translations` could not be set through the sync token; needs
   the crop-species / publish step in the OpenFarmPlanner UI.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: identity and calendar values researched; yield
   still species-transferred.

@@ -7,7 +7,9 @@
 - Growth duration: 50 days from transplanting to a full-size head as a
   planning value (source range 35-70 days; baby-leaf about 28 days); see
   `Planning Value Derivations`.
-- Harvest duration: 10 days per planting.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 21 days of pre-cultivation for transplants (direct
   sowings need no propagation).
 - Expected yield: 3.0 kg/m² for a normal/standard head as a general planning
@@ -110,27 +112,9 @@
   transplanting per Hortipendium.
 - Propagation duration: 21 days, from about 18-25 days of seedling
   production, depending on the season (Hortipendium home-garden article).
-- Harvest duration: 10 days (kept after re-check). No source gives a day count
-  for a single planting. The [LWG Bayern leaflet](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2156_pak_choi.pdf)
-  was now read as text (extracted from the downloaded PDF): it gives a
-  culture duration of 50-65 days, warns of high bolting risk (long days
-  above about 12 hours, and cool temperatures below 10 °C) and states that
-  the crop keeps well in the bed until the first frost, while keeping
-  quality after harvest is short. It gives no harvest-window figure.
-  [Hortipendium](https://www.hortipendium.de/Pak_Choi_Erwerbsanbau)
-  (read directly again) has no window or harvest-pass information. Home
-  garden sources (search summaries only) recommend sowings every 2-3 weeks,
-  and a general bok choy guide mentions bitterness when plants are cut
-  late; no university extension day count was found. Derivation: the LWG
-  statement supports a long field hold for late-season (autumn) plantings
-  sown after mid-July, while the bolting warning limits summer or spring
-  plantings. Heads can be cut from baby size to full size, so about 10 days
-  for the full-head cut inside a 14-21 day succession interval was kept as
-  an inferred value. Season: shorter (about 5-7 days) in summer heat or
-  spring long days, longer (up to 14 days or more) in cool autumn. Plausible
-  range 5-14 days. Conflict noted: the LWG "keeps until first frost" hold
-  is much longer than 10 days; it was not adopted because it refers to
-  garden use of a single stand, not planned harvest logistics.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Field/form constraint: whole integer days.
 - Yield: 3.0 kg/m² for the "normal head" case documented elsewhere in this
   note (harvest form matters, per the general rule to pick the representative
@@ -199,5 +183,7 @@
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; calendar values are inferred; yield is an
   uncertain derived value.

@@ -168,12 +168,9 @@ Bad neighbours:
   while the `Pallodio` variety source gives 9-12 weeks (63-84 days). 70 days
   is an inferred value within that range, closest to colored (ripe) fruit
   rather than the earliest green fruit. Not a direct source value.
-- Harvest duration: 90 days, from the August-to-October harvest period in
-  [Kiepenkerl - Paprika](https://www.kiepenkerl.de/kulturanleitungen/paprika/)
-  and [Plantura - Paprika](https://www.plantura.garden/gemuese/paprika/paprika-pflanzenportrait)
-  (roughly 1 August to end of October is 92 days, rounded to 90). Fits
-  open-field or unheated-tunnel cultivation; heated greenhouse crops can be
-  harvested much longer.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 70 days (10 weeks). Kiepenkerl gives 6-8 weeks of
   pre-cultivation from a mid-February sowing, while a late-February sowing
   with planting after mid-May implies about 11-12 weeks. 70 days is a
@@ -256,6 +253,8 @@ Bad neighbours:
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (calendar values inferred; identity/
   crop-species link is a known open question shared with `Pfefferoni` and
   `Chili`).

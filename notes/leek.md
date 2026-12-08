@@ -7,8 +7,9 @@
 - Growth duration: 110 days, counted from transplanting to the start of
   harvest, as a representative planning value between the early/summer type
   (about 100 days) and the late/winter type (about 120 days).
-- Harvest duration: 90 days, a representative value between summer types (about
-  45 days) and winter types (about 180 days).
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 75 days of pre-cultivation from sowing to
   transplanting (range about 70-84 days).
 - All three values are compromise values for a mid-season/autumn leek; the
@@ -155,11 +156,9 @@ Bad neighbours:
   90-130 day spread, rounded to the nearest 10 days. Fits an autumn-type leek;
   summer types are about 10 days shorter, winter types about 10 days longer
   to first harvest.
-- Harvest duration: 90 days. Summer types are harvested mid-July to August
-  (about 45 days), autumn types mid-August to December (about 120 days), and
-  winter types October to April (about 180 days). 90 days is a rough middle
-  and fits an autumn crop harvested from about September to November; it is
-  falsely precise for any single type.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: 75 days. Kiepenkerl gives about 12 weeks (84 days) of
   pre-cultivation for January sowings, and the sowing-to-planting spans of
   the late types (April/May sowing, mid-June to July planting) are about 9-10
@@ -233,5 +232,7 @@ Bad neighbours:
   cultivation data.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; calendar values are inferred compromise
   values; yield is not from a fully verified authoritative source.

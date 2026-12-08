@@ -6,7 +6,7 @@
   height; resistant to Fusarium
   ([Bobby-Seeds](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2408/erbse-maxigolt-markerbse)).
 - Growth duration: 85 days from sowing to first pods (medium-late type;
-  inferred, see `Planning Value Derivations`); harvest duration 21 days.
+  inferred, see `Planning Value Derivations`); harvest duration 12 days.
 
 ## Sowing & Planting
 
@@ -38,8 +38,10 @@
   value is 73 days, while `Maxigold` is a medium-late type and uses 85 days
   (derived from the late-type range, see `Planning Value Derivations`).
   Both values are measured from direct sowing to first pods.
-- Harvest duration: 21 days, intentionally reused from the general crop; no
-  `Maxigold`-specific source was found and nothing contradicts it.
+- Harvest duration: 12 days per sowing. [Hortipendium - Erbsen im
+  Hausgarten](https://www.hortipendium.de/Erbsen_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) is made for `Maxigold` itself and
+  gives 9-14 days per sowing, 12 days for sowings in April.
 - Thousand kernel weight deviates clearly upward from typical garden pea
   weights: about 250 g, reflecting the "notably large seed" trait specific to
   this marrowfat variety
@@ -66,13 +68,16 @@
   +/- 7 days depending on sowing date and weather. The earlier wide
   seasonal-window inference (84-140 days) is superseded by this narrower
   derivation.
-- Harvest duration: 21 days, reused from the general crop (2-3 weeks per
-  sowing according to [Samen.de](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html)); inferred for this variety.
+- Harvest duration: 12 days per sowing. [Hortipendium - Erbsen im
+  Hausgarten](https://www.hortipendium.de/Erbsen_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) is made for `Maxigold` itself and
+  gives 9-14 days per sowing, 12 days for sowings in April.
 - Thousand kernel weight: 250 g, taken directly from
   [Bobby-Seeds](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2408/erbse-maxigolt-markerbse)
   ("etwa 250 Gramm").
 
 ## Sources
+- [Hortipendium - Erbsen im Hausgarten](https://www.hortipendium.de/Erbsen_im_Hausgarten)
 - [Bobby-Seeds - Erbse Maxigolt, Markerbse](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2408/erbse-maxigolt-markerbse)
 - [Samen.de - Markerbsen im Jahresverlauf](https://samen.de/blog/markerbsen-im-jahresverlauf-aussaat-und-erntekalender.html)
 
@@ -88,5 +93,7 @@
 - Open mapping questions: none for the calendar values; the growth duration
   of 85 days is an inferred planning value (documented above) and no
   variety-specific day count was found.
+- Harvest duration set on 2026-12-08 from the Hortipendium pea table, which is
+  made for this variety.
 - Public-readiness: needs review; the "Maxigold"/"Maxigolt" spelling should
   be confirmed against the actual seed source used.

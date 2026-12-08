@@ -5,7 +5,7 @@
   only in mild regions.
 - Warm, humid, partly shaded site; very long cultivation cycle.
 - Growth duration: 170 days from planting out to first mature harvest,
-  propagation (pre-sprouting) 56 days, harvest duration 30 days; planning values
+  propagation (pre-sprouting) 56 days, harvest duration open; planning values
   for protected Central European cultivation, see `Planning Value
   Derivations`. These differ strongly from tropical field values (about
   10 months in the field, harvest from December in Hawaii).
@@ -124,8 +124,9 @@
 - Propagation duration: 56 days. The FiBL guide states about 50 days average
   germination and 6-8 weeks (42-56 days) in total for young plant raising;
   the upper end is used. Direct source range, day count chosen from it.
-- Harvest duration: 30 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: 3 kg/m² (protected cultivation). FiBL cites 2-5 kg/m² depending on
   harvest date and site, Bamberg heated 2.9-3.9 kg/m² (5.5-6.8 and 4.1
   plants/m²), and an unheated 2021 tunnel trial at Bamberg 1.8-4.1 kg/m²
@@ -186,4 +187,6 @@
   note.
 - Companion planting, checked again on 2026-12-03: the Plantura ginger page
   has no neighbour statement.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review.

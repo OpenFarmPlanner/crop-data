@@ -6,7 +6,7 @@
   very frost hardy (to roughly -15 C) with high vitamin C and calcium content;
   also usable as animal feed.
 - Growth duration: 90 days from transplanting to first leaf harvest as an
-  inferred planning value; harvest duration 180 days; propagation 40 days (see
+  inferred planning value; harvest duration 60 days; propagation 40 days (see
   `Planning Value Derivations`).
 
 ## Sowing & Planting
@@ -37,8 +37,8 @@
 - Growth duration: 90 days (from transplanting) vs. 100 days in the general
   note. Deviation is small and based on the variety-specific season
   description; it is not a strong variety-specific claim.
-- Harvest duration: 180 days (October to April, variety source) vs. 150 days in
-  the general note, which assumes harvest into about mid-March.
+- Harvest duration: 60 days, reused from `curly-kale.md`; no variety-specific
+  source gives the harvest period of one planting.
 - Propagation duration: 40 days, intentionally reused from the general note;
   no variety-specific source contradicts it.
 - Spacing is reused from the general crop's range; no `Winterbor`-specific
@@ -64,9 +64,8 @@
   [Fedco](https://fedcoseeds.com/seeds/winterbor-curly-kale-3453)), which
   describe early picking of young leaves in a long season and are not used for
   the winter-crop planning value. Inferred, not a direct source value.
-- Harvest duration: 180 days, from the October-to-April harvest period in the
-  Treppens variety page; a direct calendar reading (about 6 months), reduced
-  in practice by harsh winters.
+- Harvest duration: 60 days, reused from `curly-kale.md`; no variety-specific
+  source gives the harvest period of one planting.
 - Propagation duration: 40 days, reused from the general note (5-6 weeks).
 - Field/form constraint: whole days.
 - Spacing, yield and thousand kernel weight: no variety-specific source found;
@@ -91,6 +90,8 @@
   difference is documented above. Values are inferred planning values.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration aligned on 2026-12-08 with the re-sourced general crop
+  value (60 days).
 - Public-readiness: needs review (calendar values inferred; yield and
   thousand kernel weight reused from the general crop; no live sync
   performed).

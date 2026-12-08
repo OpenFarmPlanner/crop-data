@@ -6,7 +6,7 @@
   Retail sources describe round, smooth roots with a fine taproot, well suited
   to bunching and to pickling whole when harvested young.
 - Growth duration: 50 days from sowing (catalog value for a very early type);
-  harvest duration 30 days (see `Planning Value Derivations`).
+  harvest duration open (see `Planning Value Derivations`).
 
 ## Sowing & Planting
 
@@ -42,8 +42,8 @@
 - Growth duration: 50 days vs. 130 days in the general note; deliberate
   deviation because the general value fits storage-size roots and this is the
   fastest type in the source trials.
-- Harvest duration: 30 days, reused from the general note; the source harvest
-  span (June/July to October/November) covers successive sowings.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Spacing and sowing depth: no variety-specific figures were found; the
   general crop's values are intentionally reused, since no contradicting
   variety-specific source was found.
@@ -72,7 +72,8 @@
   with successive sowings. Other retail listings (for example [Kings Seeds](https://www.kingsseeds.com/products/organic-vegetable-seeds/beet/beetroot-alvro-mono-organic-seed))
   are reported to give 55-65 days but could not be opened during this pass, so
   they are not used. Full-size roots need longer.
-- Harvest duration: 30 days, reused from the general note.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole days.
 - Yield: reused from the general note (2.7 kg/m²); see above for the
   bunching-size caveat.
@@ -97,6 +98,8 @@
 - Yield and spacing values researched on: 2026-09-22 (thousand kernel weight
   deliberately set differently from the general crop due to the monogerm
   trait, documented above)
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (growth duration from one source; yield
   reused from the general crop; thousand kernel weight variety-specific); no
   live sync performed.

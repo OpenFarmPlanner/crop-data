@@ -8,7 +8,7 @@
 - Fruit weight: about 180-220 g.
 - F1 hybrid; not seed-stable, so seed must be re-bought each season rather
   than saved.
-- Growth duration: 75 days from transplanting; harvest duration 70 days;
+- Growth duration: 75 days from transplanting; harvest duration open;
   propagation duration 49 days. No variety-specific figure was found, so the
   general `Fleischtomate` planning values are intentionally reused (see `Comparison
   With General Crop Data`).
@@ -47,7 +47,7 @@
   just carried over.
 - Growth duration, harvest duration and propagation duration: no
   `Rugantino`-specific day counts were found. The general `Fleischtomate` note gives
-  75 days (transplanting to first harvest), 70 days (harvest duration) and 49
+  75 days (transplanting to first harvest), open harvest duration and 49
   days (sowing to transplanting); these are intentionally reused, and no
   variety-specific source contradicts them. Qualitative wording about
   earliness or vigor in the sources was not converted into a number. This is a
@@ -61,7 +61,7 @@
   `Fleischtomate` note's "high" (Starkzehrer) value is intentionally reused.
 
 ## Planning Value Derivations
-- Growth duration 75 days, harvest duration 70 days, propagation duration
+- Growth duration 75 days, harvest duration open, propagation duration
   49 days: reused from the general `Fleischtomate` note, where the source basis and
   derivation are documented. No `Rugantino` day count was found.
 - Field/form constraint: whole integer days.

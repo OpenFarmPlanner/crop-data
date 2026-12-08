@@ -100,12 +100,9 @@
   so the start of harvest is similar, but the harvest form differs (see
   harvest duration). Uncertainty: early sowings in cool spring soil sit at the
   upper end (about 100+ days), later sowings at the lower end.
-- Harvest duration: 21 days. Inferred, not a direct source value: sources
-  describe repeated picking of tender pods over several days per pass and a
-  June-August season across sowing dates, but give no single per-sowing
-  window. Three weeks is a plausible planning value for one sowing of the
-  green-shell form. The dry-grain form has a much shorter window (about
-  3-4 days, see above) and is not what this value represents.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - The identity question (field grain vs. garden green-shell) is still open for
   the Kultur; the calendar values above follow the garden green-shell form
   described in the identity note.
@@ -174,6 +171,8 @@
   [Gartenjournal](https://www.gartenjournal.net/puffbohnen-mischkultur) blog
   article (2026) that mixes broad groups (cabbages, legumes, alliums); it is
   not used.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; thousand kernel weight remains open, and the
   identity question above is still open. Growth duration, harvest duration and
   yield are set as planning values for the green-shell form.

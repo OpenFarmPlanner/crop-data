@@ -10,8 +10,11 @@
 - Growth duration: 63 days from direct sowing to the first cut as a general
   planning value (leaf chard about 8-10 weeks, stalk chard about 10-12 weeks
   in the sources); see `Planning Value Derivations`.
-- Harvest duration: 120 days, the cutting period of one planting (repeated
-  cuts until frost).
+- Harvest duration: 20 days per planting. [Hortipendium - Mangold im
+  Hausgarten](https://www.hortipendium.de/Mangold_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of "20 days
+  or longer" for every planting date; the stated minimum is used. Repeated
+  cutting can last longer in a good season.
 - Propagation duration: not applicable; direct sown.
 - Expected yield: 4.0 kg/m² for the cut/leaf-chard harvest form, as an
   uncertain general planning value (see `Planning Value Derivations`).
@@ -139,11 +142,11 @@ Bad neighbours:
   63 days is the middle of the leaf-chard range and is chosen because the
   general crop is used mainly as a cut crop. Stalk chard fits about 10-20 days
   later.
-- Harvest duration: 120 days. The chard season runs from mid-June until the
-  first autumn frost, about mid-June to mid-October (about 120 days), and
-  both forms regrow after cutting. Stalk chard is often harvested over a
-  shorter period, and sowings in late June give a shorter window. Inferred
-  from the season length; no source gives a per-planting day count.
+- Harvest duration: 20 days per planting. [Hortipendium - Mangold im
+  Hausgarten](https://www.hortipendium.de/Mangold_im_Hausgarten): the planning
+  table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of "20 days
+  or longer" for every planting date; the stated minimum is used. Repeated
+  cutting can last longer in a good season.
 - Propagation duration: left empty; chard is direct sown here. Pre-cultivation
   from mid-February (planting from mid-April) is possible but was not used as
   the general case.
@@ -215,6 +218,8 @@ Bad neighbours:
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (20 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review; type-split question is open; yield is an
   uncertain derived value; sowing depth and nutrient demand are now decided
   with sources.

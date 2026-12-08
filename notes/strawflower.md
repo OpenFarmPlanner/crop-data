@@ -54,6 +54,9 @@
   a bed; no longer crop-specific break was found.
 
 ## Harvest & Use
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Cut flowers as the outer bracts open but the centre is still closed, for
   fresh or dried use; frequent cutting extends flowering over many weeks.
 
@@ -98,4 +101,6 @@
 - Winter hardiness confirmed and pests added on 2026-12-03 from NaturaDB.
 - Companion planting, checked again on 2026-12-03: no neighbour source found
   (Kiepenkerl and Plantura have no strawflower page).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: seed weight added; yield deliberately open.

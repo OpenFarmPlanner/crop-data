@@ -100,6 +100,9 @@ Bad neighbours:
   retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Pick pods young while flat and tender (snow pea) or just as peas swell (snap
   pea), repeatedly over a few weeks.
 
@@ -176,5 +179,7 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Winter hardiness added on 2026-12-03 from NaturaDB.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

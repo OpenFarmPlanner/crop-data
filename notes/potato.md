@@ -10,7 +10,7 @@
   ([Plantura - Frühkartoffeln](https://www.plantura.garden/gemuese/kartoffeln/fruehkartoffeln)).
   Because of this spread, the general values below are one representative
   mid-early planning value: growth duration 120 days (seed-tuber planting to
-  harvest readiness) and harvest duration 30 days (see `Planning Value
+  harvest readiness) and harvest duration open (see `Planning Value
   Derivations`); variety notes should state their specific maturity group and
   a concrete day-count value. No propagation duration applies, since tubers
   are planted directly.
@@ -171,12 +171,9 @@ Bad neighbours:
   April-May and lifted from August-September. It is too long for very early
   potatoes (about 90-100 days) and too short for late storage types (up to
   160 days). Not a direct source value.
-- Harvest duration: 30 days. Potatoes are commonly lifted over a few weeks once
-  the foliage dies back; new potatoes can be lifted earlier and storage
-  potatoes stay in the ground for a while, so 30 days is an inferred planning
-  value for one planting, not a source figure. Longer windows (June to
-  September) only arise when several plantings or maturity groups are
-  combined.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Propagation duration: not applicable (seed tubers are planted directly).
   Pre-sprouting (a few weeks indoors) is treated as part of the planting
   step and not as a propagation duration.
@@ -246,7 +243,7 @@ Bad neighbours:
 - Open mapping questions: this crop's `Sowing & Planting` section uses seed
   tuber planting instead of the template's sowing framing, documented
   explicitly as a template adaptation. Yield (3.5 kg/m²), growth duration
-  (120 days) and harvest duration (30 days) are representative garden-scale
+  (120 days) and harvest duration (open) are representative garden-scale
   planning values because maturity groups differ too strongly for one
   precise figure; `harvest_method` is set to `per_sqm` for consistency with
   the other crops in this repository.
@@ -263,6 +260,8 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (yield and calendar values are
   representative planning values for a mid-early garden crop; two source
   conflicts documented; seed-tuber planting framing is a documented template

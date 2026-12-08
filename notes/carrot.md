@@ -87,7 +87,9 @@ Bad neighbours:
 - Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau carrot sheet.
 
 ## Harvest & Use
-- Harvest duration: 30 days per sowing (see derivations).
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Harvest window (calendar, Central Europe): bunching carrots from early
   summer, storage carrots lifted in autumn before hard frost; this spans
   sowings and types.
@@ -116,11 +118,9 @@ Bad neighbours:
 - Growth duration: left as a source range (80-100 days early, 100-150 days
   late); a single general value would be falsely precise. Variety notes should
   give their own value.
-- Harvest duration: 30 days, inferred. Bunching carrots from one sowing are
-  pulled over a few weeks before they get coarse; storage carrots can stay in
-  the ground for a few weeks until lifting before hard frost. No source gives
-  a per-sowing day count. The calendar range from early summer to autumn spans
-  sowings and must not be used.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -155,4 +155,6 @@ Bad neighbours:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (partial note).

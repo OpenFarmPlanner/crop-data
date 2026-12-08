@@ -17,10 +17,9 @@
 - Biennial grown as an annual for leaf harvest; moderate nutrient demand,
   even moisture, slow and somewhat unreliable germination.
 - Growth duration: 90 days from direct sowing to the first cut (smooth-leaf
-  planning value; curly types about 7 days longer). Harvest duration: 105 days
-  as cutting period (first to fourth cut, smooth type). Both values are
-  planning values derived from the ranges below; see Planning Value
-  Derivations.
+  planning value; curly types about 7 days longer). Harvest duration: open
+  (see `Planning Value Derivations`). Both values are planning values derived
+  from the ranges below; see Planning Value Derivations.
 - Expected yield: 2.4 kg/m² for the first cut, as a direct source planning
   value (see `Planning Value Derivations`).
 
@@ -167,15 +166,9 @@ Bad neighbours:
   (about 97 days), very early covered sowings from January (pot transplants,
   about 59 days plus planting) and autumn sowings for overwintering (about
   230-260 days until the following April). Uncertainty about +/- 10 days.
-- Harvest duration: 105 days, defined as the cutting period from the first cut
-  to the last regular cut of one sowing. Source basis: the DLR sheet reports up
-  to 4 cuts per year depending on the start of the crop, with follow-up cuts
-  after about 5 weeks for smooth and about 6 weeks for curly parsley.
-  Derivation: 3 intervals x 35 days = 105 days for smooth types (4 cuts);
-  curly types 3 x 42 = 126 days. Uncertainty: sowings from May onward usually
-  allow only 3 cuts (about 70 days), and the summer figure by Hortipendium
-  (about 30-40 days between cuts) is consistent. Overwintered crops follow
-  different logic and are not covered by this value.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: 2.4 kg/m² for the first cut. Source basis: the DLR Rheinpfalz sheet's
   fertilization-planning table gives a marketable yield ("Ertrag=Feldabfuhr",
   the DüV fertilization-regulation basis) of 240 dt FM/ha up to the first cut,
@@ -232,6 +225,8 @@ Bad neighbours:
   this note; open items are marked in the section.
 - Usual harvest unit added on 2026-12-04 from the DLR Rheinland-Pfalz parsley
   sheet.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; calendar values are planning values derived
   from one regional sheet plus Hortipendium; spacing/depth ranges not narrowed
   to single values. Yield and thousand kernel weight are now direct DLR

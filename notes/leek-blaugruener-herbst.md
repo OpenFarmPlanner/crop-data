@@ -7,22 +7,18 @@
   winter leek.
 
 ## Harvest & Use
-- Harvest duration of one planting: 90 days (field storage in autumn).
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Harvest window (calendar): early September to the end of November; the
   same page also mentions autumn harvest into January.
 
 ## Comparison With General Crop Data
-- Harvest duration: one planting in May stands in the bed and is lifted as
-  needed from September to the end of November, about 90 days. This matches
-  the general leek value of 90 days; here it is supported by a
-  variety-specific source. Summer (`leek-krypton.md`, 45 days) and winter
-  types (`leek-pluston.md`, 180 days) differ.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Planning Value Derivations
-- Harvest duration: 90 days, from the September-to-November harvest period
-  of one planting given by Hof Jeebel. The later harvest into January
-  mentioned on the same page is not used. The earlier value of 120 days
-  included that extension.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sources
 - [Hof Jeebel - Porree Blaugrüner Herbst](https://biogartenversand.de/biosaatgut/porree/porree-blaugruener-herbst)
@@ -34,4 +30,6 @@
   duration and frost tolerance.
 - Open source conflicts: the Hof Jeebel page gives the harvest as September
   to November in its data line and September to January in its description.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (partial variety note).

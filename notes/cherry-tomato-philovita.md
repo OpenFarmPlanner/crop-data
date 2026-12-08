@@ -10,7 +10,7 @@
 - Flavor described as fruity and sweet-aromatic with slight acidity.
 - Bred by De Ruiter Seeds (Bayer/Monsanto group); F1 hybrid, not seed-stable.
 - Plant grows relatively slowly but can still reach up to 2 m tall.
-- Growth duration: 65 days from transplanting; harvest duration 80 days;
+- Growth duration: 65 days from transplanting; harvest duration open;
   propagation duration 49 days. No variety-specific figure was found, so the
   general `Kirschtomate` planning values are intentionally reused (see `Comparison
   With General Crop Data`).
@@ -49,7 +49,7 @@
 - Sowing window (February-April) matches the general crop note's window.
 - Growth duration, harvest duration and propagation duration: no
   `Philovita`-specific day counts were found. The general `Kirschtomate` note gives
-  65 days (transplanting to first harvest), 80 days (harvest duration) and 49
+  65 days (transplanting to first harvest), open harvest duration and 49
   days (sowing to transplanting); these are intentionally reused, and no
   variety-specific source contradicts them. Qualitative wording about
   earliness or vigor in the sources was not converted into a number. This is a
@@ -62,7 +62,7 @@
   `Philovita`-specific source was found.
 
 ## Planning Value Derivations
-- Growth duration 65 days, harvest duration 80 days, propagation duration
+- Growth duration 65 days, harvest duration open, propagation duration
   49 days: reused from the general `Kirschtomate` note, where the source basis and
   derivation are documented. No `Philovita` day count was found.
 - Field/form constraint: whole integer days.

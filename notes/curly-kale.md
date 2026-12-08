@@ -132,10 +132,11 @@ Bad neighbours:
   varieties and cool sites. It deviates for early leaf-picking of young plants
   (much shorter) and for very late plantings (longer). Not a direct source
   value.
-- Harvest duration: 150 days, inferred from harvest beginning in early October
-  and extending into February or March in winter-hardy types (about
-  mid-October to mid-March); [Winterbor sources](https://www.treppens.de/Saatgut/Gemuesesaatgut/Kohlgemuese/Gruenkohl-Winterbor-F1-Brassica-oleracea-var-sabellica::2353.html)
-  state up to April. Actual length depends on winter severity.
+- Harvest duration: 60 days per planting. [Hortipendium - Grünkohl im
+  Hausgarten](https://www.hortipendium.de/Grünkohl_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
+  "60 days or longer" for a planting on 1 June, rising to "90 days or longer"
+  for mid-July plantings; the stated minimum of 60 days is used.
 - Propagation duration: 40 days, the whole-day midpoint of the 5-6 weeks
   (35-42 days) after sowing given in `Transplants`; not a direct source value.
 - Field/form constraint: whole days.
@@ -194,6 +195,8 @@ Bad neighbours:
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
+- Harvest duration re-sourced on 2026-12-08 (60 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review (calendar values are inferred planning
   values; yield and thousand kernel weight now source-backed; no live sync
   performed).

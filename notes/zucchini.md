@@ -75,10 +75,11 @@ Bad neighbours:
   gardening tradition).
 
 ## Harvest & Use
-- Harvest duration: 75 days per planting. One planting is picked every one to
-  two days from early summer until the first early frosts destroy the plants
-  ([Hortipendium - Zucchini
-  Erwerbsanbau](https://www.hortipendium.de/Zucchini_Erwerbsanbau)).
+- Harvest duration: 56 days per planting. [Hortipendium - Zucchini im
+  Hausgarten](https://www.hortipendium.de/Zucchini_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
+  "8 weeks or longer" for every planting date, depending on weather, variety
+  and care; the stated minimum of 56 days is used.
 
 ## Planning Value Derivations
 - Thousand kernel weight: 175 g, the midpoint of the 150-200 g that
@@ -100,10 +101,11 @@ Bad neighbours:
   zucchini. The ordinance states the yield level its nitrogen demand values
   refer to; it is a reference for commercial field production, not a measured
   garden yield, and garden yields are often lower.
-- Harvest duration: 75 days, inferred: a mid-May planting starts bearing in
-  late June or July and is picked until about late September, when cool
-  nights, mildew or early frost end it. This is a genuine per-planting season,
-  not a range across sowings.
+- Harvest duration: 56 days per planting. [Hortipendium - Zucchini im
+  Hausgarten](https://www.hortipendium.de/Zucchini_im_Hausgarten): the
+  planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
+  "8 weeks or longer" for every planting date, depending on weather, variety
+  and care; the stated minimum of 56 days is used.
 
 ## Sources
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -135,4 +137,6 @@ Bad neighbours:
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 (56 days) from the Hortipendium
+  home-garden planning table.
 - Public-readiness: needs review (partial note).

@@ -69,8 +69,8 @@
   an explicit day count, so the variety uses 130 days (midpoint of the day
   count), 10 days above the general `Kartoffel` value of 120 days. The late
   reading is kept as a documented alternative.
-- Harvest duration: no variety-specific figure; the general 30 days is
-  intentionally reused. Storage-type harvest after die-back is compatible.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: not applicable (seed tubers are planted directly).
 - Planting depth: 10-15 cm is within the general crop's cited 6-10/10-15 cm
   conflict range; not a new deviation, but confirms the deeper end of the
@@ -99,7 +99,8 @@
   ([Stadtverband Leipzig](https://www.stadtverband-leipzig.de/pflanzenraritaeten-bamberger-hoernchen/))
   is not an explicit day count and was not used numerically. Derivation:
   midpoint of 120-140 days.
-- Harvest duration: 30 days, reused from the general crop; inferred.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 0.9 kg/m² (midpoint of 0.7-1.05 kg/m²). Source basis: general crop
   value 3.5 kg/m² (`potato.md`) x 20-30% ([Utopia](https://utopia.de/ratgeber/bamberger-hoernchen-anbau-ernte-und-wissenswertes-zur-kartoffelsorte_162984/)).
   Derivation: 3.5 x 0.20 = 0.70 kg/m², 3.5 x 0.30 = 1.05 kg/m², midpoint
@@ -135,6 +136,8 @@
   itself is an inferred planning value, not a direct source figure.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; maturity group uncertainty remains, and the
   yield figure is a percentage-based conversion rather than a direct
   measurement.

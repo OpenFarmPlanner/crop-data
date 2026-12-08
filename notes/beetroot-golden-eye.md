@@ -41,8 +41,8 @@
   harvest at moderate root size, while the general value fits storage-size
   roots. Retail pages also mention 3-4 months for full-size roots, which is
   consistent with the general note.
-- Harvest duration: 30 days, intentionally reused from the general note; no
-  variety-specific source and none contradicting.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Spacing: no variety-specific figure was found; the general crop's range is
   intentionally reused because no contradicting variety-specific source was
   found.
@@ -80,8 +80,8 @@
   days; full-size roots (3-4 months, comparable to the general 130 days)
   come after that. Baby-beet harvest (about 35-42 days) is kept in `Harvest
   & Use`.
-- Harvest duration: 30 days, reused from the general note. The Impecta harvest
-  span of August to October covers staggered sowings.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole days.
 - Yield and thousand kernel weight: reused from the general note (see
   `Comparison With General Crop Data`).
@@ -102,6 +102,8 @@
 - Calendar values re-verified on: 2026-09-21 (75 days kept; confirmed as from sowing, medium-root size)
 - Open mapping questions: none.
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (calendar values derived, spacing, yield and
   thousand kernel weight reused from the general crop; no live sync
   performed).

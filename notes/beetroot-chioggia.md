@@ -9,7 +9,7 @@
   less earthy than standard red beetroot, and the roots bleed less red juice
   when cut. The ring pattern fades toward salmon color when cooked.
 - Growth duration: 100 days from germination to first harvest (source-backed);
-  harvest duration 30 days (see `Planning Value Derivations`).
+  harvest duration open (see `Planning Value Derivations`).
 
 ## Sowing & Planting
 
@@ -45,8 +45,8 @@
   midpoint; this deviation is kept rather than overridden by the general
   value, since it comes from a direct source statement ("about 100 days from
   germination to first harvest").
-- Harvest duration: 30 days, intentionally reused from the general note; no
-  variety-specific source and none contradicting.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Spacing is documented directly from a variety-specific source (30-50 x
   5-10 cm), matching the general crop's range exactly; no deviation.
 - Sowing depth: no variety-specific figure found; the general crop's 2 cm
@@ -83,7 +83,8 @@
   spans up to about 130 days, reaching the lower end of full size. The
   general note's 130 days (full-size midpoint) matches ReinSaat's 120-150
   range.
-- Harvest duration: 30 days, reused from the general note.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole days.
 - Spacing: 30-50 x 5-10 cm, taken directly from
   [ReinSaat](https://www.reinsaat.at/shop/EN/rote_ruebe/tonda_di_chioggia/).
@@ -108,6 +109,8 @@
 - Calendar values re-verified on: 2026-09-21 (100 days kept; conflict explained by root size)
 - Open mapping questions: none.
 - Yield and spacing values researched on: 2026-09-22
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (growth duration, spacing and yield
   source-backed; sowing depth and thousand kernel weight reused from the
   general crop; no live sync performed).

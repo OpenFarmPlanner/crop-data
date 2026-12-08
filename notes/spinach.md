@@ -119,9 +119,9 @@ Bad neighbours:
   50 days sits at the leaf-harvest end and is documented as inferred. The live
   variety record `Matador` stores 49 days. Overwintering sowings take much
   longer in calendar terms.
-- Harvest duration: 21 days as a planning value; a spinach stand is usable for
-  only a short period before bolting or quality loss. The live variety record
-  `Matador` also stores 21 days.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: about 2.5 kg/m² is the stored general value; corroborated, not
   re-derived, on 2026-09-22 by independent trial figures: a mid-early spinach
   variety trial reports `Disko` and `Timor` at about 2.5 kg/m² each, and a
@@ -179,5 +179,7 @@ Bad neighbours:
   beans and cabbages as good neighbours (broad groups, not listed) and
   confirms chard and beetroot as bad neighbours.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: calendar values inferred; seed weight set from a
   seed-count chart.

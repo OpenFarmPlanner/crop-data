@@ -54,9 +54,9 @@
   a bed; no longer crop-specific break was found.
 
 ## Harvest & Use
-- Harvest duration: 60 days per planting. Early plantings for the fresh market
-  give up to three cuts, each before flower buds open, about 5 cm above the
-  ground ([Hortipendium - Majoran](https://www.hortipendium.de/Majoran)).
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 
 ## Planning Value Derivations
 - Thousand kernel weight: 0.25 g, the midpoint of the 0.2-0.3 g given by
@@ -70,9 +70,9 @@
   fresh-to-dry ratio of 3.5-4.5 to 1. The midpoints (0.3 kg/m² dried x 4) give
   1.2 kg/m² fresh. Uncertain: it is a field crop for drying, not a
   fresh-market planting.
-- Harvest duration: 60 days, inferred: three cuts with regrowth of roughly
-  four to five weeks between them give about two intervals, or 60 days. Later
-  plantings give fewer cuts.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
 - [Hortipendium - Majoran (Erwerbsanbau)](https://www.hortipendium.de/Majoran_Erwerbsanbau)
@@ -99,4 +99,6 @@
   and Hortipendium statements; the NaturaDB rating stays documented.
 - Companion planting, checked again on 2026-12-03: the Kiepenkerl and Plantura
   marjoram pages have no neighbour statement.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (partial note).

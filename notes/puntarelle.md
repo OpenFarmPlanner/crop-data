@@ -95,8 +95,9 @@ Bad neighbours:
   about 6 weeks after sowing. 70 days is used directly; documented as the
   shoot-harvest value. The live variety record
   `Catalogna Puntarelle di Galatina/Medusa` stores 80 days.
-- Harvest duration: 14 days; see "Harvest duration review (2026-12-03)" above,
-  which replaces the earlier derivation.
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Yield: left open. No reliable per-m² yield source was found for the shoot
   harvest.
 - Harvest method: left open until a yield basis exists.
@@ -129,4 +130,6 @@ Bad neighbours:
 - Winter hardiness corrected on 2026-12-03: the earlier line was derived from
   keywords in this note, not from a source statement.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: calendar values and seed weight set; yield open.

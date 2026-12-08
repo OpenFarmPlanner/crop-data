@@ -12,8 +12,8 @@
   crop note `endive.md` (see "Comparison With General Crop Data"; this
   changed from the smooth-leaf-type-specific 70 days used before the
   2026-09-28 Kultur merge).
-- Harvest duration: 18 days and propagation duration: 27 days, both reused from
-  the general crop.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sowing & Planting
 
@@ -76,9 +76,8 @@ now-removed `escarole.md` on 2026-09-24).
   was the smooth-type-specific 70 days; it is now the merged average, which
   is 10 days shorter. Slow bolting and tipburn resistance may allow a longer
   usable period, but this is not quantified and not turned into a value.
-- Harvest duration: general 18 days (averaged, inferred); variety 18 days,
-  intentionally reused; no variety-specific source. Was 21 days
-  (smooth-type-specific) before the merge.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: general 27 days (averaged); variety 27 days, reused;
   no variety-specific source. Was 25 days before the merge.
 - Sowing window: general 2026-05-16 to 2026-07-17 (averaged); reused; no
@@ -103,7 +102,7 @@ now-removed `escarole.md` on 2026-09-24).
   general note and is not a variety source claim.
 
 ## Planning Value Derivations
-- Growth duration 60 days, harvest duration 18 days, propagation duration 27
+- Growth duration 60 days, harvest duration open, propagation duration 27
   days, yield 4.75 kg/m², thousand kernel weight 1.5 g: reused from
   `endive.md`, where the 2026-09-28 merge/averaging methodology and the
   original per-leaf-type source basis are documented. They are not
@@ -139,6 +138,8 @@ now-removed `escarole.md` on 2026-09-24).
   general planning values, not variety-specific, and the yield value in
   particular is now a cross-leaf-type average rather than a smooth-type
   figure (see Notes).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; variety source access is incomplete, no
   variety-specific figures exist, and the reused general values changed with
   the 2026-09-28 Kultur merge (Phase 2 sync not yet done, see

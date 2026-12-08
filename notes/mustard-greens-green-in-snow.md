@@ -68,7 +68,7 @@ derived.
 
 ## Planning Value Derivations
 
-- Harvest duration review (2026-12-03): Reuses the general crop's 45 days
+- Harvest duration review (2026-12-03): Reused the general crop's 45 days at the time (open since 2026-12-08)
   (repeated cutting until bolting or hard frost); no variety-specific per-sowing figure.
 - Crop identity: map to `Mustard greens` (`Blattsenf`). ReinSaat's product
   page gives `Brassica juncea var. multiceps`, while Hof Jeebel and
@@ -80,8 +80,8 @@ derived.
 - Spacing: leave the structured value open unless the harvest form is selected.
   Close row spacing fits cut-leaf production, while wider square spacing fits
   rosette production.
-- Harvest duration: leave open. The source set gives calendar ranges and
-  repeated-harvest logic, but not a single duration in days.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sources
 - [ReinSaat - Green in Snow](https://www.reinsaat.at/shop/EN/salate/asiasalate/gruen_im_schnee/)
@@ -99,4 +99,6 @@ derived.
   better variety-specific planning sources are found.
 - Harvest duration reviewed on 2026-12-03 (added: 45 days; see
   `docs/harvest-duration-audit.md`).
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: ready for identity mapping; planning values need review.
