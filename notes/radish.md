@@ -1,7 +1,8 @@
 ## Short Description
 - Radish (`Radieschen`) is `Raphanus sativus` var. `sativus`, a fast small
   radish harvested as a whole root.
-- Growth duration from sowing to harvest: about 50-70 days in a market-garden
+- Growth duration from sowing to harvest: 35 days as a planning value (see
+  `Planning Value Derivations`); about 50-70 days in a market-garden
   table ([Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)); garden sources describe about
   eight weeks in spring and autumn and much less in summer ([OBI - Radieschen
   pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
@@ -103,9 +104,20 @@ Bad neighbours:
   Erwerbsanbau](https://www.hortipendium.de/Radieschen_Erwerbsanbau) says more
   than 90 % of radishes are sold in bunches with their leaves. No bunch weight
   is given.
-- Harvest duration: 7 days per sowing. Radishes turn pithy and woody soon
-  after they are ready: about 4 days in summer and about 10 days in spring and
-  autumn ([OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
+- Harvest duration: 7 days per sowing. The planning table in [Hortipendium -
+  Radieschen im
+  Hausgarten](https://www.hortipendium.de/Radieschen_im_Hausgarten) (authors
+  from DLR Rheinpfalz, averages by J. Schlaghecken) gives a harvest period of
+  7 days for sowings from mid April to August and 8-10 days for sowings in
+  February and March and from mid August to September. Garden guides agree
+  that ready radishes turn pithy within days, about 4 days in summer and about
+  10 in spring ([OBI - Radieschen
+  pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)).
+  Harvest starts at about 3 cm root diameter (Hortipendium); bunches need at
+  least 1.5 cm ([AELF Abensberg-Landshut - Gemüsebau Niederbayern, Gelbes Heft
+  2025](https://www.aelf-al.bayern.de/mam/cms10/aelf-al/gartenbau/dateien/gelbes_heft_2025_web.pdf)),
+  which also warns that very early varieties turn pithy if not harvested
+  promptly.
 - Harvest window (calendar): spring to autumn from successive sowings every
   one to two weeks.
 
@@ -119,22 +131,38 @@ Bad neighbours:
   field sowing at about 15 cm between rows and 3 cm in the row. The Sativa
   sheet gives 2.5-3 g/m², which at 7 g per thousand seeds is about 360-430
   seeds/m².
-- Hortipendium also gives greenhouse culture durations from 21 days (May to
-  August sowings) to 62-68 days (January sowings), which supports leaving the
-  growth duration as a seasonal range.
+- Hortipendium's commercial page also gives greenhouse culture durations
+  from 21 days (May to August sowings) to 62-68 days (January sowings); the
+  growth duration below is a field planning value.
 - Yield: 3.0 kg/m², from the yield level of 300 dt/ha that the
   [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
   radish (`Radies`). The ordinance states the yield level its nitrogen demand
   values refer to; it is a reference for commercial field production, not a
   measured garden yield, and garden yields are often lower.
-- Growth duration: left as a source range; it depends strongly on season. A
-  planning value per season or variety is needed.
-- Harvest duration: 7 days, the middle of the 4-day summer and about 10-day
-  spring and autumn figures ([OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)). Successive
-  sowings, not a longer window, give a continuous supply.
+- Growth duration: 35 days as a planning value, inferred. The Hortipendium
+  planning table gives 23-27 days from sowing to harvest for sowings from June
+  to August, 38-55 days for spring sowings (longest in February and March) and
+  35-44 days for September sowings. 35 days lies between the summer values and
+  the shorter spring and autumn values; early spring sowings take longer.
+- Harvest duration: 7 days, the value of the Hortipendium planning table for
+  the main season (mid April to August); spring and autumn sowings stay
+  harvestable a little longer (8-10 days). The shorter value is used so that
+  planned harvests do not run into pithy roots. Successive sowings, not a
+  longer window, give a continuous supply.
+- Cross-check with the [AELF Abensberg-Landshut - Gemüsebau Niederbayern,
+  Gelbes Heft
+  2025](https://www.aelf-al.bayern.de/mam/cms10/aelf-al/gartenbau/dateien/gelbes_heft_2025_web.pdf)
+  cultivation guide: field radish is drilled at 12-15 cm between rows and
+  2.7-3 cm in the row, 20-25 kg/ha or about 2.2-2.5 million seeds/ha (220-250
+  seeds/m², consistent with the 250 seeds/m² above), 1-1.5 cm deep, and sown
+  in sets from mid March to early August. Its 3-4 year rotation without
+  crucifers is shorter than the break used above; the longer garden value is
+  kept.
 
 ## Sources
+- [AELF Abensberg-Landshut - Gemüsebau Niederbayern, Gelbes Heft 2025](https://www.aelf-al.bayern.de/mam/cms10/aelf-al/gartenbau/dateien/gelbes_heft_2025_web.pdf)
+- [Hortipendium - Radieschen im Hausgarten](https://www.hortipendium.de/Radieschen_im_Hausgarten)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Radieschen (Erwerbsanbau)](https://www.hortipendium.de/Radieschen_Erwerbsanbau)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
@@ -171,4 +199,8 @@ Bad neighbours:
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
+- Harvest duration re-sourced on 2026-12-08 from the Hortipendium planning
+  table (DLR Rheinpfalz authors); growth duration planning value of 35 days
+  added from the same table; AELF Niederbayern cultivation guide added as a
+  cross-check.
 - Public-readiness: needs review (partial note).
