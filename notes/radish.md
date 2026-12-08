@@ -131,9 +131,9 @@ Bad neighbours:
   field sowing at about 15 cm between rows and 3 cm in the row. The Sativa
   sheet gives 2.5-3 g/m², which at 7 g per thousand seeds is about 360-430
   seeds/m².
-- Hortipendium also gives greenhouse culture durations from 21 days (May to
-  August sowings) to 62-68 days (January sowings), which supports leaving the
-  growth duration as a seasonal range.
+- Hortipendium's commercial page also gives greenhouse culture durations
+  from 21 days (May to August sowings) to 62-68 days (January sowings); the
+  growth duration below is a field planning value.
 - Yield: 3.0 kg/m², from the yield level of 300 dt/ha that the
   [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
