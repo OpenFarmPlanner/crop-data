@@ -80,6 +80,9 @@ Bad neighbours:
   added 2026-12-03).
 
 ## Harvest & Use
+- Harvest duration: open. No source gives how long one planting can be
+  harvested before quality drops; the calendar harvest season from seed
+  catalogues is not converted into days (decision of 2026-12-08).
 - Pick fruit while the skin is still glossy, over a long summer-to-autumn
   window under good conditions.
 
@@ -122,5 +125,7 @@ Bad neighbours:
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: seed weight added; the rest of the record was already
   complete.

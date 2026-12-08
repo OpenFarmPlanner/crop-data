@@ -152,5 +152,7 @@ Bad neighbours:
 - Thousand kernel weight added on 2026-12-03 from Hortipendium commercial
   cultivation data.
 - Life cycle added on 2026-12-03.
+- Harvest duration set to open on 2026-12-08: the earlier value was estimated
+  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: identity clarified; the structured record is already
   complete, only the crop-species link is open.
