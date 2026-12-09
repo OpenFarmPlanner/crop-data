@@ -83,6 +83,10 @@
 - Reused from the general crop: sowing depth, germination and site values.
 - Open source conflicts: none found.
 - Open mapping questions: growth duration, harvest duration and yield open for
-  this giant type.
+  this giant type; in the planner a blank variety value inherits the general
+  crop's growth duration of 70 days and harvest duration of 10 days; no
+  variety-specific number is available to override it, so a sync would show the
+  general value. Decide whether to accept the inherited value or enter one by
+  hand.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.
