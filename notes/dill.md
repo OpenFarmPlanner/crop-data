@@ -1,0 +1,107 @@
+## Short Description
+- `Dill` (English name Dill) is `Anethum graveolens`, an annual culinary and
+  medicinal herb up to about 1 m tall with richly divided leaves ([ReinSaat -
+  Dill](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/dill/)).
+  The leaf tips are used fresh or dried; the flower umbels season pickled
+  cucumbers.
+- Varieties are adapted to different uses: pot culture, cut leaf and flower
+  dill ([Hortipendium - Dill
+  Erwerbsanbau](https://www.hortipendium.de/Dill_Erwerbsanbau)).
+- Life cycle: annual.
+- Growth duration and harvest duration: open; no source gives them for one
+  sowing.
+- Expected yield: 2.0 kg/m² as a commercial reference value for fresh dill
+  (see `Planning Value Derivations`).
+
+## Sowing & Planting
+
+### Direct Sowing
+- Description: sow directly outdoors from April, in sets every 14 days for a
+  steady supply (ReinSaat).
+- Sowing: the ReinSaat chart shows outdoor sowing from early March to late
+  July (Central European lowland conditions; the supplier is in Lower
+  Austria).
+- Spacing and sowing depth: no figure found in this pass.
+
+## Germination
+- Germination temperature: 20-22 °C; after germination 16-18 °C by day and
+  13-16 °C at night (Hortipendium, for pot and greenhouse growing).
+- Light requirement and germination time: not extracted in this pass.
+- Thousand kernel weight: 1.58 g for ReinSaat's current seed lot of its
+  `Dill` (type name, no variety).
+
+## Site & Plant Health
+- Light, water need, soil, winter hardiness and pests and diseases: not
+  researched in this pass. Dill is an annual and not winter-hardy as a plant;
+  it often self-seeds.
+
+## Crop Rotation
+- Plant family: Apiaceae
+- Nutrient demand: medium; [BUND Region Hannover - Stark-, Mittel- und
+  Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  lists dill as a medium feeder.
+- Rotation break: no source found.
+
+## Companion Planting
+Evidence: from the `Dill` row of the [BUND - Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+table, gardening experience without reasons or trial data, so the reason is
+"other" and the evidence level is gardening tradition.
+
+Good neighbours:
+- Onion (`Zwiebel`): other.
+- Asparagus (`Spargel`): other.
+- Beetroot (`Rote Rübe`): other.
+- Leaf lettuce (`Pflücksalat`): other.
+- Head lettuce (`Kopfsalat`): other.
+- Carrot (`Karotte`): other.
+- Cucumber (`Schlangengurke`, `Einlegegurke`): other; the table says
+  `Gurken`.
+- Pea (`Erbse`, `Zuckererbse`): other; the table says `Erbsen`.
+
+Bad neighbours:
+- Florence fennel (`Knollenfenchel`): other.
+- Tarragon (`Estragon`): other.
+- Caraway (`Kümmel`): other.
+- Coriander (`Koriander`): other.
+
+Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
+
+## Harvest & Use
+- Cut leaf tips as needed; harvest flower umbels for pickling.
+- Harvest window (calendar, regional): ReinSaat charts harvests from late May
+  to late September. This spans successive sowings and is not the harvest
+  duration of one sowing.
+- Usual harvest unit: bunches or kg.
+- Use: fresh or dried with salads, fish and vegetables; flowers for pickled
+  cucumbers.
+
+## Identity And Mapping Note
+- Official crop species: `Dill` (`Anethum graveolens`).
+- ReinSaat sells its standard dill under the plain name `Dill`; this general
+  note keeps its data, and no variety note is created. Named varieties such
+  as `Dill Pitt` or `Tetra Dill` would be variety notes.
+
+## Planning Value Derivations
+- Yield: 2.0 kg/m² from the yield level of 200 dt/ha for fresh-market dill
+  (`Dill, Frischmarkt`) in the [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html); processing
+  dill is listed at 250 dt/ha. Commercial reference value.
+
+## Sources
+- [ReinSaat - Dill](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/dill/)
+- [Hortipendium - Dill Erwerbsanbau](https://www.hortipendium.de/Dill_Erwerbsanbau)
+- [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+- [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: not applicable (this is the general crop note)
+- Sections not yet researched: growth duration, spacing, sowing depth, light
+  requirement, site, pests and diseases, rotation break.
+- Open source conflicts: none found.
+- Open mapping questions: `Rüben` neighbour; partner notes do not yet name
+  dill (several of them already list dill from the partner side).
+- Public-readiness: needs review.
