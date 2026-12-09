@@ -1,0 +1,83 @@
+## Short Description
+- `Tabiro` is a cauliflower (`Karfiol`) variety, `Brassica oleracea var.
+  botrytis`, matched to the general crop note `notes/cauliflower.md`.
+  [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/) lists it
+  under Kohlgewächse > Blumenkohl/Karfiol.
+- A medium-late to late, vigorous summer and autumn cauliflower for market and
+  home gardens. ReinSaat describes a medium-sized, robust plant whose leaves
+  cover the curd well, with heavy, firm, cream-white heads of excellent quality
+  and a mild, aromatic taste.
+- ReinSaat gives a development time of about 100-110 days.
+- Seed type: open-pollinated. ReinSaat describes its whole range as
+  open-pollinated (`samenfest`) varieties ([ReinSaat -
+  Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
+  itself does not repeat this, and no ReinSaat product page mentions F1
+  hybrids.
+- Growth duration: 105 days, the middle of ReinSaat's development time of about
+  100-110 days; the counting basis is not stated (see `Planning Value
+  Derivations`).
+- Harvest duration: 14 days per planting, reused from the general crop
+  (Hortipendium home-garden planning table); no variety-specific source gives
+  the harvest period of one planting.
+
+## Sowing & Planting
+- Cultivation calendar from
+  [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/), in
+  half-month steps. The supplier is in Lower Austria and the chart names no
+  region, so read it as guidance for Central European lowland conditions.
+  ReinSaat shows the identical chart for 4 other varieties of the same group,
+  so it is group-level guidance rather than a variety trait.
+  - Pre-cultivation (sowing in trays or pots): early March to late March.
+  - Sowing or planting outdoors: early April to late July.
+- ReinSaat's cultivation notes on the product page (shared with other varieties
+  of the same group, so general guidance rather than a variety trait):
+  pre-cultivation February to mid-May; for winter harvest pre-cultivation from
+  mid-June to late July; planting 4-6 weeks after sowing; spacing 60-75 x 50
+  cm; sowing depth 1-2 cm; germination temperature 15-20 °C; thousand kernel
+  mass 2.5-3.5 g.
+
+## Harvest & Use
+- Harvest window (`Erntefenster`, calendar, regional): late June to late
+  October in the
+  [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/) chart. This
+  calendar period spans successive plantings; it is not the harvest duration of
+  one planting and is not converted into days.
+- Use: cooked, raw, pickled.
+
+## Comparison With General Crop Data
+- Growth duration: 105 days, longer than the general 85 days from planting,
+  matching the medium-late to late type.
+- Self-covering of the curd is a supplier claim; it reduces the need to tie
+  leaves.
+- Thousand kernel weight: 2.96 g, the value ReinSaat gives for its current seed
+  lot of this variety; the general crop note gives 3.5 g. Lot values vary from
+  year to year.
+- Values not mentioned above (sowing depth, spacing, germination, yield,
+  propagation duration, site and plant health) have no variety-specific source;
+  the general crop values are intentionally reused, and no contradicting
+  variety-specific source was found.
+- Plant family, nutrient demand, rotation break and good and bad neighbours
+  come from the general crop note only.
+
+## Planning Value Derivations
+- Growth duration: 105 days, the midpoint of ReinSaat's 100-110 days
+  development time (`Entwicklungsdauer`). The text does not say whether it
+  counts from sowing or planting; for a late cauliflower 100-110 days from
+  planting is within the general note's 70-100-day range extended for late
+  types, so it is read as from planting. Uncertain.
+
+## Sources
+- [ReinSaat - Tabiro](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/)
+- [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: yes (`cauliflower.md`)
+- Verified from the variety source: description, development time, cultivation
+  calendar, harvest window and thousand kernel weight from ReinSaat.
+- Reused from the general crop: spacing, sowing depth, germination, yield and
+  site values.
+- Open source conflicts: counting basis of the development time not stated.
+- Open mapping questions: none.
+- Public-readiness: needs review; most planning values are reused from the
+  general crop.
