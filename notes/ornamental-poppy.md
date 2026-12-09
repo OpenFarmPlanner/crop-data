@@ -1,0 +1,61 @@
+## Short Description
+- `Ziermohn` (English name Ornamental opium poppy) is `Papaver somniferum`,
+  family Papaveraceae. Data come from [ReinSaat - Ziermohn Pink
+  Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/).
+- Ornamental forms of the opium poppy. ReinSaat's `Pink Peony` has large double
+  flowers in bright pink and keeps forming new buds; flowering lasts several
+  weeks in early summer. Ripe capsules are open.
+- Direct sowing from mid-March; thin to 15-20 cm.
+- Life cycle: annual.
+- Growth duration and harvest duration: open; no source gives them. For an
+  ornamental the flowering period below is the relevant calendar information.
+
+## Sowing & Planting
+- Cultivation calendar from [ReinSaat - Ziermohn Pink
+  Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/)
+  in half-month steps (Central European lowland conditions; the supplier is in
+  Lower Austria and names no region):
+  - Sowing or planting outdoors: late March to late May.
+- Thin to 15-20 cm within the row (ReinSaat).
+
+## Germination
+- Thousand kernel weight: 0.3 g (Ziermohn Pink Peony), ReinSaat's current seed
+  lots.
+
+## Site & Plant Health
+- Pests and diseases: not researched in this pass.
+
+## Crop Rotation
+- Plant family: Papaveraceae. This family is not yet in the planner's
+  plant-family list (`docs/plant-family-names.md`); open mapping question.
+- Nutrient demand and rotation break: no source found.
+
+## Harvest & Use
+- Flowering period (calendar, regional): early June to late July in the
+  ReinSaat chart. The planner has no flowering field; this is a calendar
+  period, not a harvest duration.
+- Use: ornamental, cut flower.
+
+## Identity And Mapping Note
+- Official crop species: `Mohn` / Poppy (`Papaver somniferum`).
+- The seed list says only `Ziermohn`; ReinSaat's `Ziermohn` products are all
+  `Papaver somniferum` (`Black Peony`, `Pink Peony`, `Pink Pom Pom`,
+  `Rock'n'Roll`). `Pink Peony` is used as the reference.
+- Legal note: the rules for growing `Papaver somniferum` differ by country. In
+  Germany growing it generally needs a permit from the Federal Institute for
+  Drugs and Medical Devices (BfArM) under the narcotics law; check the current
+  national rules before sowing. This note does not give legal advice.
+
+## Sources
+- [ReinSaat - Ziermohn Pink Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: not applicable (this is the general crop note)
+- Sections not yet researched: spacing, sowing depth, germination temperature
+  and time, water need, pests and diseases, nutrient demand, rotation break,
+  companion planting; only ReinSaat was used in this pass.
+- Open source conflicts: none found.
+- Open mapping questions: which ornamental poppy variety is meant; family
+  Papaveraceae missing from the planner list.
+- Public-readiness: needs review; thin ornamental note.

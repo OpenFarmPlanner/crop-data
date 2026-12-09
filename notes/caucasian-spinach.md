@@ -55,8 +55,9 @@
 - Use: raw or cooked like spinach.
 
 ## Identity And Mapping Note
-- No official crop species exists for `Hablitzia tamnoides` yet; linking
-  needs a species proposal. Open mapping question.
+- No official crop species for `Hablitzia tamnoides` was found in the
+  October 2026 species snapshot used for this pass; linking probably needs a
+  species proposal. Open mapping question.
 - Not a true spinach (`Spinacia oleracea`), although both belong to the
   Amaranthaceae.
 - The seed in use came from the French supplier Baumaux, which sells it as
