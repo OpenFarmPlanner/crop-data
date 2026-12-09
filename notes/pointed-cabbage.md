@@ -1,0 +1,118 @@
+## Short Description
+- `Spitzkraut` (Kultur name; English name Pointed cabbage; also `Spitzkohl`)
+  is the pointed-headed form of white heading cabbage, `Brassica oleracea var.
+  capitata f. conica` in [Hortipendium - Kopfkohl
+  Erwerbsanbau](https://www.hortipendium.de/Kopfkohl_Erwerbsanbau), which
+  lists it as one of four heading cabbages beside red cabbage, white cabbage
+  and savoy. Seed suppliers label it `Brassica oleracea convar. capitata var.
+  alba`, like white cabbage.
+- It covers two quite different groups: small, early pointed cabbages for
+  fresh use (for example `Eersteling`, about 65 days, heads 0.8-1 kg) and
+  large late pointed cabbages for sauerkraut (for example `Filderkraut`,
+  heads 3-6 kg). See "Identity And Mapping Note".
+- Life cycle: biennial, grown as an annual for the heads.
+- Growth duration: open at general level because the early and the late
+  types differ by months.
+- Harvest duration: open; no source gives the harvest period of one planting
+  (decision of 2026-12-08).
+- Propagation duration: about 5-6 weeks from sowing to planting ([ReinSaat -
+  Spitzkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/spitzkraut/)
+  group notes).
+
+## Sowing & Planting
+
+### Transplants
+- Sowing: early varieties from February, cutting and storage varieties from
+  March to mid-May; planting 5-6 weeks after sowing (ReinSaat group notes;
+  Central European lowland conditions, supplier in Lower Austria).
+- Early pointed cabbages can also be grown early in a foil tunnel
+  ([Bingenheimer Saatgut -
+  Eersteling](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/cabbage/white-cabbage/eersteling-g212)).
+
+- Sowing depth: 1-2 cm (ReinSaat); about 1 cm (Bingenheimer).
+- Spacing: 50-60 x 45-60 cm for large heads (ReinSaat group notes); about
+  50 x 40 cm, about 5 plants/m², for early, small pointed cabbages
+  (Bingenheimer).
+
+## Germination
+- Germination temperature: 15-20 °C (ReinSaat group notes; Bingenheimer for
+  `Eersteling`).
+- Pointed cabbage is heading cabbage: [ProSpecieRara - Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  gives for heading cabbage a minimum of 8 °C, an optimum of 18-22 °C and
+  6-12 days. Documented as a source difference with the ReinSaat range.
+- Light requirement: dark germinator, sown about 1-2 cm deep ([Sativa Rheinau
+  - Weiss- und
+  Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html),
+  stated for white and red cabbage and applied to pointed cabbage as the same
+  heading cabbage).
+- Thousand kernel weight: 3-4 g (ReinSaat group notes).
+
+## Site & Plant Health
+- Site, water need, winter hardiness and pests and diseases: reused from
+  `notes/white-cabbage.md` (same botanical variety group); no pointed-cabbage
+  specific source was found. Early pointed cabbage matures evenly and must be
+  harvested promptly (Bingenheimer).
+
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: high; almost all cabbages are heavy feeders ([BUND Region
+  Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)).
+- Rotation break: 4 years between two crops of this family on the same bed,
+  as in `notes/white-cabbage.md` ([Landwirtschaftskammer Schleswig-Holstein
+  - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf);
+  Sativa Rheinau recommends four to five years). After clubroot, at least 7
+  years.
+
+## Companion Planting
+No pointed-cabbage specific source was found. The [Sativa Rheinau - Weiss-
+und
+Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+sheet for heading cabbage gives the neighbours listed in
+`notes/white-cabbage.md` (good: tomato, celery, pea, cucumber, lettuce,
+beans, Swiss chard, large radish; bad: onion, garlic, other cabbage crops),
+all gardening tradition without reasons. Whether they should be copied to
+pointed cabbage is an open mapping question; they are not listed here as
+this crop's neighbours yet.
+
+## Harvest & Use
+- Harvest window (calendar, regional): May to October for the early type
+  `Eersteling` (Bingenheimer, Hesse) and September to October for the late
+  `Filderkraut` (ReinSaat, Lower Austria). This spans types and plantings and
+  is not the harvest duration of one planting.
+- Usual harvest unit: pieces (heads).
+- Use: early pointed cabbage fresh, as salad or steamed; large pointed
+  cabbage for sauerkraut.
+
+## Identity And Mapping Note
+- Official crop species: `Spitzkraut` / Pointed cabbage (`Brassica oleracea
+  var. capitata`), synonym `Spitzkohl`.
+- `Filderkraut` is often listed as white cabbage (`Weißkraut`) in seed
+  inventories; ReinSaat files it under pointed cabbage, and it is a pointed
+  cabbage in shape. It is placed here.
+- Early and late pointed cabbages differ in growth duration, head size and
+  use. Splitting them is not proposed; the difference is handled by variety
+  values.
+
+## Sources
+- [Hortipendium - Kopfkohl Erwerbsanbau](https://www.hortipendium.de/Kopfkohl_Erwerbsanbau)
+- [ReinSaat - Spitzkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/spitzkraut/)
+- [Bingenheimer Saatgut - Eersteling](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/cabbage/white-cabbage/eersteling-g212)
+- [Sativa Rheinau - Weiss- und Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+- [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+- [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: not applicable (this is the general crop note)
+- Sections not yet researched: pointed-cabbage specific site, pests and
+  diseases, companion planting and yield (the DüV table has no pointed
+  cabbage row).
+- Open source conflicts: germination 15-20 °C (ReinSaat, Bingenheimer) versus
+  18-22 °C (ProSpecieRara heading cabbage).
+- Open mapping questions: general growth duration and yield open;
+  companions not yet copied from white cabbage.
+- Public-readiness: needs review.

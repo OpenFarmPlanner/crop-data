@@ -18,8 +18,9 @@
   ReinSaat chart places Larissa in the cool season under glass, where culture
   durations are at the long end of the general range (about 58-60 days in
   spring and autumn).
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Harvest duration: 14 days per planting, reused from the general crop
+  (Hortipendium home-garden planning table for outdoor plantings); no
+  variety-specific source gives the harvest period of one planting.
 
 ## Sowing & Planting
 - Cultivation calendar from

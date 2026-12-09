@@ -16,8 +16,9 @@
   hybrids.
 - Growth duration: 60 days from planting, reused from the general crop. No
   variety-specific culture duration was found.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Harvest duration: 10 days per planting, reused from the general crop
+  (Hortipendium home-garden planning table); no variety-specific source gives
+  the harvest period of one planting.
 
 ## Sowing & Planting
 - No cultivation calendar or cultivation notes on the product page; ReinSaat
