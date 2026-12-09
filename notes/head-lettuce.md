@@ -173,11 +173,9 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
   discusses "Salat"/lettuce in general, not butterhead specifically; the
   7-day planning value derived from it is kept as a cross-type estimate, not
   re-verified as butterhead-specific in this pass.
-- Open gap, not resolved here: `Eisbergsalat` and `Römersalat` do not yet
-  have their own general crop notes in this repository, even though they are
-  already separate official crop species live. Per "Always Carry General
-  Crop Data", each needs its own researched general crop note before any
-  variety-level or Phase 2 work for those two Kulturen.
+- `Eisbergsalat` and `Römersalat` now have their own general crop notes
+  (`notes/iceberg-lettuce.md`, `notes/romaine-lettuce.md`, 2026-12-09), and
+  loose-leaf and oak-leaf types are covered by `notes/leaf-lettuce.md`.
 
 ## Planning Value Derivations
 - Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
@@ -261,9 +259,8 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
   head weight, not a direct source figure. Splitting head lettuce by head
   type is resolved (2026-10-02): `Eisbergsalat` and `Römersalat` are separate
   Kulturen/species, this note covers butterhead (`Kopfsalat`) only; see
-  "Identity And Mapping Note". Remaining gap: `Eisbergsalat` and `Römersalat`
-  still need their own general crop notes researched from scratch, not
-  derived from this one.
+  "Identity And Mapping Note". `Eisbergsalat`, `Römersalat` and
+  `Pflücksalat` have their own general crop notes since 2026-12-09.
 - Germination and companion planting researched on: 2026-11-26
 - Companion mapping questions: the table names `Kopfsalat` and
   `Pflücksalat` separately; only the `Kopfsalat` row is used here.

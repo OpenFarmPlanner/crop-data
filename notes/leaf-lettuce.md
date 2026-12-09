@@ -1,0 +1,222 @@
+## Short Description
+- `Pflücksalat` (Kultur name; English name Leaf lettuce; also `Schnittsalat`,
+  `Blattsalat`) is `Lactuca sativa var. crispa`, the loose-leaf form of garden
+  lettuce. It covers oak-leaf types (`Eichblattsalat`), lollo types, and
+  cutting or picking lettuces. [Hortipendium - Eichblattsalat
+  Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)
+  files oak-leaf lettuce under `var. crispa`, and [ReinSaat](https://www.reinsaat.at/shop/DE/salate/pfluecksalate_bunte_salate_1/)
+  sells its oak-leaf and cutting lettuces in one group with that botanical
+  name.
+- Harvest forms differ within this crop: oak-leaf and lollo types are cut as a
+  whole loose rosette or head; picking types are harvested leaf by leaf
+  (`cut and come again`); cutting types can be sown densely for baby leaf.
+  See "Identity And Mapping Note".
+- Life cycle: annual, like all garden lettuce.
+- Growth duration: open at general level, because the harvest forms differ
+  (whole rosette, repeated picking, baby leaf). Oak-leaf rosettes of about
+  400 g take about 36-60 days from planting, depending on season (see
+  `Planning Value Derivations`).
+- Harvest duration: open; no source gives the harvest period of one planting
+  for leaf lettuce (decision of 2026-12-08).
+- Propagation duration: about 21 days in summer and up to about 70 days for
+  the first sowings of the year
+  ([Hortipendium - Eichblattsalat Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)).
+- Expected yield: 3.5 kg/m² as a general planning value for green leaf
+  lettuce (see `Planning Value Derivations`).
+
+## Sowing & Planting
+
+### Transplants
+- Description: sow in trays or soil blocks and plant out; the usual method for
+  oak-leaf and lollo rosettes in commercial growing.
+- Sowing: in staggered sets from late winter under glass to late summer.
+  [ReinSaat](https://www.reinsaat.at/shop/DE/salate/pfluecksalate_bunte_salate_1/)
+  charts outdoor sowing or planting of its leaf lettuces from about March to
+  early August (Central European lowland conditions; the supplier is in
+  Lower Austria).
+- Outdoor planting: after about 3 weeks in summer and longer in early spring.
+
+### Direct Sowing
+- Description: picking and cutting types can be sown directly in rows and
+  thinned, or sown densely for baby leaf.
+- Sowing: March to August outdoors, same regional basis as above.
+- Sowing depth: 0-0.5 cm, as for head lettuce (light germinator, see
+  `Germination`). Source conflict: the [Sativa Rheinau - Pflücksalat/Schnittsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html) sheet calls leaf lettuce a
+  dark germinator sown about 1 cm deep.
+- Seed requirement, direct sowing: 0.5-0.8 g/m² (Sativa Rheinau); for
+  transplants, 1 g of seed gives about 500-700 seedlings.
+
+- Spacing: about 30 x 30 cm for rosettes. Hortipendium gives a density of
+  about 10-11 plants/m² for oak-leaf lettuce, which equals roughly
+  30 x 30 cm. Sativa Rheinau gives 25-30 cm between rows and 15-20 cm within
+  the row for picking and cutting lettuce; the closer spacing fits leaf-by-leaf
+  harvest, the wider one whole rosettes.
+
+## Germination
+- Leaf lettuce is the same species as head lettuce (`Lactuca sativa`). The
+  germination values below come from the head-lettuce row of [ProSpecieRara -
+  Angaben zur
+  Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+  and are applied to this crop as the same species; no leaf-lettuce-specific
+  source was found.
+- Optimal germination temperature: 15-18 °C; minimum: 4 °C.
+- Germination time: 7-14 days.
+- Light requirement: light germinator (`Lichtkeimer`).
+- Germination is inhibited above about 18 °C, so summer sowings need cool,
+  shaded conditions.
+- Source conflict: the [Sativa Rheinau - Pflücksalat/Schnittsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html) sheet gives germination at 10-15 °C within
+  4-7 days and calls leaf lettuce a dark germinator (`Dunkelkeimer`) sown
+  about 1 cm deep. The light-germinator entry from ProSpecieRara is kept, as
+  in the head-lettuce note; the conflict is open.
+
+## Site & Plant Health
+- Light: full sun; leaf lettuce is often given partial shade in midsummer to
+  delay bolting, but no source in this note states partial shade as
+  suitable, so only full sun is recorded.
+- Water need: medium, as for head lettuce (same species; [NaturaDB - Grüner
+  Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/)).
+- Soil: humus-rich, evenly moist, well-drained soil.
+- Winter hardiness: not hardy; lettuce tolerates light frost to about -4 °C
+  depending on variety ([Gartenakademie Rheinland-Pfalz -
+  Frostverträglichkeit von Gemüse- und
+  Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)).
+- Pests and diseases: [Hortipendium - Eichblattsalat
+  Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)
+  names downy mildew of lettuce (`Bremia lactucae`) and lettuce aphids,
+  including the currant-lettuce aphid (`Nasonovia ribisnigri`) and the
+  green-striped potato aphid (`Macrosiphum euphorbiae`), as the main targets of
+  variety resistance, and Septoria leaf spot (`Septoria lactucae`) as a
+  seed-borne disease. Prevention: resistant varieties, airy spacing, watering
+  in the morning, and nets against aphid flights where needed. Too much
+  nitrogen raises nitrate content in the leaves.
+
+## Crop Rotation
+- Plant family: Asteraceae
+- Nutrient demand: medium; [BUND Region Hannover - Stark-, Mittel- und
+  Schwachzehrer im Gemüse- und
+  Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+  lists lettuce (`Salat`) as a medium feeder without separating leaf and head
+  types.
+- Rotation break: 3 years between two crops of this family on the same bed.
+  The [Sativa Rheinau - Pflücksalat/Schnittsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html) sheet recommends a break of three to four years, also
+  towards other Asteraceae; the lower bound is used. The [Landwirtschaftskammer
+  Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet also gives 3 years as the minimum break. Sativa names goosefoot
+  (Amaranthaceae) and nightshade crops as good following crops.
+
+## Companion Planting
+Evidence: entries come from the `Pflücksalat` row of the [BUND -
+Mischkultur: Gute und schlechte
+Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+table ("BUND") and from the [Sativa Rheinau - Pflücksalat/Schnittsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html) sheet ("Sativa"). Both are lists of
+gardening experience without reasons or trial data, so the reason is "other"
+throughout and the evidence level is gardening tradition.
+
+Good neighbours:
+- Tomato (`Tomate`): other; BUND and Sativa.
+- Florence fennel (`Knollenfenchel`): other; BUND and Sativa.
+- Bush bean (`Buschbohne`): other; BUND and Sativa (`Bohnen`).
+- Pole bean (`Stangenbohne`): other; Sativa (`Bohnen`).
+- Asparagus (`Spargel`): other; BUND.
+- Black salsify (`Schwarzwurzel`): other; BUND.
+- Rhubarb (`Rhabarber`): other; BUND.
+- Beetroot (`Rote Rübe`, `Rote Bete`): other; BUND.
+- Radish and large radish (`Radieschen`, `Rettich`): other; BUND.
+- Dill: other; BUND.
+- Cucumber (`Schlangengurke`, `Einlegegurke`): other; Sativa (`Gurken`).
+- Leek (`Porree`): other; Sativa.
+- Carrot (`Karotte`): other; Sativa.
+- Onion (`Zwiebel`): other; Sativa.
+
+Bad neighbours:
+- Curly and flat-leaf parsley (`Krause Petersilie`, `Glatte Petersilie`):
+  other; Sativa. The sheet says only `Petersilie`; which parsley crops it
+  means is a mapping question.
+- Stalk celery and celeriac (`Staudensellerie`, `Knollensellerie`): other;
+  Sativa. The sheet says only `Sellerie`. The BUND celery row lists head
+  lettuce, not leaf lettuce, as a good neighbour, so there is no direct
+  conflict for this crop.
+
+Not resolved: `Rüben` (BUND; beets or turnips, ambiguous) and `Kohlgewächse`
+or `Kohlarten` (BUND and Sativa; a broad group, not a species or family). Both
+are left out as open mapping questions.
+
+## Harvest & Use
+- Whole-rosette types (oak-leaf, lollo): cut when the rosette is full, before
+  it elongates and turns bitter.
+- Picking types: take outer leaves repeatedly and leave the heart to regrow;
+  Sativa Rheinau picks every 4-6 days. Cutting types can be cut 1-2 cm above
+  the ground several times without damaging the growing point. This picking
+  rhythm is not a harvest duration.
+- Harvest window (calendar, regional): [ReinSaat](https://www.reinsaat.at/shop/DE/salate/pfluecksalate_bunte_salate_1/)
+  charts harvests of its leaf lettuces from about late April to early
+  September (Central European lowland conditions). This spans successive
+  plantings and is not the harvest duration of one planting.
+- Usual harvest unit: pieces (rosettes) for whole-rosette types, kg for
+  picked or cut leaves.
+
+## Identity And Mapping Note
+- The official crop species library has `Kopfsalat` (butterhead),
+  `Eisbergsalat` (iceberg) and `Römersalat` (romaine) as separate species, and
+  a broad `Salat` species (`Lactuca sativa`) that was judged too general in
+  `docs/crop-species-linking.md`. A `Pflücksalat` species (`Lactuca sativa
+  var. crispa`) does not exist yet; linking needs a species proposal. Open
+  mapping question.
+- Oak-leaf lettuce (`Eichblattsalat`) is kept inside this crop instead of
+  becoming its own crop: it is the same botanical variety (`var. crispa`), and
+  both Hortipendium and ReinSaat group it with leaf lettuces. Its single
+  whole-rosette harvest differs from picking types, so growth duration is
+  given per variety, not at general level.
+- The cutting lettuce `Catalogna` (`Lactuca sativa var. crispa`) belongs here.
+  It must not be confused with the chicory `Catalogna` (`Cichorium intybus`),
+  see `notes/puntarelle.md`.
+
+## Planning Value Derivations
+- Growth duration, oak-leaf rosettes: [Hortipendium - Eichblattsalat
+  Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)
+  gives usual culture durations for heads of about 400 g of about 60 days in
+  spring, 36 days in summer and 58 days in autumn. The mean is about 51 days,
+  rounded to 50 days from planting. The page gives the same figures as the
+  Hortipendium head-lettuce page, so they are typical lettuce culture
+  durations rather than oak-leaf-specific measurements. Used for oak-leaf
+  varieties only; the general crop stays open.
+- Yield: 3.5 kg/m² from the yield level of 350 dt/ha that the
+  [Düngeverordnung (DüV), Anlage 4, Tabelle
+  4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
+  green leaf lettuce (`Salate, Blatt-, grün (Lollo, Eichblatt, Krul)`); red
+  leaf lettuce is listed at 300 dt/ha (3.0 kg/m²). Commercial field values;
+  garden yields are often lower.
+- Cross-check: 10.5 plants/m² × 400 g gives about 4.2 kg/m², close to the DüV
+  level.
+- Thousand kernel weight: about 1 g; ReinSaat lot values for its leaf
+  lettuces range from about 0.9 to 1.2 g.
+- Field/form constraint: whole days for durations.
+
+## Sources
+- [Hortipendium - Eichblattsalat Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)
+- [ReinSaat - Pflücksalate/Bunte Salate](https://www.reinsaat.at/shop/DE/salate/pfluecksalate_bunte_salate_1/)
+- [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+- [NaturaDB - Grüner Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/)
+- [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
+- [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+- [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+- [Sativa Rheinau - Pflücksalat/Schnittsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html)
+- [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: not applicable (this is the general crop note)
+- Sections not yet researched: none; harvest duration is open for lack of a
+  per-planting source.
+- Open source conflicts: light germinator (ProSpecieRara, head-lettuce row)
+  versus dark germinator sown 1 cm deep (Sativa Rheinau leaf-lettuce sheet);
+  germination 15-18 °C in 7-14 days (ProSpecieRara) versus 10-15 °C in 4-7
+  days (Sativa); spacing 30 x 30 cm (Hortipendium density) versus 25-30 x
+  15-20 cm (Sativa).
+- Open mapping questions: no `Pflücksalat` species in the official library
+  yet; general growth duration open because harvest forms differ; BUND
+  neighbours `Rüben` and `Kohlgewächse` not resolved; partner notes of the
+  listed neighbours do not yet name leaf lettuce.
+- Public-readiness: needs review.

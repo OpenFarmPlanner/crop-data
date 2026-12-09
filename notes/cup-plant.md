@@ -1,0 +1,66 @@
+## Short Description
+- `Durchwachsene Silphie` (English name Cup plant; also `Becherpflanze`) is
+  `Silphium perfoliatum`, a perennial of the Asteraceae from the temperate
+  parts of North America ([TFZ Bayern - Die Durchwachsene Silphie, TFZ-Kompakt
+  17](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/tfz_kompakt_17_silphie_a.pdf)).
+- In the first year it forms only a ground rosette; from the second year it
+  grows up to 3 m tall with three to ten square stems per plant. The opposite
+  leaves are joined at the base into small cups. Bright yellow flowers 6-8 cm
+  across appear over a long period, which supports insects and biodiversity.
+- Grown in Germany mainly as a biomass crop for biogas, and by gardeners and
+  beekeepers.
+- Life cycle: perennial; standing time 15-20 years without soil cultivation
+  (TFZ).
+- Growth duration and harvest duration: not used for this perennial.
+
+## Sowing & Planting
+- Establishment: by planting or, now more common, by sowing into a fine,
+  weed-free, well-settled seedbed, sown shallowly to keep contact with soil
+  moisture; also undersown in a cover crop such as maize (TFZ).
+- Seed rate: 2.3-3 kg/ha in field growing; target density 4 plants/m² (TFZ).
+- The crop competes poorly with weeds in the establishment year (TFZ).
+
+## Germination
+- No germination values were extracted in this pass.
+
+## Site & Plant Health
+- Soil and climate: no special demands; develops well under Central European
+  conditions and is relatively winter-hardy. Best on humus-rich soils with
+  good water supply and more than 600 mm annual rainfall; waterlogged sites
+  and sandy soils in dry areas are only partly suitable (TFZ).
+- Winter hardiness: hardy (perennial, relatively winter-hardy according to
+  TFZ; no frost limit given).
+- Pests and diseases: Sclerotinia can transfer from rapeseed, sunflower and
+  bush beans, so these should not precede it (TFZ).
+
+## Crop Rotation
+- Plant family: Asteraceae
+- Nutrient demand: no class found.
+- Rotation break: not applicable in the usual sense for a 15-20-year
+  perennial; avoid rapeseed, sunflower and bush bean as preceding crops
+  (TFZ).
+
+## Harvest & Use
+- Use on a farm or garden: bee and insect forage, ornamental, biomass. The
+  biomass crop is harvested once a year from the second year.
+- Years to first harvest: 1 (the second standing year), from TFZ's
+  description of rosette growth in the first year.
+
+## Identity And Mapping Note
+- No official crop species was found in the October 2026 species snapshot
+  used for this pass; linking probably needs a species proposal.
+- The seed source is not stated in the seed list; not a ReinSaat product.
+
+## Sources
+- [TFZ Bayern - Die Durchwachsene Silphie, TFZ-Kompakt 17](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/tfz_kompakt_17_silphie_a.pdf)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: not applicable (this is the general crop note)
+- Sections not yet researched: germination, spacing in garden use, nutrient
+  demand, companion planting, flowering period in months.
+- Open source conflicts: standing time 15-20 years (TFZ) versus 10-15 years
+  in other extension leaflets found by search; TFZ is used.
+- Open mapping questions: official species missing; how to plan a
+  long-standing perennial bee plant in the planner.
+- Public-readiness: needs review; thin note.
