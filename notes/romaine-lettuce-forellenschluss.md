@@ -28,7 +28,7 @@
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/salate/forellenschluss/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
-  region, so read it as guidance for Central European lowland conditions:
+  region, so read it as guidance for Central European lowland conditions.
   - Sowing or planting outdoors: early February to early May.
 
 ## Harvest & Use

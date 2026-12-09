@@ -26,7 +26,9 @@
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/salate/catalogna/), in half-month
   steps. The supplier is in Lower Austria and the chart names no region, so
-  read it as guidance for Central European lowland conditions:
+  read it as guidance for Central European lowland conditions. ReinSaat shows
+  the identical chart for 4 other varieties of the same group, so it is
+  group-level guidance rather than a variety trait.
   - Sowing or planting outdoors: late March to early August.
 
 ## Harvest & Use

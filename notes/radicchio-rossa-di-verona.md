@@ -1,0 +1,64 @@
+## Short Description
+- `Rossa di Verona` is a radicchio (`Radicchio`) variety, `Cichorium intybus
+  var. foliosum`, matched to the general crop note `notes/radicchio.md`.
+- `Rossa di Verona` is the classic oval radicchio type from Verona. ReinSaat
+  sells two selections under this name, and this note covers both until it is
+  clear which one is meant:
+- [ReinSaat - Rossa di
+  Verona/Pasqualino](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_pasqualino/):
+  a classic, egg-shaped, traditionally small radicchio with high yield
+  potential; early and bolt-resistant with uniform heads; for spring and autumn
+  growing; ready about 60-65 days.
+- [ReinSaat - Rossa di
+  Verona/Romeo](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_romeo/):
+  a classic oval Verona type with uniform, bolt-resistant heads; firmly layered
+  leaves with a thin white midrib and a typical, pleasantly bitter aroma; ready
+  after about 90 days.
+- Seed type: open-pollinated. ReinSaat describes its whole range as
+  open-pollinated (`samenfest`) varieties ([ReinSaat -
+  Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product pages do
+  not repeat this.
+- Growth duration: open at variety level, because the two selections differ:
+  about 60-65 days (Pasqualino) versus about 90 days (Romeo). ReinSaat does not
+  say whether it counts from sowing or planting. The general crop value applies
+  until the selection is known.
+- Harvest duration: open, as for the general crop; no variety-specific source
+  gives the harvest period of one planting (decision of 2026-12-08).
+
+## Sowing & Planting
+- No cultivation calendar or cultivation notes on either product page.
+
+## Harvest & Use
+- Use: raw in salads, braised or grilled.
+
+## Comparison With General Crop Data
+- Thousand kernel weight: 1.40 g for both ReinSaat selections (current seed
+  lots); the general crop note gives 1.4 g.
+- Growth duration: Pasqualino (60-65 days) is shorter and Romeo (90 days) is
+  longer than the general planning value of 85 days.
+- Bolting resistance is a supplier claim for both selections.
+- Values not mentioned above (sowing depth, spacing, germination, yield,
+  propagation duration, site and plant health) have no variety-specific source;
+  the general crop values are intentionally reused, and no contradicting
+  variety-specific source was found.
+- Plant family, nutrient demand, rotation break and good and bad neighbours
+  come from the general crop note only.
+
+## Sources
+- [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
+- [ReinSaat - Rossa di Verona/Pasqualino](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_pasqualino/)
+- [ReinSaat - Rossa di Verona/Romeo](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_romeo/)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: yes (`radicchio.md`)
+- Verified from the variety source: descriptions, maturity figures and thousand
+  kernel weight of both ReinSaat selections.
+- Reused from the general crop: growth duration, spacing, sowing depth,
+  germination, yield and site values.
+- Open source conflicts: none found.
+- Open mapping questions: identity question: which ReinSaat selection
+  (Pasqualino or Romeo) is meant. Split this note into two variety notes once
+  that is known.
+- Public-readiness: needs review; most planning values are reused from the
+  general crop.

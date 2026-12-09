@@ -23,7 +23,7 @@
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/salate/lucinde/), in half-month
   steps. The supplier is in Lower Austria and the chart names no region, so
-  read it as guidance for Central European lowland conditions:
+  read it as guidance for Central European lowland conditions.
   - Sowing or planting outdoors: late March to late August.
 - ReinSaat's cultivation notes on the product page (shared with other varieties
   of the same group, so general guidance rather than a variety trait): sow 3-8

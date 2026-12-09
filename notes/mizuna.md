@@ -1,0 +1,98 @@
+## Short Description
+- `Mizuna` (English name Mizuna, Japanese mustard greens) is a leafy form of
+  `Brassica rapa` (`subsp. nipposinica`, also given as `var. japonica`).
+  [ReinSaat - Mizuna](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mizuna/)
+  uses `Brassica rapa var. japonica`.
+- ReinSaat describes a very bolt-resistant, fast-growing Asian green that
+  forms dense rosettes of green, deeply pinnate leaves on long, aromatic
+  stalks. It can be harvested at any stage from microgreens to the whole
+  rosette, is very frost-hardy and heat-tolerant, and suits open-field
+  growing and catch crops in an unheated greenhouse.
+- Life cycle: annual.
+- Growth duration: open as one value. ReinSaat's group notes for its Asian
+  leaf vegetables give a first cut after 2-3 weeks in the main season and
+  after 8-9 weeks in winter (see `Planning Value Derivations`).
+- Harvest duration: open; no source gives the harvest period of one planting
+  (decision of 2026-12-08).
+
+## Sowing & Planting
+ReinSaat gives the same cultivation notes and calendar for all its Asian leaf
+vegetables (mizuna, mibuna, pak choi, mustard greens and others), so the
+values below are group-level guidance, not mizuna-specific. Region: Central
+European lowland conditions; the supplier is in Lower Austria.
+
+### Direct Sowing
+- Sowing: outdoors February to April under fleece or in an unheated house,
+  and July to September; the chart shows outdoor sowing or planting from
+  early March to early September.
+- Spacing: broadcast, or 15 x 5 cm for baby leaf.
+- Seed requirement: 80-100 g per 100 m² for bunched produce, 150-180 g per
+  100 m² for cut produce (0.8-1.0 and 1.5-1.8 g/m²).
+
+### Transplants
+- Sowing: July to January for successive crops in a frost-free greenhouse;
+  planting 3-4 weeks after sowing.
+- Spacing: 30 x 15-30 cm.
+
+- Sowing depth: 1-2 cm.
+
+## Germination
+- Germination temperature: 15-20 °C (ReinSaat group notes).
+- Germination time and light requirement: no source found.
+- Thousand kernel weight: 2-3 g in ReinSaat's group notes; 1.82 g for its
+  current mizuna seed lot.
+
+## Site & Plant Health
+- Winter hardiness: hardy with protection; ReinSaat calls mizuna very
+  frost-hardy and grows it through winter in an unheated greenhouse (no
+  frost limit given).
+- Light, water need and soil: no source found in this pass.
+- Pests and diseases: as a crucifer, mizuna is attacked by flea beetles and
+  hosts clubroot; see `notes/pak-choi.md` for the crucifer guidance used in
+  this repository. Not researched separately.
+
+## Crop Rotation
+- Plant family: Brassicaceae
+- Nutrient demand: open; no source found.
+- Rotation break: 4 years between two crops of this family on the same bed,
+  as for the other crucifer notes (see `notes/pak-choi.md` for the source
+  wording of the [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
+  Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+  sheet and its conflict).
+
+## Harvest & Use
+- Harvest as microgreens, baby leaf, cut leaves or whole rosettes (ReinSaat).
+- Harvest window (calendar, regional): ReinSaat charts harvests from early
+  March to late November for the whole Asian-greens group. This spans
+  successive sowings and is not the harvest duration of one planting.
+- Usual harvest unit: kg (cut leaves) or bunches.
+- Use: raw in salads and salad mixes, briefly cooked or stir-fried.
+
+## Identity And Mapping Note
+- Official crop species: `Mizuna` (`Brassica rapa subsp. nipposinica`).
+  Mibuna is a separate species record of the same subspecies; see
+  `notes/mibuna.md`.
+- ReinSaat sells it under the type name `Mizuna` without a variety name, so
+  its data is kept in this general note and no variety note is created.
+  Coloured selections such as `Pink Mizuna` or `Purple Mizuna` would be
+  variety notes.
+
+## Planning Value Derivations
+- Growth duration: left open as one value. ReinSaat's group notes give a
+  harvest after 2-3 weeks (baby leaf in the main season) and after 8-9 weeks
+  in winter; whole rosettes take longer. A single value would be falsely
+  precise across these harvest forms.
+
+## Sources
+- [ReinSaat - Mizuna](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mizuna/)
+- [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
+
+## Research Status
+- Researched on: 2026-12-09
+- General crop note exists: not applicable (this is the general crop note)
+- Sections not yet researched: germination time and light requirement,
+  light, water need, nutrient demand, pests and diseases, companion planting,
+  yield. Cultivation values are ReinSaat group guidance only.
+- Open source conflicts: none found.
+- Open mapping questions: growth duration differs by harvest form.
+- Public-readiness: needs review.

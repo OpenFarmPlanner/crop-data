@@ -24,7 +24,7 @@
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/salate/little_gem/), in half-month
   steps. The supplier is in Lower Austria and the chart names no region, so
-  read it as guidance for Central European lowland conditions:
+  read it as guidance for Central European lowland conditions.
   - Sowing or planting outdoors: early February to early August.
 
 ## Harvest & Use

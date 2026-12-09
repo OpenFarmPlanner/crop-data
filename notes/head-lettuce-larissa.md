@@ -25,7 +25,7 @@
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/salate/larissa/), in half-month
   steps. The supplier is in Lower Austria and the chart names no region, so
-  read it as guidance for Central European lowland conditions:
+  read it as guidance for Central European lowland conditions.
   - Pre-cultivation (sowing in trays or pots): early January to early February;
     late August to late September; late December.
   - Sowing or planting in the greenhouse: late January to early March; early
