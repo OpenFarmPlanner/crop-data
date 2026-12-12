@@ -30,7 +30,7 @@
 - Spacing: rows mostly 25 cm apart; commercial direct sowings aim at about
   250 plants per running metre, about 1,000 plants/m² (Hortipendium).
 
-- Sowing depth: no figure extracted in this pass.
+- Surface-sown seeds gave the most seedlings in a study of Australian wild-rocket populations. Fewer than 10% emerged when buried 0.5–2 cm. This result favours a shallow sowing. [Kleemann and colleagues – seed germination of perennial wall rocket](https://agris.fao.org/search/en/records/671222d77f591113e2a460eb)
 
 ## Germination
 - Germination temperature: 5-30 °C, optimal 18-22 °C ([Hortipendium - Rucola
@@ -105,6 +105,7 @@
 - Field/form constraint: whole days.
 
 ## Sources
+- [Kleemann and colleagues – seed germination of perennial wall rocket](https://agris.fao.org/search/en/records/671222d77f591113e2a460eb)
 - [ReinSaat - Rucola selvatica](https://www.reinsaat.at/shop/DE/salate/rucola_selvatica/)
 - [Hortipendium - Rucola im Hausgarten](https://www.hortipendium.de/Rucola_im_Hausgarten)
 - [Hortipendium - Rucola Erwerbsanbau](https://www.hortipendium.de/Rucola_Erwerbsanbau)
@@ -113,9 +114,10 @@
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Sowing depth and emergence checked in a species-specific trial (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: sowing depth, germination time and light
+- Sections not yet researched: germination time for commercial seed and light
   requirement, light and water need, companion planting.
 - Open source conflicts: harvest period of one sowing 14 days (home garden)
   versus often only a few days (commercial, because of bolting); the

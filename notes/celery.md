@@ -107,6 +107,7 @@ sheet calls celery unsuitable next to head lettuce. The pair between head
 lettuce and this crop stays out until the conflict is resolved.
 
 ## Harvest & Use
+- Inspect the outer leaf stalks (petioles) as the bunch approaches market size. White, dry, spongy tissue inside a stalk is pith breakdown and signals loss of crispness. Water stress and the onset of bolting can contribute. [UC Davis Postharvest Research and Extension Center – celery](https://postharvest.ucdavis.edu/produce-facts-sheets/celery)
 - Usual harvest unit: pieces (whole plants). [Hortipendium - Stangensellerie
   Erwerbsanbau](https://www.hortipendium.de/Stangensellerie_Erwerbsanbau) says
   celery is usually sold as the whole plant without roots and outer leaves,
@@ -170,6 +171,7 @@ lettuce and this crop stays out until the conflict is resolved.
   conflict is documented there.
 
 ## Sources
+- [UC Davis Postharvest Research and Extension Center – celery](https://postharvest.ucdavis.edu/produce-facts-sheets/celery)
 - [NaturaDB - Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
@@ -185,6 +187,7 @@ lettuce and this crop stays out until the conflict is resolved.
 - [Statistisches Bundesamt - Anbau und Erntemenge von Gemüse](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Obst-Gemuese-Gartenbau/Tabellen/betriebe-anbau-erntemenge-gemuese.html)
 
 ## Research Status
+- Stalk quality at harvest checked (2026-12-12).
 - Researched on: 2026-09-21
 - Calendar values researched on: 2026-09-21
 - General crop note exists: not applicable (this is the general crop note)

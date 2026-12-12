@@ -1,6 +1,7 @@
 ## Short Description
 - `Prunkwinde` (English name Morning glory) is `Ipomoea purpurea`, family
-  Convolvulaceae. Data come from [ReinSaat - Prachtwinde, Star of
+  Convolvulaceae. The supplier description is
+  from [ReinSaat - Prachtwinde, Star of
   Yelta](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_star_of_yelta/)
   and [ReinSaat - Prachtwinde Carnevale di
   Venezia](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_carnevale_di_venezia/).
@@ -24,11 +25,15 @@
 - Spacing and sowing depth: no figure found in this pass.
 
 ## Germination
+- Nick the hard seed coat and soak the seed in water overnight before sowing.
+  [University of Illinois Extension – common morning glory](https://web.extension.illinois.edu/hortanswers/PlantDetail.cfm?PlantID=529&PlantTypeID=5).
 - Thousand kernel weight: 32.17 g (Prachtwinde, Star of Yelta); 20.3 g
   (Prachtwinde Carnevale di Venezia), ReinSaat's current seed lots.
 
 ## Site & Plant Health
-- Pests and diseases: not researched in this pass.
+- Choose full sun and moist, freely draining soil. Give the twining stems
+  a trellis or other support. Watch the foliage for aphids, spider mites
+  and powdery mildew. [NC State Extension – Ipomoea purpurea](https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/).
 
 ## Crop Rotation
 - Plant family: Convolvulaceae. This family is not yet in the planner's
@@ -51,13 +56,15 @@
 ## Sources
 - [ReinSaat - Prachtwinde, Star of Yelta](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_star_of_yelta/)
 - [ReinSaat - Prachtwinde Carnevale di Venezia](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_carnevale_di_venezia/)
+- [University of Illinois Extension – common morning glory](https://web.extension.illinois.edu/hortanswers/PlantDetail.cfm?PlantID=529&PlantTypeID=5)
+- [NC State Extension – Ipomoea purpurea](https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Seed pretreatment, support and recognised plant-health problems are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, sowing depth, germination temperature and time, nutrient demand,
+  rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: which variety is meant; family Convolvulaceae missing
   from the planner list.

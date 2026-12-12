@@ -1,7 +1,7 @@
 ## Short Description
-- `Wucherblume` (English name Tricolour daisy, painted daisy) is `Glebionis
-  carinata (syn. Chrysanthemum carinatum)`, family Asteraceae. Data come from
-  [ReinSaat - Wucherblume „Frohe
+- `Wucherblume` (English name Tricolour daisy, painted daisy) is *Ismelia
+  carinata*, family Asteraceae. The supplier description is
+  from [ReinSaat - Wucherblume „Frohe
   Mischung“](https://www.reinsaat.at/shop/DE/blumen_1/wucherblume_frohe_mischung/).
 - A fast-growing cut flower 30-50 cm tall for colourful bunches in white, pink
   and red (ReinSaat `Frohe Mischung`). Flowers May to September.
@@ -26,6 +26,8 @@
   current seed lots.
 
 ## Site & Plant Health
+- Grow in full sun with freely draining soil of moderate fertility.
+  [Royal Horticultural Society – tricoloured chrysanthemum](https://www.rhs.org.uk/plants/130396/chrysanthemum-carinatum/details).
 - Pests and diseases: not researched in this pass.
 
 ## Crop Rotation
@@ -42,20 +44,24 @@
 - No official crop species was found in the October 2026 species snapshot used
   for this pass; linking probably needs a species proposal. Open mapping
   question.
-- ReinSaat uses `Chrysanthemum carinatum`; the current name is `Glebionis
-  carinata` (also `Ismelia carinata`). `Wucherblume` is also used for corn
+- Kew accepts *Ismelia carinata* and lists both *Glebionis carinata* and
+  the supplier's *Chrysanthemum carinatum* as synonyms. [Royal Botanic Gardens, Kew – Ismelia carinata](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A226246-1).
+- `Wucherblume` is also used for corn
   marigold (`Glebionis segetum`) and ox-eye daisy (`Leucanthemum`); the seed
   list names no species.
 
 ## Sources
 - [ReinSaat - Wucherblume „Frohe Mischung“](https://www.reinsaat.at/shop/DE/blumen_1/wucherblume_frohe_mischung/)
+- [Royal Botanic Gardens, Kew – Ismelia carinata](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A226246-1)
+- [Royal Horticultural Society – tricoloured chrysanthemum](https://www.rhs.org.uk/plants/130396/chrysanthemum-carinatum/details)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- The accepted name and its synonyms are verified against Kew.
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: spacing, sowing depth, germination temperature
   and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+  companion planting.
 - Open source conflicts: none found.
 - Open mapping questions: `Wucherblume` is ambiguous; ReinSaat's product is
   used as the reference.

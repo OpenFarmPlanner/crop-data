@@ -54,6 +54,7 @@
   a bed; no longer crop-specific break was found.
 
 ## Harvest & Use
+- For the fullest leaf flavour, cut shoots before the flower buds open, then strip the leaves for fresh use or drying. [Royal Horticultural Society – growing marjoram](https://www.rhs.org.uk/herbs/marjoram/grow-your-own)
 - Harvest duration: open. No source gives how long one planting can be
   harvested before quality drops; the calendar harvest season from seed
   catalogues is not converted into days (decision of 2026-12-08).
@@ -75,12 +76,14 @@
   catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
+- [Royal Horticultural Society – growing marjoram](https://www.rhs.org.uk/herbs/marjoram/grow-your-own)
 - [Hortipendium - Majoran (Erwerbsanbau)](https://www.hortipendium.de/Majoran_Erwerbsanbau)
 - [Kiepenkerl - Majoran](https://www.kiepenkerl.de/kulturanleitungen/majoran/)
 - [NaturaDB - Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/)
 - [Hortipendium - Majoran](https://www.hortipendium.de/Majoran)
 
 ## Research Status
+- Harvest cue checked for the leaf crop (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Growth duration: not yet researched.

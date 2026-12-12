@@ -143,7 +143,8 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
   Erwerbsanbau](https://www.hortipendium.de/Kopfsalat_Erwerbsanbau) gives
   culture durations for heads of about 400 g and says quality-minded growers
   wait until heads reach 400 g.
-- Cut heads once firm; a self-sown/self-thinned stand can be ready in about
+- Butterhead cultivars form soft, loosely filled heads. The inner leaves blanch naturally. If a flowering stalk starts to elongate in the centre, harvest promptly. [University of Illinois Extension – lettuce](https://extension.illinois.edu/gardening/lettuce)
+- Harvest timing: a self-sown/self-thinned stand can be ready in about
   8 weeks under favourable conditions, but this varies by season and type.
 
 ## Notes
@@ -225,6 +226,7 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+- [University of Illinois Extension – lettuce](https://extension.illinois.edu/gardening/lettuce)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
@@ -244,6 +246,7 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- Harvest cues checked for butterhead lettuce (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Calendar values re-verified on: 2026-09-21 (harvest duration 7 days kept after a second search round; only a 3-4 day commercial figure and qualitative "few days" statements exist; season dependence documented)

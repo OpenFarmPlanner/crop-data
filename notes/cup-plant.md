@@ -21,7 +21,7 @@
 - The crop competes poorly with weeds in the establishment year (TFZ).
 
 ## Germination
-- No germination values were extracted in this pass.
+- For seed to be sown in spring, [Prairie Moon Nursery – cup plant](https://www.prairiemoon.com/silphium-perfoliatum-cup-plant) recommends 60 days of cold, moist stratification. This is a pretreatment period. Time from sowing to emergence and the treatment temperature remain open.
 
 ## Site & Plant Health
 - Soil and climate: no special demands; develops well under Central European
@@ -52,12 +52,14 @@
 - The seed source is not stated in the seed list; not a ReinSaat product.
 
 ## Sources
+- [Prairie Moon Nursery – cup plant](https://www.prairiemoon.com/silphium-perfoliatum-cup-plant)
 - [TFZ Bayern - Die Durchwachsene Silphie, TFZ-Kompakt 17](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/tfz_kompakt_17_silphie_a.pdf)
 
 ## Research Status
+- Cold pretreatment checked for untreated seed (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: germination, spacing in garden use, nutrient
+- Sections not yet researched: germination time and temperature, spacing in garden use, nutrient
   demand, companion planting, flowering period in months.
 - Open source conflicts: standing time 15-20 years (TFZ) versus 10-15 years
   in other extension leaflets found by search; TFZ is used.

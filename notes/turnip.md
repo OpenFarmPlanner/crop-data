@@ -33,8 +33,9 @@
 - Seed requirement: 40-50 g per 100 m² (ReinSaat).
 
 ## Germination
-- No germination temperature or time found for turnips in this pass; the
-  fields stay open.
+- For turnips, [Utah State University Extension – Growing rutabagas and turnips](https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden) gives an optimum of
+  60–85 °F (about 16–29 °C) and 7–10 days from sowing to emergence. A
+  soil temperature of 40 °F (about 4 °C) is its threshold for sowing.
 - Thousand kernel weight: 1.5-2.2 g (ReinSaat group notes).
 
 ## Site & Plant Health
@@ -115,6 +116,7 @@ question. No bad neighbours are named.
 - Field/form constraint: whole days.
 
 ## Sources
+- [Utah State University Extension – Growing rutabagas and turnips](https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden)
 - [Hortipendium - Speiserüben im Hausgarten](https://www.hortipendium.de/Speiser%C3%BCben_im_Hausgarten)
 - [ReinSaat - Blanc globe à collet violet](https://www.reinsaat.at/shop/DE/kohlgewaechse/blanc_globe_collet_violet/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
@@ -122,9 +124,10 @@ question. No bad neighbours are named.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified soil temperature for germination and the time to seedling emergence (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: germination, water need class, winter
+- Sections not yet researched: seed light requirement, water need class, winter
   hardiness for autumn turnips.
 - Open source conflicts: growth duration 70-85 days (Hortipendium) versus
   56-70 days (ReinSaat group notes); yield value includes leaves.

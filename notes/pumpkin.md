@@ -119,6 +119,9 @@ Bad neighbours:
 - Zucchini (`Zucchetti`): other; Sativa Rheinau pumpkin sheet.
 
 ## Harvest & Use
+- Early flowers are usually male. Female flowers appear later and carry a
+  swelling beneath the petals. Bees move pollen between flowers. Cool,
+  rainy weather during flowering can reduce fruit set. [University of Minnesota Extension – Growing pumpkins and winter squash in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pumpkins-and-winter-squash)
 - Harvest from late summer into autumn once fruits are fully ripe (skin
   hardened, stem corked); most types store well after full ripening and
   curing.
@@ -190,6 +193,7 @@ Bad neighbours:
   catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
+- [University of Minnesota Extension – Growing pumpkins and winter squash in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pumpkins-and-winter-squash)
 - [NaturaDB - Riesenkürbis](https://www.naturadb.de/pflanzen/cucurbita-maxima/)
 - [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -204,6 +208,7 @@ Bad neighbours:
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)
 
 ## Research Status
+- Verified flower sequence and pollination in fruiting pumpkin plants (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22

@@ -29,7 +29,8 @@
 - Young plants should never be exposed to less than about 10 °C.
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
-  (row `Aubergine`).
+  (row `Aubergine`). [Sativa Rheinau – Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
+  gives a narrower reference of 8–12 days at 20–25 °C.
 - Light requirement: dark germinator (`Dunkelkeimer`), sown about 0.5 cm deep
   ([Sativa Rheinau -
   Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)).
@@ -58,14 +59,15 @@
   The [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet gives 3 years as the minimum break before the same species returns to
-  a bed; no longer crop-specific break was found.
+  a bed. [Sativa Rheinau – Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html) recommends a four-year break before growing eggplant again.
 
 ## Companion Planting
 Evidence: the [Sativa Rheinau -
 Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
-sheet gives no neighbours for eggplant itself. The entries below come from
-other Sativa Rheinau sheets that name eggplant (gardening guidance without
-reasons), so they are one-sided and the reason is "other".
+sheet advises against planting eggplant alongside other nightshades, naming
+potato, pepper and tomato. Its other crop sheets supply the positive pairings
+below. These are gardening recommendations without an accompanying trial
+or mechanism.
 
 Good neighbours:
 - Brussels sprouts (`Rosenkohl`): other; Brussels sprouts sheet only.
@@ -74,37 +76,29 @@ Good neighbours:
   added 2026-12-03).
 
 Bad neighbours:
-- Sweet pepper, chili and Pfefferoni (`Paprika und Peperoni`): other; pepper
-  sheet only.
-- Potato (`Kartoffel`): other; Sativa Rheinau potato sheet only (partner side
-  added 2026-12-03).
+- Sweet pepper, chili and Pfefferoni (`Paprika und Peperoni`): other,
+  listed in the eggplant and pepper guides.
+- Potato (`Kartoffel`): other, listed in the eggplant and potato guides.
 
 ## Harvest & Use
 - Harvest duration: open. No source gives how long one planting can be
   harvested before quality drops; the calendar harvest season from seed
   catalogues is not converted into days (decision of 2026-12-08).
-- Pick fruit while the skin is still glossy, over a long summer-to-autumn
-  window under good conditions.
-
-## Comparison With General Crop Data
-- The live general record already carries growth duration 75 days, harvest
-  window 75 days, propagation 70 days, and yield about 4.0 kg/m² (`per_sqm`).
-  Only the thousand kernel weight was missing.
-- Thousand kernel weight: 4.3 g, consistent with the live variety record
-  `Luiza` (4.33 g) and with general seed-count data.
+- Cut glossy fruit from the plant with shears or a sharp knife. Dull skin
+  and brown seeds indicate overripeness. Leaving mature fruit on the plant
+  reduces subsequent production. [University of Maryland Extension – Growing eggplant](https://extension.umd.edu/resource/growing-eggplant-home-garden)
 
 ## Planning Value Derivations
-
-- Harvest duration review (2026-12-03): Repeated picking of one planting from
-  first fruit (late July or August outdoors) until cold nights stop ripening.
-  75 days, as already used in the variety note; inferred.
-- Thousand kernel weight: 4.3 g as a planning value. Eggplant seed is about
-  250-350 seeds per gram, i.e. roughly 2.9-4 g per thousand
-  ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart));
-  the project's own `Luiza` record measures 4.33 g, so 4.3 g is used for the
-  general crop.
+- The general thousand-seed planning weight is 4.3 g. As an independent
+  reference, [Osborne Seed – Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart) lists
+  approximately 6,250 eggplant seeds per ounce. Using 28.35 g per ounce,
+  that is about 220 seeds/g or 4.54 g per thousand. The chart gives an
+  approximate crop count. [Sativa Rheinau – Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
+  gives a broader range of 4–7 g per thousand seeds. Use the actual lot
+  weight where available.
 
 ## Sources
+- [University of Maryland Extension – Growing eggplant](https://extension.umd.edu/resource/growing-eggplant-home-garden)
 - [Sativa Rheinau - Kartoffel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kartoffel.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Sativa Rheinau - Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
@@ -113,10 +107,14 @@ Bad neighbours:
 - [Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)
 
 ## Research Status
+- Checked harvest maturity and converted the supplier’s seed count from ounces (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
-- Open source conflicts: none.
-- Open mapping questions: none outstanding for the structured fields.
+- Open source differences: germination ranges vary by reference. The
+  general rotation sheet gives a three-year minimum break, while the
+  eggplant guide recommends four years.
+- Open mapping question: the eggplant guide groups all tomatoes together.
+  It provides no evidence specific to the separate tomato market types.
 - Harvest duration reviewed on 2026-12-03 (added: 75 days; see
   `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
@@ -127,5 +125,4 @@ Bad neighbours:
 - Life cycle added on 2026-12-03.
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated
   or read off a calendar season, not taken from a source for one planting.
-- Public-readiness: seed weight added; the rest of the record was already
-  complete.
+- Public-readiness: the general seed weight is approximate.

@@ -107,8 +107,10 @@ Bad neighbours:
   retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
-- Pick pods young and tender, repeatedly over a few weeks; regular picking
-  keeps the plant producing.
+- Pick fresh snap beans before the developing seeds form visible bulges.
+  Beyond that stage the pod becomes fibrous and less juicy. Filet beans are
+  picked especially slender. A bush planting sets much of its crop together,
+  but regular picking can prolong production. [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 
 ## Comparison With General Crop Data
 - The earlier live general record carried growth duration 49 days, harvest
@@ -177,6 +179,7 @@ Bad neighbours:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Sativa Rheinau - Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschbohne.html)
@@ -193,6 +196,7 @@ Bad neighbours:
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- Verified how pod development changes the picking stage for fresh beans (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Calendar values re-verified on: 2026-09-21 (growth 49 to 56 days, harvest

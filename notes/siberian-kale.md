@@ -47,14 +47,13 @@
 - Site: sun to partial shade; moist, nutrient-rich, well-drained soil. High
   nutrient demand. Net cover against cabbage fly and caterpillars is useful.
 
+## Germination
+- Optimal germination temperature: 55–75 °F (about 13–24 °C) for Russian and Siberian leaf kales. [Seed Ambassadors Project – Russian and Siberian kale](https://www.seedambassadors.org/all-about-russian-siberian-kale-napus-kale/)
+- The grower lists two emergence ranges without specifying their test conditions. A single germination time remains open.
+
 ## Site & Plant Health
-- Light: full sun, partial shade (from the site description elsewhere in this
-  note).
-- Water need: medium, from [NaturaDB -
-  Raps](https://www.naturadb.de/pflanzen/brassica-napus/) (`frisch`). That
-  page covers the species `Brassica napus` as oilseed rape, not Schnittkohl
-  specifically; the class is used because no Schnittkohl-specific source gives
-  one.
+- Light: full sun or partial shade. Full sun is preferred.
+- Water need: medium. Keep the soil moist and avoid prolonged saturation or severe wilting. The grower rates water demand as moderate for Russian and Siberian leaf kales. [Seed Ambassadors Project – Russian and Siberian kale](https://www.seedambassadors.org/all-about-russian-siberian-kale-napus-kale/)
 - Winter hardiness: open, depends on the variety. Smaller plants from later
   sowings overwinter better under mulch (see above). The [VEN - Steckrübe,
   Gemüse des Jahres 2017/2018
@@ -109,9 +108,7 @@
   developed-leaf range, documented as inferred, not a direct source value.
   Baby-leaf (about 30 days) and overwintered crops deviate strongly; the
   OpenFarmPlanner publish form nonetheless requires one mandatory value.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- Harvest duration: open. The [Seed Ambassadors Project – Russian and Siberian kale](https://www.seedambassadors.org/all-about-russian-siberian-kale-napus-kale/) gives a weather-dependent picking period of at least 17 weeks without specifying the planting or crop cycle. It does not establish a general duration for one planting.
 - Yield: 1.5 kg/m² as a conservative planning value. This is borrowed from the
   curly-kale figures at
   [Open Organic Farm](https://openorganic.farm/plants/30) (organic average about
@@ -122,6 +119,7 @@
   lighter at about 2.86 g.
 
 ## Sources
+- [Seed Ambassadors Project – Russian and Siberian kale](https://www.seedambassadors.org/all-about-russian-siberian-kale-napus-kale/)
 - [NaturaDB - Raps](https://www.naturadb.de/pflanzen/brassica-napus/)
 - [VEN - Steckrübe, Gemüse des Jahres 2017/2018 (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
 - [ReinSaat - Grünkohl/Schnittkohl category](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/)
@@ -132,6 +130,7 @@
 - [Open Organic Farm - Grünkohl](https://openorganic.farm/plants/30)
 
 ## Research Status
+- 2026-12-12: Verified the germination temperature, moderate water demand and suitable light exposure directly for leaf-harvested Brassica napus.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: growth duration varies strongly by harvest form
@@ -148,8 +147,7 @@
   `docs/harvest-duration-audit.md`).
 - Companion planting: no source covers this crop yet; the BUND and DLR
   neighbour tables have no row for it.
-- Germination: open; no traceable source with germination temperature or time
-  was found in this pass (the ProSpecieRara table has no row for this crop).
+- Germination time remains open. The ProSpecieRara table has no row for this crop.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

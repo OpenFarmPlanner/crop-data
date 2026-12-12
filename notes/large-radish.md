@@ -100,6 +100,10 @@ Bad neighbours:
 - Cucumber (`Gurke`): other; both rows.
 
 ## Harvest & Use
+- On long daikon types, the shoulder often protrudes above soil level,
+  making the diameter easy to check. Loosen the soil beneath the root with
+  a fork or spade before lifting to avoid breaking it. Remove the tops
+  after harvest. [University of Minnesota Extension – Growing radishes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes)
 - Usual harvest unit: pieces. [Hortipendium - Rettich
   Erwerbsanbau](https://www.hortipendium.de/Rettich_Erwerbsanbau) says washed
   radishes are sold either with leaves as bunched radish or without leaves as
@@ -139,6 +143,7 @@ Bad neighbours:
   for every sowing date of normal radish types.
 
 ## Sources
+- [University of Minnesota Extension – Growing radishes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
 - [Sativa Rheinau - Radies und Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)
@@ -149,6 +154,7 @@ Bad neighbours:
 - [Hortipendium - Rettich Erwerbsanbau](https://www.hortipendium.de/Rettich_Erwerbsanbau)
 
 ## Research Status
+- Verified how to gauge and lift long daikon roots (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Open mapping question: summer and winter radish types are covered by one

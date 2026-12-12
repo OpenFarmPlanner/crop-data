@@ -110,6 +110,12 @@ Bad neighbours:
 - Tomato: other.
 - Potato (`Kartoffel`): other.
 
+## Harvest & Use
+- Pick at the full size and colour appropriate to the cultivar and use.
+  Jalapeños can be picked green and Hungarian wax peppers yellow. Further
+  ripening produces the cultivar’s mature colour. Clip the stem on types
+  whose fruit does not separate readily. [University of Minnesota Extension – Growing peppers](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers)
+
 ## Planning Value Derivations
 - Thousand kernel weight: 7 g, the midpoint of the 6-8 g thousand kernel mass
   (125-166 seeds per gram) given by [Hortipendium - Chili
@@ -124,6 +130,7 @@ Bad neighbours:
   open.
 
 ## Sources
+- [University of Minnesota Extension – Growing peppers](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers)
 - [Hortipendium - Chili (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau)
 - [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
@@ -135,6 +142,7 @@ Bad neighbours:
 - [Wikipedia - Liste der Paprika- und Chilisorten](https://de.wikipedia.org/wiki/Liste_der_Paprika-_und_Chilisorten)
 
 ## Research Status
+- Verified the harvest stage for green and coloured peppers (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: none botanical; the naming is regional.

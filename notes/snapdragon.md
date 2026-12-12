@@ -1,6 +1,7 @@
 ## Short Description
 - `Löwenmäulchen` (English name Snapdragon) is `Antirrhinum majus`, family
-  Plantaginaceae. Data come from [ReinSaat -
+  Plantaginaceae. The supplier description is
+  from [ReinSaat -
   Löwenmäulchen](https://www.reinsaat.at/shop/DE/blumen_1/loewenmaeulchen/).
 - A popular, low cottage-garden flower about 30 cm tall with an intense play of
   white, yellow, orange, pink and violet from June to October. Suited to
@@ -17,10 +18,11 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to late April.
   - Planting outdoors: late May to early June.
-- Spacing and sowing depth: no figure found in this pass.
+- Spacing remains open. Press the seed onto the surface (see Germination).
 
 ## Germination
-- Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
+- Surface sow and press the seed onto the medium so it receives light.
+  At 70 °F (about 21 °C) air temperature, emergence takes 7–14 days. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
 - Thousand kernel weight: 0.12 g (Löwenmäulchen), ReinSaat's current seed lots.
 
 ## Site & Plant Health
@@ -32,6 +34,8 @@
 - Nutrient demand and rotation break: no source found.
 
 ## Harvest & Use
+- For cut stems, harvest when the florets on the lower third to half of the
+  spike have opened. [Mississippi State University Extension – cut snapdragons](https://extension.msstate.edu/sites/default/files/publications/P3301_web.pdf#page=3).
 - Flowering period (calendar, regional): late June to late October in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -44,13 +48,15 @@
 
 ## Sources
 - [ReinSaat - Löwenmäulchen](https://www.reinsaat.at/shop/DE/blumen_1/loewenmaeulchen/)
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+- [Mississippi State University Extension – cut snapdragons](https://extension.msstate.edu/sites/default/files/publications/P3301_web.pdf#page=3)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- The sowing method and cut-stage criterion are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Plant spacing, water need, pests and diseases, nutrient demand, rotation
+  break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

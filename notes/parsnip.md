@@ -70,6 +70,10 @@ Bad neighbours:
 - none listed
 
 ## Harvest & Use
+- Where overwintering is feasible, cold soil sweetens the roots. Lift
+  remaining roots before spring growth sends up a flower stalk and flavour
+  declines. Loosen the soil alongside long roots with a fork to avoid
+  snapping them. [University of Minnesota Extension – Growing carrots and parsnips](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips)
 - Harvest duration: 130 days per planting. [Hortipendium - Pastinaken im
   Hausgarten](https://www.hortipendium.de/Pastinaken_im_Hausgarten): the
   planning table by J. Schlaghecken (DLR Rheinpfalz) gives harvest from mid
@@ -108,6 +112,7 @@ Bad neighbours:
   about 20 October to the end of February this is about 130 days.
 
 ## Sources
+- [University of Minnesota Extension – Growing carrots and parsnips](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Pastinake (Erwerbsanbau)](https://www.hortipendium.de/Pastinake_Erwerbsanbau)
 - [Sativa Rheinau - Pastinaken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pastinaken.html)
@@ -118,6 +123,7 @@ Bad neighbours:
 - [Hortipendium - Pastinake](https://www.hortipendium.de/Pastinake)
 
 ## Research Status
+- Verified the end of the overwintered harvest and how to lift long roots (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,

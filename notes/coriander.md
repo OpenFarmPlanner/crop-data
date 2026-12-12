@@ -89,6 +89,7 @@ Bad neighbours:
   closely planted umbellifers.
 
 ## Harvest & Use
+- For coriander seed, allow the plants to flower. Cut the umbels as the heads turn brown and finish drying them in a paper bag to catch the seed as it detaches. [Utah State University Extension – cilantro and coriander](https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden.pdf)
 - Usual harvest unit: bunches, for the fresh herb. [Hortipendium - Koriander
   Erwerbsanbau](https://www.hortipendium.de/Koriander_Erwerbsanbau) shows
   fresh coriander sold as a bunch of stems with leaves; the seed is a separate
@@ -123,6 +124,7 @@ Bad neighbours:
 - Propagation duration: left empty. Coriander is direct sown.
 
 ## Sources
+- [Utah State University Extension – cilantro and coriander](https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden.pdf)
 - [Hortipendium - Koriander (Erwerbsanbau)](https://www.hortipendium.de/Koriander_Erwerbsanbau)
 - [Bingenheimer Saatgut Gemüsebauportal - Topfkräuterproduktion mit Saatscheiben](https://gemuesebauportal.bingenheimersaatgut.de/topfkraeuter-aus-saatscheiben-produzieren)
 - [Kiepenkerl - Koriander](https://www.kiepenkerl.de/kulturanleitungen/koriander/)
@@ -135,6 +137,7 @@ Bad neighbours:
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 
 ## Research Status
+- Seed harvest stage checked separately from leaf harvest (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: none of substance; timing varies with heat.

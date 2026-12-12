@@ -53,11 +53,11 @@
 
 ## Germination
 - Optimal germination temperature: 20-25 °C; minimum: 12 °C
-- Germination time: not given by the source.
+- Germination time: 6–10 days at 21–25 °C according to [Sativa Rheinau – Endivien](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/endivien.html).
 - Source conflict: this note's sowing guidance says endive germinates best
   around 16-20 °C and poorly above about 20 °C, while ProSpecieRara gives an
   optimum of 20-25 °C. Both are kept; the planner field uses the ProSpecieRara
-  range until a third source settles it.
+  range. The 21–25 °C range from Sativa Rheinau independently supports the warmer recommendation.
 - Source: [ProSpecieRara - Angaben zur
   Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
   (row `Endivie`).
@@ -332,6 +332,7 @@ merge.
   (2026-09-28 research: independent frisée-only yield figure, 2-3 kg/m²)
 
 ## Research Status
+- 2026-12-12: Verified a germination time with the corresponding temperature on the grower’s endive sheet.
 - Researched on: 2026-09-18 (original), 2026-09-24 (split into two Kulturen,
   see git history), 2026-09-28 (counter-research and merge back into one
   Kultur)

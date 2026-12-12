@@ -1,6 +1,6 @@
 ## Short Description
-- `Zinnie` (English name Zinnia) is `Zinnia elegans`, family Asteraceae. Data
-  come from [ReinSaat - Zinnien, hohe,
+- `Zinnie` (English name Zinnia) is `Zinnia elegans`, family Asteraceae. The supplier description is
+  from [ReinSaat - Zinnien, hohe,
   Prachtmischung](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/zinnien_hohe_prachtmischung/).
 - A warm-season cut flower. ReinSaat's tall mixture (`Zinnien, hohe,
   Prachtmischung`) reaches about 80 cm with large flowers up to 12 cm across.
@@ -19,8 +19,11 @@
   25 cm (ReinSaat).
 
 ## Germination
-- Germination and growth need much light and warm temperatures (ReinSaat); no
-  figures given.
+- For *Zinnia elegans*, covered seed at an air temperature of 70 °F (about
+  21 °C) usually emerges in 5–7 days. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
+- The [ReinSaat tall mixture](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/zinnien_hohe_prachtmischung/)
+  calls for light during germination as well as growth. Iowa State specifies
+  darkness during germination. Keep the general seed light requirement open.
 - Thousand kernel weight: 7.4 g (Zinnien, hohe, Prachtmischung), ReinSaat's
   current seed lots.
 
@@ -32,6 +35,8 @@
 - Nutrient demand and rotation break: no source found.
 
 ## Harvest & Use
+- Cut fully developed flower heads, leaving two or three pairs of leaves on
+  the remaining stem. [Mississippi State University Extension – cut zinnias](https://extension.msstate.edu/publications/zinnias-zinnia-elegans-for-the-farmer-florist).
 - Flowering period (calendar, regional): early July to late October in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -45,13 +50,16 @@
 
 ## Sources
 - [ReinSaat - Zinnien, hohe, Prachtmischung](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/zinnien_hohe_prachtmischung/)
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+- [Mississippi State University Extension – cut zinnias](https://extension.msstate.edu/publications/zinnias-zinnia-elegans-for-the-farmer-florist)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Germination time, temperature and a cut-flower harvest stage are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
-- Open source conflicts: none found.
+- Spacing for other forms, sowing depth, water need, pests and diseases,
+  nutrient demand, rotation break and companion planting remain open.
+- Advice on light during germination differs between the tall mixture
+  and the species guide.
 - Open mapping questions: which zinnia variety is meant.
 - Public-readiness: needs review; thin ornamental note.

@@ -1,23 +1,28 @@
 ## Short Description
-- `Silber-Brandschopf` (English name Celosia, plumed or wheat celosia) is
-  `Celosia argentea var. spicata`, family Amaranthaceae. Data come from
-  [ReinSaat - Flamingo
+- `Silber-Brandschopf` (English name wheat celosia) is
+  `Celosia argentea var. spicata`, family Amaranthaceae. The supplier description is
+  from [ReinSaat - Flamingo
   Pink](https://www.reinsaat.at/shop/DE/blumen_1/flamingo_pink/).
 - ReinSaat's `Flamingo Pink` has delicate, pale-pink flower spikes on tall,
   slender stems and grows 60-100 cm tall; popular for elegant beds and as a cut
   flower in floristry.
-- Life cycle: annual.
+- Grown as an annual for cut flowers. Wheat celosia can also persist as a
+  short-lived tender perennial in frost-free conditions. [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
 - Growth duration and harvest duration: open; no source gives them. For an
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
-- Spacing and sowing depth: no figure found in this pass.
+- Sow about 3 mm deep (⅛ inch) and handle transplants gently to protect
+  the roots. [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
 
 ## Germination
+- Seed emerges in 7–14 days in soil at or above 65 °F (about 18 °C).
+  [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
 - Thousand kernel weight: 0.76 g (Flamingo Pink), ReinSaat's current seed lots.
 
 ## Site & Plant Health
-- Pests and diseases: not researched in this pass.
+- Grow in full sun with moisture and good drainage. Young plants branch more
+  when pinched. Powdery mildew can develop on the foliage. [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
 
 ## Crop Rotation
 - Plant family: Amaranthaceae.
@@ -27,6 +32,9 @@
 - Use: cut flower, bedding.
 
 ## Identity And Mapping Note
+- Wisconsin Extension identifies this wheat-spiked form as *Deeringia spicata*,
+  also sold as *Celosia spicata* or *C. argentea* var. *spicata*. The
+  propagation guidance here applies to wheat celosia. [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
 - No official crop species was found in the October 2026 species snapshot used
   for this pass; linking probably needs a species proposal. Open mapping
   question.
@@ -37,13 +45,14 @@
 
 ## Sources
 - [ReinSaat - Flamingo Pink](https://www.reinsaat.at/shop/DE/blumen_1/flamingo_pink/)
+- [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- The wheat-spiked taxon and its seed propagation are documented separately from plumed cockscomb.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Plant spacing, optimum germination temperature, nutrient demand, rotation
+  break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: variety `Flamingo Pink` recorded in the general note.
 - Public-readiness: needs review; thin ornamental note.

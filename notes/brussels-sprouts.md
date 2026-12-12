@@ -38,6 +38,7 @@
   Rosenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)).
 
 ## Site & Plant Health
+- Soil: fertile soil that drains well and retains moisture, with a recommended pH of 6–7. [University of Minnesota Extension – Growing Brussels sprouts](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-brussels-sprouts)
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
   Gemüsekohl](https://www.naturadb.de/pflanzen/brassica-oleracea/) (species
@@ -140,6 +141,7 @@ Bad neighbours:
   range for Brussels sprouts; not previously stated in this note.
 
 ## Sources
+- [University of Minnesota Extension – Growing Brussels sprouts](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-brussels-sprouts)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Rosenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
@@ -153,6 +155,7 @@ Bad neighbours:
 - [Statistisches Bundesamt - Anbau und Erntemenge von Gemüse](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Obst-Gemuese-Gartenbau/Tabellen/betriebe-anbau-erntemenge-gemuese.html)
 
 ## Research Status
+- 2026-12-12: Added a crop-specific soil pH range and drainage preference.
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: total season lengths differ (6-9 months) because

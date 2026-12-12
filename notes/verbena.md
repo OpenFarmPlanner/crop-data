@@ -1,17 +1,21 @@
 ## Short Description
 - `Patagonisches Eisenkraut` (English name Purpletop vervain) is `Verbena
-  bonariensis`, family Verbenaceae. Data come from [ReinSaat - Patagonisches
+  bonariensis`, family Verbenaceae. The supplier description is
+  from [ReinSaat - Patagonisches
   Eisenkraut](https://www.reinsaat.at/shop/DE/blumen_1/patagonisches_eisenkraut/).
 - A sturdy plant up to 1 m tall with small, dense flower balls on
   much-branched, almost leafless stems; suited to cutting and to dry sites.
   Flowers from summer to autumn; attracts butterflies.
-- Grown as an annual; it may resprout after warm winters, and the rootstocks
-  can be overwintered like dahlias.
-- Life cycle: annual (can resprout after mild winters).
+- The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/blumen_1/patagonisches_eisenkraut/)
+  describe lifting the rootstocks for winter storage.
+- A tender perennial, commonly grown for one season in colder climates. The
+  species can survive outdoors in USDA zones 7–11. [NC State Extension – Verbena bonariensis](https://plants.ces.ncsu.edu/plants/verbena-bonariensis/).
 - Growth duration and harvest duration: open; no source gives them. For an
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
+- Plants can be raised from seed or propagated from root cuttings.
+  [NC State Extension – Verbena bonariensis](https://plants.ces.ncsu.edu/plants/verbena-bonariensis/).
 - Spacing and sowing depth: no figure found in this pass.
 
 ## Germination
@@ -19,8 +23,8 @@
   seed lots.
 
 ## Site & Plant Health
-- Tolerates dry sites (ReinSaat).
-- Pests and diseases: not researched in this pass.
+- Established plants tolerate dry sites. Powdery mildew can affect the
+  foliage. [NC State Extension – Verbena bonariensis](https://plants.ces.ncsu.edu/plants/verbena-bonariensis/).
 
 ## Crop Rotation
 - Plant family: Verbenaceae. This family is not yet in the planner's
@@ -40,13 +44,14 @@
 
 ## Sources
 - [ReinSaat - Patagonisches Eisenkraut](https://www.reinsaat.at/shop/DE/blumen_1/patagonisches_eisenkraut/)
+- [NC State Extension – Verbena bonariensis](https://plants.ces.ncsu.edu/plants/verbena-bonariensis/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- The biological life cycle is distinguished from annual cultivation.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, sowing depth, germination temperature and time, nutrient demand,
+  rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: `Eisenkraut` could also mean `Verbena officinalis`;
   family Verbenaceae missing from the planner list.

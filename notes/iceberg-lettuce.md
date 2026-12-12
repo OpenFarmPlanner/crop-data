@@ -55,8 +55,7 @@
   its iceberg and batavia varieties are about 1.0-1.1 g.
 
 ## Site & Plant Health
-- Light: full sun ([Hortipendium - Eisbergsalat im
-  Hausgarten](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)).
+- Light: full sun or partial shade. Sites with 4–6 hours of direct sun can support lettuce. Afternoon shade reduces exposure to summer heat. [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - Water need: high in practice; the home-garden page asks for thorough
   watering during the crop. Recorded as medium-to-high; no source gives a
   class, so the structured value stays open.
@@ -152,6 +151,7 @@ Bad neighbours:
 - Field/form constraint: whole days.
 
 ## Sources
+- [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Eissalat Erwerbsanbau](https://www.hortipendium.de/Eissalat_Erwerbsanbau)
 - [Hortipendium - Eisbergsalat im Hausgarten](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
 - [ReinSaat - Eissalat/Bataviasalat](https://www.reinsaat.at/shop/DE/salate/eissalat_bataviasalat/)
@@ -163,10 +163,11 @@ Bad neighbours:
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: none; harvest duration, propagation duration,
-  light requirement and water need stay open for lack of a clear source.
+  seed light requirement and water need stay open for lack of a clear source.
 - Open source conflicts: light versus dark germinator for lettuce
   (ProSpecieRara versus Sativa Rheinau), with Hortipendium's 5-10 mm sowing
   depth for iceberg lettuce; yield (DüV 6.0 kg/m²) is high compared with the

@@ -81,8 +81,10 @@ Bad neighbours:
 - Onion (`Zwiebel`): other.
 
 ## Harvest & Use
-- Leave pods on the plant until they are brown and dry, then thresh out the
-  seeds and dry them further airy and cool.
+- Dry beans are ready to thresh when the seeds rattle in the dry pods. If
+  wet, cold weather interrupts field drying, lift the whole plants and hang
+  them upside down under cover. Shell when both pods and seeds have dried.
+  [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - Harvest is a short concentrated window in late summer to autumn once the crop
   matures.
 
@@ -113,6 +115,7 @@ Bad neighbours:
 - Propagation duration: left empty. Kidney beans are direct sown.
 
 ## Sources
+- [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Stangen- und Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)
 - [Hortipendium - Bohnen Erwerbsanbau](https://www.hortipendium.de/Bohnen_Erwerbsanbau)
@@ -121,6 +124,7 @@ Bad neighbours:
 - [inhortas - Buschbohnen Aussaat und Ernte in Tagen](https://inhortas.de/buschbohnen-aussaatdatum-und-ernte/)
 
 ## Research Status
+- Verified maturity and handling of dry bean plants before threshing (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: garden sources give broad ranges (8 weeks green to

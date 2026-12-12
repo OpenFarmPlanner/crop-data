@@ -24,8 +24,7 @@
   which include its turnip-greens variety; no crop-specific figure found.
 
 ## Germination
-- No crop-specific source found; the fields stay open. ReinSaat's group
-  notes give 15-20 °C.
+- Germination temperature: 15–20 °C. Thousand-seed weight: 2.3–3.5 g. The commercial growing guide gives both values specifically for Rübstiel. [Hortipendium – Rübstiel im Erwerbsanbau](https://www.hortipendium.de/R%C3%BCbstiel_Erwerbsanbau)
 
 ## Site & Plant Health
 - Soil: any good garden soil (Hortipendium).
@@ -77,13 +76,15 @@ are left out as open mapping questions.
 - The species record has no German display name yet.
 
 ## Sources
+- [Hortipendium – Rübstiel im Erwerbsanbau](https://www.hortipendium.de/R%C3%BCbstiel_Erwerbsanbau)
 - [Hortipendium - Rübstiel im Hausgarten](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 - [ReinSaat - Namenia](https://www.reinsaat.at/shop/DE/salate/asiasalate/namenia/)
 
 ## Research Status
+- 2026-12-12: Replaced Asian-greens group guidance with a crop-specific seed temperature and thousand-seed weight range.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: growth duration, germination, light, water
+- Sections not yet researched: growth duration, germination time and seed light requirement, site light, water
   need, winter hardiness, nutrient demand, yield.
 - Open source conflicts: none found.
 - Open mapping questions: `Namenia` as a species synonym; `Rüben` and

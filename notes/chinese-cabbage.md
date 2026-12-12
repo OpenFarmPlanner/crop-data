@@ -19,6 +19,7 @@
   Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html).
 
 ## Site & Plant Health
+- Internal tipburn can develop when uneven soil moisture restricts calcium uptake. Keep the root zone evenly moist as the head fills. [University of Minnesota Extension – Growing Chinese cabbage and bok choy](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chinese-cabbage-and-bok-choy)
 - Light: full sun, from [NaturaDB -
   Chinakohl](https://www.naturadb.de/pflanzen/brassica-rapa-subsp-pekinensis/)
   (`Sonne`).
@@ -119,6 +120,7 @@ Bad neighbours:
   August; the main-season value is used.
 
 ## Sources
+- [University of Minnesota Extension – Growing Chinese cabbage and bok choy](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chinese-cabbage-and-bok-choy)
 - [NaturaDB - Rübsen](https://www.naturadb.de/pflanzen/brassica-rapa/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
@@ -129,9 +131,10 @@ Bad neighbours:
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 
 ## Research Status
+- 2026-12-12: Verified the link between uneven watering and tipburn in heading Chinese cabbage.
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Germination: not covered by the sources used; left open.
+- Germination temperature, time and light requirement are documented in the Sativa Rheinau cultivation sheet above.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
   a source exists, spacing. Seed weight, seed requirement and spacing added on

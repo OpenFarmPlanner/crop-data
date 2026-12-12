@@ -1,6 +1,7 @@
 ## Short Description
 - `Portulakröschen` (English name Moss rose) is `Portulaca grandiflora`, family
-  Portulacaceae. Data come from [ReinSaat -
+  Portulacaceae. The supplier description is
+  from [ReinSaat -
   Portulakröschen](https://www.reinsaat.at/shop/DE/blumen_1/portulakroeschen/).
 - A low, creeping annual only 10-15 cm tall and about 15 cm wide with simple
   flowers 3-4 cm across in yellow, salmon and scarlet. For hot, dry, sunny
@@ -17,10 +18,11 @@
   Lower Austria and names no region):
   - Pre-cultivation: early April to late April.
   - Sowing or planting outdoors: early May to early June.
-- Spacing and sowing depth: no figure found in this pass.
+- Surface sow as described under Germination. Spacing remains open.
 
 ## Germination
-- Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
+- Press the seed onto the surface and keep it exposed to light. At an air
+  temperature of 75 °F (about 24 °C), emergence takes 7–10 days. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
 - Thousand kernel weight: 0.14 g (Portulakröschen), ReinSaat's current seed
   lots.
 
@@ -45,13 +47,14 @@
 
 ## Sources
 - [ReinSaat - Portulakröschen](https://www.reinsaat.at/shop/DE/blumen_1/portulakroeschen/)
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- The surface-sowing method, temperature and germination time are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Plant spacing, water need, pests and diseases, nutrient demand, rotation
+  break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

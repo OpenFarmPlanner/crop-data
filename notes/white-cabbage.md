@@ -83,6 +83,7 @@ Bad neighbours:
 - Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
 
 ## Harvest & Use
+- Check mature heads after heavy rain. A sudden influx of water can split them. Cultivars differ in how long a mature head can remain intact in the field. [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
 - Usual harvest unit: pieces (heads) for the fresh market. [Hortipendium -
   Weißkohl
   Erwerbsanbau](https://www.hortipendium.de/Wei%C3%9Fkohl_Erwerbsanbau) says
@@ -125,6 +126,7 @@ Bad neighbours:
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
 - [Hortipendium - Weißkohl Erwerbsanbau](https://www.hortipendium.de/Wei%C3%9Fkohl_Erwerbsanbau)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Weißkohl (Erwerbsanbau)](https://www.hortipendium.de/Weißkohl_Erwerbsanbau)
@@ -137,6 +139,7 @@ Bad neighbours:
 - [meine-ernte - Weißkohl](https://www.meine-ernte.de/pflanzen-a-z/gemuese/weisskohl/)
 
 ## Research Status
+- 2026-12-12: Added the effect of heavy rain on mature heads from guidance for heading cabbages.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: none; the 50-150 day span is a type spread, not a

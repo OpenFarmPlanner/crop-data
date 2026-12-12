@@ -1,6 +1,7 @@
 ## Short Description
 - `Staudenlein` (English name Perennial flax, blue flax) is `Linum perenne`,
-  family Linaceae. Data come from [ReinSaat - Lein mehrjährig,
+  family Linaceae. The supplier description is
+  from [ReinSaat - Lein mehrjährig,
   Himmelszelt](https://www.reinsaat.at/shop/DE/blumen_1/lein_mehrjaehrig_himmelszelt/).
 - A long-flowering perennial for sunny borders about 50 cm tall. The delicate
   light-blue flowers last only a short time but keep coming; main flowering
@@ -11,6 +12,8 @@
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
+- Propagate by seed or stem cuttings. The sparse roots make clump division
+  unreliable. [NC State Extension – Linum perenne](https://plants.ces.ncsu.edu/plants/linum-perenne/).
 - Cultivation calendar from [ReinSaat - Lein mehrjährig,
   Himmelszelt](https://www.reinsaat.at/shop/DE/blumen_1/lein_mehrjaehrig_himmelszelt/)
   in half-month steps (Central European lowland conditions; the supplier is in
@@ -24,8 +27,10 @@
   current seed lots.
 
 ## Site & Plant Health
-- Light: full sun (ReinSaat).
-- Pests and diseases: not researched in this pass.
+- Full sun gives the strongest flowering. Partial shade is also suitable.
+  Use freely draining soil, as roots stay shallow in heavy clay.
+  [NC State Extension – Linum perenne](https://plants.ces.ncsu.edu/plants/linum-perenne/).
+- Cutworms and grasshoppers can damage plants. [NC State Extension – Linum perenne](https://plants.ces.ncsu.edu/plants/linum-perenne/).
 
 ## Crop Rotation
 - Plant family: Linaceae. This family is not yet in the planner's plant-family
@@ -50,13 +55,14 @@
 
 ## Sources
 - [ReinSaat - Lein mehrjährig, Himmelszelt](https://www.reinsaat.at/shop/DE/blumen_1/lein_mehrjaehrig_himmelszelt/)
+- [NC State Extension – Linum perenne](https://plants.ces.ncsu.edu/plants/linum-perenne/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Propagation methods, suitable light levels and pest observations are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, sowing depth, germination temperature and time, water need, nutrient demand,
+  rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: `Blauer Lein` could also mean `Linum usitatissimum`;
   family Linaceae missing from the planner list.

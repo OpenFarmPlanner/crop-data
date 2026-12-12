@@ -34,7 +34,9 @@
 
 ## Germination
 - Minimum germination temperature: 10 °C, given by TFZ as the minimum soil
-  temperature for sowing. No optimal range or germination time was found.
+  temperature for sowing. Seedlings typically emerge 3–5 days after sowing
+  in the grain production guide from [Cornell University – Buckwheat growth and development](https://www.hort.cornell.edu/bjorkman/lab/buck/guide/growthdevelopment.php). The guide identifies soil crusting as an emergence risk. The laboratory
+  germination time and optimum soil temperature remain open.
 
 ## Site & Plant Health
 - Light: full sun, from [NaturaDB - Echter
@@ -86,6 +88,8 @@ TFZ also names mustard as a mixing partner without saying which species, so
 it is not listed. No bad neighbours were found.
 
 ## Harvest & Use
+- Heat during early flowering can prevent seed set even when the stand
+  blooms well. [Cornell University – Buckwheat growth and development](https://www.hort.cornell.edu/bjorkman/lab/buck/guide/growthdevelopment.php)
 - Harvest criterion (grain): harvest when 70-80 % of the seeds are ripe, from
   about 30 % grain moisture (LTZ), or when most grains at the branch tips
   show ripe colour (TFZ). Ripening is very uneven and the seeds shatter
@@ -113,19 +117,21 @@ it is not listed. No bad neighbours were found.
   call it a germination value directly.
 
 ## Sources
+- [Cornell University – Buckwheat growth and development](https://www.hort.cornell.edu/bjorkman/lab/buck/guide/growthdevelopment.php)
 - [TFZ Bayern - Anbauhinweise Buchweizen](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/pfl_anbau_buchweizen.pdf)
 - [LTZ Augustenberg - Buchweizen](https://ltz.landwirtschaft-bw.de/,Len/Kulturpflanzen/Buchweizen)
 - [NaturaDB - Echter Buchweizen](https://www.naturadb.de/pflanzen/fagopyrum-esculentum/)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Verified field emergence and sensitivity of seed set to heat (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Open mapping question: intended use (grain, green manure, bee forage). The
   values above describe grain use in field-scale sheets from Bavaria and
   Baden-Württemberg; garden spacing and yields may differ.
-- Sections not yet researched: optimal germination temperature and
-  germination time; harvest duration (see above).
+- Sections still open: optimum germination temperature, laboratory
+  germination time, and harvest duration (see above).
 - Open source conflicts: rotation break (crop-specific self-compatibility
   versus a general garden rule); growth duration differs between TFZ and LTZ.
 - Companion planting: the BUND and DLR neighbour tables have no row for

@@ -30,6 +30,10 @@
 ### Seed-Tuber Planting
 *(Potatoes are propagated from seed tubers, not sown as seed; this section
 replaces the template's sowing framing.)*
+- Small certified seed tubers can be planted whole. When dividing larger
+  tubers, retain at least one eye on each piece, preferably two or three.
+  Use a clean blade and let the cut surfaces dry and form a protective layer
+  before planting. [University of Minnesota Extension – Growing potatoes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes)
 - Description: plant whole or pre-sprouted (`vorgekeimte`) seed tubers
   directly into the bed. Pre-sprouting on a bright, cool-to-warm windowsill
   from March can advance harvest by roughly two to three weeks compared with
@@ -213,6 +217,7 @@ Bad neighbours:
   reuse.
 
 ## Sources
+- [University of Minnesota Extension – Growing potatoes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes)
 - [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
 - [Sativa Rheinau - Kartoffel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kartoffel.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
@@ -231,6 +236,7 @@ Bad neighbours:
 - [Sächsische Gartenakademie - Kraut- und Braunfäule an Tomaten und Kartoffeln](https://www.gartenakademie.sachsen.de/download/Kraut_Braunfaeule_Tomaten_Kartoffeln.pdf)
 
 ## Research Status
+- Verified how to prepare seed-tuber pieces and retain their growing points (2026-12-12).
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: planting depth given as 6-10 cm in one source and

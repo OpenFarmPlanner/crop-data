@@ -101,6 +101,7 @@ Bad neighbours:
   not assumed.
 
 ## Harvest & Use
+- Longer days trigger the transition from leaf growth to flowering. Heat and water stress can speed up bolting, and cultivars differ in how quickly they bolt. The length of a picking period therefore depends partly on day length and crop conditions. [University of Minnesota Extension – spinach and Swiss chard](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard)
 - Cut whole young plants or pick outer leaves. Overwintered stands are cut in
   early spring.
 
@@ -142,6 +143,7 @@ Bad neighbours:
 - Propagation duration: left empty. Spinach is direct sown.
 
 ## Sources
+- [University of Minnesota Extension – spinach and Swiss chard](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
@@ -157,6 +159,7 @@ Bad neighbours:
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- Day-length response and bolting checked (2026-12-12).
 - Researched on: 2026-09-04
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: not applicable (this is the general crop note)

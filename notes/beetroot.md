@@ -33,6 +33,9 @@
   Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)).
 
 ## Site & Plant Health
+- Keep the seedbed surface moist until emergence. A soil crust can thin
+  the stand, and later fluctuations in soil moisture can split the roots.
+  [Utah State University Extension – Growing beets](https://extension.usu.edu/yardandgarden/research/beets-in-the-garden)
 - Light: full sun, partial shade (from the site description elsewhere in this
   note).
 - Water need: low. Deep taproot crops sown in early spring reach water deep in
@@ -103,6 +106,9 @@ Bad neighbours:
 - Potato (`Kartoffel`): other; Sativa Rheinau beetroot sheet.
 
 ## Harvest & Use
+- For storage, loosen roots with a fork and trim off the leaves. Under
+  controlled conditions of about 0 °C and 95% relative humidity, trimmed
+  roots can keep for two to four months after lifting. [Utah State University Extension – Growing beets](https://extension.usu.edu/yardandgarden/research/beets-in-the-garden)
 - Harvest from about 5-6 weeks after sowing for baby beets, through 3-4 months
   for full-size roots; can be left in the ground into autumn in mild sites or
   lifted for storage before hard frost.
@@ -168,6 +174,7 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [Utah State University Extension – Growing beets](https://extension.usu.edu/yardandgarden/research/beets-in-the-garden)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)
 - [Sativa Rheinau - Karotten/Möhren](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
@@ -186,6 +193,7 @@ Bad neighbours:
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- Verified moisture-related root defects and cold storage of trimmed roots (2026-12-12).
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
 - Calendar values researched on: 2026-09-21

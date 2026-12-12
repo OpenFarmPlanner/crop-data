@@ -113,6 +113,7 @@ Bad neighbours:
 - Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
   side added 2026-12-03).
 ## Harvest & Use
+- Watch for a flower stalk emerging from the centre. The middle of a bolting leek turns fibrous. Remove the stalk promptly if the leek is still standing. [Royal Horticultural Society – growing leeks](https://www.rhs.org.uk/vegetables/leeks/grow-your-own)
 - Early/summer types are harvested mid-July through August; late/winter types
   are harvested from October through the following spring, often directly
   from the bed, with frost-hardy types tolerating winter conditions better
@@ -184,6 +185,7 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+- [Royal Horticultural Society – growing leeks](https://www.rhs.org.uk/vegetables/leeks/grow-your-own)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Sativa Rheinau - Lauch](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lauch.html)
@@ -204,6 +206,7 @@ Bad neighbours:
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- Quality at bolting checked (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22

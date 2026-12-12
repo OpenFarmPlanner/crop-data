@@ -58,7 +58,7 @@
 - Thousand kernel weight: 0.8-1.2 g (Sativa Rheinau).
 
 ## Site & Plant Health
-- Light: full sun; no source in this note names partial shade.
+- Light: full sun or partial shade. Sites with 4–6 hours of direct sun can support lettuce. Afternoon shade reduces exposure to summer heat. [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - Water need: medium; Sativa Rheinau asks for evenly moist soil. No source
   gives a class, so this is recorded as an inference and the structured
   value stays open.
@@ -145,6 +145,7 @@ family) is left out as an open mapping question.
 - Field/form constraint: whole days.
 
 ## Sources
+- [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Romana Salat Erwerbsanbau](https://www.hortipendium.de/Romana_Salat_Erwerbsanbau)
 - [Sativa Rheinau - Lattich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
 - [ReinSaat - Forellenschluß](https://www.reinsaat.at/shop/DE/salate/forellenschluss/)
@@ -153,10 +154,11 @@ family) is left out as an open mapping question.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: none; growth duration, harvest duration,
-  propagation duration, light requirement and water need stay open for lack
+  propagation duration, seed light requirement and water need stay open for lack
   of a clear source.
 - Open source conflicts: dark germinator (Sativa Rheinau, romaine sheet)
   versus light germinator (ProSpecieRara, head-lettuce row); yield DüV

@@ -1,6 +1,7 @@
 ## Short Description
 - `Kornblume` (English name Cornflower) is `Centaurea cyanus`, family
-  Asteraceae. Data come from [ReinSaat - Kornblume ,Blauer
+  Asteraceae. The supplier description is
+  from [ReinSaat - Kornblume ,Blauer
   Junge’](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/kornblume_blauer_junge/).
 - An annual summer flower and medicinal plant about 50-70 cm tall. ReinSaat's
   `Blauer Junge` is a deep-blue, densely double selection, well suited to
@@ -18,9 +19,12 @@
   Lower Austria and names no region):
   - Sowing or planting outdoors: early March to late May; early September to
     late September.
-- Spacing and sowing depth: no figure found in this pass.
+- Spacing and precise sowing depth remain open. Cover the seed lightly.
 
 ## Germination
+- Cover the seed lightly. At 65–70 °F (about 18–21 °C) air temperature,
+  emergence takes 7–14 days. The source gives a covering instruction and
+  leaves a strict light requirement unresolved. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
 - Thousand kernel weight: 4.28 g (Kornblume ,Blauer Junge’), ReinSaat's current
   seed lots.
 
@@ -45,13 +49,14 @@
 
 ## Sources
 - [ReinSaat - Kornblume ,Blauer Junge’](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/kornblume_blauer_junge/)
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Germination time and temperature are documented for the species.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, precise sowing depth, water need, pests and diseases, nutrient
+  demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: which blue cornflower variety is meant.
 - Public-readiness: needs review; thin ornamental note.

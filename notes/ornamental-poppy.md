@@ -1,7 +1,10 @@
 ## Short Description
 - `Ziermohn` (English name Ornamental opium poppy) is `Papaver somniferum`,
-  family Papaveraceae. Data come from [ReinSaat - Ziermohn Pink
+  family Papaveraceae. The supplier description is
+  from [ReinSaat - Ziermohn Pink
   Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/).
+- In single-flowered forms, four broad, wavy petals surround many stamens
+  and a flat, disk-shaped stigma. The two sepals fall early. [University of Washington, Burke Herbarium – Papaver somniferum](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Papaver+somniferum).
 - Ornamental forms of the opium poppy. ReinSaat's `Pink Peony` has large double
   flowers in bright pink and keeps forming new buds; flowering lasts several
   weeks in early summer. Ripe capsules are open.
@@ -48,13 +51,15 @@
 
 ## Sources
 - [ReinSaat - Ziermohn Pink Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/)
+- [University of Washington, Burke Herbarium – Papaver somniferum](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Papaver+somniferum)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Flower structure was checked against a herbarium description of the species.
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: spacing, sowing depth, germination temperature
   and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+  companion planting.
 - Open source conflicts: none found.
 - Open mapping questions: which ornamental poppy variety is meant; family
   Papaveraceae missing from the planner list.

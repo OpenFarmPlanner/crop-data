@@ -25,15 +25,14 @@
 - Sowing: ReinSaat charts pre-cultivation from late August to early October
   and again from January to February.
 
-- Spacing and sowing depth: no source found in this pass.
+- For whole rosettes, [Johnny’s Selected Seeds – claytonia](https://www.johnnyseeds.com/vegetables/greens/specialty-greens/claytonia-specialty-green-seed-388.11.html) covers the seed with about 0.6 cm of soil and thins to 10–15 cm between plants (¼ inch and 4–6 inches respectively). Baby-leaf stands are sown more densely. Protect the roots when moving plug plants.
 
 ## Germination
 - No source found in this pass; all germination fields stay open.
 - Thousand kernel weight: 0.62 g for ReinSaat's current seed lot.
 
 ## Site & Plant Health
-- Light: open; no source found.
-- Water need: open; no source found.
+- Full sun and a moist, well-drained soil suit the crop. [Royal Horticultural Society – Claytonia perfoliata](https://www.rhs.org.uk/plants/3903/claytonia-perfoliata/details)
 - Winter hardiness: hardy with protection; ReinSaat grows it as a winter
   salad and recommends light frost protection (no frost limit given).
 - Pests and diseases: no source found in this pass.
@@ -67,16 +66,17 @@
   family Portulacaceae).
 
 ## Sources
+- [Johnny’s Selected Seeds – claytonia](https://www.johnnyseeds.com/vegetables/greens/specialty-greens/claytonia-specialty-green-seed-388.11.html)
+- [Royal Horticultural Society – Claytonia perfoliata](https://www.rhs.org.uk/plants/3903/claytonia-perfoliata/details)
 - [ReinSaat - Winterpostelein](https://www.reinsaat.at/shop/DE/salate/sonstige_salate/winterpostelein/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 
 ## Research Status
+- Rosette spacing, sowing depth and site checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination, light,
-  water need, pests and diseases, rotation break, companion planting, yield,
-  growth duration. Only ReinSaat and the BUND nutrient list were used in
-  this pass.
+- Sections not yet researched: germination, water-demand class, pests and diseases, rotation break, companion planting, yield,
+  growth duration.
 - Open source conflicts: none found.
 - Open mapping questions: none.
 - Public-readiness: needs review; thin note, most structured values open.

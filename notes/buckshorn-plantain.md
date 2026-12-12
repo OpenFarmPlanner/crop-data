@@ -8,8 +8,7 @@
   cm tall with narrow, deeply slit, antler-like leaves. Plants grow slowly at
   first and then fast, are frost-hardy and high-yielding, and can be cut
   several times. The taste is spicy and slightly sour-salty.
-- Life cycle: open; no source in this pass states it (the species is often
-  short-lived perennial or biennial in the wild).
+- Life cycle varies. [Royal Botanic Gardens, Kew – Plantago coronopus](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:685048-1) describes biennial or perennial plants across the native range. The North American flora account from the [Burke Herbarium – Plantago coronopus](https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Plantago+coronopus) describes annuals and occasional biennials. A single life-cycle value would miss this variation.
 - Growth duration: open; no source gives a culture duration.
 - Harvest duration: open; no source gives the harvest period of one planting
   (decision of 2026-12-08).
@@ -21,10 +20,10 @@
   August (Central European lowland conditions; the supplier is in Lower
   Austria).
 
-- Spacing and sowing depth: no source found in this pass.
+- Surface sow and press the seed onto the substrate so that it remains exposed to light. [Restoration Seeds – minutina](https://www.restorationseeds.com/products/minutina)
 
 ## Germination
-- No source found in this pass; all germination fields stay open.
+- Light germinator. [Restoration Seeds – minutina](https://www.restorationseeds.com/products/minutina) gives 10–20 days for germination and recommends chilling seed for seven days before an indoor sowing. This is a supplier protocol.
 - Thousand kernel weight: 0.30 g for ReinSaat's current seed lot.
 
 ## Site & Plant Health
@@ -53,16 +52,19 @@
   is kept in this general note and no variety note is created.
 
 ## Sources
+- [Royal Botanic Gardens, Kew – Plantago coronopus](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:685048-1)
+- [Burke Herbarium – Plantago coronopus](https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Plantago+coronopus)
+- [Restoration Seeds – minutina](https://www.restorationseeds.com/products/minutina)
 - [ReinSaat - Hirschhornwegerich (Herba Stella)](https://www.reinsaat.at/shop/DE/salate/hirschhornwegerich_herba_stella/)
 
 ## Research Status
+- Seed germination and the variable life cycle checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: life cycle, spacing, sowing depth,
-  germination, site, pests and diseases, nutrient demand, rotation break,
-  companion planting, yield, growth duration. Only ReinSaat was used in this
-  pass.
-- Open source conflicts: none found.
+- Sections not yet researched: spacing for salad-leaf production,
+  site, pests and diseases, nutrient demand, rotation break,
+  companion planting, yield, growth duration.
+- Life-cycle descriptions differ between floras, as detailed above.
 - Open mapping questions: plant family Plantaginaceae missing from the
   planner's family list.
 - Public-readiness: needs review; thin note, most structured values open.

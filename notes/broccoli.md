@@ -17,6 +17,8 @@
 ## Sowing & Planting
 
 ### Transplants
+- Allow about 4–5 weeks from indoor sowing to planting out. Older, root-bound
+  transplants can form small heads prematurely (buttoning). [Iowa State University Extension – Growing broccoli in the home garden](https://yardandgarden.extension.iastate.edu/how-to/growing-broccoli)
 - Description: grown from transplants; planting outdoors from March to the
   end of July (Hortipendium home-garden page, warmer regions of Germany).
   Early plantings in March and April are covered with fleece. Five or more
@@ -117,6 +119,7 @@ Bad neighbours:
 - Field/form constraint: whole days.
 
 ## Sources
+- [Iowa State University Extension – Growing broccoli in the home garden](https://yardandgarden.extension.iastate.edu/how-to/growing-broccoli)
 - [Hortipendium - Brokkoli im Hausgarten](https://www.hortipendium.de/Brokkoli_im_Hausgarten)
 - [Hortipendium - Brokkoli Erwerbsanbau](https://www.hortipendium.de/Brokkoli_Erwerbsanbau)
 - [Sativa Rheinau - Broccoli](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/broccoli.html)
@@ -125,9 +128,10 @@ Bad neighbours:
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- 2026-12-12: Added a transplant production interval and the effect of overgrown transplants on head development.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: water need class, propagation duration.
+- Water need class remains open.
 - Open source conflicts: germination 18-22 °C in 6-12 days (ProSpecieRara)
   versus 15-20 °C in 6-10 days (Sativa Rheinau); yield 1.5 kg/m² (DüV) versus
   about 2.0 kg/m² from density times head weight.

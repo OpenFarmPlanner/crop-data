@@ -6,6 +6,10 @@
   Mais](https://www.naturadb.de/pflanzen/zea-mays/)).
 
 ## Sowing & Planting
+- Plant several short rows together so pollen reaches the silks throughout
+  the block. When growing different sweetness types, check cultivar
+  compatibility. Overlapping pollen shed can affect the eating quality of
+  the kernels harvested that season. [Utah State University Extension – Growing sweet corn](https://extension.usu.edu/yardandgarden/research/sweet-corn-in-the-garden)
 - Sowing depth: 3-4 cm ([Sativa Rheinau -
   Zuckermais](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)).
 - Spacing: 40 cm between rows and 10-20 cm within the row ([Sativa Rheinau -
@@ -78,6 +82,9 @@ Bad neighbours:
 - Celery or celeriac (`Sellerie`): other; both rows.
 
 ## Harvest & Use
+- Check an ear when its silks have browned. Puncture a kernel: milky juice
+  marks eating maturity, clear juice means it is still early, and doughy
+  kernels are past their best. [Iowa State University Extension – When to harvest sweet corn](https://yardandgarden.extension.iastate.edu/faq/when-should-i-harvest-sweet-corn)
 - Usual harvest unit: pieces (cobs). [Hortipendium - Zuckermais
   Erwerbsanbau](https://www.hortipendium.de/Zuckermais_Erwerbsanbau) says
   sweet corn is sold as freshly harvested cobs. No cob weight is given.
@@ -97,8 +104,9 @@ Bad neighbours:
 - Seed requirement: left open for the same reason. The Sativa sheet gives 4-7
   g/m² for direct sowing and about 2 g/m² for transplants, which depends on
   the seed weight of the type.
-- Growth duration: still open. Hortipendium gives only dates (sowing under
-  cover from mid April, harvest from mid July), no day count.
+- Growth duration: [Utah State University Extension – Growing sweet corn](https://extension.usu.edu/yardandgarden/research/sweet-corn-in-the-garden) gives 60–90 days from planting
+  according to cultivar. Choose the cultivar’s figure when planning a sowing.
+  A single general duration remains open.
 - Yield: 2.0 kg/m², from the yield level of 200 dt/ha that the
   [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
@@ -111,6 +119,8 @@ Bad neighbours:
   catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
+- [Utah State University Extension – Growing sweet corn](https://extension.usu.edu/yardandgarden/research/sweet-corn-in-the-garden)
+- [Iowa State University Extension – When to harvest sweet corn](https://yardandgarden.extension.iastate.edu/faq/when-should-i-harvest-sweet-corn)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Tomaten](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
@@ -121,13 +131,13 @@ Bad neighbours:
 - [Gesundheit.gv.at - Mais im Saisonkalender](https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender/alle/mais.html)
 
 ## Research Status
+- Verified the cultivar maturity range, pollination layout and milk-stage test (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- Growth duration: not yet researched.
 - Scope: partial note. Covered: harvest duration and other calendar values,
   germination, crop rotation, site and plant health, companion planting where
   a source exists. Spacing added on 2026-12-03 from Sativa Rheinau; still
-  open: growth duration, thousand kernel weight and seed requirement
+  open: a single general growth duration, thousand kernel weight and seed requirement
   (type-dependent). Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table says `Mais`; in a vegetable table this is

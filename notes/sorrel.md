@@ -19,11 +19,11 @@
 - Sowing depth: cover only lightly, because sorrel is a light germinator
   (ReinSaat); no depth figure given.
 
-- Spacing: no source found in this pass.
+- Established crowns can be divided when they become crowded, typically after four or five years. This rejuvenation interval describes a management practice. [Royal Horticultural Society – growing sorrel](https://www.rhs.org.uk/herbs/sorrel/grow-your-own)
 
 ## Germination
 - Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
-- Temperatures and germination time: no source found in this pass.
+- For pot sowing, [Royal Horticultural Society – growing sorrel](https://www.rhs.org.uk/herbs/sorrel/grow-your-own) reports germination in 7–14 days at about 15 °C. Its sowing guidance covers common, French and red-veined sorrel.
 - Thousand kernel weight: 0.82 g for ReinSaat's current seed lot.
 
 ## Site & Plant Health
@@ -54,15 +54,16 @@
   question.
 
 ## Sources
+- [Royal Horticultural Society – growing sorrel](https://www.rhs.org.uk/herbs/sorrel/grow-your-own)
 - [ReinSaat - Kultursauerampfer](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/kultursauerampfer/)
 
 ## Research Status
+- Germination conditions and propagation by division checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: standing time, years to first harvest,
-  spacing, germination temperatures, site, pests and diseases, nutrient
-  demand, rotation break, companion planting, yield. Only ReinSaat was used
-  in this pass.
-- Open source conflicts: none found.
+  spacing for the cultivated form, site, pests and diseases, nutrient
+  demand, rotation break, companion planting, yield.
+- Sowing depth differs: ReinSaat advises a light covering for its cultivated sorrel, while the RHS guide gives roughly 1 cm for garden sorrels.
 - Open mapping questions: recurring harvest period from a catalogue chart.
 - Public-readiness: needs review; thin note, most structured values open.

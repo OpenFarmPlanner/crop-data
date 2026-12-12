@@ -8,7 +8,7 @@
   flat rosette 25-30 cm across that can be cut whole or harvested several
   times as baby leaf. Very vigorous, productive plants.
 - Life cycle: annual.
-- Growth duration: open; no source gives a culture duration for tatsoi.
+- Growth duration: open as a single value. [Fruition Seeds – Tatsoi](https://www.fruitionseeds.com/shop/vegetables/greens/asian-greens/organic-asian-spinach-tatsoi/) lists distinct harvest stages for microgreens, baby leaves and larger cooking greens.
 - Harvest duration: open; no source gives the harvest period of one planting
   (decision of 2026-12-08).
 
@@ -31,14 +31,14 @@ page is the same as for ReinSaat's other Asian leaf vegetables.
 - Sowing depth: about 1-2 cm.
 
 ## Germination
-- No germination temperature or time found for tatsoi; the fields stay open.
+- Germination takes 7–14 days at 15–20 °C for the compact rosette-forming tatsoi described by [Sperli – Tatsoi](https://www.sperli.de/pak-choi-samen-tatsoi-81172/).
 - Thousand kernel weight: 2.5-3.5 g in ReinSaat's cultivation notes; 2.02 g
   for its current seed lot.
 
 ## Site & Plant Health
 - Winter hardiness: open; ReinSaat lists it as suitable for winter harvest
   but states no frost tolerance.
-- Light, water need and soil: no source found in this pass.
+- Light: full sun or partial shade, according to [Sperli – Tatsoi](https://www.sperli.de/pak-choi-samen-tatsoi-81172/). Water need and soil preference remain open.
 - Pests and diseases: crucifer pests such as flea beetles and clubroot apply;
   not researched separately (see `notes/pak-choi.md`).
 
@@ -64,14 +64,17 @@ page is the same as for ReinSaat's other Asian leaf vegetables.
   is kept in this general note and no variety note is created.
 
 ## Sources
+- [Fruition Seeds – Tatsoi](https://www.fruitionseeds.com/shop/vegetables/greens/asian-greens/organic-asian-spinach-tatsoi/)
+- [Sperli – Tatsoi](https://www.sperli.de/pak-choi-samen-tatsoi-81172/)
 - [ReinSaat - Tatsoi, Rosetten Pak Choi](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/tatsoi_rosetten_pak_choi/)
 
 ## Research Status
+- 2026-12-12: Added germination conditions and site exposure for the compact rosette crop sold as Tatsoi.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: growth duration, germination, light, water
+- Sections not yet researched: seed light requirement, water
   need, winter hardiness, nutrient demand, pests and diseases, companion
-  planting, yield. Only ReinSaat was used in this pass.
+  planting, yield.
 - Open source conflicts: none found.
 - Open mapping questions: none.
 - Public-readiness: needs review; thin note.

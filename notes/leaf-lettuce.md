@@ -70,9 +70,7 @@
   in the head-lettuce note; the conflict is open.
 
 ## Site & Plant Health
-- Light: full sun; leaf lettuce is often given partial shade in midsummer to
-  delay bolting, but no source in this note states partial shade as
-  suitable, so only full sun is recorded.
+- Light: full sun or partial shade. Sites with 4–6 hours of direct sun can support lettuce. Afternoon shade reduces exposure to summer heat. [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - Water need: medium, as for head lettuce (same species; [NaturaDB - Grüner
   Salat](https://www.naturadb.de/pflanzen/lactuca-sativa/)).
 - Soil: humus-rich, evenly moist, well-drained soil.
@@ -194,6 +192,7 @@ are left out as open mapping questions.
 - Field/form constraint: whole days for durations.
 
 ## Sources
+- [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Eichblattsalat Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)
 - [ReinSaat - Pflücksalate/Bunte Salate](https://www.reinsaat.at/shop/DE/salate/pfluecksalate_bunte_salate_1/)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
@@ -206,6 +205,7 @@ are left out as open mapping questions.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: none; harvest duration is open for lack of a

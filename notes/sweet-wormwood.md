@@ -16,8 +16,8 @@
   spacing because plants can grow tall, but these were not verified.
 
 ## Germination
-- No verified germination values. Seed retailers call it a light germinator;
-  not recorded as a structured value until a reliable source confirms it.
+- Of three constant temperatures tested (20, 25 and 30 °C), 25 °C gave the highest germination for three-month-old seed (66%). Seed age affected the result. The trial does not establish a species-wide optimum range or outdoor emergence time. [Manish Das – seed physiology and germination in sweet wormwood](https://indianjournals.com/article/mpijpri-8-3-009)
+- The seed’s light requirement remains open.
 
 ## Site & Plant Health
 - Light: full sun and partial shade (NaturaDB).
@@ -44,12 +44,14 @@
 - The seed in use is own-saved seed; no supplier variety is involved.
 
 ## Sources
+- [Manish Das – seed physiology and germination in sweet wormwood](https://indianjournals.com/article/mpijpri-8-3-009)
 - [NaturaDB - Einjähriger Beifuß](https://www.naturadb.de/pflanzen/artemisia-annua/)
 
 ## Research Status
+- Germination temperature checked against a controlled seed trial (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: sowing calendar, spacing, germination, growth
+- Sections not yet researched: sowing calendar, spacing, germination light requirement, growth
   duration, pests and diseases, nutrient demand, rotation break, harvest
   timing, yield.
 - Open source conflicts: NaturaDB gives a height of about 50 cm, while seed

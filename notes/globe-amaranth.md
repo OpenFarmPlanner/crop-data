@@ -1,6 +1,7 @@
 ## Short Description
 - `Kugelamarant` (English name Globe amaranth) is `Gomphrena globosa`, family
-  Amaranthaceae. Data come from [ReinSaat - Kugelamarant
+  Amaranthaceae. The supplier description is
+  from [ReinSaat - Kugelamarant
   Mix](https://www.reinsaat.at/shop/DE/blumen_1/kugelamarant_mix/).
 - An annual with many small flower heads in white, pink and purple, at most 60
   cm tall; valued as a cut and dried flower and easy in pots. Flowers from July
@@ -11,9 +12,11 @@
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
-- Spacing and sowing depth: no figure found in this pass.
+- Spacing and precise sowing depth remain open. Cover the seed lightly.
 
 ## Germination
+- A light covering and an air temperature of 70 °F (about 21 °C) give
+  emergence in about 14 days. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
 - Thousand kernel weight: 2.63 g (Kugelamarant Mix), ReinSaat's current seed
   lots.
 
@@ -26,6 +29,8 @@
 - Nutrient demand and rotation break: no source found.
 
 ## Harvest & Use
+- For drying, cut when the heads show their strongest colour and hang the
+  stems upside down in bunches. [Iowa State University Extension – harvesting flowers for drying](https://yardandgarden.extension.iastate.edu/article/1993/7-28-1993/everlast.html).
 - Use: cut and dried flower.
 
 ## Identity And Mapping Note
@@ -35,13 +40,15 @@
 
 ## Sources
 - [ReinSaat - Kugelamarant Mix](https://www.reinsaat.at/shop/DE/blumen_1/kugelamarant_mix/)
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+- [Iowa State University Extension – harvesting flowers for drying](https://yardandgarden.extension.iastate.edu/article/1993/7-28-1993/everlast.html)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Germination conditions and the harvest stage for dried flowers are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, precise sowing depth, water need, pests and diseases, nutrient
+  demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

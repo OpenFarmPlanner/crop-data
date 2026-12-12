@@ -34,13 +34,11 @@
   the `Green in Snow` supplier sources.
 
 ## Germination
-- Optimal germination temperature: 10-25 °C (retailer seed-packet data)
-- Germination time: 6-12 days (retailer seed-packet data)
-- Sowing depth: 1-1.5 cm (retailer seed-packet data)
-- Source: [Gartenversandhaus - Blattsenf Red
-  Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant).
-  Retailer data, not a cultivation or trial source; replace when a better
-  source is found.
+- For mustard grown for greens, seeds germinate best at 55–65 °F (about 13–18 °C).
+  Seedlings emerge in 7–10 days. Germination declines above 80 °F (about 27 °C).
+  Sow about 1.3 cm deep. [Utah State University Extension – Growing mustard in the garden](https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden)
+- The [Red Giant seed packet](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant)
+  gives a broader 10–25 °C range and 6–12 days for that cultivar.
 
 ## Site & Plant Health
 - Light: full sun, partial shade (from the site description elsewhere in this
@@ -139,6 +137,7 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
   set.
 
 ## Sources
+- [Utah State University Extension – Growing mustard in the garden](https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden)
 - [Plantura - Senf pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen)
 - [Bingenheimer Saatgut Gemüsebauportal - Wintergemüse im geschützten Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
 - [Gartenversandhaus - Blattsenf Red Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant)
@@ -149,6 +148,7 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 - [Naturgarten-Samen - Blattsenf Green in Snow](https://naturgarten-samen.de/produkt/blattsenf-gruen-im-schnee-50-korn/)
 
 ## Research Status
+- 2026-12-12: Added leafy-mustard germination and emergence guidance and distinguished it from the Red Giant packet figures.
 - Researched on: 2026-09-03
 - General crop note exists: not applicable
 - Open source conflicts: no conflict on `Green in Snow` belonging to

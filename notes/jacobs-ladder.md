@@ -1,6 +1,7 @@
 ## Short Description
 - `Himmelsleiter` (English name Jacob's ladder) is `Polemonium caeruleum`,
-  family Polemoniaceae. Data come from [ReinSaat -
+  family Polemoniaceae. The supplier description is
+  from [ReinSaat -
   Himmelsleiter](https://www.reinsaat.at/shop/DE/blumen_1/himmelsleiter/).
 - A long-flowering perennial about 80 cm tall with violet-blue bell flowers and
   ladder-like leaves; good pollen plant for bees and other insects.
@@ -10,6 +11,7 @@
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
+- Established clumps can be divided to produce new plants. [Royal Horticultural Society – Polemonium caeruleum](https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details).
 - Cultivation calendar from [ReinSaat -
   Himmelsleiter](https://www.reinsaat.at/shop/DE/blumen_1/himmelsleiter/) in
   half-month steps (Central European lowland conditions; the supplier is in
@@ -22,6 +24,8 @@
 - Thousand kernel weight: 0.93 g (Himmelsleiter), ReinSaat's current seed lots.
 
 ## Site & Plant Health
+- Full sun or partial shade suits this perennial if the soil is fertile,
+  retains moisture and drains freely. [Royal Horticultural Society – Polemonium caeruleum](https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details).
 - Pests and diseases: not researched in this pass.
 
 ## Crop Rotation
@@ -42,13 +46,14 @@
 
 ## Sources
 - [ReinSaat - Himmelsleiter](https://www.reinsaat.at/shop/DE/blumen_1/himmelsleiter/)
+- [Royal Horticultural Society – Polemonium caeruleum](https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Clump division and suitable site conditions are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, sowing depth, germination temperature and time, pests and diseases,
+  nutrient demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

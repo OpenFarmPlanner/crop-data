@@ -4,10 +4,10 @@
   deciduous, climbing, herbaceous perennial from the Caucasus that reaches
   2.5-4 m and produces edible young shoots and heart-shaped leaves ([RHS -
   Hablitzia
-  tamnoides](https://www.rhs.org.uk/Plants/114111/wd/Details)).
+  tamnoides](https://www.rhs.org.uk/plants/114111/hablitzia-tamnoides/details)).
 - It supplies greens very early in spring, when few other leaf crops are
   ready, and regrows every year ([Fedco Seeds - Caucasian Mountain
-  Spinach](https://www.fedcoseeds.com/seeds/caucasian-mountain-spinach-eco-perennial-green-2590)).
+  Spinach](https://fedcoseeds.com/seeds/caucasian-mountain-spinach-eco-perennial-greens-2590)).
 - Life cycle: perennial. RHS gives a time to maturity of 2-5 years.
 - Growth duration and harvest duration: not used for this perennial; see
   "Harvest & Use".
@@ -26,8 +26,7 @@
   stratification, for example in a damp paper towel in the refrigerator or
   in pots outdoors or in a cold cellar. Germination also needs cool
   temperatures above freezing.
-- Stratification: 15-30 days, cold and moist (Fedco); temperature range not
-  stated beyond refrigerator or outdoor cold.
+- In a second grower protocol, [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/) sows 1–2 mm deep and chills the moist seed for 7–10 days in a refrigerator. Fedco gives 15–30 days. Keep the two protocols separate.
 - Light requirement and germination time: no source found.
 
 ## Site & Plant Health
@@ -49,6 +48,7 @@
 - Recurring harvest period (perennial): young shoots and leaves in spring and
   early summer (RHS, Fedco). No dates found that are precise enough for the
   planner's yearly harvest window.
+- On established crowns, pick some early shoots and leave others to climb. These shoots carry the later leaf harvest. [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/)
 - Years to first harvest: open; RHS gives 2-5 years to maturity, while Fedco
   says the plant grows 2-3 m in 2-3 months once it is established.
 - Usual harvest unit: kg (shoots and leaves).
@@ -65,15 +65,18 @@
   created.
 
 ## Sources
-- [RHS - Hablitzia tamnoides](https://www.rhs.org.uk/Plants/114111/wd/Details)
-- [Fedco Seeds - Caucasian Mountain Spinach](https://www.fedcoseeds.com/seeds/caucasian-mountain-spinach-eco-perennial-green-2590)
+- [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/)
+- [RHS - Hablitzia tamnoides](https://www.rhs.org.uk/plants/114111/hablitzia-tamnoides/details)
+- [Fedco Seeds - Caucasian Mountain Spinach](https://fedcoseeds.com/seeds/caucasian-mountain-spinach-eco-perennial-greens-2590)
 
 ## Research Status
+- Sowing depth, dormancy treatments and crown harvest checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: spacing, germination time and light
   requirement, nutrient demand, standing time, yield, companion planting.
-- Open source conflicts: time to maturity 2-5 years (RHS) versus fast growth
+- Open source conflicts: cold, moist treatment lengths differ (see Germination).
+  Time to maturity 2-5 years (RHS) versus fast growth
   once established (Fedco); these describe different stages.
 - Open mapping questions: no official crop species; recurring harvest period
   not precise enough for the yearly harvest window.

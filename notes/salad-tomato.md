@@ -139,6 +139,7 @@ Bad neighbours:
   added 2026-12-03).
 
 ## Harvest & Use
+- For standard fresh-market tomatoes picked green for later ripening, check a sample fruit. At minimum harvest maturity the seeds are developed enough to slide past the knife, with gel established in at least one seed cavity and beginning in the others. Extended-shelf-life cultivars need a later picking stage for satisfactory off-vine ripening. [UC Davis Postharvest Research and Extension Center – tomato](https://postharvest.ucdavis.edu/produce-facts-sheets/tomato)
 - Harvest when fully colored; can be picked as loose fruit or, for
   truss-type varieties, as a whole cluster.
 - Eaten fresh, sliced for salads and general kitchen use.
@@ -192,6 +193,7 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [UC Davis Postharvest Research and Extension Center – tomato](https://postharvest.ucdavis.edu/produce-facts-sheets/tomato)
 - [NaturaDB - Tomate](https://www.naturadb.de/pflanzen/solanum-lycopersicum/)
 - [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
 - [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
@@ -208,6 +210,7 @@ Bad neighbours:
 - [Sächsische Gartenakademie - Kraut- und Braunfäule an Tomaten und Kartoffeln](https://www.gartenakademie.sachsen.de/download/Kraut_Braunfaeule_Tomaten_Kartoffeln.pdf)
 
 ## Research Status
+- Internal maturity cues checked for standard fresh-market fruit (2026-12-12).
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: none found at the general-crop level.

@@ -16,7 +16,7 @@
 - Description: sow in pots or trays from mid-April and plant out after the
   last frosts; also propagated by dividing bought pot plants or by cuttings
   (Hortipendium, [ReinSaat - Basilikum
-  Genovese](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/basilikum/basilikum_genovese/)).
+  Genovese](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/basilikum_genovese/)).
 
 ### Direct Sowing
 - Sowing: from early May outdoors (ReinSaat); seed discs are available for
@@ -30,7 +30,7 @@
 - Germination temperature: 18-22 °C (Hortipendium).
 - Light requirement: light germinator (`Lichtkeimer`), cover only lightly
   (ReinSaat).
-- Germination time: not found in this pass.
+- [University of Minnesota Extension – growing basil](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil) gives 5–7 days for direct-sown seed and notes that some cultivars, including Purple Ruffles, germinate more slowly.
 
 ## Site & Plant Health
 - Light: full sun (Hortipendium: full light).
@@ -62,14 +62,16 @@
   are not covered by this note without checking their botanical name.
 
 ## Sources
+- [University of Minnesota Extension – growing basil](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil)
 - [Hortipendium - Basilikum im Hausgarten](https://www.hortipendium.de/Basilikum_im_Hausgarten)
-- [ReinSaat - Basilikum Genovese](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/basilikum/basilikum_genovese/)
+- [ReinSaat - Basilikum Genovese](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/basilikum_genovese/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 
 ## Research Status
+- Germination time checked for direct-sown sweet basil (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: growth duration, spacing, germination time,
+- Sections not yet researched: growth duration, spacing,
   water need, pests and diseases, rotation break, companion planting, yield.
 - Open source conflicts: none found.
 - Open mapping questions: lemon and holy basil taxa.

@@ -1,21 +1,29 @@
 ## Short Description
 - `Goldmohn` (English name California poppy) is `Eschscholzia californica`,
-  family Papaveraceae. Data come from [ReinSaat - Goldmohn
+  family Papaveraceae. The supplier description is
+  from [ReinSaat - Goldmohn
   ,Karminkönig’](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/goldmohn_karminkoenig/)
   and [ReinSaat - Kaliforn. Mohn,
   Goldmohn](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/kaliforn._mohn_goldmohn/).
 - A dainty poppy 30-40 cm tall. ReinSaat's `Karminkönig` has dark carmine-red
   flowers from June into autumn; the species is usually orange-yellow.
 - Sowing April to May; prefers dry, sunny sites and self-seeds.
-- Life cycle: annual (as grown).
+- Grown as an annual. The species can also persist as a short-lived perennial
+  in USDA zones 8–10. [NC State Extension – Eschscholzia californica](https://plants.ces.ncsu.edu/plants/eschscholzia-californica/).
 - Growth duration and harvest duration: open; no source gives them. For an
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
-- Spacing and sowing depth: no figure found in this pass.
+- Sow in the final position. Plants tolerate transplanting poorly unless they
+  are moved as very young seedlings. [USDA Natural Resources Conservation Service – California poppy plant guide](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_esca2.pdf).
 
 ## Germination
-- Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
+- The two ReinSaat listings call the seed light-germinating. The USDA guide
+  distinguishes seed lots by dormancy. It recommends about 3 mm of cover
+  for non-dormant seed and 6–13 mm for dormant seed from populations in
+  which light inhibits germination. Keep a general light requirement open. [USDA Natural Resources Conservation Service – California poppy plant guide](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_esca2.pdf).
+- For garden seed, Johnny’s gives 14–21 days at 16–18 °C and about 15 cm
+  (6 inches) between established plants. [Johnny’s Selected Seeds – California poppy growing guide](https://www.johnnyseeds.com/growers-library/flowers/poppy/california-poppy-key-growing-information.html).
 - Thousand kernel weight: 1.4 g (Goldmohn ,Karminkönig’); 1.64 g (Kaliforn.
   Mohn, Goldmohn), ReinSaat's current seed lots.
 
@@ -41,14 +49,18 @@
 ## Sources
 - [ReinSaat - Goldmohn ,Karminkönig’](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/goldmohn_karminkoenig/)
 - [ReinSaat - Kaliforn. Mohn, Goldmohn](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/kaliforn._mohn_goldmohn/)
+- [USDA Natural Resources Conservation Service – California poppy plant guide](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_esca2.pdf)
+- [Johnny’s Selected Seeds – California poppy growing guide](https://www.johnnyseeds.com/growers-library/flowers/poppy/california-poppy-key-growing-information.html)
+- [NC State Extension – Eschscholzia californica](https://plants.ces.ncsu.edu/plants/eschscholzia-californica/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Direct sowing, spacing and the range for emergence are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
-- Open source conflicts: none found.
+- Water need, pests and diseases, nutrient demand,
+  rotation break and companion planting remain open.
+- Light response varies with dormancy. ReinSaat does not identify the
+  dormancy state of its lots.
 - Open mapping questions: variety `Karminkönig` recorded in the general note;
   family Papaveraceae missing from the planner list.
 - Public-readiness: needs review; thin ornamental note.

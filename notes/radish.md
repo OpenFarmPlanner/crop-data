@@ -27,6 +27,10 @@
   Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)).
 
 ## Site & Plant Health
+- After heavy rain, soften a crusted seedbed with a light sprinkling to
+  help seedlings emerge. Established radishes have limited lateral root
+  spread. If the root zone dries out, even edible-size roots can become
+  tough and harsh tasting. [University of Minnesota Extension – Growing radishes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes)
 - Light: full sun, from [NaturaDB -
   Garten-Rettich](https://www.naturadb.de/pflanzen/raphanus-sativus/)
   (`Sonne`).
@@ -161,6 +165,7 @@ Bad neighbours:
   kept.
 
 ## Sources
+- [University of Minnesota Extension – Growing radishes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes)
 - [AELF Abensberg-Landshut - Gemüsebau Niederbayern, Gelbes Heft 2025](https://www.aelf-al.bayern.de/mam/cms10/aelf-al/gartenbau/dateien/gelbes_heft_2025_web.pdf)
 - [Hortipendium - Radieschen im Hausgarten](https://www.hortipendium.de/Radieschen_im_Hausgarten)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -175,6 +180,7 @@ Bad neighbours:
 - [OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)
 
 ## Research Status
+- Verified prevention of seedbed crusting and drought-related loss of root quality (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,

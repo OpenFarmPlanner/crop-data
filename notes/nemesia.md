@@ -1,6 +1,7 @@
 ## Short Description
 - `Elfenspiegel` (English name Nemesia) is `Nemesia strumosa`, family
-  Scrophulariaceae. Data come from [ReinSaat -
+  Scrophulariaceae. The supplier description is
+  from [ReinSaat -
   Elfenspiegel](https://www.reinsaat.at/shop/DE/blumen_1/elfenspiegel/).
 - A colourful, free-flowering bedding plant 20-30 cm tall with bright colours
   over many summer weeks from June to September; very good for window boxes.
@@ -23,7 +24,8 @@
 - Thousand kernel weight: 0.26 g (Elfenspiegel), ReinSaat's current seed lots.
 
 ## Site & Plant Health
-- Light: full sun; lean, airy sites (ReinSaat).
+- Grow in sun with moist, freely draining soil. Afternoon shade is suitable
+  in hot conditions, when flowering can decline. [NC State Extension – Nemesia strumosa](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/).
 - Pests and diseases: not researched in this pass.
 
 ## Crop Rotation
@@ -32,6 +34,8 @@
 - Nutrient demand and rotation break: no source found.
 
 ## Harvest & Use
+- Pinching the growing tips encourages branching. Remove faded flowers to
+  encourage further bloom. [NC State Extension – Nemesia strumosa](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/).
 - Flowering period (calendar, regional): early June to late September in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -44,13 +48,14 @@
 
 ## Sources
 - [ReinSaat - Elfenspiegel](https://www.reinsaat.at/shop/DE/blumen_1/elfenspiegel/)
+- [NC State Extension – Nemesia strumosa](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Site moisture, light and the response to pinching are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, sowing depth, germination temperature and time, pests and diseases,
+  nutrient demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

@@ -49,9 +49,8 @@
 - Thousand kernel weight: 3-4 g (ReinSaat group notes).
 
 ## Site & Plant Health
-- Site, water need, winter hardiness and pests and diseases: reused from
-  `notes/white-cabbage.md` (same botanical variety group); no pointed-cabbage
-  specific source was found. Early pointed cabbage matures evenly and must be
+- Light: full sun. Nutrient-rich soil and a regular water supply favor head development. [Industrieverband Agrar – Spitzkohl](https://www.iva.de/iva-magazin/schule-wissen/spitzkohl-mild-zart-und-bekoemmlich)
+- Winter hardiness and pest guidance follow white heading cabbage. A separate water-demand class remains open. Early pointed cabbage matures evenly and must be
   harvested promptly (Bingenheimer).
 
 ## Crop Rotation
@@ -97,6 +96,7 @@ this crop's neighbours yet.
   values.
 
 ## Sources
+- [Industrieverband Agrar – Spitzkohl](https://www.iva.de/iva-magazin/schule-wissen/spitzkohl-mild-zart-und-bekoemmlich)
 - [Hortipendium - Kopfkohl Erwerbsanbau](https://www.hortipendium.de/Kopfkohl_Erwerbsanbau)
 - [ReinSaat - Spitzkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/spitzkraut/)
 - [Bingenheimer Saatgut - Eersteling](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/cabbage/white-cabbage/eersteling-g212)
@@ -106,9 +106,10 @@ this crop's neighbours yet.
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- 2026-12-12: Added a pointed-cabbage-specific source for light, soil and watering.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: pointed-cabbage specific site, pests and
+- Sections not yet researched: pointed-cabbage specific pests and
   diseases, companion planting and yield (the DüV table has no pointed
   cabbage row).
 - Open source conflicts: germination 15-20 °C (ReinSaat, Bingenheimer) versus

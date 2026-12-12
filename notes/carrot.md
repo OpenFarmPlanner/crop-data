@@ -6,6 +6,10 @@
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
 ## Sowing & Planting
+- Direct sow where the roots will grow. The taproot develops early and can
+  reach its full length within three weeks of emergence. Transplanting can
+  deflect it. If heavy rain seals the surface, a light spray can soften the
+  crust so the small seedlings can break through. [University of Minnesota Extension – Growing carrots and parsnips](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips)
 - Sowing depth: 1-2 cm ([Sächsische Gartenakademie - Zeitige Gemüseaussaaten
   im
   Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)).
@@ -123,6 +127,7 @@ Bad neighbours:
   catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
+- [University of Minnesota Extension – Growing carrots and parsnips](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Möhren (Erwerbsanbau)](https://www.hortipendium.de/M%C3%B6hren_Erwerbsanbau)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
@@ -137,6 +142,7 @@ Bad neighbours:
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 
 ## Research Status
+- Verified early taproot development and care during emergence (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,

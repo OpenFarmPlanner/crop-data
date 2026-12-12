@@ -73,6 +73,7 @@ Bad neighbours:
 - Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets. The sheet phrases this warning for broccoli, apparently a copy slip on the cauliflower sheet.
 
 ## Harvest & Use
+- For white types with exposed curds, fold or tie the outer leaves over the curd as it appears. Self-blanching types cover it naturally. Orange, green, purple and Romanesco types develop their full color with light on the curd. [University of Minnesota Extension – Growing cauliflower](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower)
 - Usual harvest unit: pieces (heads). [Hortipendium - Blumenkohl
   Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau) grades
   heads by how many fit in a crate (for example `6er`); no head weight is
@@ -117,6 +118,7 @@ Bad neighbours:
   are cut over that period.
 
 ## Sources
+- [University of Minnesota Extension – Growing cauliflower](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower)
 - [NaturaDB - Blumenkohl](https://www.naturadb.de/pflanzen/brassica-oleracea-var-botrytis/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
@@ -128,6 +130,7 @@ Bad neighbours:
 - [Hortipendium - Blumenkohl Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau)
 
 ## Research Status
+- 2026-12-12: Verified how curd color and leaf cover affect blanching.
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,

@@ -102,6 +102,7 @@ Bad neighbours:
   tradition).
 
 ## Harvest & Use
+- Cut the swollen base at soil level. The root may send up new shoots that can be picked when small. [University of Wisconsin–Madison Extension – fennel](https://hort.extension.wisc.edu/articles/fennel-foeniculum-vulgare/)
 - Usual harvest unit: pieces (bulbs). [Hortipendium - Knollenfenchel
   Erwerbsanbau](https://www.hortipendium.de/Knollenfenchel_Erwerbsanbau) says
   fennel is mainly sold as fresh bulbs. No bulb weight is given.
@@ -149,6 +150,7 @@ Bad neighbours:
   other varieties.
 
 ## Sources
+- [University of Wisconsin–Madison Extension – fennel](https://hort.extension.wisc.edu/articles/fennel-foeniculum-vulgare/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Fenchel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/fenchel.html)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
@@ -164,6 +166,7 @@ Bad neighbours:
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 
 ## Research Status
+- Harvest and regrowth checked for bulb fennel (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note,
   created because only the variety `Lorenzo` existed)

@@ -101,6 +101,7 @@ Bad neighbours:
   added 2026-12-03; retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
+- The swollen stem stays juicier when it grows steadily. Heat and water stress reduce quality, and overmature stems become fibrous sooner in warm conditions. [University of Minnesota Extension – Growing kohlrabi](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-kohlrabi)
 - Harvest as soon as the bulb reaches usable size (roughly tennis-ball size
   for standard types); quality drops quickly if left too long, especially in
   warm weather. Giant types such as `Superschmelz` stay tender much longer.
@@ -150,6 +151,7 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [University of Minnesota Extension – Growing kohlrabi](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-kohlrabi)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
@@ -170,6 +172,7 @@ Bad neighbours:
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- 2026-12-12: Added the effect of water and heat stress on stem quality.
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: ranges differ mainly because sources mix early and

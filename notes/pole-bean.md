@@ -50,6 +50,9 @@
   pole beans.
 
 ## Site & Plant Health
+- High temperatures during flowering can interrupt pod set. Climbing beans
+  continue to produce flowers and can set another flush of pods when
+  temperatures ease. [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - Light: full sun (Sativa Rheinau: warm, sunny, sheltered sites).
 - Water need: open; no class found.
 - Soil: loose, humus-rich soil that warms quickly (Sativa Rheinau).
@@ -109,8 +112,11 @@ Not resolved: `Zichoriensalat` (chicory salads), `Rüben` and `Kohlgewächse`
 left out as open mapping questions.
 
 ## Harvest & Use
-- Pick the pods when the seeds start to show through; the beans are ripe for
-  dry use when the pods have dried (Sativa Rheinau). Picking starts about 6
+- For fresh snap beans, check pods as the seeds start to show through
+  (Sativa Rheinau). Pick while they are still smooth and juicy, before
+  bulging seeds and fibrous pod walls develop. For dry beans, wait until
+  the seeds rattle in the dry pods. [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
+- Picking starts about 6
   weeks after sowing at the earliest (ReinSaat group notes).
 - Harvest window (calendar, regional): ReinSaat charts harvests of its pole
   beans from early July to late September; Hortipendium starts harvests
@@ -143,6 +149,7 @@ left out as open mapping questions.
 - Field/form constraint: whole days.
 
 ## Sources
+- [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Hortipendium - Bohnen im Hausgarten](https://www.hortipendium.de/Bohnen_im_Hausgarten)
 - [Sativa Rheinau - Stangen- und Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)
 - [ReinSaat - Stangenbohnen](https://www.reinsaat.at/shop/DE/bohnen/stangenbohnen/)
@@ -152,6 +159,7 @@ left out as open mapping questions.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Checked heat-related flower loss and fresh-pod maturity (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: water need, rotation break in years, pests and

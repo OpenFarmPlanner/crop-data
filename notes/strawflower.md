@@ -9,26 +9,25 @@
 ## Sowing & Planting
 
 ### Transplants
-- Description: pre-cultivate for an early start; the seed is a light
-  germinator, so cover only lightly.
+- For an early start, sow under cover with a light covering of growing medium.
 - Sowing: about March to April under protection.
 - Outdoor planting: after the last frost.
 
 ### Direct Sowing
 - Description: direct sow after the last frost.
-- Sowing depth: barely covered (light germinator).
+- Apply only a light covering (see Germination).
 
 - Spacing: about 25-30 cm each way.
 - Site: full sun, well-drained soil; wind-sheltered so stems stay straight.
 
 ## Germination
-- Optimal germination temperature: 16-20 °C (retailer seed-packet data)
-- Germination time: 7-14 days (retailer seed-packet data)
-- Sowing depth: 0.5-1 cm (retailer seed-packet data)
-- Source: [HORNBACH - FloraSelf Strohblume
-  Mischung](https://www.hornbach.at/p/blumensamen-floraself-strohblume-mischung/12011222/).
-  Retailer data, not a cultivation or trial source; replace when a better
-  source is found.
+- Under cover, keep the seed near the surface with a light covering. At an
+  air temperature of 70–75 °F (about 21–24 °C), emergence takes 7–10 days.
+  [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
+- The [FloraSelf packet](https://www.hornbach.at/p/blumensamen-floraself-strohblume-mischung/12011222/)
+  for one mixture gives 16–20 °C, 7–14 days and a depth of 0.5–1 cm.
+  For the general crop, use the extension protocol. It does not specify a
+  numerical depth or a strict light requirement.
 
 ## Site & Plant Health
 - Light: full sun (from the site description elsewhere in this note).
@@ -83,11 +82,15 @@
 - [HORNBACH - FloraSelf Strohblume Mischung](https://www.hornbach.at/p/blumensamen-floraself-strohblume-mischung/12011222/)
 - [NaturaDB - Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
 - [Xerochrysum bracteatum - Wikipedia](https://en.wikipedia.org/wiki/Xerochrysum_bracteatum)
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 
 ## Research Status
-- Researched on: 2026-09-04
+- Researched on: 2026-12-12
+- Extension guidance for indoor germination now supplements the packet data.
 - General crop note exists: not applicable (this is the general crop note)
-- Open source conflicts: none.
+- Germination temperatures, sowing guidance and emergence times differ
+  between the species guide and the FloraSelf mixture. Each set of conditions
+  is reported separately.
 - Open mapping questions: yield and harvest method are intentionally left open
   for this ornamental crop.
 - Harvest duration reviewed on 2026-12-03 (added: 90 days; see

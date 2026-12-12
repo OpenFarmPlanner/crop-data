@@ -11,13 +11,15 @@
 - Life cycle: annual.
 - Growth duration: 80 days from sowing to the edamame harvest as a general
   planning value (see `Planning Value Derivations`).
-- Harvest duration: open at general level; one variety source gives about
-  10 days (see `notes/soybean-hokkai-green.md`).
+- Harvest duration varies with cultivar and conditions. The edamame picking
+  window can be as short as 3–4 days. [Pacific Northwest Extension – Edamame](https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf)
+  The Hokkai Green variety note reports about 10 days. A single day count
+  for all cultivars remains open.
 
 ## Sowing & Planting
 
 ### Direct Sowing
-- Description: soybeans are always direct sown. Sow only into a well
+- Description: direct sowing is customary for field soybeans. Sow only into a well
   prepared seedbed when the soil is above 10 °C and warm weather is
   forecast, as early as possible so that the crop ripens in time; sowing too
   early into cold soil causes emergence losses (Hortipendium). [ReinSaat -
@@ -32,6 +34,10 @@
   often useful, because the right symbiosis partner may be missing in
   Central European soils (Hortipendium).
 
+### Transplants
+- Edamame can also be started in a greenhouse and planted out.
+  [South Dakota State University Extension – Edamame harvest and storage](https://extension.sdstate.edu/edamame-harvest-and-storage)
+
 ## Germination
 - Germination time: about 10 days at 15 °C and about 6 days at 20 °C
   (Hortipendium seed table).
@@ -42,8 +48,9 @@
 
 ## Site & Plant Health
 - Light: full sun; warm sites.
-- Water need and soil: no class found; avoid high residual nitrogen
-  (Hortipendium).
+- Water supply is especially important during emergence and from flowering
+  through pod fill. A general water-demand class remains open. [Pacific Northwest Extension – Edamame](https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf)
+- Soil: avoid high residual nitrogen (Hortipendium).
 - Winter hardiness: not hardy.
 - Pests and diseases: not researched in this pass.
 
@@ -56,6 +63,9 @@
   have grown on the field the year before, because of shared diseases.
 
 ## Harvest & Use
+- Sample pods when the seeds nearly touch inside. Yellowing pods have
+  passed the sweet vegetable stage. Monitor the planting frequently as it
+  approaches maturity. [Pacific Northwest Extension – Edamame](https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf)
 - Edamame: harvest about 80 days after sowing, when the pods are well filled
   and still deep green (ReinSaat). Pick by hand in small plots
   (Hortipendium).
@@ -80,13 +90,16 @@
   Green` (ReinSaat).
 
 ## Sources
+- [Pacific Northwest Extension – Edamame](https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf)
+- [South Dakota State University Extension – Edamame harvest and storage](https://extension.sdstate.edu/edamame-harvest-and-storage)
 - [Hortipendium - Soja / Edamame Erwerbsanbau](https://www.hortipendium.de/Soja_/_Edamame_Erwerbsanbau)
 - [ReinSaat - Gemüsesoja/Edamame](https://www.reinsaat.at/shop/DE/bohnen/gemuesesoja_-_edamame/)
 
 ## Research Status
+- Verified edamame harvest timing, transplant use and moisture-sensitive growth stages (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: light requirement, water need, pests and
+- Sections not yet researched: light requirement, water-demand class, pests and
   diseases, rotation break in years, companion planting, yield.
 - Open source conflicts: minimum soil temperature 10 °C (Hortipendium) versus
   12 °C (ReinSaat).

@@ -52,6 +52,7 @@
 - Thousand kernel weight: 3-4 g (Sativa Rheinau, ReinSaat).
 
 ## Site & Plant Health
+- For heading cabbages, V-shaped yellow areas extending inward from the leaf edge, with dark veins, are characteristic of black rot (*Xanthomonas campestris* pv. *campestris*). Start with healthy seed and transplants. Splashing water can spread the bacterium. [University of Wisconsin–Madison Vegetable Pathology – Brassica black rot](https://vegpath.plantpath.wisc.edu/diseases/brassica-black-rot/)
 - Light: full sun; no source in this note names partial shade.
 - Water need: high for head formation; Sativa Rheinau says sufficient water
   is necessary and summer should not be too hot. No class given; the
@@ -128,6 +129,7 @@ Bad neighbours:
   reference value.
 
 ## Sources
+- [University of Wisconsin–Madison Vegetable Pathology – Brassica black rot](https://vegpath.plantpath.wisc.edu/diseases/brassica-black-rot/)
 - [Hortipendium - Rotkohl Erwerbsanbau](https://www.hortipendium.de/Rotkohl_Erwerbsanbau)
 - [Sativa Rheinau - Weiss- und Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
 - [ReinSaat - Rotkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/rotkraut/)
@@ -137,10 +139,10 @@ Bad neighbours:
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- 2026-12-12: Added symptoms and prevention of black rot from a cabbage disease guide.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: pests and diseases beyond the white-cabbage
-  reference.
+- Additional red-cabbage-specific pest guidance remains open.
 - Open source conflicts: germination 18-20 °C (Hortipendium, Sativa) versus
   18-22 °C (ProSpecieRara heading cabbage row); spacing differs slightly
   between the three sources.

@@ -1,6 +1,7 @@
 ## Short Description
 - `Jungfer im Grünen` (English name Love-in-a-mist, nigella) is `Nigella
-  damascena`, family Ranunculaceae. Data come from [ReinSaat - Jungfer im
+  damascena`, family Ranunculaceae. The supplier description is
+  from [ReinSaat - Jungfer im
   Grünen,
   blau](https://www.reinsaat.at/shop/DE/blumen_1/jungfer_im_gruenen_blau/).
 - A fast-growing summer flower about 45 cm tall with feathery leaves and
@@ -12,6 +13,8 @@
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
+- Sow in the final position where possible. Seedlings transplant poorly.
+  [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/).
 - Cultivation calendar from [ReinSaat - Jungfer im Grünen,
   blau](https://www.reinsaat.at/shop/DE/blumen_1/jungfer_im_gruenen_blau/) in
   half-month steps (Central European lowland conditions; the supplier is in
@@ -26,6 +29,8 @@
   seed lots.
 
 ## Site & Plant Health
+- Choose full sun and well-drained soil with an even moisture supply.
+  [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/).
 - Pests and diseases: not researched in this pass.
 
 ## Crop Rotation
@@ -34,6 +39,8 @@
 - Nutrient demand and rotation break: no source found.
 
 ## Harvest & Use
+- Leave spent blooms on stems intended for pod harvest. Removing them can
+  prolong flowering but prevents capsules forming on those stems. [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/).
 - Flowering period (calendar, regional): early July to early October in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -46,13 +53,15 @@
 
 ## Sources
 - [ReinSaat - Jungfer im Grünen, blau](https://www.reinsaat.at/shop/DE/blumen_1/jungfer_im_gruenen_blau/)
+- [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Transplant sensitivity and the choice between flowers and capsules are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
-- Open source conflicts: none found.
+- Spacing, sowing depth, germination temperature and time, pests and diseases,
+  nutrient demand, rotation break and companion planting remain open.
+- ReinSaat charts pre-cultivation. The extension guidance favours direct sowing
+  because the seedlings tolerate transplanting poorly.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

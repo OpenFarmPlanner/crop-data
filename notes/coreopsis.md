@@ -1,6 +1,7 @@
 ## Short Description
 - `Mädchenauge` (English name Plains coreopsis) is `Coreopsis tinctoria`,
-  family Asteraceae. Data come from [ReinSaat - Mädchenauge gelb/rot,
+  family Asteraceae. The supplier description is
+  from [ReinSaat - Mädchenauge gelb/rot,
   einjährig](https://www.reinsaat.at/shop/DE/blumen_1/maedchenauge_gelb_rot_einjaehrig/).
 - An attractive annual mass-flowerer in yellow to brown-red about 70 cm tall,
   for beds and cutting. Sowing March to April; flowers June to September.
@@ -23,6 +24,8 @@
   current seed lots.
 
 ## Site & Plant Health
+- In full sun, a sandy, freely draining soil suits plains coreopsis. Water
+  sparingly once established and avoid a bed that stays wet. [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/).
 - Pests and diseases: not researched in this pass.
 
 ## Crop Rotation
@@ -30,6 +33,8 @@
 - Nutrient demand and rotation break: no source found.
 
 ## Harvest & Use
+- Removing faded heads encourages further flowering and limits self-sowing
+  on bare ground. [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/).
 - Flowering period (calendar, regional): early June to late September in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -45,13 +50,14 @@
 
 ## Sources
 - [ReinSaat - Mädchenauge gelb/rot, einjährig](https://www.reinsaat.at/shop/DE/blumen_1/maedchenauge_gelb_rot_einjaehrig/)
+- [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Soil drainage, watering and deadheading are documented for the annual species.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, sowing depth, germination temperature and time, pests and diseases,
+  nutrient demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: annual or perennial coreopsis.
 - Public-readiness: needs review; thin ornamental note.

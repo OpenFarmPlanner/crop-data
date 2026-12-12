@@ -69,10 +69,7 @@
   -7 °C to harvest it through the whole winter; frost down to -11 °C caused
   heavy damage in a field in January 2019 (Rhineland-Palatinate). In regions
   with mild winters it can stay in the field.
-- Pests and diseases: no crop-specific list was researched in this pass. As a
-  chicory it shares problems with radicchio and endive; see
-  `notes/radicchio.md`. Prevention: wide enough spacing, harvest only dry,
-  frost-free heads for storage.
+- Sclerotinia rot (*Sclerotinia sclerotiorum*) attacks the stem base and can cause wilting. Look for white fungal growth near the base and hard black resting bodies. Drip irrigation helps limit the time the foliage stays wet. [Hortipendium – Pflanzenschutz bei Endivien, Radicchio und Zuckerhut](https://www.hortipendium.de/Endivien_Radicchio_Zuckerhut_-_Pflanzenschutz)
 
 ## Crop Rotation
 - Plant family: Asteraceae
@@ -148,6 +145,7 @@ group) is left out as an open mapping question.
 - Field/form constraint: whole days.
 
 ## Sources
+- [Hortipendium – Pflanzenschutz bei Endivien, Radicchio und Zuckerhut](https://www.hortipendium.de/Endivien_Radicchio_Zuckerhut_-_Pflanzenschutz)
 - [Hortipendium - Zuckerhut im Hausgarten](https://www.hortipendium.de/Zuckerhut_im_Hausgarten)
 - [Hortipendium - Zuckerhut Erwerbsanbau](https://www.hortipendium.de/Zuckerhut_Erwerbsanbau)
 - [Sativa Rheinau - Zuckerhut](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
@@ -155,10 +153,10 @@ group) is left out as an open mapping question.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- 2026-12-12: Verified symptoms and prevention of Sclerotinia rot in the crop protection guide covering sugarloaf chicory.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: pests and diseases (only general chicory
-  guidance); minimum germination temperature.
+- Minimum germination temperature and additional crop-specific pest guidance remain open.
 - Open source conflicts: culture duration 45-60 days from planting
   (Hortipendium) versus about 90 days (ReinSaat, counting basis not stated).
 - Open mapping questions: life cycle (annual cultivation versus perennial

@@ -38,7 +38,7 @@ European lowland conditions; the supplier is in Lower Austria.
 
 ## Germination
 - Germination temperature: 15-20 °C (ReinSaat group notes).
-- Germination time and light requirement: no source found.
+- Germination time: about 7 days for indoor sowings, according to the [Royal Horticultural Society – Growing mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own). The guide does not specify a test temperature. Seed light requirement remains open.
 - Thousand kernel weight: 2-3 g in ReinSaat's group notes; 1.82 g for its
   current mizuna seed lot.
 
@@ -46,7 +46,7 @@ European lowland conditions; the supplier is in Lower Austria.
 - Winter hardiness: hardy with protection; ReinSaat calls mizuna very
   frost-hardy and grows it through winter in an unheated greenhouse (no
   frost limit given).
-- Light, water need and soil: no source found in this pass.
+- Light: full sun or partial shade. Light shade and evenly moist soil help delay flowering in hot weather. Work compost into the soil to improve moisture retention. [Royal Horticultural Society – Growing mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 - Pests and diseases: as a crucifer, mizuna is attacked by flea beetles and
   hosts clubroot; see `notes/pak-choi.md` for the crucifer guidance used in
   this repository. Not researched separately.
@@ -84,15 +84,17 @@ European lowland conditions; the supplier is in Lower Austria.
   precise across these harvest forms.
 
 ## Sources
+- [Royal Horticultural Society – Growing mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 - [ReinSaat - Mizuna](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mizuna/)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- 2026-12-12: Verified emergence time, light exposure and soil moisture advice for both crops.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: germination time and light requirement,
-  light, water need, nutrient demand, pests and diseases, companion planting,
-  yield. Cultivation values are ReinSaat group guidance only.
+- Sections not yet researched: seed light requirement,
+  water need class, nutrient demand, pests and diseases, companion planting,
+  yield. The temperatures on the ReinSaat page are group guidance.
 - Open source conflicts: none found.
 - Open mapping questions: growth duration differs by harvest form.
 - Public-readiness: needs review.

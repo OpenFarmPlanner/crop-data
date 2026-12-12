@@ -1,9 +1,8 @@
 ## Short Description
 - Winter cress (`Winterkresse`, `Barbarakraut`) is `Barbarea verna`, a hardy
   leafy green sown in late summer and harvested through the cold season.
-- Life cycle: biennial ([NaturaDB -
-  Winterkresse](https://www.naturadb.de/pflanzen/barbarea-vulgaris/): forms a
-  rosette in the first year and usually flowers in the second).
+- The crop is a biennial grown for its basal rosette. In the second year it produces upright flowering stems. [Royal Horticultural Society – American cress](https://www.rhs.org.uk/plants/73341/barbarea-verna/details)
+- To distinguish it from `B. vulgaris`, examine a basal leaf and mature seed pods. `B. verna` has 4–10 pairs of lateral leaf lobes and generally longer pods, usually 53–70 mm. [Native Plant Trust – identification key to Barbarea](https://gobotany.nativeplanttrust.org/dkey/barbarea/)
 
 ## Germination
 - Optimal germination temperature: 10-18 °C (retailer seed-packet data)
@@ -50,11 +49,13 @@
   source no value is set.
 
 ## Sources
-- [NaturaDB - Winterkresse](https://www.naturadb.de/pflanzen/barbarea-vulgaris/)
+- [Royal Horticultural Society – American cress](https://www.rhs.org.uk/plants/73341/barbarea-verna/details)
+- [Native Plant Trust – identification key to Barbarea](https://gobotany.nativeplanttrust.org/dkey/barbarea/)
 - [HORNBACH - FloraSelf Winterkresse 'Barbarakraut'](https://www.hornbach.at/p/kraeutersamen-floraself-winterkresse-barbarakraut/12011276/)
 - [NaturaDB - Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
 
 ## Research Status
+- Botanical identity and biennial development checked for B. verna (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Species identity: sources often mix `Barbarea verna` with `Barbarea

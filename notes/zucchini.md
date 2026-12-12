@@ -75,6 +75,11 @@ Bad neighbours:
   gardening tradition).
 
 ## Harvest & Use
+- Harvest while the skin and seeds are tender. Oversized fruits develop
+  hard seeds and coarser flesh. For a blossom harvest, pick newly open male
+  flowers, recognizable by the slender base. Leave enough pollen-bearing
+  flowers for bees to visit the female flowers with a small fruit at the
+  base. [University of Minnesota Extension – Growing summer squash and zucchini](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini)
 - Harvest duration: 56 days per planting. [Hortipendium - Zucchini im
   Hausgarten](https://www.hortipendium.de/Zucchini_im_Hausgarten): the
   planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
@@ -108,6 +113,7 @@ Bad neighbours:
   and care; the stated minimum of 56 days is used.
 
 ## Sources
+- [University of Minnesota Extension – Growing summer squash and zucchini](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
@@ -118,6 +124,7 @@ Bad neighbours:
 - [Hortipendium - Zucchini Erwerbsanbau](https://www.hortipendium.de/Zucchini_Erwerbsanbau)
 
 ## Research Status
+- Verified eating maturity and how to identify fruit-bearing blossoms (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - Scope: partial note. Covered: harvest duration and other calendar values,

@@ -1,6 +1,7 @@
 ## Short Description
 - `Baldrian` (English name Valerian) is `Valeriana officinalis`, family
-  Caprifoliaceae. Data come from [ReinSaat -
+  Caprifoliaceae. The supplier description is
+  from [ReinSaat -
   Baldrian](https://www.reinsaat.at/shop/DE/blumen_1/baldrian/).
 - A herbaceous perennial medicinal plant up to 1.5 m tall for half-shady, moist
   sites, with whitish-pink flower umbels and an earthy scent. The dried roots
@@ -16,13 +17,18 @@
   and names no region):
   - Sowing or planting outdoors: late March to early June; late July to late
     August.
-- Spacing and sowing depth: no figure found in this pass.
+- For direct drilling, sow 1–2 cm deep. In plug trays, cover with vermiculite
+  to the thickness of the seed. [Bavarian valerian cultivation guide](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf).
 
 ## Germination
+- With bottom heat at 20 °C, plug seedlings emerged in about a week in the
+  Bavarian protocol. Direct-drilled field seed took two to four weeks,
+  depending on conditions. [Bavarian State Research Center for Agriculture – valerian cultivation](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf).
 - Thousand kernel weight: 0.57 g (Baldrian), ReinSaat's current seed lots.
 
 ## Site & Plant Health
-- Light: partial shade; moist sites (ReinSaat).
+- Full sun and partial shade are suitable if the soil stays moist. In heavier
+  shade, the flowering stems can lean. [NC State Extension – Valeriana officinalis](https://plants.ces.ncsu.edu/plants/valeriana-officinalis/).
 - Pests and diseases: not researched in this pass.
 
 ## Crop Rotation
@@ -44,13 +50,15 @@
 
 ## Sources
 - [ReinSaat - Baldrian](https://www.reinsaat.at/shop/DE/blumen_1/baldrian/)
+- [Bavarian State Research Center for Agriculture – valerian cultivation](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf)
+- [NC State Extension – Valeriana officinalis](https://plants.ces.ncsu.edu/plants/valeriana-officinalis/)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Plug emergence and field emergence are recorded separately.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting; only ReinSaat was used in this pass.
+- Spacing, pests and diseases, nutrient demand, rotation break and companion
+  planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

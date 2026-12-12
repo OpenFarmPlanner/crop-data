@@ -11,6 +11,8 @@
 ## Sowing & Planting
 
 ### Transplants
+- When raising plants under cover, sow into individual plantable pots to
+  avoid disturbing the roots at planting. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
 - Sowing: pre-cultivation from March, planting in May (ReinSaat; Central
   European lowland conditions, supplier in Lower Austria).
 
@@ -20,7 +22,8 @@
 - Spacing and sowing depth: no source found in this pass.
 
 ## Germination
-- No germination values found in this pass.
+- Cover the seed to keep it dark. At an air temperature of 65–70 °F
+  (about 18–21 °C), expect emergence in 10–14 days. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables).
 - Thousand kernel weight: 141.23 g for ReinSaat's current lot of the bushy
   mix (128 g for the trailing form); large seeds.
 
@@ -60,11 +63,13 @@ repository. No bad neighbours are named.
 ## Sources
 - [ReinSaat - Kapuzinerkresse](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/kapuzinerkresse/)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 
 ## Research Status
-- Researched on: 2026-12-09
+- Researched on: 2026-12-12
+- Germination conditions and transplant sensitivity are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: germination, spacing, sowing depth, site,
+- Sections not yet researched: spacing, precise sowing depth, site,
   pests and diseases, nutrient demand, rotation break, yield.
 - Open source conflicts: none found.
 - Open mapping questions: the flowering period is recorded as a calendar

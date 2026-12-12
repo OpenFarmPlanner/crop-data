@@ -2,6 +2,9 @@
 - Borage (`Borretsch`) is `Borago officinalis`, an annual herb and bee plant;
   leaves and flowers are used.
 
+## Sowing & Planting
+- Sow in the final position where possible. The long taproot is easily damaged when seedlings are moved. [University of California Cooperative Extension – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
+
 ## Germination
 - Optimal germination temperature: 15-20 °C (retailer seed-packet data)
 - Germination time: 7-14 days (retailer seed-packet data)
@@ -67,6 +70,7 @@ Bad neighbours:
   yields usable leaves or flowers.
 
 ## Sources
+- [University of California Cooperative Extension – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
 - [Hortipendium - Borretsch (Erwerbsanbau)](https://www.hortipendium.de/Borretsch_Erwerbsanbau)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [LfULG Sachsen, Gartenakademie - Krankheiten und Schädlinge beim Anbau von Küchenkräutern im Garten (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
@@ -74,6 +78,7 @@ Bad neighbours:
 - [NaturaDB - Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/)
 
 ## Research Status
+- Establishment method checked (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
 - All planning values: not yet researched beyond this harvest-duration check.

@@ -154,9 +154,10 @@ Bad neighbours:
 ## Notes
 - Crop rotation: avoid growing cucumbers after other Cucurbitaceae (pumpkin,
   squash, zucchini, melon) on the same spot for several years.
-- Both mixed-flowering (male and female flowers on the same plant) and
-  all-female (gynoecious/parthenocarpic) varieties exist; flowering type
-  affects whether pollination is needed and is documented per variety.
+- Gynoecious cultivars produce mostly female flowers. If a cultivar needs
+  pollination, grow a pollen-producing cultivar alongside it. Parthenocarpic
+  cultivars can set fruit without pollination and are widely used under
+  cover. Check both traits in the cultivar description. [Oklahoma State University Extension – Cucumber production](https://extension.okstate.edu/fact-sheets/cucumber-production)
 
 ## Planning Value Derivations
 
@@ -215,6 +216,7 @@ Bad neighbours:
   the stated minimum of 56 days is used.
 
 ## Sources
+- [Oklahoma State University Extension – Cucumber production](https://extension.okstate.edu/fact-sheets/cucumber-production)
 - [NaturaDB - Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)
 - [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
@@ -229,6 +231,7 @@ Bad neighbours:
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)
 
 ## Research Status
+- Distinguished flower sex from the ability to set seedless fruit (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22

@@ -103,8 +103,10 @@ Bad neighbours:
 - Harvest duration: open. No source gives how long one planting can be
   harvested before quality drops; the calendar harvest season from seed
   catalogues is not converted into days (decision of 2026-12-08).
-- Pick pods young while flat and tender (snow pea) or just as peas swell (snap
-  pea), repeatedly over a few weeks.
+- For snow peas, wait until pods reach their cultivar’s full length while
+  the individual peas are barely visible. For snap peas, let the peas
+  nearly fill the pod and sample for tenderness. Chill both types promptly
+  after picking. [University of Minnesota Extension – Growing peas in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas)
 
 ## Comparison With General Crop Data
 - The live general record already carries growth duration 90 days and harvest
@@ -147,6 +149,7 @@ Bad neighbours:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [University of Minnesota Extension – Growing peas in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
 - [Plantura - Steckrübe Pflanzenportrait](https://www.plantura.garden/gemuese/steckruebe/steckruebe-pflanzenportrait)
@@ -159,6 +162,7 @@ Bad neighbours:
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)
 
 ## Research Status
+- Verified separate harvest cues for snow and snap cultivars (2026-12-12).
 - Researched on: 2026-09-04
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: not applicable (this is the general crop note)

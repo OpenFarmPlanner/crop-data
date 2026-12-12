@@ -21,7 +21,7 @@
 - Sowing: the ReinSaat chart shows outdoor sowing from early March to late
   July (Central European lowland conditions; the supplier is in Lower
   Austria).
-- Spacing and sowing depth: no figure found in this pass.
+- Sow directly where possible because dill transplants poorly. For individually spaced garden plants, sow about 0.6 cm deep (¼ inch) and thin to 25–30 cm within the row. [University of Minnesota Extension – growing dill](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill)
 
 ## Germination
 - Germination temperature: 20-22 °C; after germination 16-18 °C by day and
@@ -31,9 +31,8 @@
   `Dill` (type name, no variety).
 
 ## Site & Plant Health
-- Light, water need, soil, winter hardiness and pests and diseases: not
-  researched in this pass. Dill is an annual and not winter-hardy as a plant;
-  it often self-seeds.
+- Light: full sun. A well-drained soil and shelter from strong wind suit the hollow stems. [University of Minnesota Extension – growing dill](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill)
+- Water need and plant-health risks remain open. Dill is an annual and often self-seeds.
 
 ## Crop Rotation
 - Plant family: Apiaceae
@@ -69,7 +68,7 @@ Bad neighbours:
 Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
 
 ## Harvest & Use
-- Cut leaf tips as needed; harvest flower umbels for pickling.
+- Harvest leafy shoots before the umbels open. Flowering umbels are useful for pickling. For dry seed, cut the heads just before the seeds turn tan and finish drying them in a ventilated place. [University of Minnesota Extension – growing dill](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill)
 - Harvest window (calendar, regional): ReinSaat charts harvests from late May
   to late September. This spans successive sowings and is not the harvest
   duration of one sowing.
@@ -90,6 +89,7 @@ Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
   dill is listed at 250 dt/ha. Commercial reference value.
 
 ## Sources
+- [University of Minnesota Extension – growing dill](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill)
 - [ReinSaat - Dill](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/dill/)
 - [Hortipendium - Dill Erwerbsanbau](https://www.hortipendium.de/Dill_Erwerbsanbau)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
@@ -97,10 +97,11 @@ Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Direct sowing depth, site and harvest stages checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: growth duration, spacing, sowing depth, light
-  requirement, site, pests and diseases, rotation break.
+- Sections not yet researched: growth duration, germination light requirement and time,
+  water need, pests and diseases, rotation break.
 - Open source conflicts: none found.
 - Open mapping questions: `Rüben` neighbour; partner notes do not yet name
   dill (several of them already list dill from the partner side).

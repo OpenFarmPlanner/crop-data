@@ -33,6 +33,7 @@
   (row `Radicchio`).
 
 ## Site & Plant Health
+- Persistent moisture inside the canopy favors cottony rot (*Sclerotinia sclerotiorum*). The fungus can survive for years in the soil as small black resting bodies. [Pacific Northwest Plant Disease Management Handbook – Sclerotinia cottony rot of radicchio](https://pnwhandbooks.org/plantdisease/host-disease/radicchio-cichorium-intybus-sclerotinia-cottony-rot)
 - Light: full sun (from the site description elsewhere in this note).
 - Water need: medium, from [NaturaDB -
   Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
@@ -135,6 +136,7 @@ Bad neighbours:
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [Pacific Northwest Plant Disease Management Handbook – Sclerotinia cottony rot of radicchio](https://pnwhandbooks.org/plantdisease/host-disease/radicchio-cichorium-intybus-sclerotinia-cottony-rot)
 - [NaturaDB - Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [NaturaDB - Blattzichorie](https://www.naturadb.de/pflanzen/cichorium-intybus-var-foliosum/)
@@ -146,6 +148,7 @@ Bad neighbours:
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 
 ## Research Status
+- 2026-12-12: Verified crop-specific infection conditions for Sclerotinia cottony rot.
 - Researched on: 2026-09-04
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: not applicable (this is the general crop note)

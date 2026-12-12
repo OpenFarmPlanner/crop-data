@@ -15,8 +15,7 @@
 ## Sowing & Planting
 
 ### Direct Sowing
-- Description: direct sow or pre-cultivate; the seed is a light germinator, so
-  cover only lightly.
+- Description: direct sow or pre-cultivate. Cover the seed shallowly.
 - Sowing: about May to August for autumn to winter harvest.
 - Sowing depth: about 0.5-1 cm (light cover).
 
@@ -31,7 +30,7 @@
 ## Germination
 - Optimal germination temperature: 23-25 °C
 - Germination time: 8-10 days
-- Light requirement: dark germinator (`Dunkelkeimer`), sown about 1 cm deep.
+- Sativa calls chicory salads dark germinators and recommends about 1 cm of cover. A puntarelle-specific light test remains open.
 - Source: [Sativa Rheinau -
   Zichoriensalate](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html),
   the sheet for chicory salads; applied because puntarelle (`Catalogna`) is a
@@ -79,6 +78,7 @@ Bad neighbours:
 - none listed
 
 ## Harvest & Use
+- For a whole Catalogna puntarelle plant, assess maturity by the formed central shoots and fully developed leaves. Heading chicories reach their harvest stage when a head forms. [Community Plant Variety Office – Leaf chicory, criteria for harvest maturity](https://www.crea.gov.it/documents/63509/2337090/Cicoria%2Bdi%2Btipo%2Bitaliano%2Bo%2Bcicoria%2Ba%2Bfoglia%2Blarga-2023.pdf/0db7577e-6bf8-4129-33ff-2c041fefe3f7?t=1672312593846#page=20)
 - Cut tender leaves from about 6 weeks after sowing. The inner flowering shoots
   are cut from autumn onward, and with protection through winter into early
   spring.
@@ -106,6 +106,7 @@ Bad neighbours:
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [Community Plant Variety Office – Leaf chicory, criteria for harvest maturity](https://www.crea.gov.it/documents/63509/2337090/Cicoria%2Bdi%2Btipo%2Bitaliano%2Bo%2Bcicoria%2Ba%2Bfoglia%2Blarga-2023.pdf/0db7577e-6bf8-4129-33ff-2c041fefe3f7?t=1672312593846#page=20)
 - [NaturaDB - Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Zichoriensalate](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html)
@@ -115,6 +116,7 @@ Bad neighbours:
 - [biogartenversand - Blattzichorie Catalogna Puntarelle di Galatina](https://biogartenversand.de/biosaatgut/salat/blattzichorie-catalogna-puntarelle-di-galatina)
 
 ## Research Status
+- 2026-12-12: Verified the crop-specific shoot harvest stage and reviewed the source scope for seed light requirements.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: "leaf cut" vs "shoot harvest" timing differ by design;
