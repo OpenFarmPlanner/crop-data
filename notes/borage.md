@@ -9,6 +9,7 @@
 - Where transplants are needed, start 3–4 weeks before the last frost.
   [University of California – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
 - Sow in the final position where possible. The long taproot is easily damaged when seedlings are moved. [University of California Cooperative Extension – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
+- Borage grows vigorously and crowds out neighbouring herbs. Thin direct-sown seedlings so that plants stand about 30 cm apart. [Saxon State Institute – Pillnitz herb garden, p. 7](https://publikationen.sachsen.de/bdb/artikel/13553/documents/15426#page=8) gives no row distance. [University of Maryland Extension – borage](https://extension.umd.edu/resource/borage) uses 18 inches (about 46 cm) between rows and 12 inches (about 30 cm) between plants. Plan 45 × 30 cm (see `Planning Value Derivations`).
 
 ## Germination
 - Optimal germination temperature: 15-20 °C (retailer seed-packet data)
@@ -68,6 +69,10 @@
 - For a direct-sown crop, allow about 42 days to the first cut.
   This is the midpoint of the 5–7 weeks reported by [Mielke – borage, harvest](https://heimbiotop.de/Mielke_2007.pdf#page=256)
   (6 × 7 days). Check the actual stage before cutting.
+- Spacing: 45 cm between rows and 30 cm within the row, about 7.4 plants/m².
+  The row value is Maryland's 18 inches (45.7 cm), rounded to the nearest
+  5 cm. Two sources give the in-row value: the Saxon thinning distance and
+  Maryland's 12 inches (30.5 cm).
 - Thousand kernel weight: 19 g, the midpoint of the about 18-20 g thousand
   kernel mass given by [Hortipendium - Borretsch
   (Erwerbsanbau)](https://www.hortipendium.de/Borretsch_Erwerbsanbau).
@@ -78,6 +83,7 @@
 ## Sources
 - [Saxon State Institute – Pillnitz herb garden, p. 7](https://publikationen.sachsen.de/bdb/artikel/13553/documents/15426#page=8)
 - [Illinois Extension – borage](https://extension.illinois.edu/herbs/borage)
+- [University of Maryland Extension – borage](https://extension.umd.edu/resource/borage)
 - [Mielke – borage, harvest](https://heimbiotop.de/Mielke_2007.pdf#page=256)
 - [University of California Cooperative Extension – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
 - [Hortipendium - Borretsch (Erwerbsanbau)](https://www.hortipendium.de/Borretsch_Erwerbsanbau)
@@ -88,6 +94,8 @@
 - [Ecological Entomology, borage and strawberry garden trial](https://resjournals.onlinelibrary.wiley.com/doi/full/10.1111/een.12880)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12. The Hortipendium
+  commercial page and the Illinois guide give no spacing.
 - Verified the first cut and succession interval. Repeat cuts from one stand remain unquantified. (2026-12-12)
 - Establishment method checked (2026-12-12).
 - Researched on: 2026-12-03

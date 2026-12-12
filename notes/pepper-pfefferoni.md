@@ -52,6 +52,19 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
   peppers](https://www.extension.umd.edu/resource/growing-peppers-home-garden)
   allows 8–10 weeks before the local frost-free date, with 12 weeks for some
   cultivars. Its 70–85 days from transplanting cover most sweet and hot types.
+- Outdoor spacing: the [Bayerische Gartenakademie – Sä- und Pflanztermine auf einen Blick](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/sae_und_pflanztermine.pdf)
+  table lists peppers at 60 cm between rows and 40 cm within the row. The
+  [Bayerische Gartenakademie – Fruchtfolge für Gemüsebeete (2016)](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2111-2016.pdf)
+  gives 40–50 cm in both directions, and [Sativa Rheinau – Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
+  uses 50 × 50 cm. [University of Maryland Extension – Growing peppers](https://www.extension.umd.edu/resource/growing-peppers-home-garden)
+  plants wider rows of 30–36 inches (about 76–91 cm) with 12–24 inches (about
+  30–61 cm) between plants. Plan 60 × 45 cm (see `Planning Value Derivations`).
+- Plant density: [Bingenheimer Saatgut Gemüsebauportal – Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
+  plants field peppers a little closer, at 3–4 plants/m², than protected crops
+  on the French training system at 2.5–3 plants/m². Plants grow less
+  vigorously outdoors. For chilies, which are mostly grown under glass in
+  Germany, [Hortipendium – Chili (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau)
+  gives 45–50 cm between plants without a row distance.
 - Sowing depth: about 1 cm, as stated with its source under `Germination`.
 
 ## Germination
@@ -151,6 +164,12 @@ Listed as poor in these sources:
   colour stage recorded separately.
 - Harvest duration stays open. The chart spans several sowings and the length of
   picking for a single planting of pointed peppers is unresolved.
+- Outdoor spacing: 60 cm between rows and 45 cm within the row. The row value
+  is the Bavarian table value. The in-row value is the midpoint of the 40–50 cm
+  range in the Bavarian rotation leaflet; the table's 40 cm is its lower end.
+  60 × 45 cm gives about 3.7 plants/m², within Bingenheimer's 3–4 plants/m²
+  for field peppers. Protected crops on a training system need their own
+  layout and are not covered by this value.
 
 ## Sources
 - [University of Maryland Extension – Growing peppers](https://www.extension.umd.edu/resource/growing-peppers-home-garden)
@@ -159,6 +178,8 @@ Listed as poor in these sources:
 - [Hortipendium - Chili (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau)
 - [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Bayerische Gartenakademie – Sä- und Pflanztermine auf einen Blick](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/sae_und_pflanztermine.pdf)
+- [Bayerische Gartenakademie – Fruchtfolge für Gemüsebeete (2016)](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2111-2016.pdf)
 - [Sativa Rheinau - Paprika und Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
 - [Bingenheimer Saatgut Gemüsebauportal - Paprika](https://gemuesebauportal.bingenheimersaatgut.de/paprika)
 - [Hortipendium - Paprika Erwerbsanbau](https://www.hortipendium.de/Paprika_Erwerbsanbau)
@@ -167,6 +188,9 @@ Listed as poor in these sources:
 - [Wikipedia - Liste der Paprika- und Chilisorten](https://de.wikipedia.org/wiki/Liste_der_Paprika-_und_Chilisorten)
 
 ## Research Status
+- Outdoor row and in-row spacing checked on 2026-12-12. The Hortipendium
+  sweet pepper page gives no spacing; protected-crop layouts stay with the
+  training system.
 - 2026-12-12 — Compared the Swiss protected and outdoor routes with the Maryland
   range for sweet and hot peppers. Both midpoints are planning estimates.
 - Verified the harvest stage for green and coloured peppers (2026-12-12).
