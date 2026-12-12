@@ -18,8 +18,11 @@
 
 ## Planning Value Derivations
 - Spacing for single rows: 60 cm between rows and 22.5 cm within the row,
-  about 7.4 plants/m². The in-row value is the midpoint of 20–25 cm. Double
-  rows need their own layout.
+  about 7.4 plants/m². The in-row value is the midpoint of 20–25 cm.
+- Spacing for double rows: 80 cm between rows and 25 cm within the row, about
+  5 plants/m², at the closer end of 80–100 cm and the wider end of 20–25 cm.
+  This layout is equally sourced. Which one applies depends on the planting
+  system, not on the variety.
 
 ## Sources
 - [ReinSaat – Ashworth](https://www.reinsaat.at/shop/EN/mais/ashworth/)

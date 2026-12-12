@@ -17,6 +17,9 @@
 - Spacing for row sowing: 25 cm between rows and 3.5 cm within the row, about
   114 plants/m², as midpoints of 20–30 cm and 2–5 cm. Broadcast sowing has no
   row layout and is not covered by this value.
+- The midpoint is a convention, not a finding. The upper end of 30 × 5 cm
+  (about 67 plants/m²) is equally covered by the source and needs much less
+  seed. The source gives no reason to prefer either end.
 
 ## Sources
 - [ReinSaat – Matador](https://www.reinsaat.at/shop/DE/spinat/matador/)
