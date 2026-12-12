@@ -13,11 +13,10 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open, as for the general crop. ReinSaat's group notes give
-  harvest about three months after sowing for peas; the general note gives
-  12-14 weeks to the first pods.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration for early picking is about 50 days from direct sowing under
+  favourable conditions. Cold spring sowings can take longer.
+- Harvest duration for repeated picking uses the general snow-pea reference of 21
+  days per sowing.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -43,6 +42,16 @@
 - Repeated picking of young flat pods. Use: raw, steamed, stir-fried.
 
 ## Comparison With General Crop Data
+- [Cornell –
+  Norli](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=6610)
+  lists about 50 days to maturity. [Fontana Seeds –
+  Norli](https://www.fontanaseeds.com/products/organic-snow-pea-norli) gives 50–60
+  days for this direct-sown crop. The early variety can therefore precede the
+  general mid-April reference of 75 days. Allow more time for the March sowings in
+  the Austrian chart.
+- The 21-day picking allowance comes from the [general crop](sugar-pea.md). The
+  supplier describes tender pods but gives no measured length of picking for
+  Norli.
 - Thousand kernel weight: the general note's 165 g was taken from an earlier
   record of this variety; ReinSaat's current lot is 165.76 g.
 - Low growth: may need less support than tall sugar peas.
@@ -57,18 +66,28 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The 50 days use Cornell’s maturity figure at the early end of the variety range.
+  Direct sowing is the assumed start. The three months in the group guide cover
+  other pea types and cooler sowings.
+
 ## Sources
+- [Cornell – Norli](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=6610)
+- [Fontana Seeds – Norli](https://www.fontanaseeds.com/products/organic-snow-pea-norli)
 - [ReinSaat - Norli](https://www.reinsaat.at/shop/DE/erbsen/norli/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Verified the early maturity estimate separately from the picking
+  period inherited from the general crop.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`sugar-pea.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: harvest duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- The supplier’s group duration exceeds the variety figures. The calendar for cold
+  spring starts remains region-specific.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

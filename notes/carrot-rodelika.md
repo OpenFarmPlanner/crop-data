@@ -16,8 +16,7 @@
   hybrids.
 - Growth duration: 145 days from sowing, the middle of ReinSaat's 140-150-day
   development time.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- For storage-size Rodelika leave the holding interval open. The crop-level 21 days is applicable only to its fresh-market stage.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -31,6 +30,10 @@
   depth 1-2 cm; thousand kernel mass 0.8-2 g; seed requirement 8-20 g per 100
   m².
 
+### Crop timing
+
+For direct-sown storage roots, keep the 145-day variety estimate. Fresh carrots at about 2 cm diameter have a documented 21–28-day lifting period. That observation does not measure how long full-sized Rodelika can be held after storage maturity, especially on cold or wet soil. [Illinois Extension, harvesting carrots](https://extension.illinois.edu/gardening/carrots) [RHS, growing carrots](https://www.rhs.org.uk/vegetables/carrots/grow-your-own)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late July to late
   October in the
@@ -40,6 +43,12 @@
 - Use: storage carrots, juice, processing.
 
 ## Comparison With General Crop Data
+
+- The general fresh-carrot estimate of 21 days is the overlap of the 14–21 days in
+  the [Minnesota field
+  table](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  and 21–28 in the Illinois garden guide. The length of field storage for this
+  selection remains unverified.
 
 - A final stand of 35 cm between rows and 3 cm between roots fits the 30–40 × 2–4
   cm range in ReinSaat’s carrot guidance. Adjust thinning to the root size sought. [ReinSaat – Rodelika](https://www.reinsaat.at/shop/DE/karotten_moehren_1/rodelika/)
@@ -56,10 +65,16 @@
   come from the general crop note only.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [RHS, growing carrots](https://www.rhs.org.uk/vegetables/carrots/grow-your-own)
+- [Illinois Extension, harvesting carrots](https://extension.illinois.edu/gardening/carrots)
 - [ReinSaat - Rodelika](https://www.reinsaat.at/shop/DE/karotten_moehren_1/rodelika/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The 145-day storage-root maturity remains distinct from the 21-day fresh-carrot lifting period.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`carrot.md`)
 - Verified from the variety source: description, development time, cultivation

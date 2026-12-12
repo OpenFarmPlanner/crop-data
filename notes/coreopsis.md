@@ -6,10 +6,15 @@
 - An attractive annual mass-flowerer in yellow to brown-red about 70 cm tall,
   for beds and cutting. Sowing March to April; flowers June to September.
 - Life cycle: annual.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- Neither the interval from field establishment to the first cut nor the
+  cutting period of a single planting is documented.
 
 ## Sowing & Planting
+- For transplants, start indoors 6–8 weeks before the local last spring
+  frost and plant out after frost. For direct sowing outdoors, [Missouri Botanical Garden – plains coreopsis](https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=23&cv=5&isprofile=1&pm=1&taxonid=277179)
+  waits until after frost, while [Heirloom Seeds Canada – plains coreopsis](https://heirloom-seeds.ca/seeds/plains-coreopsis/)
+  allows sowing two weeks earlier than the last frost. Use the frost-free
+  option where spring conditions are uncertain.
 - Cultivation calendar from [ReinSaat - Mädchenauge gelb/rot,
   einjährig](https://www.reinsaat.at/shop/DE/blumen_1/maedchenauge_gelb_rot_einjaehrig/)
   in half-month steps (Central European lowland conditions; the supplier is in
@@ -20,6 +25,8 @@
   plants in the row. [Sativa Rheinau – Coreopsis tinctoria](https://www.sativa.bio/de/maedchenauge-einjaehrige-blume-b129).
 
 ## Germination
+- Surface-sown seeds take 7–21 days to germinate at 12–22 °C.
+  [Heirloom Seeds Canada – plains coreopsis](https://heirloom-seeds.ca/seeds/plains-coreopsis/).
 - Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
 - Thousand kernel weight: 0.31 g (Mädchenauge gelb/rot, einjährig), ReinSaat's
   current seed lots.
@@ -41,6 +48,10 @@
   crop. [New Mexico State University – insectary plantings](https://pubs.nmsu.edu/_h/H169/index.html).
 
 ## Harvest & Use
+- For a similar yellow-red form 60–90 cm tall, [Heirloom Seeds Canada – plains coreopsis](https://heirloom-seeds.ca/seeds/plains-coreopsis/)
+  gives 60–80 days from sowing to maturity and July–September bloom.
+  The source leaves the maturity stage undefined. ReinSaat's Austrian
+  calendar begins a month earlier.
 - Removing faded heads encourages further flowering and limits self-sowing
   on bare ground. [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/).
 - Flowering period (calendar, regional): early June to late September in the
@@ -57,17 +68,19 @@
   yellow-red form is used here.
 
 ## Sources
+- [Missouri Botanical Garden – plains coreopsis](https://plantfinder.mobot.org/PlantFinderDetails.aspx?chr=23&cv=5&isprofile=1&pm=1&taxonid=277179)
+- [Heirloom Seeds Canada – plains coreopsis](https://heirloom-seeds.ca/seeds/plains-coreopsis/)
 - [ReinSaat - Mädchenauge gelb/rot, einjährig](https://www.reinsaat.at/shop/DE/blumen_1/maedchenauge_gelb_rot_einjaehrig/)
 - [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/)
 - [Sativa Rheinau – Coreopsis tinctoria](https://www.sativa.bio/de/maedchenauge-einjaehrige-blume-b129)
 - [New Mexico State University – insectary plantings](https://pubs.nmsu.edu/_h/H169/index.html)
 
 ## Research Status
+- Compared spring sowing dates and the time to maturity of annual coreopsis. (2026-12-12)
 - Researched on: 2026-12-12
 - Soil drainage, watering and deadheading are documented for the annual species.
 - General crop note exists: not applicable (this is the general crop note)
-- Sowing depth, germination temperature and time, pests and diseases,
-  nutrient demand and rotation break remain open.
-- Open source conflicts: none found.
+- Pests and diseases, nutrient demand and rotation break remain open.
+- Sources differ on sowing directly before the last spring frost.
 - Open mapping questions: annual or perennial coreopsis.
 - Public-readiness: needs review; thin ornamental note.

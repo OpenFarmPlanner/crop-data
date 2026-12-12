@@ -9,6 +9,7 @@
   field into early spring.
 
 ## Sowing & Planting
+- In mild German areas, early crops planted under cover in March take about 65 field days. Slower May or June field plantings take 105 days, and very late types can take 125–135. In Austria, the winter-crop nursery is sown mid-April to mid-May; outdoor-winter varieties can be planted late June to early July for November–February cutting. [Hortipendium – Savoy cabbage field schedule](https://www.hortipendium.de/Wirsing_Erwerbsanbau). [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4).
 
 ### Transplants
 - Description: pre-cultivate and transplant. Autumn and winter savoy is the
@@ -70,6 +71,7 @@
   gradually through the cold season and are frost-hardy.
 
 ## Planning Value Derivations
+- For market-size heads cut once per plant, allow **7 days per planting** as the lower end of the Minnesota commercial harvest range of 1–2 weeks (7–14 days), with cuts three times a week. This is a general field allowance. Overwintering, prolonged field storage and fresh head regrowth have different endpoints. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
   reference yield level of 400 dt/ha (4 kg/m²) for `Wirsing` in commercial
@@ -80,30 +82,14 @@
   mass (200-330 seeds per gram) given by [Hortipendium - Wirsing
   (Erwerbsanbau)](https://www.hortipendium.de/Wirsing_Erwerbsanbau).
 
-- Harvest duration review (2026-12-03): Single harvest per head. The
-  [Hortipendium - Wirsing
-  Erwerbsanbau](https://www.hortipendium.de/Wirsing_Erwerbsanbau) lists
-  harvest from May to November and with frost-hardy types from November to
-  March, which spans plantings and types. A summer planting holds only a few
-  weeks before heads loosen or split; frost-hardy winter types stand much
-  longer. 30 days is an inferred general value; winter types need their own
-  longer value.
-- Growth duration: 95 days as an inferred planning value for an
-  autumn/winter savoy from a spring-to-early-summer sowing. Garden sources give
-  about 60-140 days depending on type
-  ([meine-ernte](https://www.meine-ernte.de/pflanzen-a-z/gemuese/wirsing/),
-  [Plantura](https://www.plantura.garden/gemuese/wirsing/wirsing-pflanzen)),
-  with a common "3-4 months after planting" rule of thumb. 95 days is a
-  whole-day mid value; early types are faster, hard winter types slower.
-  Documented as inferred. The live variety record `Vertus 3`, a late winter
-  type, stores 85 days.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- Growth duration: use 105 days after transplanting for the slower autumn type planted in May or June in the German commercial schedule. A crop kept for winter cutting needs a separate field-storage assessment. [Hortipendium – Savoy cabbage field schedule](https://www.hortipendium.de/Wirsing_Erwerbsanbau).
 - Yield: about 4.0 kg/m² is the stored general value; not re-derived here.
-- Propagation duration: about 42 days (pre-cultivation), already stored.
+- Propagation duration: 42 days is the upper end of the 5–6-week general Austrian nursery range. [ReinSaat 2026 catalogue, p. 33](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=33).
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [ReinSaat 2026 catalogue, p. 33](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=33)
 - [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -117,6 +103,8 @@
 - [Gartenjournal - Wirsing-Zeit](https://www.gartenjournal.net/wirsing-zeit)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared seasonal transplant dates and a
+  general cutting period for field-grown heads.
 - Checked garden recommendations for savoy cabbage and flagged conflicting potato guidance. (2026-12-12)
 - 2026-12-12: Added the effect of heavy rain on mature heads from guidance for heading cabbages.
 - Researched on: 2026-09-04
@@ -124,8 +112,7 @@
 - Open source conflicts: none; the wide day range is a type spread.
 - Open mapping questions: early summer savoy, if added, needs its own growth
   duration.
-- Harvest duration reviewed on 2026-12-03 (60 -> 30 days; see
-  `docs/harvest-duration-audit.md`).
+
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.
@@ -135,6 +122,5 @@
   cultivation data.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
-- Public-readiness: growth duration inferred for the autumn/winter type.
+
+- The slow autumn type has a field-duration reference. Winter holding time remains open.

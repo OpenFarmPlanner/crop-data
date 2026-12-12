@@ -10,7 +10,7 @@
   practice favors green-stemmed types; older self-blanching/earthed-up types
   need blanching.
 - Growth duration: 80 days from planting (transplanting) to harvest; harvest
-  window 21 days; propagation duration 56 days (8 weeks from sowing to
+  duration open, propagation duration 56 days (8 weeks from sowing to
   planting). Planning values, see Planning Value Derivations.
 - Life cycle: biennial grown as an annual, like celeriac (`celeriac.md`),
   which is the same species. Source conflict: [NaturaDB -
@@ -31,6 +31,10 @@
 - Spacing: about 40 x 40 cm in garden sources; commercial guidance stresses
   adapting row spacing to machinery and prefers dense in-row spacing.
 - Site: sun, deep humus-rich, constantly moist soil.
+
+### Crop timing
+
+For an outdoor crop in Germany, sow under cover in late March or early April through mid-May. Raise for about 8 weeks (56 days), plant from late May to early July and allow about 12 weeks (84 days) to lift whole plants, from late August through October. This is a seasonal cross-check on the general 80-day field estimate. The guide gives no standing time for a mature planting. [Hortipendium, stalk celery in the garden](https://www.hortipendium.de/Stangensellerie_im_Hausgarten)
 
 ## Germination
 - Optimal germination temperature: 22-30 °C; minimum: 18 °C
@@ -175,6 +179,7 @@ lettuce and this crop stays out until the conflict is resolved.
   conflict is documented there.
 
 ## Sources
+
 - [UC Davis Postharvest Research and Extension Center – celery](https://postharvest.ucdavis.edu/produce-facts-sheets/celery)
 - [NaturaDB - Sellerie](https://www.naturadb.de/pflanzen/apium-graveolens/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -192,13 +197,15 @@ lettuce and this crop stays out until the conflict is resolved.
 - [Baumann et al., leek–celery competition](https://acsess.onlinelibrary.wiley.com/doi/10.2135/cropsci2001.413764x)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The German nursery and field phases are separate. A usable duration for holding ripe stalks on the plant is still missing.
 - Stalk quality at harvest checked (2026-12-12).
 - Researched on: 2026-09-21
 - Calendar values researched on: 2026-09-21
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: planting windows differ between regions and sources
   (mid-March to mid-July vs April to early July).
-- Open mapping questions: harvest duration is inferred; Arenenberg sheet needs
+- Open mapping questions: harvest duration is open; Arenenberg sheet needs
   manual check for yield data. Nutrient demand (`high`, "Starkzehrer") is
   confirmed qualitatively by Hortipendium but no kg/ha figure was found.
 - Yield and spacing values researched on: 2026-09-22 (yield, sowing depth and

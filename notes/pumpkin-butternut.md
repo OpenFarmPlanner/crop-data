@@ -15,9 +15,8 @@
   The source notes high sensitivity to moisture and cold, and general garden
   guidance notes `Butternut` needs a longer warm period than `Hokkaido`
   ([samen.de - Butternut-Kürbis-Sorten](https://samen.de/blog/butternut-kuerbis-sorten-ein-umfassender-vergleich-fuer-ihren-garten.html)).
-- Growth duration: 110 days from planting out to first harvest; harvest
-  window 28 days; propagation duration 28 days (see `Planning Value
-  Derivations`).
+- Allow about 110 days from planting out for a Central European autumn harvest
+  after 28 days in pots. A US schedule for Waltham gives earlier maturity.
 
 ## Sowing & Planting
 
@@ -58,6 +57,7 @@
   day-count growth duration.
 
 ## Comparison With General Crop Data
+- Use the general 14 days for gathering mature winter squash.
 - Spacing (150 x 50-100 cm) sits within the general crop's commercial range
   (1.5-2.5 m x 0.5-1.5 m) and is wider than typical general garden guidance
   (100-150 cm); kept as the more specific variety-sourced value.
@@ -74,9 +74,8 @@
 - Growth duration deviates slightly from the general crop: 110 days versus
   105 days, because `Butternut` needs a longer warm period than `Hokkaido`
   and is the later-maturing type.
-- Propagation duration (28 days) is intentionally reused from the general
-  crop, and the harvest duration is left open as there; no variety-specific
-  source contradicts this.
+- The 28-day nursery period follows the general crop for the Central European
+  schedule. The US Waltham schedule below starts with younger transplants.
 - Yield: no reliable kg/m² figure specific to `Butternut` was found. Several
   gardening-blog sources give per-plant fruit counts and weights (e.g. "3-5
   fruits x 0.5-1 kg" or "up to 15 kg per plant"), but they conflict heavily
@@ -86,6 +85,20 @@
   no reliable variety-specific source contradicts it.
 
 ## Planning Value Derivations
+- For one field planting [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows one or two harvests weekly for two weeks (14 days). This is a general
+  field schedule, with no cultivar-specific measurement. Exclude curing and
+  storage.
+- [Johnny’s – Waltham
+  Butternut](https://www.johnnyseeds.com/vegetables/squash/winter-squash/waltham-butternut-butternut-squash-seed-671.30.html)
+  gives 105 days from direct sowing. The matching [Johnny’s – Winter squash
+  growing
+  guide](https://www.johnnyseeds.com/growers-library/vegetables/winter-squash/winter-squash-key-growing-information.html)
+  calls for three weeks of propagation (21 days) and credits transplants with
+  about 14 days of earlier maturity. This gives about 91 days from transplanting
+  (105 − 14). This is stronger evidence for that US production schedule than the
+  regional type estimate below. Do not subtract the whole nursery period.
 
 - Propagation duration: 28 days. [Samen.de](https://samen.de/blog/anbauanleitung-fuer-butternut-kuerbis-von-der-aussaat-bis-zur-ernte.html) advises sowing about 4 weeks
   before planting out; ReinSaat sowing (late April to mid-May) and planting
@@ -99,13 +112,14 @@
   calendar, and stays 10 days above the `Hokkaido` value. Inferred, not a
   direct source value. Uncertainty: about +/- 15 days; fruit must be fully
   ripe and harvested before the first frost.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 7 kg/m², reused unchanged from the general crop's 2026-09-22 planning
   value (see `pumpkin.md`); conflicting, unreliable per-plant blog figures
   were found but not used (see `Comparison With General Crop Data`).
 
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Johnny’s – Waltham Butternut](https://www.johnnyseeds.com/vegetables/squash/winter-squash/waltham-butternut-butternut-squash-seed-671.30.html)
+- [Johnny’s – Winter squash growing guide](https://www.johnnyseeds.com/growers-library/vegetables/winter-squash/winter-squash-key-growing-information.html)
 - [ReinSaat - Butternut Waltham](https://www.reinsaat.at/shop/DE/kuerbis/speisekuerbis/butternut_waltham/)
 - [ReinSaat - Edible Pumpkins/Squash (category)](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/)
 - [samen.de - Butternut-Kürbis-Sorten: Ein umfassender Vergleich](https://samen.de/blog/butternut-kuerbis-sorten-ein-umfassender-vergleich-fuer-ihren-garten.html)
@@ -113,6 +127,8 @@
 - [Plantura - Butternut-Kürbis](https://www.plantura.garden/gemuese/kuerbis/butternut-kuerbis)
 
 ## Research Status
+- 2026-12-12 — Reused the winter squash harvest period for ripe fruit. Documented
+  the shorter US Waltham schedule separately from the Central European estimate.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
@@ -125,8 +141,6 @@
   vs. `C. maxima`) despite shared shop category - see general `Kürbis` note.
   Thousand kernel weight remains open (no source-backed figure found for this
   variety).
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield is an intentional reuse of the general
   crop; thousand kernel weight remains open; calendar values are documented
   planning values.

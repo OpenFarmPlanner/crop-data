@@ -8,10 +8,16 @@
   sites; ideal for window boxes.
 - Direct sowing from May; pre-cultivation from March possible.
 - Life cycle: annual.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- The time from field establishment to first bloom is unclear. There is
+  no harvest period for this bedding use.
 
 ## Sowing & Planting
+- [Cornell University – moss rose](https://hort.cornell.edu/4hplants/Flowers/Portulaca.html)
+  starts seed indoors 4–6 weeks before the last frost or sows directly
+  once frost danger has passed. [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+  allows 10 weeks (70 days) from indoor sowing to planting out. Only Iowa
+  measures to transplant size. ReinSaat mentions March as an early indoor
+  start, while its chart shows April.
 - Cultivation calendar from [ReinSaat -
   Portulakröschen](https://www.reinsaat.at/shop/DE/blumen_1/portulakroeschen/)
   in half-month steps (Central European lowland conditions; the supplier is in
@@ -55,17 +61,19 @@
   `Portulak-Röschen`.
 
 ## Sources
+- [Cornell University – moss rose](https://hort.cornell.edu/4hplants/Flowers/Portulaca.html)
 - [ReinSaat - Portulakröschen](https://www.reinsaat.at/shop/DE/blumen_1/portulakroeschen/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Quedlinburger Saatgut – single-flowered moss rose](https://www.quedlinburger-saatgut.de/saatgut/artikel/portulakroeschen-einfache-mischung-520102.html)
 - [NC State Extension – moss rose](https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/)
 
 ## Research Status
+- Compared the last-frost schedule with a nursery schedule for transplanting. (2026-12-12)
 - Researched on: 2026-12-12
 - The surface-sowing method, temperature and germination time are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Water need, pests and diseases, nutrient demand and rotation
   break remain open.
-- Open source conflicts: none found.
+- Indoor sowing dates vary with the frost date and target plant size.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

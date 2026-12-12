@@ -34,6 +34,10 @@
   August; spacing 30-40 x 30 cm; sowing depth 1 cm; germination temperature
   20-25 °C; thousand kernel mass 1.3-2 g.
 
+### Crop timing
+
+For the Austrian winter programme sow in mid- to late July, set the plugs in mid- to late August and harvest through the October–December season. Corresponding sowing and planting slots are about four weeks apart, consistent with the general 27 days. The named programme does not state how long one planting holds. [ReinSaat winter-cropping guide, Bubikopf 2](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=10)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early September to late
   November in the
@@ -65,10 +69,14 @@
   come from the general crop note only.
 
 ## Sources
+
+- [ReinSaat winter-cropping guide, Bubikopf 2](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=10)
 - [ReinSaat - Bubikopf 2](https://www.reinsaat.at/shop/DE/salate/bubikopf_2/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Winter-crop dates imply about four nursery weeks; they do not measure standing time.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`endive.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

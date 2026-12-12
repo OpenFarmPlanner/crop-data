@@ -34,6 +34,10 @@
   mid-July to mid-August; spacing 40 x 30-40 cm; sowing depth 1 cm; germination
   temperature 20-25 °C; thousand kernel mass 1.3-2 g.
 
+### Crop timing
+
+The Swiss catalogue gives 80–90 days after transplanting, supporting the Austrian 90-day figure at the upper end. Add 4–5 nursery weeks for a summer-raised transplant. The general 2–3 weeks to cut a batch comes from a garden radicchio stand and has not been measured for 206 TT. [Sativa, 206 TT](https://gsi.s3cdn.live.srag.cahosting.de/c/epaper-Sativa-Katalog-2025b-CH-DE/epaper/Sativa-Katalog-2025-CH-DE.pdf#page=41) [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8) [Hortipendium, radicchio in the garden](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early October to late
   November in the
@@ -65,11 +69,17 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Hortipendium, radicchio in the garden](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+- [Sativa, 206 TT](https://gsi.s3cdn.live.srag.cahosting.de/c/epaper-Sativa-Katalog-2025b-CH-DE/epaper/Sativa-Katalog-2025-CH-DE.pdf#page=41)
 - [Sativa – TT 206 Radicchio Treviso](https://www.sativa.bio/en/tt-206-radicchio-treviso-zs71)
 - [ReinSaat - Treviso 206 TT](https://www.reinsaat.at/shop/DE/salate/treviso_206_tt/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The Swiss selection’s 80–90 field days cross-check the 90-day Austrian estimate. The holding period is general.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`radicchio.md`)
 - Verified from the variety source: description, growth duration, cultivation

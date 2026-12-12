@@ -13,13 +13,13 @@
 - Life cycle: biennial, grown as an annual for the heads.
 - Growth duration: open at general level because the early and the late
   types differ by months.
-- Harvest duration: open; no source gives the harvest period of one planting
-  (decision of 2026-12-08).
+- Harvest duration: 7 days as a general field allowance for cutting mature market heads in several passes.
 - Propagation duration: about 5-6 weeks from sowing to planting ([ReinSaat -
   Spitzkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/spitzkraut/)
   group notes).
 
 ## Sowing & Planting
+- The Austrian catalogue separates two pointed-head types by field time: Picca takes 70–75 days from transplanting, Filderkraut 90–95. For the cabbage nursery allow 5–6 weeks (35–42 days) from sowing. Field time depends on the named variety. [ReinSaat 2026 catalogue, p. 28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28). [ReinSaat 2026 catalogue, p. 29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29).
 
 ### Transplants
 - Sowing: early varieties from February, cutting and storage varieties from
@@ -87,7 +87,13 @@
   use. Splitting them is not proposed; the difference is handled by variety
   values.
 
+## Planning Value Derivations
+- For market-size heads cut once per plant, allow **7 days per planting** as the lower end of the Minnesota commercial harvest range of 1–2 weeks (7–14 days), with cuts three times a week. This is a general field allowance. Overwintering, prolonged field storage and fresh head regrowth have different endpoints. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
+
 ## Sources
+- [ReinSaat 2026 catalogue, p. 28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28)
+- [ReinSaat 2026 catalogue, p. 29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Shanmugam et al.](https://orgprints.org/id/eprint/43219/1/Shanmugam%20et%20al%202021_fababean%20sum.12765.pdf#page=1)
 - [GemüseLiebe’s pointed cabbage guide](https://gemueseliebe.com/wp-content/uploads/2024/09/Spitzkohl.pdf#page=1)
 - [BUND table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -102,6 +108,8 @@
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared named selections and a general
+  field cutting schedule for heading cabbage.
 - Verified an intercropping trial with pointed cabbage and faba bean. (2026-12-12)
 - Verified the spacing for early, small pointed heads (2026-12-12).
 - 2026-12-12: Added a pointed-cabbage-specific source for light, soil and watering.

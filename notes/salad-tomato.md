@@ -15,13 +15,11 @@
   `Salattomate` (this note). Other fruit-size classes such as
   `Cocktailtomate` may exist botanically but are not documented in this
   batch of notes.
-- Indeterminate, staked/trellised growth habit for the varieties researched
-  so far.
-- Growth duration: 70 days from transplanting to first harvest; harvest
-  window 70 days; propagation duration 49 days (sowing to transplanting).
-  These are representative planning values for a staked crop planted out
-  in mid-May; earlier, heated or later plantings shift them (see `Planning
-  Value Derivations`). Variety notes state whether they deviate.
+- The field schedule below is for climbing (indeterminate) slicers. Bush tomatoes
+  such as Jani tend to ripen in a shorter flush.
+- Allow about 49 days from sowing to planting and another 70 days to first ripe
+  fruit in an outdoor garden. For a climbing crop allow about 63 days of picking.
+  Determine the growth habit before applying a harvest duration.
 - Life cycle: annual in cultivation. [NaturaDB -
   Tomate](https://www.naturadb.de/pflanzen/solanum-lycopersicum/) lists tomato
   as an annual and notes that plants could grow for two or more years but are
@@ -32,10 +30,15 @@
 ### Transplants
 - Description: Sow indoors in trays, plant out after the last frost with a
   support structure/stake.
-- Sowing: 02-01 to 04-15
+- In the Swiss calendar from [Sativa Rheinau – Tomato
+  calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html),
+  sow under cover in February–April. Plant in a greenhouse in March–May or outside
+  in May–June after frost risk has passed. For a German outdoor crop [Hortipendium
+  – Outdoor tomatoes](https://www.hortipendium.de/Tomaten_im_Hausgarten) describes
+  sowing in mid-March for planting in mid-May.
 - Sowing depth: about 0.5 cm (reused from the general `Fleischtomate` note's
   tomato-seed source).
-- Outdoor planting: from mid-May, staked/trellised
+- Stake climbing varieties at planting.
 
 - Spacing: 60-90 cm between rows; 45-70 cm within the row (general range
   aggregated across the varieties researched so far; see variety notes for
@@ -157,6 +160,10 @@ Bad neighbours:
 - **Sugarloaf chicory.** The gardening guide lists tomato as a companion for sugarloaf chicory. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Harvest & Use
+- The Swiss calendar from [Sativa Rheinau – Tomato
+  calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
+  shows July–August under glass and August–September in the field. These are
+  seasonal reference months.
 - For standard fresh-market tomatoes picked green for later ripening, check a sample fruit. At minimum harvest maturity the seeds are developed enough to slide past the knife, with gel established in at least one seed cavity and beginning in the others. Extended-shelf-life cultivars need a later picking stage for satisfactory off-vine ripening. [UC Davis Postharvest Research and Extension Center – tomato](https://postharvest.ucdavis.edu/produce-facts-sheets/tomato)
 - Harvest when fully colored; can be picked as loose fruit or, for
   truss-type varieties, as a whole cluster.
@@ -175,30 +182,30 @@ Bad neighbours:
   (Erwerbsanbau)](https://www.hortipendium.de/Tomate_Erwerbsanbau) for tomato
   in general; no type-specific figure was found.
 
-- Harvest duration review (2026-12-03): One planting is picked from the first
-  ripe fruit until frost, so the season length is the per-planting duration
-  for this crop; kept.
 - Definition: growth duration is counted from transplanting to the first
   harvest; harvest duration is the length of the picking period; propagation
   duration is sowing to transplanting.
-- Growth duration: 70 days. Source basis: [Garten-Querbeet - Wie lange brauchen Tomaten bis zur Ernte?](https://www.garten-querbeet.de/anbauen/wie-lange-brauchen-tomaten-bis-zur-ernte/) gives 50-90 days from
-  flowering to ripe fruit depending on fruit size, about four weeks earlier
-  harvest in a greenhouse than in the open, and first harvests from late June
-  (early types) to early-to-late July (mid-season types); [Kiepenkerl - Tomaten](https://www.kiepenkerl.de/kulturanleitungen/tomaten/) gives planting
-  from mid to late May. Derivation: about 60-80 days from a mid-May planting
-  to the first ripe fruit; medium-sized round fruit sit in the middle of the range. Inferred, not a direct source value.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
-- Propagation duration: 49 days (7 weeks), the midpoint of the 6-8 weeks
-  between sowing and outdoor planting given in the sowing section above.
-  [Kiepenkerl - Tomaten](https://www.kiepenkerl.de/kulturanleitungen/tomaten/) gives a longer calendar span (February sowing, mid-to-late May
-  planting) but that includes waiting for frost-free planting time, not plant
-  need; early sowings can be held for 10-12 weeks.
+- Growth duration for slicers is 65–85 days after planting out in the field table
+  from [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
+  The working value of 70 days fits an early to mid-season crop within this range.
+  Flowering starts at variable times, so flowering-to-ripening figures cannot set
+  this interval.
+- For one planting of slicers the same [Minnesota field
+  table](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives four picks per week over 8–10 weeks for climbing plants (56–70 days,
+  midpoint 63). Bush types are picked daily over 3–4 weeks (21–28 days). Keep
+  these schedules separate. A single figure covering both habits would misstate
+  bed occupancy.
+- For home-raised transplants [Cornell – Tomato growing
+  guide](https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/tomato-growing-guide/)
+  gives 6–8 weeks. Use the midpoint, 7 × 7 = 49 days. The Minnesota field schedule
+  uses younger plants (28–35 days). These are alternative nursery practices.
+  Germination is included in each period.
 - Field/form constraint: whole integer days; weeks converted to days.
-- Uncertainty: protected cultivation (tunnel, greenhouse) can start about four
-  weeks earlier and harvest longer; determinate or very early varieties
-  finish faster. Variety values should replace these where a source exists.
+- Light, temperature, transplant age and fruit load affect the first pick. Disease
+  or frost can shorten the field harvest. Heated production needs its own
+  schedule.
 - Yield: 5.5 kg/m² (staked, single-stem, open-field to unheated-tunnel
   cultivation). Source basis: [Lubera - Selbstversorgung mit Tomaten](https://www.lubera.com/at/gartenbuch/selbstversorgung-mit-tomaten-p5729)
   gives 2-3 kg per plant as typical for round salad tomatoes in hobby
@@ -211,6 +218,9 @@ Bad neighbours:
   tomato-seed source.
 
 ## Sources
+- [Hortipendium – Outdoor tomatoes](https://www.hortipendium.de/Tomaten_im_Hausgarten)
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Cornell – Tomato growing guide](https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/tomato-growing-guide/)
 - [UC Davis Postharvest Research and Extension Center – tomato](https://postharvest.ucdavis.edu/produce-facts-sheets/tomato)
 - [NaturaDB - Tomate](https://www.naturadb.de/pflanzen/solanum-lycopersicum/)
 - [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
@@ -240,6 +250,9 @@ Bad neighbours:
 - [Grower guidance – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Research Status
+- 2026-12-12 — Verified transplant age and first picking for slicers. Added field
+  harvest durations by growth habit. Timing in extended greenhouse production
+  remains open.
 - Internal maturity cues checked for standard fresh-market fruit (2026-12-12).
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
@@ -261,8 +274,6 @@ Bad neighbours:
   all tomato types; the same list is used for every tomato crop in this
   repository. Parsley, `Rüben` and `Kohlgewächse` are not resolved
   (see `notes/bush-bean.md`).
-- Harvest duration reviewed on 2026-12-03 (kept; see
-  `docs/harvest-duration-audit.md`).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
@@ -271,6 +282,4 @@ Bad neighbours:
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
 - Life cycle added on 2026-12-03.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: ready

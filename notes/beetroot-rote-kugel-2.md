@@ -16,8 +16,6 @@
   hybrids.
 - Growth duration: 135 days from sowing, the middle of ReinSaat's 120-150-day
   culture duration.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -33,6 +31,10 @@
   x 5-10 cm; sowing depth 3-4 cm; thousand kernel mass 14-20 g; seed
   requirement about 200 g per 100 m².
 
+### Crop timing
+
+The variety’s 135-day midpoint applies to a full-size root. As an alternative for an earlier start, general beet seedlings can be raised for 28–42 days. The Michigan field interval of 35–45 days after transplanting ends at small, fresh-market roots. Do not schedule that short field interval for full-sized Rote Kugel 2. [Michigan State University Extension, growing beets](https://www.canr.msu.edu/uploads/resources/pdfs/beets2011.pdf)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early July to late
   October in the
@@ -42,6 +44,9 @@
 - Use: fresh, stored, cooked or processed.
 
 ## Comparison With General Crop Data
+- For a storage harvest, the field holding period remains open. The general
+  fresh-root schedule applies only to earlier lifting.
+
 - Growth duration: 135 days, close to the general 130 days; ReinSaat's range
   matches the general source range exactly.
 - Multigerm seed (3-4 seeds per cluster) needs thinning.
@@ -55,11 +60,22 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The [Minnesota field
+  table](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows two to three weeks for lifting one direct-sown crop (14–21 days). Use the
+  lower end only for the fresh-market schedule.
+
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Michigan State University Extension, growing beets](https://www.canr.msu.edu/uploads/resources/pdfs/beets2011.pdf)
 - [ReinSaat - Rote Kugel 2](https://www.reinsaat.at/shop/DE/rote_ruebe/rote_kugel_2/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Keep the 135-day full-size schedule separate from much faster young transplanted roots.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`beetroot.md`)
 - Verified from the variety source: description, culture duration, cultivation

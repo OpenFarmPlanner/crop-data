@@ -11,6 +11,7 @@
   adds that the species can also grow as a biennial).
 
 ## Sowing & Planting
+- For a direct-sown salad radish in Germany, allow 21–28 days in summer and up to 56 days in spring or autumn (3–4 versus up to 8 weeks). Schedule from sowing in the final row. The 35-day mixed-season planning figure below overestimates a fast summer batch. [Federal Information Centre for Agriculture – salad radishes](https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/radieschen-selbst-im-garten-anbauen).
 - Sowing depth: 1-1.5 cm ([Sächsische Gartenakademie - Zeitige Gemüseaussaaten
   im
   Freiland](https://www.gartenakademie.sachsen.de/download/Zeitige_Gemueseaussaat_im_Freiland.pdf)).
@@ -195,6 +196,7 @@ Listed as poor in these sources:
   kept.
 
 ## Sources
+- [Federal Information Centre for Agriculture – salad radishes](https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/radieschen-selbst-im-garten-anbauen)
 - [Appalachian Sustainable Development – Growers Manual, peas](https://www.asdevelop.org/wp-content/uploads/2022/03/2022-Growers-Manual-2-1.pdf#page=78)
 - [Salgado et al. – Organic lettuce with carrots or radishes](https://apct.sede.embrapa.br/pab/en/article/view/7257)
 - [Royal Horticultural Society – Growing radishes](https://www.rhs.org.uk/vegetables/radishes/grow-your-own)
@@ -218,6 +220,8 @@ Listed as poor in these sources:
 - [Grower guidance – Turnip greens](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Reviewed seasonal differences in the time to
+  first usable roots.
 - Verified prevention of seedbed crusting and drought-related loss of root quality (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

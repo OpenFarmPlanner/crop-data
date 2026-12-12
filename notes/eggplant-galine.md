@@ -10,9 +10,8 @@
 - Plants can grow tall, up to about 150 cm, and need staking/support similar to
   other greenhouse eggplant types
   ([SPERLI/Nebelung - Aubergine Galine F1](https://www.nebelung.de/Aubergine-Galine-F1/00080665-000-00)).
-- Growth duration: early within the eggplant range; first harvest from July,
-  i.e. on the shorter end of the general crop's 60-90 day transplant-to-fruit
-  window (see `Comparison With General Crop Data`).
+- Growth duration is about 72 days from transplanting to first fruit in the
+  northern US seed guide.
 
 ## Sowing & Planting
 
@@ -47,13 +46,14 @@
   (up to about 150 cm).
 
 ## Comparison With General Crop Data
-- Growth duration: the general crop note (`notes/eggplant.md`) gives 60-90
-  days from transplant to first fruit as a range and 75 days as the live
-  planning value. `Galine` is described only qualitatively as "early" with
-  first harvest in July; no exact variety-specific day count was found. The
-  general planning value of 75 days is intentionally reused, since it falls
-  within the sourced range and no contradicting variety-specific source
-  exists.
+- [Fedco Seeds – Galine F1](https://fedcoseeds.com/seeds/galine-eggplant-3677)
+  gives 72 days from transplant, eight days earlier than the general early-May
+  field reference. [Cornell –
+  Galine](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=6105)
+  lists 65 days without specifying the start in its variety profile. [HM.Clause –
+  Galine
+  F1](https://productexplorer.hmclause.com/Variety/Details?id=622b9ee26eefc2e01)
+  describes very early maturity.
 - Spacing: no variety-specific spacing source was found; the general crop's
   spacing of about 50-60 cm each way is intentionally reused.
 - Thousand kernel weight: no variety-specific seed-weight source was found for
@@ -62,37 +62,35 @@
 - Yield: no variety-specific yield source was found; the general crop's live
   planning value of about 4.0 kg/m² is intentionally reused. No
   variety-specific source contradicts it.
-- Propagation duration: no variety-specific figure; the general crop's 70
-  days (sowing to planting out) is intentionally reused.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- For warm commercial raising use the general outdoor estimate of 50 days. For
+  garden conditions the 8–10 weeks above allow for slower development.
+- Use the [general crop](eggplant.md) estimate of 56 picking days for the
+  early-May fleece system. Greenhouse production has its own longer reference. No
+  Galine-specific picking duration was found.
 
 ## Planning Value Derivations
-- Growth duration (75 days, from transplanting to first fruit),
-  propagation duration (70 days, sowing to transplanting) and harvest duration
-  (75 days): all three are the general eggplant planning values in
-  `notes/eggplant.md`, reused intentionally. The only variety-specific
-  evidence is the qualitative "early, harvest July to September" wording from
-  the seed suppliers listed below; it does not contradict the general values.
+- The 72-day estimate uses the variety figure with the explicit transplant start.
+  The calendar from July to September spans possible harvests across plantings.
 - Field/form constraint: whole integer days.
 - Uncertainty: real timing depends on sowing date and whether the crop is
   grown under cover; an early variety in a warm tunnel may start earlier and
   finish earlier than the reused values suggest.
 
 ## Sources
+- [Fedco Seeds – Galine F1](https://fedcoseeds.com/seeds/galine-eggplant-3677)
+- [Cornell – Galine](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=6105)
+- [HM.Clause – Galine F1](https://productexplorer.hmclause.com/Variety/Details?id=622b9ee26eefc2e01)
 - [SPERLI/Nebelung - Aubergine Galine F1](https://www.nebelung.de/Aubergine-Galine-F1/00080665-000-00)
 - [inhortas.de - Aubergine Galine, eine zeitig reifende Kleingarten-Auberginensorte](https://inhortas.de/aubergine-galine/)
 
 ## Research Status
+- 2026-12-12 — Replaced the old crop estimate with a variety-specific interval
+  from transplanting and rechecked the harvest reference.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`notes/eggplant.md`)
-- Open source conflicts: none found.
-- Open mapping questions: none outstanding; growth duration, propagation
-  duration, harvest duration, spacing, seed
-  weight, and yield all intentionally reuse the general crop's planning
-  values because no variety-specific numeric source was found (see
-  `Comparison With General Crop Data`).
+- The two maturity listings differ by seven days. The counts come from different
+  sources and growing conditions.
+- The 56 days of harvest refer to outdoor plantings. Protected production requires
+  a separate schedule.
 - Calendar values researched on: 2026-09-21
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: ready.

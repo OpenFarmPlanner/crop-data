@@ -13,6 +13,10 @@
   (decision of 2026-12-08).
 
 ## Sowing & Planting
+- Under frost-free cover allow 3–4 weeks from sowing to transplanting for
+  successive batches. [ReinSaat 2026 catalogue, p.
+  102](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=102)
+- For direct sowing, allow 25 days to baby leaf or 45 days to full size, depending on the intended product. A second baby-leaf cut after 5–14 days is possible across this supplier’s brassica greens; later cuts depend on regrowth. The interval covers two cuts only. In Austria, sow in early September and plant in early October for protected November–December harvests. [Johnny’s Selected Seeds – Tatsoi](https://www.johnnyseeds.com/vegetables/greens/asian-greens/tatsoi-organic-asian-green-seed-2897.11.html). [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13).
 The sowing calendar is from [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/tatsoi_rosetten_pak_choi/) and covers Central European lowland conditions. The supplier uses this calendar for its Asian leaf vegetables.
 
 ### Direct Sowing
@@ -66,7 +70,16 @@ The sowing calendar is from [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewae
 - ReinSaat sells it under the type name without a variety name, so its data
   is kept in this general note and no variety note is created.
 
+## Planning Value Derivations
+- The Austrian mixed leaf-brassica nursery schedule includes tatsoi. Three to four
+  weeks gives 21–28 days. Round the midpoint of 24.5 to 25 days for plug
+  production. [ReinSaat 2026 catalogue, p.
+  102](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=102)
+
 ## Sources
+- [ReinSaat 2026 catalogue, p. 102](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=102)
+- [Johnny’s Selected Seeds – Tatsoi](https://www.johnnyseeds.com/vegetables/greens/asian-greens/tatsoi-organic-asian-green-seed-2897.11.html)
+- [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13)
 - [Organic Farming Research Foundation, trials 3 and 4](https://hub.ofrf.org/wp-content/uploads/1997/03/smith_97-39.pdf#page=4)
 - [University of Vermont Extension](https://www.uvm.edu/vtvegandberry/factsheets/fleabeetle.html)
 - [Fruition Seeds – Tatsoi](https://www.fruitionseeds.com/shop/vegetables/greens/asian-greens/organic-asian-spinach-tatsoi/)
@@ -74,6 +87,8 @@ The sowing calendar is from [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewae
 - [ReinSaat - Tatsoi, Rosetten Pak Choi](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/tatsoi_rosetten_pak_choi/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Distinguished nursery time from direct-sown
+  baby-leaf and full-size maturity.
 - Checked field trials of mustard as a trap crop alongside tatsoi. (2026-12-12)
 - Verified spacing for mature whole rosettes (2026-12-12).
 - 2026-12-12: Added germination conditions and site exposure for the compact rosette crop sold as Tatsoi.

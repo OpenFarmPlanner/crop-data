@@ -15,8 +15,7 @@
   hybrids.
 - Growth duration: 50 days, reused from the general crop. ReinSaat calls it
   fast-growing but gives no figure.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- For repeated spring cuts use 21 days from the documented crop-level 21–28-day window. Winter field holding depends on cultivar and harvest method.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -31,6 +30,10 @@
   broadcast or 20-30 x 2-5 cm; sowing depth about 3 cm; germination temperature
   10-20 °C, with higher temperatures inhibiting germination; thousand kernel
   mass 10-14 g; seed requirement 300-500 g per 100 m².
+
+### Crop timing
+
+For spring-sown spinach, the Minnesota field schedule gives 30–40 days to the first cut and 3–4 weeks (21–28 days) of harvest from a planting. Use the crop-level 21-day lower bound for repeated spring cuts. Autumn-sown Butterflay is a separate winter schedule. A variety-specific first-to-last cut for that stand remains open. [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late March to early
@@ -58,10 +61,14 @@
   come from the general crop note only.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [ReinSaat - Butterflay](https://www.reinsaat.at/shop/DE/spinat/butterflay/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The 21-day spring harvest duration is intentionally reused from the regional spinach field table.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`spinach.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

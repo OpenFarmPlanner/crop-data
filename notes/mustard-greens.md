@@ -12,6 +12,8 @@
   Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)).
 
 ## Sowing & Planting
+- For successive plug crops in a frost-free house, the Austrian leaf-brassica guide allows 3–4 weeks from sowing to planting out (21–28 days). A working nursery allowance is 25 days, the midpoint rounded up. This applies to the mixed leaf-brassica nursery schedule, which includes this crop. [ReinSaat 2026 catalogue, p. 102](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=102).
+- In Austria, both Garnet Giant and Grün im Schnee can be sown in late September and planted in early October for outdoor picking in November. Sow in October and plant from mid-October to mid-November for protected November–March harvests, or direct sow in early November under cover for February–March. These windows apply to the two named leaf mustards. The guide does not give a single nursery interval. [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13).
 
 ### Direct Sowing
 - Description: direct sow for loose leaves, baby leaf, or rosette harvest,
@@ -22,9 +24,7 @@
 - Sowing depth: 1-2 cm where source-backed for `Green in Snow`.
 
 ### Transplants
-- Description: transplanting can be relevant for protected autumn and winter
-  crops, but general transplant timing should remain open until researched with
-  more mustard-greens-specific sources.
+- Transplanting is documented for protected autumn and winter leaf crops. See the Austrian cultivar schedules above.
 - Sowing: open
 - Outdoor planting: open
 
@@ -92,11 +92,8 @@
   give `Brassica juncea`.
 
 ## Planning Value Derivations
+- For repeated baby-leaf cuts from a direct-sown batch, use **14 days per sowing** as the lower end of the Minnesota mustard-greens range of 2–3 weeks (14–21 days). This is a general market-garden allowance; the protected winter schedules above have no measured first-to-last cutting interval. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 
-- Harvest duration review (2026-12-03): Repeated cutting of one sowing until
-  it bolts or, for autumn sowings, freezes hard. Spring sowings bolt within
-  weeks; autumn sowings can be cut longer. 45 days is an inferred middle
-  value; the earlier 90 days had no per-sowing basis.
 - Crop identity: use `Mustard greens` rather than `Asian leaf vegetables` or
   `Asian leaf vegetables/mustard cabbage`. The broad category source combines
   `Brassica juncea` with `Brassica rapa`, and its product list includes leaf,
@@ -111,12 +108,12 @@
   record (45 days) and with general `Brassica juncea` leaf-harvest timing of
   roughly 40-60 days. Documented as inferred, not a direct source value;
   baby-leaf (about 3 weeks) and overwintered crops deviate strongly.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
 - Spacing for developed leaves uses the narrow row and wider in-row distance in the Oregon State guide: 1 ft (30.48 cm) and 6 in (15.24 cm), rounded to 30 × 15 cm. Baby leaves can be sown more densely.
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 102](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=102)
+- [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [University of Minnesota Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/clubroot)
 - [Organic Farming Research Foundation field report](https://hub.ofrf.org/wp-content/uploads/1997/03/smith_97-39.pdf#page=4)
 - [Oregon State University – Mustard greens and condiment mustard](https://horticulture.oregonstate.edu/oregon-vegetables/article/mustard-greens-and-condiment-mustard)
@@ -131,6 +128,8 @@
 - [Naturgarten-Samen - Blattsenf Green in Snow](https://naturgarten-samen.de/produkt/blattsenf-gruen-im-schnee-50-korn/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Separated the nursery phase from the picking
+  period for direct-sown baby leaves.
 - Checked host overlap and mixed evidence from mustard trap strips. (2026-12-12)
 - Verified spacing for mustard grown for developed leaves (2026-12-12).
 - 2026-12-12: Added leafy-mustard germination and emergence guidance and distinguished it from the Red Giant packet figures.
@@ -139,10 +138,8 @@
 - Open source conflicts: no conflict on `Green in Snow` belonging to
   `Brassica juncea`; broad category sources remain mixed and should not define
   the crop identity.
-- Open mapping questions: the stored growth duration and harvest duration are
-  inferred; yield still needs more mustard-greens-specific sources.
-- Harvest duration reviewed on 2026-12-03 (90 -> 45 days; see
-  `docs/harvest-duration-audit.md`).
+- The 50-day developed-leaf reference is inferred. The 14–21-day summer cutting window comes from a field-planning table. Winter holding and crop-specific yield remain open.
+
 - Companion planting added on 2026-12-03 from a Plantura page (retailer
   magazine; flagged as gardening tradition). The BUND and DLR neighbour tables
   have no row for this crop.
@@ -155,7 +152,6 @@
 - Winter hardiness added on 2026-12-03 from the Bingenheimer winter-vegetable
   article (seed company, protected cultivation; flagged).
 - Life cycle added on 2026-12-03.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
+
 - Public-readiness: identity mapped; calendar values inferred,
   yield needs review.

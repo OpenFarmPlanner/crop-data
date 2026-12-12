@@ -11,9 +11,7 @@
 - Warm-season, frost-sensitive fruiting crop; needs warm soil, high water and
   nutrient supply, and shelter from wind
   ([LWG Veitshöchheim - Gurkenanbau im Freiland](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064405/index.php)).
-- Growth duration: 50 days from planting out to first harvest; harvest
-  window 60 days; propagation duration 21 days. These are planning values for
-  transplanted open-field cultivation (see `Planning Value Derivations`).
+- For a mid-May outdoor planting under fleece, allow 40 days to the first pick and at least 56 days of picking from an early healthy stand. A typical field transplant spends about 21 days in the nursery.
 - Life cycle: annual ([NaturaDB -
   Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)).
 
@@ -138,7 +136,6 @@ Listed as good in these sources:
   added 2026-12-03; retailer garden magazine, gardening tradition).
 - Coriander: Plantura lists this garden combination without measuring pest suppression for the pair.
 
-
 Listed as poor in these sources:
 - Pumpkin (`Kürbis`): other; Kürbis row only.
 - Radish (`Radieschen`, `Rettich`): other; both rows.
@@ -176,9 +173,8 @@ Listed as poor in these sources:
   cover. Check both traits in the cultivar description. [Oklahoma State University Extension – Cucumber production](https://extension.okstate.edu/fact-sheets/cucumber-production)
 
 ## Planning Value Derivations
+- Under Minnesota market-garden conditions the field schedule uses 28 nursery days, 40–60 days from transplanting and 21 days of daily picking from one stand. The German 56-day minimum applies to healthy early stands. An outdoor crop set out in mid-June in Germany may stop at the first cold period below 12 °C. [University of Minnesota Extension – crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers). [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten).
 
-- Harvest duration review (2026-12-03): One planting is picked repeatedly
-  until mildew or cool nights end it; the conservative 60 days stays.
 - Spacing: sources disagree by training method and growing scale - garden
   guidance gives 40-130 cm depending on trellised vs. ground cultivation;
   commercial guidance gives about 30-40 cm within the row on 1.40 m rows. No
@@ -212,19 +208,10 @@ Listed as poor in these sources:
   This is an inferred general-crop value derived from variety data, not a
   direct general-crop source measurement, and is documented as such rather
   than presented as source-backed for the general crop itself.
-- Definition: growth duration is measured from planting out (transplant) to
-  the first harvest, not from sowing. Direct-sown plants need roughly 10-14
-  days longer from sowing because of germination and early growth
-  ([Sperli](https://www.sperli.de/anbauexperte/kulturanleitung-gurken/) gives 10-14 days germination).
+- For direct sowings, the clock starts at seeding in the final bed. Marketmore 76 has a 58-day sowing-to-picking reference and Shintokiwa a 62-day one. Their suppliers use different adjustments for transplanting. [Johnny’s Selected Seeds – Marketmore 76](https://www.johnnyseeds.com/vegetables/cucumbers/slicing-cucumbers/marketmore-76-organic-cucumber-seed-336G.html). [Fedco Seeds – Shintokiwa](https://fedcoseeds.com/seeds/shintokiwa-organic-biodynamic-long-fruited-cucumber-1396).
 - Propagation duration: 21 days. [Sperli](https://www.sperli.de/anbauexperte/kulturanleitung-gurken/) advises sowing 2-3 weeks before
   the planting date and [grove.eco](https://www.grove.eco/pflanzen/cucumis-sativus/) gives about 25 days; 21 days is used.
-- Growth duration: 50 days. Inferred from sources that describe timing only as
-  a "culture time of 60 days" up to first harvest ([grove.eco](https://www.grove.eco/pflanzen/cucumis-sativus/)) and a
-  harvest season from July ([Sperli](https://www.sperli.de/anbauexperte/kulturanleitung-gurken/)); a planting in mid-to-late May with
-  first fruit in early to mid July gives about 45-55 days. 50 days is used
-  as a mid-season open-field planning value; greenhouse cultivation starts
-  earlier but has similar plant-age timing. Uncertainty: about +/- 10 days
-  with weather and variety.
+- Growth after planting: 40 days for a mid-May planting under fleece, directly reported in the German home-garden table. Early-May covered plantings need 45 days, while early-June outdoor plantings need 35 days. The German June first-picking dates fall in July. [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten).
 - Harvest duration: 56 days per planting. [Hortipendium - Gurken im
   Hausgarten](https://www.hortipendium.de/Gurken_im_Hausgarten): the planning
   table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of "8 weeks
@@ -232,6 +219,10 @@ Listed as poor in these sources:
   the stated minimum of 56 days is used.
 
 ## Sources
+- [Johnny’s Selected Seeds – Marketmore 76](https://www.johnnyseeds.com/vegetables/cucumbers/slicing-cucumbers/marketmore-76-organic-cucumber-seed-336G.html)
+- [Fedco Seeds – Shintokiwa](https://fedcoseeds.com/seeds/shintokiwa-organic-biodynamic-long-fruited-cucumber-1396)
+- [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten)
+- [University of Minnesota Extension – crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Cecílio Filho et al. – Curly leaf lettuce and cucumber under cover](https://www.interciencia.net/wp-content/uploads/2018/01/374-c-FILHO-6.pdf)
 - [Oklahoma State University Extension – Cucumber production](https://extension.okstate.edu/fact-sheets/cucumber-production)
 - [NaturaDB - Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)
@@ -252,6 +243,7 @@ Listed as poor in these sources:
 - [Grower guidance – Red cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
 
 ## Research Status
+- Calendar checked 2026-12-12. First harvest is tied to planting method and season. Continuous picking from a healthy early field set has a documented duration.
 - Distinguished flower sex from the ability to set seedless fruit (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
@@ -268,8 +260,7 @@ Listed as poor in these sources:
   harvest vs. once-over/multi-pick pickling harvest). Calendar values are
   defined from planting out for the transplant variant; `Einlegegurke` is
   direct sown and uses sowing-based values (see `pickling-cucumber.md`).
-- Harvest duration reviewed on 2026-12-03 (kept; see
-  `docs/harvest-duration-audit.md`).
+
 - Companion mapping notes: The table says `Gurken`; it is applied to pickling
   and snake cucumber alike. Ambiguous table groups left out: `Kohlgewächse`
   (broad groups or unclear identity; see `notes/bush-bean.md`).

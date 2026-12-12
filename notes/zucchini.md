@@ -6,6 +6,7 @@
   `Cucurbita pepo`).
 
 ## Sowing & Planting
+- For a warm commercial nursery in Germany, March sowings need 18–20 days before transplanting (use the midpoint, 19 days). Summer sowings can be ready after 8–10 days. The home-garden route sows pots in late April and plants outdoors in mid-May at no more than two true leaves. A separate direct-sown crop in the German commercial table runs from mid-May under fleece to early July in the open. [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau). [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten).
 - Sowing depth: 2-3 cm ([Sativa Rheinau -
   Zucchetti](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zucchettizucchini.html)).
 - Spacing: about 150 cm between rows and 100 cm within the row, depending on
@@ -100,6 +101,7 @@ Listed as poor in these sources:
   and care; the stated minimum of 56 days is used.
 
 ## Planning Value Derivations
+- In Minnesota commercial schedules, summer squash is raised for 21–28 days, transplanted from early June and harvested after 50–55 field days. That table gives 21–28 days of repeated picking per field planting. German home-garden guidance gives at least 56 days for early healthy plants. Keep each picking duration with its production system. [University of Minnesota Extension – crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers). [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten).
 - Thousand kernel weight: 175 g, the midpoint of the 150-200 g that
   [Hortipendium - Zucchini
   (Erwerbsanbau)](https://www.hortipendium.de/Zucchini_Erwerbsanbau) and the
@@ -109,10 +111,7 @@ Listed as poor in these sources:
 - Seed requirement: 3 seeds per plant for transplants (the Sativa sheet uses
   200-300 seeds for 100 strong plants, rounded up to a whole number) and 0.73
   g/m² for direct sowing (70-75 g per 100 m²).
-- Growth duration: 35 days from planting to first harvest. Hortipendium's
-  planting table gives 35-38 days for plantings from May to August and 43 days
-  for an early April planting under cover; direct sowings take 40-45 days from
-  sowing.
+- Growth after transplanting: 35 days for a June or early-July outdoor set, 40–45 days for the covered May sets, and 45 days after April greenhouse planting in the German garden table. For direct sowing, allow 40–45 days to first picking, with 42 days for an early-June sowing in the German commercial table. First harvests from those sowings run from July to August. [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten). [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau).
 - Yield: 6.5 kg/m², from the yield level of 650 dt/ha that the
   [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
@@ -126,6 +125,8 @@ Listed as poor in these sources:
   and care; the stated minimum of 56 days is used.
 
 ## Sources
+- [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten)
+- [University of Minnesota Extension – crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [University of Hawaiʻi – Cover crops and insect-transmitted viruses in zucchini](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-36.pdf)
 - [University of Minnesota Extension – Growing summer squash and zucchini](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -139,6 +140,8 @@ Listed as poor in these sources:
 - [Intercropping trial – Nasturtium](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared nursery age by season, direct
+  sowing and a field picking interval.
 - Verified eating maturity and how to identify fruit-bearing blossoms (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
@@ -146,7 +149,7 @@ Listed as poor in these sources:
   germination, crop rotation, site and plant health, companion planting where
   a source exists. Seed weight, seed requirement and spacing added on
   2026-12-03 from Hortipendium and Sativa Rheinau; yield added from the fertiliser ordinance reference level.
-  Region-dependent sowing windows are out of scope.
+  Regional nursery, planting and direct-sowing windows are documented above.
 - Open source conflicts: none beyond those named above.
 - Companion planting added on 2026-12-03.
 - Companion planting extended on 2026-12-03 with the DLR row `Zucchini`

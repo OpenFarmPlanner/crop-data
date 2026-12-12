@@ -47,6 +47,8 @@
 - Use: raw or cooked.
 
 ## Comparison With General Crop Data
+- Illinois Extension lists Blaro at 43 days. The entry does not identify whether the clock starts at sowing or transplanting. Record 43 days as a variety comparison and keep the generic 70-day field estimate provisional. [Illinois Extension – kohlrabi variety comparisons](https://www.ideals.illinois.edu/items/28324/bitstreams/95757/data.pdf#page=94).
+- For the Austrian winter field crop, the variety-specific schedule is sowing in late July, transplanting in mid- to late August and harvesting in November–January. The general 42-day nursery estimate describes a different cycle. The grower’s usual group range is 4–7 weeks (28–49 days), and winter weather determines when the bulbs can actually be lifted. [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5). [ReinSaat 2026 catalogue, p. 35](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=35).
 
 - For Blaro, 35 × 30 cm is within ReinSaat’s standard kohlrabi range of 30–40 × 30
   cm. The wider spacing on its page is explicitly assigned to Superschmelz. [ReinSaat – Blaro](https://www.reinsaat.at/shop/DE/kohlgewaechse/blaro/)
@@ -56,24 +58,29 @@
   lot of this variety; the general crop note gives 4.5 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
 ## Sources
+- [Illinois Extension – kohlrabi variety comparisons](https://www.ideals.illinois.edu/items/28324/bitstreams/95757/data.pdf#page=94)
+- [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
+- [ReinSaat 2026 catalogue, p. 35](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=35)
 - [ReinSaat - Blaro](https://www.reinsaat.at/shop/DE/kohlgewaechse/blaro/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Verified an Austrian winter programme. The
+  start of the 43-day interval remains uncertain.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`kohlrabi.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- The 43-day variety figure needs an explicit starting point before it can replace the general field estimate.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

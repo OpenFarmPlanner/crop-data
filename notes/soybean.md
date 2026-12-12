@@ -35,6 +35,12 @@
   Central European soils (Hortipendium).
 
 ### Transplants
+- [Virginia Cooperative Extension – Edamame
+  production](https://www.pubs.ext.vt.edu/SPES/spes-455/spes-455.html) describes
+  raising plugs for 3–4 weeks (21–28 days) for April planting under cover in
+  Virginia. Its succession programme spaces sowings of the same maturity group by
+  2–3 weeks. The 80-day field figure starts at sowing. Time from setting out plugs
+  to green harvest remains open.
 - Edamame can also be started in a greenhouse and planted out.
   [South Dakota State University Extension – Edamame harvest and storage](https://extension.sdstate.edu/edamame-harvest-and-storage)
 
@@ -95,12 +101,22 @@ establish a yield increase for each crop. [Yu et al. – Competition in sweet co
   early varieties are preferred in cool regions.
 
 ## Planning Value Derivations
+- For a staggered fresh harvest, the 80-day group estimate needs a variety check.
+  [Sativa – Hokkai
+  Green](https://www.sativa.bio/de/hokkai-green-edamame-sojabohne-bo97) lists
+  90–95 days of development, and [ReinSaat – 2026
+  catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+  (p. 15) reports around ten picking days for that variety. Neither figure applies
+  to the whole crop.
 - Growth duration: 80 days from sowing, from ReinSaat's group notes for its
   edamame varieties (harvest about 80 days after sowing). Variety values
   differ, for example `Hokkai Black` ripens about ten days later than `Chiba
   Green` (ReinSaat).
 
 ## Sources
+- [Virginia Cooperative Extension – Edamame production](https://www.pubs.ext.vt.edu/SPES/spes-455/spes-455.html)
+- [Sativa – Hokkai Green](https://www.sativa.bio/de/hokkai-green-edamame-sojabohne-bo97)
+- [ReinSaat – 2026 catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
 - [Yu et al. – Competition in sweet corn and soybean intercrops](https://mdpi-res.com/d_attachment/agronomy/agronomy-13-02268/article_deploy/agronomy-13-02268.pdf)
 - [Pacific Northwest Extension – Edamame](https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf)
 - [South Dakota State University Extension – Edamame harvest and storage](https://extension.sdstate.edu/edamame-harvest-and-storage)
@@ -109,6 +125,8 @@ establish a yield increase for each crop. [Yu et al. – Competition in sweet co
 - [Intercropping trial – Morning glory](https://www.cambridge.org/core/journals/weed-science/article/abs/field-competition-between-tall-morningglory-and-soybean-i-growth-analysis/2A1E05209AA3BB62D2A743F0A37D0B28)
 
 ## Research Status
+- 2026-12-12 — Checked the protected transplant route separately from direct
+  sowing and documented variety differences at green maturity.
 - Verified edamame harvest timing, transplant use and moisture-sensitive growth stages (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

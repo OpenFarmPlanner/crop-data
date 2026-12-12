@@ -9,7 +9,7 @@
   salad, pan-fried, or steamed potato, and for gratins
   ([eat.de - Kartoffel Annabelle](https://eat.de/magazin/kartoffel-annabelle-eigenschaften-und-verwendung/)).
 - Growth duration: 100 days from planting to harvest readiness; harvest
-  window 30 days. Maturity group: very early. Growth duration is given as
+  duration open. Maturity group: very early. Growth duration is given as
   about 90-110 days from planting in one source and about 80-90 days in
   another; the value is the midpoint of the first range (see `Planning Value
   Derivations`), the conflict is documented rather than silently resolved, and both fall within the "very
@@ -34,6 +34,10 @@
   the row, 60-80 cm between rows); no `Annabelle`-specific figure was found.
 - Site: full sun, loose, well-drained, nutrient-rich soil, matching the
   general `Kartoffel` crop's requirements.
+
+### Crop timing
+
+For a new-potato crop, the UK first-early schedule calls for late-March planting. Early tubers may be usable in about 12 weeks. For a larger marketable crop retain the variety’s 100-day planting-to-readiness estimate. Chitting is optional and precedes planting. The length of a lifting period after mature Annabelle tubers are ready remains unquantified. [RHS, planting and harvesting potatoes](https://www.rhs.org.uk/vegetables/potatoes/grow-your-own)
 
 ## Harvest & Use
 - Harvest from June, with the overall harvest period extending June to
@@ -100,10 +104,14 @@
   days; very warm years toward 90.
 
 ## Sources
+
+- [RHS, planting and harvesting potatoes](https://www.rhs.org.uk/vegetables/potatoes/grow-your-own)
 - [eat.de - Kartoffel Annabelle: Eigenschaften und Verwendung](https://eat.de/magazin/kartoffel-annabelle-eigenschaften-und-verwendung/)
 - [Wikipedia - Annabelle (Kartoffel)](https://de.wikipedia.org/wiki/Annabelle_(Kartoffel))
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. A new-potato endpoint is earlier than the 100-day maturity estimate. One-planting field holding remains open.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`potato.md`)
 - Open source conflicts: growth duration given as about 90-110 days in one

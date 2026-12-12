@@ -13,13 +13,14 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 105 days from planting out, reused from the general crop.
-  Musk squash usually needs a longer, warmer season; no figure was found.
-- Harvest duration: open, as for the general crop; no source gives the harvest
-  period of one planting (decision of 2026-12-08). Winter squash are usually
-  harvested once when ripe and then stored; storage is not harvest duration.
+- The current variety listing gives 125 days of development. Plan separately for
+  young green and fully mature beige fruit.
 
 ## Sowing & Planting
+- The Swiss chart for [Sativa – Longue de
+  Nice](https://www.sativa.bio/de/longue-de-nice-kuerbis-prospecierara-kue48)
+  shows pot sowing from late April through May, direct sowing in May and planting
+  out from mid-May to mid-June. Delay outdoor work if frost threatens.
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kuerbis/longue_de_nice/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
@@ -37,6 +38,10 @@
   direct sowing 100-140 seeds per 100 m².
 
 ## Harvest & Use
+- [Sativa – Longue de
+  Nice](https://www.sativa.bio/de/longue-de-nice-kuerbis-prospecierara-kue48)
+  marks mid-August to late October for the harvest season. Local warmth and sowing
+  date affect the actual start.
 - Harvest window (`Erntefenster`, calendar, regional): late August to late
   October in the
   [ReinSaat](https://www.reinsaat.at/shop/DE/kuerbis/longue_de_nice/) chart.
@@ -47,6 +52,11 @@
   eight months.
 
 ## Comparison With General Crop Data
+- Use the general 14 days for gathering mature winter squash. The harvest period
+  for young green fruits remains open. Reuse the general 28 days in pots in the
+  absence of a cultivar-specific nursery period. Leave growth duration open.
+  Automatic inheritance of the general 105 days could give a misleading first
+  harvest.
 
 - Sativa gives this trailing cultivar 150–200 cm between rows and 100 cm within
   each row. A 150 × 100 cm layout fits the narrower end of that recommendation,
@@ -64,19 +74,39 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- For one field planting [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows one or two harvests weekly for two weeks (14 days). This is a general
+  field schedule, with no cultivar-specific measurement. Exclude curing and
+  storage.
+- [Sativa – Longue de
+  Nice](https://www.sativa.bio/de/longue-de-nice-kuerbis-prospecierara-kue48)
+  gives 125 days while the [Sativa – 2025 catalogue,
+  KUE48](https://gsi.s3cdn.live.srag.cahosting.de/c/epaper-Sativa-Katalog-2025-EU-DE/epaper/Sativa-Katalog-2025-EU-DE.pdf#page=58)
+  lists 100–110 days. The entry also distinguishes young green fruits and fully
+  mature beige fruits. No separate day count for the young stage is available. The
+  starting point is unspecified, so no sowing-to-planting adjustment is justified.
+
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Sativa – Longue de Nice](https://www.sativa.bio/de/longue-de-nice-kuerbis-prospecierara-kue48)
+- [Sativa – 2025 catalogue, KUE48](https://gsi.s3cdn.live.srag.cahosting.de/c/epaper-Sativa-Katalog-2025-EU-DE/epaper/Sativa-Katalog-2025-EU-DE.pdf#page=58)
 - [Sativa – Longue de Nice](https://www.sativa.bio/fr/longue-de-nice-courge-prospecierara-kue48)
 - [ReinSaat - Longue de Nice](https://www.reinsaat.at/shop/DE/kuerbis/longue_de_nice/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Reused the winter squash harvest period for ripe fruit. Checked the
+  regional calendar. Days from planting to first harvest still need confirmation.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pumpkin.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
-- Open mapping questions: none.
+- The current listing and the 2025 catalogue disagree on development time. The
+  harvest period for picking young fruit remains open.
+- Choose the intended harvest stage before planning a crop.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

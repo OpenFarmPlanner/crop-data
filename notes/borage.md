@@ -3,6 +3,11 @@
   leaves and flowers are used.
 
 ## Sowing & Planting
+- In Saxony, direct sow in April–June. For successive crops of young
+  leaves, the Illinois guide suggests four weeks between sowings.
+  [Saxon State Institute – Pillnitz herb garden, p. 7](https://publikationen.sachsen.de/bdb/artikel/13553/documents/15426#page=8), [Illinois Extension – borage](https://extension.illinois.edu/herbs/borage)
+- Where transplants are needed, start 3–4 weeks before the last frost.
+  [University of California – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
 - Sow in the final position where possible. The long taproot is easily damaged when seedlings are moved. [University of California Cooperative Extension – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
 
 ## Germination
@@ -53,10 +58,16 @@
 - In a garden experiment, strawberries grown beside flowering borage produced more fruit and a higher total fruit weight than those three metres away. Mean individual berry weight did not differ significantly. [Ecological Entomology, borage and strawberry garden trial](https://resjournals.onlinelibrary.wiley.com/doi/full/10.1111/een.12880)
 
 ## Harvest & Use
+- In German cultivation, the first cut of leaves and flowering tips comes
+  5–7 weeks after sowing. The broader harvest season is June to September.
+  [Mielke – borage, harvest](https://heimbiotop.de/Mielke_2007.pdf#page=256)
 - Harvest duration: open. No source with a per-planting basis was found. A
   season-long value read off a catalogue would repeat the old error.
 
 ## Planning Value Derivations
+- For a direct-sown crop, allow about 42 days to the first cut.
+  This is the midpoint of the 5–7 weeks reported by [Mielke – borage, harvest](https://heimbiotop.de/Mielke_2007.pdf#page=256)
+  (6 × 7 days). Check the actual stage before cutting.
 - Thousand kernel weight: 19 g, the midpoint of the about 18-20 g thousand
   kernel mass given by [Hortipendium - Borretsch
   (Erwerbsanbau)](https://www.hortipendium.de/Borretsch_Erwerbsanbau).
@@ -65,6 +76,9 @@
   yields usable leaves or flowers.
 
 ## Sources
+- [Saxon State Institute – Pillnitz herb garden, p. 7](https://publikationen.sachsen.de/bdb/artikel/13553/documents/15426#page=8)
+- [Illinois Extension – borage](https://extension.illinois.edu/herbs/borage)
+- [Mielke – borage, harvest](https://heimbiotop.de/Mielke_2007.pdf#page=256)
 - [University of California Cooperative Extension – borage](https://ucanr.edu/sites/default/files/2025-04/FactSheet_Herb_Borage_2022.08.25.pdf)
 - [Hortipendium - Borretsch (Erwerbsanbau)](https://www.hortipendium.de/Borretsch_Erwerbsanbau)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
@@ -74,6 +88,7 @@
 - [Ecological Entomology, borage and strawberry garden trial](https://resjournals.onlinelibrary.wiley.com/doi/full/10.1111/een.12880)
 
 ## Research Status
+- Verified the first cut and succession interval. Repeat cuts from one stand remain unquantified. (2026-12-12)
 - Establishment method checked (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

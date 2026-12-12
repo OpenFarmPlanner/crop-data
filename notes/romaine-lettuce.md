@@ -9,8 +9,7 @@
 - Small romaine types are sold as romaine hearts (`Romana Herzen`,
   `Little-Gem-Typen`) and are planted much closer than full-size romaine.
 - Life cycle: annual.
-- Growth duration: open at general level; no source gives a field culture
-  duration for romaine (see `Planning Value Derivations`).
+- Growth duration is left as a range by cultivar and head size; see the verified examples under Crop timing.
 - Harvest duration: open; no source gives the harvest period of one planting
   (decision of 2026-12-08).
 - Propagation duration: open as one value; about 21 days in summer and about
@@ -40,6 +39,10 @@
 - Sowing depth: about 1-2 cm according to Sativa Rheinau, which calls romaine
   a dark germinator; see the conflict under `Germination`.
 - For full-size heads, plan 30 cm between rows and 35 cm between plants. [Sativa Rheinau – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html) gives 25–30 cm between rows and 30–35 cm within rows. [Hortipendium](https://www.hortipendium.de/Romana_Salat_Erwerbsanbau) distinguishes full heads (10 plants/m²) from small romaine hearts (16–20 plants/m²).
+
+### Crop timing
+
+For nursery planning, the US head-lettuce protocol schedules sowing 3–4 weeks before transplanting in cool spring conditions. In Germany the full-head Forellenschluss sheet reports 45–60 days after planting. The US Little Gem guide gives only 40 days for a smaller head. Keep trials of different head sizes and seasons separate. A common harvest duration for one planting remains open. [Johnny’s Selected Seeds, Little Gem growing information](https://www.johnnyseeds.com/vegetables/lettuce/bibb-lettuce/little-gem-organic-lettuce-seed-4120G.11.html) [Stadtbibliothek Landau, Forellenschluss seed-library sheet](https://bib.landau.de/Portals/0/1.%20Angebote/Angebote%20vor%20Ort/Saatgutbibliothek/Romanasalat%20Forellenschluss.pdf)
 
 ## Germination
 - Optimal germination temperature: 10-15 °C; germination time 4-7 days
@@ -116,7 +119,7 @@
 - Growth duration: left open. Hortipendium's early-cropping table gives
   only a protected early crop (planted late February, harvest from about
   19 April to 1 May, so about 8-9 weeks under double cover), which does not
-  fit the main season. No field culture duration was found.
+  fit the main season. Field timing is documented for individual cultivars under Crop timing.
 - Yield: 4.5 kg/m² for full-size romaine and 3.0 kg/m² for romaine hearts,
   from the yield levels of 450 dt/ha (`Salate, Romana`) and 300 dt/ha
   (`Salate, Romana Herzen`) in the [Düngeverordnung (DüV), Anlage 4, Tabelle
@@ -126,6 +129,9 @@
 - Field/form constraint: whole days.
 
 ## Sources
+
+- [Stadtbibliothek Landau, Forellenschluss seed-library sheet](https://bib.landau.de/Portals/0/1.%20Angebote/Angebote%20vor%20Ort/Saatgutbibliothek/Romanasalat%20Forellenschluss.pdf)
+- [Johnny’s Selected Seeds, Little Gem growing information](https://www.johnnyseeds.com/vegetables/lettuce/bibb-lettuce/little-gem-organic-lettuce-seed-4120G.11.html)
 - [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf)
 - [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Romana Salat Erwerbsanbau](https://www.hortipendium.de/Romana_Salat_Erwerbsanbau)
@@ -137,14 +143,14 @@
 - [Intercropping trial – Eggplant](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Two cultivar-specific field schedules are now available. General propagation and maturity depend on season and head size.
 - Checked the garden recommendations and a cos lettuce trial with heading cabbage. (2026-12-12)
 - Verified a full-head spacing against commercial stand density (2026-12-12).
 - 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: none; growth duration, harvest duration,
-  propagation duration, seed light requirement and water need stay open for lack
-  of a clear source.
+- Growth and nursery duration vary by cultivar and season. A common per-planting harvest duration, seed light requirement and water need remain open.
 - Open source conflicts: dark germinator (Sativa Rheinau, romaine sheet)
   versus light germinator (ProSpecieRara, head-lettuce row); yield DüV
   4.5 kg/m² versus about 3 kg/m² from density times head weight.

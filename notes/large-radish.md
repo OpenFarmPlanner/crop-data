@@ -9,6 +9,7 @@
   adds that the species can also grow as a biennial).
 
 ## Sowing & Planting
+- For Austrian winter production, direct sow in July–August. The cultivar table separates Münchner Bier at 65–75 days from the black winter radish Wiener Runder Kohlschwarzer at 110–115 days. Treat the 65-day general value as a summer/autumn type reference. Both crops are drilled in place, without a nursery phase. [ReinSaat 2026 catalogue, p. 82](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=82).
 - Sowing depth: 1-2 cm ([Sativa Rheinau - Radies und
   Rettich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/radies-und-rettich.html)).
 - Spacing: about 25 cm between rows and 15 cm within the row ([Biogemüse
@@ -161,6 +162,7 @@ Listed as poor in these sources:
   for every sowing date of normal radish types.
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 82](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=82)
 - [Pflanzenschutzdienst Hessen – Erdflöhe an Radies und Rettich](https://pflanzenschutzdienst.rp-giessen.de/pflanzenschutzinfothek/gemuese/radies-rettich/erdfloehe/)
 - [University of Minnesota Extension – Growing radishes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -177,6 +179,8 @@ Listed as poor in these sources:
 - [Grower guidance – Turnip greens](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared autumn and winter root development
+  from direct sowing.
 - Verified how to gauge and lift long daikon roots (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

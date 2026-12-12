@@ -11,13 +11,15 @@
 
 ### Transplants
 - Description: pre-cultivate as for bulb fennel generally.
-- Sowing: early March to end of April (spring crop) and mid-July to
-  mid-August (autumn crop). The source labels these as planting dates; the
-  distinction from sowing dates is uncertain.
-- Outdoor planting: about 6 weeks after sowing (general).
+- Outdoor planting: early March to late April or mid-July to mid-August in German supplier guidance.
+- Nursery: about 5–6 weeks for summer transplants, longer for early spring batches.
 
 - Spacing: 40 x 25-30 cm (general crop; no variety figure).
 - Site: as for general bulb fennel; even moisture.
+
+### Crop timing
+
+The German supplier labels early March–late April and mid-July–mid-August as transplanting windows. It specifies 73 growth days and harvest in mid-May–late June or October. To time sowing, use the general Swiss nursery lead of 8–9 weeks in spring or 5–6 in summer. The general 14-day lifting interval remains the main-season value. [Beringmeier, Solaris F1](https://www.beringmeier.de/wurzelgemuese-knollengemuese-saatgut/oeko-wurzel-knolle/Knollenfenchel-Solaris-F1-oeko.html) [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8) [Hortipendium, Florence fennel planting table](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten)
 
 ## Harvest & Use
 - Spring crop harvest mid-May to end of June; autumn harvest in October.
@@ -33,18 +35,22 @@
   variety-specific TKG found. The general note now has a source-backed TKG
   (4.4 g, cross-variety planning value); intentionally reused here since no
   contradicting variety-specific source was found.
-- Sowing windows: the variety-specific windows above are narrower than the
-  general "from early March" statement; treated as variety-specific.
+- The named spring and autumn slots describe outdoor transplanting.
 
 ## Planning Value Derivations
 - Growth duration: 73 days is a direct supplier figure; the general value 70
   is an inferred planning value, so no rounding was applied.
 
 ## Sources
+
+- [Hortipendium, Florence fennel planting table](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten)
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 - [Beringmeier - Knollenfenchel Solaris F1 Bio](https://www.beringmeier.de/wurzelgemuese-knollengemuese-saatgut/oeko-wurzel-knolle/Knollenfenchel-Solaris-F1-oeko.html)
 - [Hartmann Brockhaus - Fenchel Solaris F1](https://www.hartmann-brockhaus.de/detail/Fenchel-Solaris-F1)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The supplier’s dates refer to transplanting; the 73-day field crop is distinct from nursery time.
 - Researched on: 2026-09-21
 - Calendar values researched on: 2026-09-21
 - General crop note exists: yes (`florence-fennel.md`)
@@ -52,7 +58,7 @@
 - Open mapping questions: no variety-specific yield or TKG (general values
   now reused, see above); no variety-specific harvest duration (general 14 days
   reused, from transplanting-based logic as in `florence-fennel.md`); breeder
-  datasheet not read; the sowing-vs-planting label of the windows is unclear.
+  datasheet not read; the supplier identifies the windows as transplanting dates.
 - Yield and spacing values researched on: 2026-09-22 (thousand kernel weight
   now reused from the updated general note)
 - Public-readiness: needs review.

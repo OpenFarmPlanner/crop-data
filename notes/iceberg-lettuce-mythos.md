@@ -25,6 +25,12 @@
   read it as guidance for Central European lowland conditions.
   - Sowing or planting outdoors: late March to early July.
 
+### Crop timing
+
+Use the regional 58-day field value for an average-season head. Summer iceberg lettuce in the German table is faster, about 50 days after planting. The long field-holding description for Mythos gives a useful reason to stagger cutting, but no measured first-to-last day count. [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
+
+The 80–90 days from sowing printed on the same catalogue page belongs to Tarzan, a different cultivar. The Mythos entry supplies no numeric duration. [ReinSaat, 2025 catalogue, iceberg lettuce entries](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2025-DE-WEB.pdf#page=94)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late May to late August
   in the [ReinSaat](https://www.reinsaat.at/shop/DE/salate/mythos/) chart. This
@@ -46,10 +52,15 @@
   come from the general crop note only.
 
 ## Sources
+
+- [ReinSaat, 2025 catalogue, iceberg lettuce entries](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2025-DE-WEB.pdf#page=94)
+- [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
 - [ReinSaat - Mythos](https://www.reinsaat.at/shop/DE/salate/mythos/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The catalogue does not give Mythos a numeric field duration. The general summer field value is explicitly identified.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`iceberg-lettuce.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

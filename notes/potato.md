@@ -65,6 +65,12 @@ replaces the template's sowing framing.)*
   light (greening) and late frost; wider row spacing eases this operation and
   improves air circulation to reduce late blight risk.
 
+### Crop timing
+
+For UK maincrop tubers, lifting for immediate use may start in late summer. Healthy plants can be left until mid-autumn. Neither the UK guide nor the Minnesota once-over schedule specifies a fixed number of days after maturity. [RHS, planting and harvesting potatoes](https://www.rhs.org.uk/vegetables/potatoes/grow-your-own) [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
+In the UK, plant first earlies in late March, second earlies in early to mid-April and maincrop in mid-April to early May, later on colder sites. Early varieties can provide small new potatoes in about 12 weeks, while maincrop tubers stay in the ground into late summer or early autumn. Count from planting the seed tuber. Optional chitting precedes this date. [RHS, planting and harvesting potatoes](https://www.rhs.org.uk/vegetables/potatoes/grow-your-own)
+
 ## Germination
 - Not applicable: the crop is planted from seed tubers, not sown. True
   potato seed is not covered by this note.
@@ -233,6 +239,9 @@ Listed as poor in these sources:
   reuse.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [RHS, planting and harvesting potatoes](https://www.rhs.org.uk/vegetables/potatoes/grow-your-own)
 - [Cornell IPM – Colorado potato beetle](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/colorado-potato-beetle-leptinotarsa-decemlineata-vegetable-ipm-fact-sheet)
 - [Bayerische Landesanstalt für Landwirtschaft – Krankheiten und Schädlinge an Tomaten](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/tomaten-krankheiten-schaedlinge-lfl-merkblatt.pdf#page=2)
 - [University of Minnesota Extension – Growing potatoes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes)
@@ -258,6 +267,8 @@ Listed as poor in these sources:
 - [Grower guidance – Mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Planting and lifting depend on maturity class. The length of in-ground holding after maturity is not quantified.
 - Verified how to prepare seed-tuber pieces and retain their growing points (2026-12-12).
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)

@@ -10,10 +10,12 @@
   weeks in early summer. Ripe capsules are open.
 - Direct sowing from mid-March; thin to 15-20 cm.
 - Life cycle: annual.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- Time to the first cut and the length of the cutting period remain open.
 
 ## Sowing & Planting
+- The outdoor window refers to direct sowing. The UK species guide
+  also describes spring sowing in place, so there is no separate nursery
+  phase for this method. [Royal Horticultural Society – Papaver somniferum](https://www.rhs.org.uk/plants/58799/papaver-somniferum/details).
 - Cultivation calendar from [ReinSaat - Ziermohn Pink
   Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/)
   in half-month steps (Central European lowland conditions; the supplier is in
@@ -42,6 +44,11 @@
   neighbour in an ornamental bed. [Royal Horticultural Society – Papaver somniferum](https://www.rhs.org.uk/plants/58799/papaver-somniferum/details).
 
 ## Harvest & Use
+- The UK description of [RHS – ‘Pink Paeony’](https://www.rhs.org.uk/plants/218231/papaver-somniferum-paeoniiflorum-group-pink-paeony-d/details)
+  places flowering in late spring and early summer. The similarly named
+  Austrian selection ‘Pink Peony’ may differ. Its successive buds explain
+  the several weeks of display, without establishing how long marketable
+  stems can be cut from one sowing.
 - Flowering period (calendar, regional): early June to late July in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -58,12 +65,14 @@
   national rules before sowing. This note does not give legal advice.
 
 ## Sources
+- [RHS – ‘Pink Paeony’](https://www.rhs.org.uk/plants/218231/papaver-somniferum-paeoniiflorum-group-pink-paeony-d/details)
 - [ReinSaat - Ziermohn Pink Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/)
 - [University of Washington, Burke Herbarium – Papaver somniferum](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Papaver+somniferum)
 - [GrowVeg – annual poppy growing guide](https://www.growveg.co.uk/plants/uk-and-europe/how-to-grow-poppy-annual/)
 - [Royal Horticultural Society – Papaver somniferum](https://www.rhs.org.uk/plants/58799/papaver-somniferum/details)
 
 ## Research Status
+- Checked the spring calendar and the limits of the cultivar comparison. (2026-12-12)
 - Researched on: 2026-12-12
 - Flower structure was checked against a herbarium description of the species.
 - General crop note exists: not applicable (this is the general crop note)

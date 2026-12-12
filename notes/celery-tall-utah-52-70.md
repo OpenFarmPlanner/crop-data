@@ -12,8 +12,7 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 80 days from planting, reused from the general crop. No
-  variety-specific culture duration was found.
+- Growth duration: 95 field days for a mature head, from the cultivar-specific 90–100 days after transplanting.
 - Harvest duration: open, as for the general crop; no variety-specific source
   gives the harvest period of one planting (decision of 2026-12-08).
 
@@ -32,6 +31,15 @@
   germination temperature 18-20 °C, warm raising to avoid bolting; thousand
   kernel mass 0.3-0.5 g.
 
+### Crop timing
+
+For this medium-late strain allow eight weeks in the nursery followed by about 95
+  days in the field. The supplier does not quantify field holding after maturity.
+  [Golden Valley Seed, Tall Utah
+  52-70](https://www.goldenvalleyseed.com/files/Celery-Tall-Utah-52-70.pdf)
+  [Hortipendium, stalk celery in the
+  garden](https://www.hortipendium.de/Stangensellerie_im_Hausgarten)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early July to late
   November in the
@@ -42,7 +50,7 @@
 
 ## Comparison With General Crop Data
 - Not self-blanching: stalks stay green unless blanched.
-- Medium-late maturity; not quantified.
+- The medium-late cultivar takes 95 field days, compared with 80 for the general crop.
 - Thousand kernel weight: 0.42 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 0.4 g. Lot values vary from
   year to year.
@@ -53,16 +61,29 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The cultivar data sheet gives 90–100 days from transplanting. The midpoint of 95
+  days plus the general nursery allowance of 8 × 7 days gives about 151 days from
+  seed. [Golden Valley Seed, Tall Utah
+  52-70](https://www.goldenvalleyseed.com/files/Celery-Tall-Utah-52-70.pdf)
+  [Hortipendium, stalk celery in the
+  garden](https://www.hortipendium.de/Stangensellerie_im_Hausgarten)
+
 ## Sources
+
+- [Hortipendium, stalk celery in the garden](https://www.hortipendium.de/Stangensellerie_im_Hausgarten)
+- [Golden Valley Seed, Tall Utah 52-70](https://www.goldenvalleyseed.com/files/Celery-Tall-Utah-52-70.pdf)
 - [ReinSaat - Tall Utah 52/70](https://www.reinsaat.at/shop/DE/sellerie/tall_utah_52_70/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The cultivar data sheet supports 95 field days; the eight-week nursery phase is reused.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`celery.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: nursery duration, spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: none.

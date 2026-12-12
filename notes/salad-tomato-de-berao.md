@@ -13,10 +13,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 70 days from transplanting, reused from the general crop. No
-  variety-specific culture duration was found.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- A red De Berao field planting can give its first ripe fruit about 75 days after
+  transplanting.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -45,6 +43,9 @@
 - Use: fresh, sauce, preserving.
 
 ## Comparison With General Crop Data
+- Use 75 days as a reference for red De Berao, five days later than the general
+  70. Differences between selections and sites remain possible. For seed-grown
+  plants reuse the general 49 days in the nursery.
 - Late blight: tolerance, not resistance; useful for open-field growing.
 - Piece weight: about 70 g (source value).
 - ReinSaat's icons list only protected field and greenhouse growing, while the
@@ -53,24 +54,44 @@
   lot of this variety; the general crop note gives 3.25 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- [Association Kokopelli – Red De
+  Berao](https://kokopelli-semences.fr/en/p/berao-red-tomato-2-organic-plants)
+  counts about 75 days from planting. The [ReinSaat – 2026
+  catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+  rates CV 91 mid-season while the [ReinSaat – Variety
+  sheet](https://www.reinsaat.at/shop/DE/tomaten_paradeiser/de_berao/) calls it
+  early.
+- For one indeterminate field crop [University of Minnesota Extension – Field
+  planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives four picks weekly over 8–10 weeks. The midpoint is 9 × 7 = 63 days. Reuse
+  this as a crop estimate. Frost or blight can shorten it, and extended greenhouse
+  cropping needs separate evidence.
+
 ## Sources
+- [ReinSaat – 2026 catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Association Kokopelli – Red De Berao](https://kokopelli-semences.fr/en/p/berao-red-tomato-2-organic-plants)
 - [ReinSaat - De Berao](https://www.reinsaat.at/shop/DE/tomaten_paradeiser/de_berao/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Reused the indeterminate field picking period. Added a red De Berao
+  transplant figure. Local earliness is uncertain.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`salad-tomato.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- Open source conflicts: The variety page and the catalogue differ on earliness.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

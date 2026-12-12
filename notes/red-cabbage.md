@@ -7,8 +7,7 @@
 - Life cycle: biennial, grown as an annual for the heads.
 - Growth duration: open at general level; Hortipendium gives about 75-130
   days depending on variety, from early to late storage types.
-- Harvest duration: open; no source gives the harvest period of one planting
-  (decision of 2026-12-08).
+- Harvest duration: 7 days as a general field allowance for cutting mature market heads in several passes.
 - Propagation duration: about 5-6 weeks from sowing to planting ([ReinSaat -
   Rotkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/rotkraut/) group
   notes).
@@ -16,6 +15,7 @@
   Value Derivations`).
 
 ## Sowing & Planting
+- For Austrian field production, sow under cover in March–April and transplant after 35–42 days. The breeder’s table separates field time by variety: Rosamund about 70 days, Granat about 85 days and the late Rodynda 90–100 days. These values run from planting out to cutting. [ReinSaat 2026 catalogue, p. 31](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=31). [ReinSaat 2026 catalogue, p. 32](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=32).
 
 ### Transplants
 - Description: red cabbage is grown almost only from transplants
@@ -101,6 +101,7 @@
   capitata`), synonyms `Rotkohl`, `Blaukraut`.
 
 ## Planning Value Derivations
+- For market-size heads cut once per plant, allow **7 days per planting** as the lower end of the Minnesota commercial harvest range of 1–2 weeks (7–14 days), with cuts three times a week. This is a general field allowance. Overwintering, prolonged field storage and fresh head regrowth have different endpoints. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Growth duration: left open as one value. Hortipendium gives about 75-130
   days depending on variety; ReinSaat's group notes give harvest after 14-21
   weeks (98-147 days, counting basis not stated). Early varieties such as
@@ -112,6 +113,9 @@
   reference value.
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 31](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=31)
+- [ReinSaat 2026 catalogue, p. 32](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=32)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf)
 - [Federal Information Centre for Agriculture (BZL) – Growing heading cabbage](https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/kopfkohl-selbst-im-garten-anbauen)
 - [University of Wisconsin–Madison Vegetable Pathology – Brassica black rot](https://vegpath.plantpath.wisc.edu/diseases/brassica-black-rot/)
@@ -125,6 +129,8 @@
 - [Intercropping trial – Nasturtium](https://www.scielo.br/scielo.php?lng=en&pid=S1413-70542008000400024&script=sci_arttext&tlng=en)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared early and later field transplants
+  and the interval for cutting one planting.
 - Distinguished garden advice specific to red and white cabbage from trials on unspecified heading cabbage. (2026-12-12)
 - Verified separate spacing for early, autumn and storage crops (2026-12-12).
 - 2026-12-12: Added symptoms and prevention of black rot from a cabbage disease guide.

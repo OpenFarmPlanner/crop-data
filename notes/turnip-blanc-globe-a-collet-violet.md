@@ -14,14 +14,13 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 75 days from sowing, reused from the general crop's
-  main-season value. ReinSaat calls the variety very fast-growing; its group
-  notes give harvest 8-10 weeks after sowing.
+- Growth duration: about 60 days from direct sowing to first usable roots.
 - Harvest duration: 14 days per planting, reused from the general crop
   (Hortipendium home-garden planning table); no variety-specific source gives
   the harvest period of one planting.
 
 ## Sowing & Planting
+- French guidance for the named variety gives June–July direct sowings and harvest from August–December, beginning about two months after sowing. ReinSaat specifies early July to early August for late-autumn roots in Austria. There is no nursery stage in either schedule. [Meilland Richardier – Blanc Globe à Collet Violet](https://www.meillandrichardier.com/navet-blanc-globe-collet-violet.html). [ReinSaat 2026 catalogue, p. 45](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=45).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/blanc_globe_collet_violet/),
   in half-month steps. The supplier is in Lower Austria and the chart names no
@@ -43,32 +42,36 @@
 - Use: cooked, raw when young; stores well.
 
 ## Comparison With General Crop Data
+- For first roots, use about **60 days from sowing**, converting the French supplier’s two calendar months at 30 days per month. This is earlier than the 75-day general May-turnip reference. The first lifting date varies with root size and weather. [Meilland Richardier – Blanc Globe à Collet Violet](https://www.meillandrichardier.com/navet-blanc-globe-collet-violet.html).
 - Identity: the classic purple-top white globe turnip type, French name `Blanc
   globe à collet violet`.
-- Growth duration: the general 75 days is kept; ReinSaat's 8-10 weeks would be
-  56-70 days, documented as a source difference in the general note.
+
 - Storage: ReinSaat says it stores well; the general note advises using May
   turnips fresh. For this variety, autumn roots from summer sowings store.
 - Thousand kernel weight: 2.33 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 1.5-2.2 g. Lot values vary
   from year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
 ## Sources
+- [Meilland Richardier – Blanc Globe à Collet Violet](https://www.meillandrichardier.com/navet-blanc-globe-collet-violet.html)
+- [ReinSaat 2026 catalogue, p. 45](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=45)
 - [ReinSaat - Blanc globe à collet violet](https://www.reinsaat.at/shop/DE/kohlgewaechse/blanc_globe_collet_violet/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Verified the interval from sowing to first
+  usable roots.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`turnip.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: none.

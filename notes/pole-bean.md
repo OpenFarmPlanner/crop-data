@@ -129,6 +129,9 @@ left out as open mapping questions.
 - **Kohlrabi.** The gardening guide lists pole bean as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
+- The six-week supplier figure below describes the earliest start in a group. Use
+  an individual variety’s days from sowing where available, for example
+  [Helda](pole-bean-helda.md).
 - For fresh snap beans, check pods as the seeds start to show through
   (Sativa Rheinau). Pick while they are still smooth and juicy, before
   bulging seeds and fibrous pod walls develop. For dry beans, wait until
@@ -152,6 +155,14 @@ left out as open mapping questions.
   covered here.
 
 ## Planning Value Derivations
+- For a mid-May field sowing in warmer German districts, plan for first pods in
+  late July. A mid-June sowing starts in late August, with frost risk near the
+  last pick. [Hortipendium – Field schedules for bush and pole
+  beans](https://www.hortipendium.de/Bohnen_im_Hausgarten). The [University of
+  Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  give 50–55 days to first pick and 5–6 weeks of harvest for Minnesota pole beans.
+  Keep that earlier, longer system separate from the 70-day German estimate.
 - Growth duration: 70 days from sowing. [Hortipendium - Bohnen im
   Hausgarten](https://www.hortipendium.de/Bohnen_im_Hausgarten) (planning
   table for pole beans by J. Schlaghecken, DLR Rheinpfalz) gives 70 days for
@@ -166,6 +177,7 @@ left out as open mapping questions.
 - Field/form constraint: whole days.
 
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
 - [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Hortipendium - Bohnen im Hausgarten](https://www.hortipendium.de/Bohnen_im_Hausgarten)
@@ -178,6 +190,8 @@ left out as open mapping questions.
 - [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
 
 ## Research Status
+- 2026-12-12 — Compared sowing dates and repeated green-pod harvest in the German
+  and Minnesota schedules.
 - Checked heat-related flower loss and fresh-pod maturity (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

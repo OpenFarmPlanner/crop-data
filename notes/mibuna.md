@@ -17,6 +17,7 @@
   but gives no period (decision of 2026-12-08).
 
 ## Sowing & Planting
+- In the UK, direct sow March–August or start under cover from February. Pick a few outer baby leaves at about one month or cut whole rosettes at 6–8 weeks (42–56 days). One plant can yield up to five pickings before flowering; the interval between them is unspecified. In Austria, a late-September nursery sowing transplanted in early October gives an outdoor November crop. Direct sowing in early November under cover gives a February–March harvest instead. [Royal Horticultural Society – mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own). [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12).
 The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mibuna/) give a shared sowing calendar for Asian leaf vegetables in Central European lowland conditions. The outdoor thinning distances below come from the Royal Horticultural Society’s guide to both mizuna and mibuna.
 
 ### Direct Sowing
@@ -81,10 +82,13 @@ The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiat
   give 8-9 weeks to harvest in winter).
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12)
 - [Royal Horticultural Society – Growing mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 - [ReinSaat - Mibuna](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mibuna/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked sowing and leaf stages. The number
+  of picking days per planting remains open.
 - Verified the timing of intercropping with parsnip or potato. (2026-12-12)
 - Verified final spacing for direct-sown plants grown for larger leaves (2026-12-12).
 - 2026-12-12: Verified emergence time, light exposure and soil moisture advice for both crops.

@@ -20,8 +20,7 @@
   durations in `notes/leaf-lettuce.md` (Hortipendium: about 60 days in spring,
   36 in summer and 58 in autumn for about 400 g heads). No variety-specific
   culture duration was found.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- A planned two-cut leaf crop has 21–28 days between cuts. For a single mature rosette or a longer run of individual leaves the holding time is open.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -31,6 +30,12 @@
   the identical chart for 4 other varieties of the same group, so it is
   group-level guidance rather than a variety trait.
   - Sowing or planting outdoors: late March to early August.
+
+### Crop timing
+
+If this lettuce is grown for exactly two cuts, the general 21–28 days from the first cut to the regrowth cut can be used. The source does not measure standing time for a mature whole rosette or the duration of picking individual outer leaves. [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+
+The 50 days after transplanting applies to a full oak-leaf rosette. For picking individual leaves, UK lettuce guidance allows the first cut at roughly 10 cm leaf length, in as little as 4–6 weeks in warm conditions. No Piro source ties length of the picking period to one planting. [RHS, growing lettuce](https://www.rhs.org.uk/vegetables/lettuce/grow-your-own)
 
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late May to early
@@ -57,10 +62,15 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+- [RHS, growing lettuce](https://www.rhs.org.uk/vegetables/lettuce/grow-your-own)
 - [ReinSaat - Piro](https://www.reinsaat.at/shop/DE/salate/piro/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Separate full rosettes from the first young-leaf harvest; the 21–28-day repeat cut comes from general leaf lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`leaf-lettuce.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

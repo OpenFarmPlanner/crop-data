@@ -27,6 +27,10 @@
 - Site: sun to light shade; deep, moisture-retentive soil. Winter protection
   lets the shoot harvest continue into early spring.
 
+### Crop timing
+
+For an Austrian lowland autumn example, the Medusa grow-out was sown in early July and planted in early August. That implies roughly four weeks in the nursery, then about 70 days to an edible shoot cluster in October. It is an early selection. The example cannot establish a single field time for later puntarelle, a direct-sown crop or the last day to cut one planting. [ReinSaat, Galatina/Medusa](https://www.reinsaat.at/shop/DE/salate/catalogna_puntarelle_di_galatina_medusa/)
+
 ## Germination
 - Optimal germination temperature: 23-25 °C
 - Germination time: 8-10 days
@@ -70,19 +74,13 @@
 
 ## Planning Value Derivations
 
-- Harvest duration review (2026-12-03): Single harvest: the shoot heads are
-  cut once the buds have formed and before they elongate and toughen, so one
-  planting is ready over about two weeks. Inferred; the earlier 30 days was
-  copied from a stored value without a source.
+- Harvest duration of a shoot-head planting is open; no source gives a quantified first-to-last cutting period.
 - Growth duration: 70 days as a planning value for the shoot harvest from
   planting. [Plantura](https://www.plantura.garden/gemuese/puntarelle/puntarelle-anbauen)
   gives harvest about 70 days after planting, with a tender-leaf cut possible
   about 6 weeks after sowing. 70 days is used directly; documented as the
   shoot-harvest value. The live variety record
-  `Catalogna Puntarelle di Galatina/Medusa` stores 80 days.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+  `Catalogna Puntarelle di Galatina/Medusa` is reported at about 70 days from planting.
 - Yield: left open. No reliable per-m² yield source was found for the shoot
   harvest.
 - Harvest method: left open until a yield basis exists.
@@ -91,6 +89,8 @@
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+
+- [ReinSaat, Galatina/Medusa](https://www.reinsaat.at/shop/DE/salate/catalogna_puntarelle_di_galatina_medusa/)
 - [InOrto’s guide to catalogna and puntarelle](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
 - [Community Plant Variety Office – Leaf chicory, criteria for harvest maturity](https://www.crea.gov.it/documents/63509/2337090/Cicoria%2Bdi%2Btipo%2Bitaliano%2Bo%2Bcicoria%2Ba%2Bfoglia%2Blarga-2023.pdf/0db7577e-6bf8-4129-33ff-2c041fefe3f7?t=1672312593846#page=20)
 - [NaturaDB - Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)
@@ -102,6 +102,8 @@
 - [biogartenversand - Blattzichorie Catalogna Puntarelle di Galatina](https://biogartenversand.de/biosaatgut/salat/blattzichorie-catalogna-puntarelle-di-galatina)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Medusa provides an early autumn shoot-head example. Later selections and single-planting holding duration remain unquantified.
 - Added garden guidance that names catalogna and puntarelle directly. (2026-12-12)
 - 2026-12-12: Verified the crop-specific shoot harvest stage and reviewed the source scope for seed light requirements.
 - Researched on: 2026-09-04
@@ -110,8 +112,6 @@
   the general value is the shoot harvest.
 - Open mapping questions: yield and harvest method are open; no crop-species
   link or display language is set.
-- Harvest duration reviewed on 2026-12-03 (30 -> 14 days; see
-  `docs/harvest-duration-audit.md`).
 - Companion planting added on 2026-12-03 from the Sativa chicory sheet.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in

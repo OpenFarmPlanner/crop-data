@@ -11,7 +11,7 @@
   Fruits form mainly on the side shoots, so side shoots should be cut only
   after fruiting rather than removed early
   ([ReinSaat - Arola](https://www.reinsaat.at/shop/DE/gurken/salatgurken/arola/)).
-- Growth duration: 50 days from planting out (reused from the general crop);
+- Growth duration: 40 days from planting out (reused from the general crop);
   harvest duration 56 days is reused from the general crop; propagation
   duration 30 days is a variety-specific inference (see `Planning Value
   Derivations`).
@@ -55,11 +55,12 @@
   ([ReinSaat - Arola](https://www.reinsaat.at/shop/DE/gurken/salatgurken/arola/)).
 
 ## Comparison With General Crop Data
+- For the protected route, allow 42 days between sowing in pots and planting out. Kokopelli states six weeks for Arola. The approximately 30-day nursery estimate below describes the later Austrian outdoor schedule. Use the general 40 field days and 56-day minimum picking window only for an early healthy outdoor planting. A dedicated Arola greenhouse-picking duration remains open. [Association Kokopelli – Arola](https://kokopelli-semences.com/en/p/arola-cucumber). [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten).
 - Spacing (100 x 40 cm greenhouse, 100 x 30-40 cm outdoors) matches `Tanja`'s
   variety-sourced spacing almost exactly and sits within the general crop's
   disputed range; kept as the more specific variety-sourced value.
 - Sowing depth (about 2 cm) matches the general crop's 2-3 cm guidance.
-- Growth duration (50 days) is intentionally reused from the general crop; no
+- Growth duration (40 days) is intentionally reused from the general crop; no
   `Arola`-specific day count was found and nothing contradicts it.
 - Harvest duration: 56 days, reused from `snake-cucumber.md`; no
   variety-specific source gives the harvest period of one planting.
@@ -83,25 +84,24 @@
 
 ## Planning Value Derivations
 
-- Harvest duration review (2026-12-03): Reverted to the general crop's 60
-  days. The earlier 75 days stretched the value from a remark that the variety
-  can be harvested into autumn, which describes the season, not one planting.
-
 - Propagation duration: 30 days. [ReinSaat](https://www.reinsaat.at/shop/DE/gurken/salatgurken/arola/) gives field
   pre-cultivation from mid-April with planting in mid-May (about 4 weeks) and
   greenhouse pre-cultivation from early March with planting in mid-April
   (about 6 weeks). The field variant is used and rounded to 30 days; the
-  greenhouse variant with cooler early-season conditions takes about 40 days.
-- Growth duration: 50 days, reused from the general crop (planting out to
+  greenhouse variant uses six weeks (42 days) under the protected schedule.
+- Growth duration: 40 days, reused from the general crop (planting out to
   first harvest).
 - Harvest duration: 56 days, reused from `snake-cucumber.md`; no
   variety-specific source gives the harvest period of one planting.
 
 ## Sources
+- [Association Kokopelli – Arola](https://kokopelli-semences.com/en/p/arola-cucumber)
+- [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten)
 - [ReinSaat - Arola](https://www.reinsaat.at/shop/DE/gurken/salatgurken/arola/)
 - [ReinSaat - Gurken > Schlangengurken (category listing)](https://www.reinsaat.at/shop/DE/gurken/schlangengurken/)
 
 ## Research Status
+- Calendar checked 2026-12-12. Protected and outdoor routes differ. The one-set picking duration is documented for the outdoor reference crop.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
@@ -109,8 +109,7 @@
 - Open source conflicts: none found for this variety specifically.
 - Open mapping questions: none beyond the `Gurke` alias handling documented in
   `snake-cucumber.md`.
-- Harvest duration reviewed on 2026-12-03 (75 -> 60 days; see
-  `docs/harvest-duration-audit.md`).
+
 - Harvest duration aligned on 2026-12-08 with the re-sourced general crop
   value (56 days).
 - Public-readiness: needs review; yield is now an intentional reuse of the

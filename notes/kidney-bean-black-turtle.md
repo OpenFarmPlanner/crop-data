@@ -14,8 +14,7 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 100 days from sowing, reused from the general dry-bean
-  planning value. No variety-specific ripening time was found.
+- Growth duration is about 102 days from sowing for dry beans.
 - Harvest duration: open, as for the general crop; no variety-specific source
   gives the harvest period of one planting (decision of 2026-12-08).
 
@@ -43,6 +42,14 @@
   purée.
 
 ## Comparison With General Crop Data
+- [Fedco – Black
+  Turtle](https://fedcoseeds.com/seeds/black-turtle-organic-shell-and-dry-bush-bean-385)
+  counts 102 days from seeding, two days longer than the general dry-bean plan.
+  [Turtle Tree Seed Initiative – Black
+  Turtle](https://turtletreeseed.org/product/black-turtle-bean-seeds/) gives
+  85–105 days to harvest. Its further 2–4 weeks of drying under cover follow
+  removal from the field. The short 6–8 weeks in the supplier’s bush-bean notes
+  describe fresh pods.
 
 - For a crop of dried seed, rows 50 cm apart with 8 cm between plants fit
   ReinSaat’s row-sown bush-bean range of 40–60 × 5–10 cm. The general row spacing
@@ -64,15 +71,19 @@
   come from the general crop note only.
 
 ## Sources
+- [Fedco – Black Turtle](https://fedcoseeds.com/seeds/black-turtle-organic-shell-and-dry-bush-bean-385)
+- [Turtle Tree Seed Initiative – Black Turtle](https://turtletreeseed.org/product/black-turtle-bean-seeds/)
 - [ReinSaat - Black Turtle](https://www.reinsaat.at/shop/DE/bohnen/black_turtle/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Verified dry maturity separately from the green-pod cycle and from
+  curing after harvest.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`kidney-bean.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: identity question: no dry-bean crop with a neutral

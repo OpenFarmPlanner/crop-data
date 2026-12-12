@@ -52,6 +52,7 @@
 - **Disease hosts.** [Sativa Rheinau’s kohlrabi guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html) advises against planting kohlrabi beside Chinese cabbage as they can carry the same diseases. Both are susceptible to soilborne clubroot. [Saskatchewan Ministry of Agriculture](https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/disease/clubroot-of-canola).
 
 ## Sowing & Planting
+- For Lower Austria, sow the summer batch in trays or directly into its final bed in mid- to late July. Allow 3–5 weeks (21–35 days) before setting out tray plants. A separate direct-sown winter crop runs from late July to late August, with October–December harvests for suitable varieties. The field-growth reference of 60 days below starts at transplanting. [ReinSaat 2026 catalogue, p. 36](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=36). [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5).
 - Sowing depth: about 2 cm ([Sativa Rheinau -
   Chinakohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/chinakohl.html)).
 - Spacing: about 40 cm between rows and 40 cm within the row ([Biogemüse
@@ -96,6 +97,8 @@
   August; the main-season value is used.
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 36](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=36)
+- [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
 - [Rhineland-Palatinate garden academy](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
 - [Sativa Rheinau’s kohlrabi guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html)
 - [Saskatchewan Ministry of Agriculture](https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/disease/clubroot-of-canola)
@@ -110,6 +113,8 @@
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Distinguished sowing in place from raising
+  transplants for Austrian field crops.
 - Checked the DLR companion row and the shared disease hosts identified for kohlrabi. (2026-12-12)
 - 2026-12-12: Verified the link between uneven watering and tipburn in heading Chinese cabbage.
 - Researched on: 2026-12-03

@@ -9,10 +9,14 @@
 - Direct sowing March to June, flowering from June; an autumn sowing gives
   earlier flowers the following year.
 - Life cycle: annual.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- The target stage changes the time to cutting. No source measures the
+  length of usable cutting from one sowing of this blue form.
 
 ## Sowing & Planting
+- For continuous flower and capsule production, make three or four
+  direct sowings 2–3 weeks apart early in the season. Autumn sowing suits
+  mild winters. For the transplant method, allow 4–6 weeks to planting
+  out and minimise root disturbance. [Johnny’s Selected Seeds – growing nigella](https://www.johnnyseeds.com/growers-library/flowers/nigella/nigella-key-growing-information.html)
 - Sow in the final position where possible. Seedlings transplant poorly.
   [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/).
 - Cultivation calendar from [ReinSaat - Jungfer im Grünen,
@@ -26,6 +30,8 @@
   between plants in the row. [Kiepenkerl – Nigella damascena](https://www.kiepenkerl.de/nigellasamen-jungfer-im-gruenen-1016300/).
 
 ## Germination
+- [Johnny’s Selected Seeds – growing nigella](https://www.johnnyseeds.com/growers-library/flowers/nigella/nigella-key-growing-information.html) gives 10–14 days at 16–18 °C with light and
+  only a thin covering.
 - Thousand kernel weight: 2.76 g (Jungfer im Grünen, blau), ReinSaat's current
   seed lots.
 
@@ -47,6 +53,10 @@
   established. [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/).
 
 ## Harvest & Use
+- [Johnny’s Selected Seeds – Miss Jekyll Dark Blue](https://www.johnnyseeds.com/flowers/nigella/miss-jekyll-dark-blue-organic-nigella-seed-4402G.html) gives 65–70 days from seed for flowers and
+  80–85 days for capsules. Use these as comparisons for *N. damascena*.
+  For fresh flowers, check for fully coloured buds. Wait for firm
+  capsules for drying. [Johnny’s Selected Seeds – growing nigella](https://www.johnnyseeds.com/growers-library/flowers/nigella/nigella-key-growing-information.html)
 - Leave spent blooms on stems intended for pod harvest. Removing them can
   prolong flowering but prevents capsules forming on those stems. [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/).
 - Flowering period (calendar, regional): early July to early October in the
@@ -60,18 +70,23 @@
   no colour. The blue form is used here.
 
 ## Sources
+- [Johnny’s Selected Seeds – growing nigella](https://www.johnnyseeds.com/growers-library/flowers/nigella/nigella-key-growing-information.html)
+- [Johnny’s Selected Seeds – Miss Jekyll Dark Blue](https://www.johnnyseeds.com/flowers/nigella/miss-jekyll-dark-blue-organic-nigella-seed-4402G.html)
 - [ReinSaat - Jungfer im Grünen, blau](https://www.reinsaat.at/shop/DE/blumen_1/jungfer_im_gruenen_blau/)
 - [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/)
 - [Kiepenkerl – Nigella damascena](https://www.kiepenkerl.de/nigellasamen-jungfer-im-gruenen-1016300/)
 - [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/)
 
 ## Research Status
+- Compared two harvest stages. The blue supplier line has no confirmed match to ‘Miss Jekyll Dark Blue’. (2026-12-12)
 - Researched on: 2026-12-12
 - Transplant sensitivity and the choice between flowers and capsules are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sowing depth, germination temperature and time, pests and diseases,
-  nutrient demand and rotation break remain open.
-- ReinSaat charts pre-cultivation. The extension guidance favours direct sowing
-  because the seedlings tolerate transplanting poorly.
+- Numerical sowing depth, pests and diseases, nutrient demand and rotation
+  break remain open.
+- ReinSaat's text starts direct sowing in March and bloom in June. Its
+  chart begins the spring outdoor period in late May and bloom in July.
+  The extension guide favours direct sowing because seedlings transplant
+  poorly.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

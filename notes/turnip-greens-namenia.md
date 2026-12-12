@@ -17,13 +17,12 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open, as for the general crop; no source gives a culture
-  duration. ReinSaat's group notes give a first cut after 2-3 weeks (winter 8-9
-  weeks) for its Asian leaf vegetables, which include Namenia.
+- Growth duration: 35 days from direct sowing to first usable stems and leaves (28–42 days).
 - Harvest duration: open, as for the general crop; no variety-specific source
   gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sowing & Planting
+- In the German supplier’s schedule, sow outdoors in March–April or August–September for April–May or September–October cuts respectively. In Austria, late-September sowings planted in early October give an outdoor November crop; protected early-November direct sowings are harvested in February–March. These winter timings do not support a fixed number of days for the nursery or an entire cutting period. [Quedlinburger Saatgut – Namenia](https://www.quedlinburger-saatgut.de/saatgut/artikel/stielmus-ruebstiel-stielmus-ruebstiel-namenia-480252.html). [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/salate/asiasalate/namenia/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
@@ -54,6 +53,8 @@
 - Use: cooked as `Stielmus`; young leaves in salads.
 
 ## Comparison With General Crop Data
+- For Namenia use 35 days from sowing in place of the broader Bavarian 6–8-week
+  reference. The cutting stage and sowing density matter.
 - Harvest form: dense sowing for repeated cuts or thinned plants for single
   larger plants; the general note's 25 x 25 cm spacing fits the thinned form
   only.
@@ -62,23 +63,36 @@
   lot of this variety; the general crop note gives no value. Lot values vary
   from year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The German variety listing gives 4–6 weeks from direct sowing. The five-week
+  midpoint gives 35 days to first harvest. Allow for a difference between small
+  leaves and developed stems. [Quedlinburger Saatgut –
+  Namenia](https://www.quedlinburger-saatgut.de/saatgut/artikel/stielmus-ruebstiel-stielmus-ruebstiel-namenia-480252.html)
+  [Weihenstephan-Triesdorf University – vegetable and herb profiles, p.
+  45](https://www.hswt.de/fileadmin/Redaktion/Hochschule/Organisation/Zentrale_Einrichtungen/Weihenstephaner_Gaerten/Infodienst_Weihenstephan_Spezial_-_Gemuese_und_Kraeuter.pdf#page=45)
+
 ## Sources
+- [Quedlinburger Saatgut – Namenia](https://www.quedlinburger-saatgut.de/saatgut/artikel/stielmus-ruebstiel-stielmus-ruebstiel-namenia-480252.html)
+- [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12)
+- [Weihenstephan-Triesdorf University – vegetable and herb profiles, p. 45](https://www.hswt.de/fileadmin/Redaktion/Hochschule/Organisation/Zentrale_Einrichtungen/Weihenstephaner_Gaerten/Infodienst_Weihenstephan_Spezial_-_Gemuese_und_Kraeuter.pdf#page=45)
 - [ReinSaat - Namenia](https://www.reinsaat.at/shop/DE/salate/asiasalate/namenia/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 - [Hortipendium - Rübstiel im Hausgarten](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Confirmed the 4–6-week interval from sowing
+  for this selection.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`turnip-greens.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration (open), site values.
+- Reused from the general crop: site values.
 - Open source conflicts: none found.
 - Open mapping questions: `Namenia` is also stored as a synonym of the official
   species; see the general note.

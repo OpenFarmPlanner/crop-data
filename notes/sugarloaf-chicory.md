@@ -45,6 +45,12 @@
   germinator); ReinSaat gives 1 cm.
 - For whole heads outdoors, plan 40 cm between rows and 30 cm between plants. [Sativa Rheinau – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html) gives 30–40 cm rows with plants 30 cm apart. [ReinSaat](https://www.reinsaat.at/shop/DE/salate/zichoriensalat_radicchio/zuckerhut/) gives 40 × 30–40 cm.
 
+### Crop timing
+
+For German outdoor heads, direct sow in late June or set transplants from mid-July to mid-August. The planting table pairs mid-July with first cutting in late August (45 days), early August with late September (50 days), and mid-August with mid-October (60 days). Each planting can stand for at least 30 days. The source gives no sowing-to-harvest duration for the direct-seeded row. [Hortipendium, sugarloaf planting and harvest table](https://www.hortipendium.de/Zuckerhut_im_Hausgarten)
+
+For summer transplants the Austrian sowing and planting slots are one month apart (mid-June to mid-July sowing, mid-July to mid-August planting). About 28–31 nursery days is an inference from matching successions. [ReinSaat, sugarloaf chicory](https://www.reinsaat.at/shop/DE/salate/zichoriensalat_radicchio/zuckerhut/)
+
 ## Germination
 - Optimal germination temperature: 20-25 °C; germination time 6-12 days
   ([Sativa Rheinau -
@@ -131,6 +137,7 @@
 - Field/form constraint: whole days.
 
 ## Sources
+
 - [Hortipendium – Pflanzenschutz bei Endivien, Radicchio und Zuckerhut](https://www.hortipendium.de/Endivien_Radicchio_Zuckerhut_-_Pflanzenschutz)
 - [Hortipendium - Zuckerhut im Hausgarten](https://www.hortipendium.de/Zuckerhut_im_Hausgarten)
 - [Hortipendium - Zuckerhut Erwerbsanbau](https://www.hortipendium.de/Zuckerhut_Erwerbsanbau)
@@ -139,6 +146,8 @@
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The transplant rows and one-planting minimum of 30 days are source-backed. A matching direct-sown duration remains open.
 - Verified pairings on the sugarloaf-specific growing guide. (2026-12-12)
 - Verified a spacing for whole heads outdoors (2026-12-12).
 - 2026-12-12: Verified symptoms and prevention of Sclerotinia rot in the crop protection guide covering sugarloaf chicory.

@@ -32,6 +32,10 @@
   15 cm within the row, 50 cm between rows).
 - Site: no `Krypton`-specific site guidance found; see general crop note.
 
+### Crop timing
+
+The breeder lists two schedules for north-west European production. Direct sow from late March to early May for harvest from early September into February. Transplant from early March to early July for harvest from mid-June into early February. The 100-day value applies to an early transplanting, not all these successions. Field holding of a single batch remains open. [Nunhems, leek production and cultivar calendars](https://www.nunhems.com/dam/jcr%3A4334eb8a-6422-3bf0-8928-82f593e0c5bd/nunhems/www/gb/en/documents/Nunhems%20BASF%20folder%20LEL%20Prei%20-%20EN.pdf)
+
 ## Harvest & Use
 - Harvested mid-July through August as an early/summer type, per the general
   crop note's early-type harvest duration; no `Krypton`-specific end date was
@@ -80,10 +84,6 @@
 
 ## Planning Value Derivations
 
-- Harvest duration review (2026-12-03): Kept: a summer leek planted in spring
-  is harvested over mid-July to August, and summer types are not meant to
-  stand into winter. The catalogue range here describes one planting window
-  rather than successive sowings, so the season length is used as the per-planting duration. Inferred.
 - Definitions: growth duration counts from transplanting; propagation duration
   from sowing to transplanting; harvest duration is the harvest period of one
   planting. All three are inferred, not direct variety figures.
@@ -107,6 +107,8 @@
   variety-specific source found.
 
 ## Sources
+
+- [Nunhems, leek production and cultivar calendars](https://www.nunhems.com/dam/jcr%3A4334eb8a-6422-3bf0-8928-82f593e0c5bd/nunhems/www/gb/en/documents/Nunhems%20BASF%20folder%20LEL%20Prei%20-%20EN.pdf)
 - [VOLTZ Maraîchage - Porree/Lauch Krypton F1 (Bio-Saatgut)](https://de.de-shop.voltz-maraichage.com/bio-saatgut/porree-lauch-krypton-f1)
 - [Nunhems - Porree Sortiment](https://www.yumpu.com/de/document/view/18962169/porree-sortiment-nunhems)
 - [Meijers Planten - Krypton](https://www.meijersplanten.nl/de/porreepflanzen/krypton/76)
@@ -115,6 +117,8 @@
   (search-summary only; original trial report not reached)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Breeder calendars distinguish transplant and direct-sowing dates. The duration of one lifting period is still open.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
@@ -128,8 +132,6 @@
   a second search pass and is not used as an independent value. Calendar
   values are maturity-group-level inferences, not `Krypton`-specific
   measurements.
-- Harvest duration reviewed on 2026-12-03 (kept at 45 days; see
-  `docs/harvest-duration-audit.md`).
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated
   or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield is a reused general value with an

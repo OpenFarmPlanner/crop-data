@@ -18,19 +18,13 @@
   ([Rijk Zwaan - Addison F1](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber)).
 - As an F1 hybrid, `Addison` is not seed-stable/nachbaufähig, unlike the
   open-pollinated `Tanja`.
-- Growth duration: 50 days from planting out, harvest duration 56 days and
-  propagation duration 21 days, intentionally reused from the general
-  `Schlangengurke` crop (see `Comparison With General Crop Data`).
+- For a protected crop, 35–42 days after transplanting is a long-cucumber reference range. A cultivar-specific first-to-last picking interval is still open.
 
 ## Sowing & Planting
 
 ### Transplants
-- Description: no `Addison`-specific pre-cultivation instructions were found
-  in the source. General cucumber transplant guidance from the general crop
-  note applies as a fallback (pre-cultivate from mid-March, warm germination).
-- Sowing: not given by the source; see general crop note for typical timing.
-- Outdoor planting: not given by the source; see general crop note (after the
-  Ice Saints, mid-to-late May).
+- Grow as a protected transplant in greenhouse soil or substrate. The breeder’s northeastern German schedule shows planting in weeks 8–30, approximately late February to late July. [Rijk Zwaan – Addison F1](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber).
+- For scheduling seedling production, use 21 days as a provisional nursery allowance from the general crop. In professional long-cucumber production, dispatch is determined by leaf stage, commonly three to five true leaves according to the system. The Addison schedule gives planting weeks only. [Bayer Vegetable Seeds – long English cucumber production](https://www.vegetables.bayer.com/content/dam/bayer-vegetables/english/united-states-canada/product-sheets-and-pdfs/Greenhouse%20Long%20English%20Cucumber%20Production.pdf#page=1). [Rijk Zwaan – Addison F1](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber).
 
 - Spacing: not given by the source in a directly usable cm figure. Left open
   rather than assumed equal to `Tanja`/`Arola`, since `Addison` is a distinct,
@@ -65,12 +59,7 @@
   the source gives no variety-specific figure and `Addison`'s larger,
   heavier fruit could plausibly need different spacing than `Tanja`/`Arola`.
   This is documented as an open question rather than a silent reuse.
-- Growth duration (50 days), harvest duration (56 days) and propagation
-  duration (21 days) are intentionally reused from the general crop; the
-  breeder source gives no day counts and nothing contradicts them. The
-  source's "early fruit set" claim may mean a somewhat earlier first harvest
-  than open-pollinated types, but it is not quantified and is not used to
-  shorten the value.
+- Use 39 days (midpoint of 35–42, rounded up) as a protected long-cucumber planning estimate. Purdue reports 5–6 weeks after transplanting to first fruit for Dutch greenhouse types. Addison’s breeder describes early fruit set without a day count. [Purdue University Extension – high-tunnel cucumber production](https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/id-521-w.html). [Rijk Zwaan – Addison F1](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber).
 - Yield: no kg/m² or piece-count figure found in the breeder source. The
   general crop's garden planning value of 2.0 kg/m² (set 2026-09-22, see
   `snake-cucumber.md`) is intentionally reused; the source's "high total
@@ -88,18 +77,17 @@
 
 ## Planning Value Derivations
 
-- Growth duration, harvest duration, propagation duration: 50 days, 60 days and
-  21 days, reused from the general crop (growth duration measured from
-  planting out). The breeder source
-  ([Rijk Zwaan](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber))
-  contains no day counts. Uncertainty: about +/- 10 days; the professional
-  greenhouse context of this hybrid may differ from garden conditions.
+- Picking duration depends on the greenhouse cycle. For a January planting of long English cucumbers in a two-crop system the production guide describes harvesting from mid-February to mid-July or August. For its August planting it records late September–November. These periods concern defined greenhouse cycles. A single transferable day count for Addison remains open, and the outdoor 56-day allowance does not establish one. [Bayer Vegetable Seeds – long English cucumber production](https://www.vegetables.bayer.com/content/dam/bayer-vegetables/english/united-states-canada/product-sheets-and-pdfs/Greenhouse%20Long%20English%20Cucumber%20Production.pdf#page=1).
 
 ## Sources
+- [Bayer Vegetable Seeds – long English cucumber production](https://www.vegetables.bayer.com/content/dam/bayer-vegetables/english/united-states-canada/product-sheets-and-pdfs/Greenhouse%20Long%20English%20Cucumber%20Production.pdf#page=1)
+- [Purdue University Extension – high-tunnel cucumber production](https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/id-521-w.html)
 - [Rijk Zwaan - Addison F1](https://www.rijkzwaan.de/gurke/ADDISON-F1-24-151-prdCS10683-ctgCrops.cucumber)
 - [ReinSaat - Gurken > Schlangengurken (category checked, Addison not listed)](https://www.reinsaat.at/shop/DE/gurken/schlangengurken/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked protected planting dates and the
+  transfer limits of the field harvest estimate.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
@@ -116,8 +104,7 @@
   catalog used for the other varieties. Spacing and thousand seed mass remain
   open after a repeat search; yield is now an intentional reuse of the general
   crop's 2.0 kg/m² planning value.
-- Harvest duration aligned on 2026-12-08 with the re-sourced general crop
-  value (56 days).
+- The numerical harvest duration for a greenhouse stand of Addison is unresolved. A blank variety field would inherit the outdoor value in the planner.
 - Public-readiness: blocked; identity confidence is lower than for the other
   varieties in this crop, and spacing and seed mass are open. Needs review
   before any live sync.

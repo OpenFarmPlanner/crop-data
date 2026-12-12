@@ -21,7 +21,7 @@
 - Description: raise transplants and plant out for summer and autumn harvest,
   following the general Endivie windows; the variety source gives no sowing
   calendar beyond "summer and autumn cultivation".
-- Sowing: 2026-05-16 to 2026-07-17 (general Endivie window; no variety-specific
+- Sowing: mid-May to mid-July (general Endivie window; no variety-specific
   dates found).
 - Outdoor planting: 3-5 weeks after sowing (general Endivie value).
 - Sowing depth: 1 cm (general Endivie value; no variety-specific figure
@@ -31,6 +31,10 @@
   value; no variety-specific spacing found).
 - Site: sun to partial shade, evenly moist soil with balanced nutrition
   (general Endivie guidance; no variety-specific site requirement found).
+
+### Crop timing
+
+The Tyrol guide names Anconi for summer and autumn. Its endive table gives 60 days for June to early July transplants and 65–70 for late July to early August, bringing the start of harvest from August into mid-October. Use the general 27-day nursery lead for summer batches (Swiss range 21–35 days). The field table measures first harvest only. [Landwirtschaftskammer Tirol, endive production guide](https://www.lko.at/media.php?filename=download%3D%2F2020.12.11%2F1607692251041280.pdf&rn=Endivien_Kulturanleitung_Tirol_07_2020.pdf) [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 
 ## Harvest & Use
 - Harvest once heads are well filled; the upright habit and clean leaf
@@ -64,6 +68,8 @@
   not misread as a variety-specific claim in either direction.
 
 ## Comparison With General Crop Data
+
+- The Tyrol guide specifically supports Anconi for summer and autumn. Use general nursery and field times for those seasons. [Landwirtschaftskammer Tirol, endive production guide](https://www.lko.at/media.php?filename=download%3D%2F2020.12.11%2F1607692251041280.pdf&rn=Endivien_Kulturanleitung_Tirol_07_2020.pdf)
 Crop (Kultur): `Endivie`. General crop note: `endive.md` (checked value by
 value on 2026-09-28, after the Kultur merge; previously checked against the
 now-removed `escarole.md` on 2026-09-24).
@@ -80,7 +86,7 @@ now-removed `escarole.md` on 2026-09-24).
   gives the harvest period of one planting (decision of 2026-12-08).
 - Propagation duration: general 27 days (averaged); variety 27 days, reused;
   no variety-specific source. Was 25 days before the merge.
-- Sowing window: general 2026-05-16 to 2026-07-17 (averaged); reused; no
+- Sowing window: general mid-May to mid-July (averaged); reused; no
   variety-specific dates. Was 2026-06-01 to 2026-07-20 before the merge.
 - Spacing: general 33 cm x 30 cm (averaged); reused; no variety-specific
   spacing found, and no source contradicts it. Was 35 cm x 30 cm before the
@@ -107,16 +113,14 @@ now-removed `escarole.md` on 2026-09-24).
   `endive.md`, where the 2026-09-28 merge/averaging methodology and the
   original per-leaf-type source basis are documented. They are not
   variety-specific source claims. Whole integer days.
-- Change from the earlier version of this note: this note previously reused
-  the smooth-type-specific values from `escarole.md` (growth 70 days, harvest
-  window 21 days, propagation 25 days, spacing 35x30 cm, yield 6 kg/m²) after
-  the 2026-09-24 leaf-type split. Following the 2026-09-28 merge of `Glatte
-  Endivie` and `Krause Endivie` back into one Kultur `Endivie`, this note now
-  reuses the merged, cross-leaf-type averaged values instead. This is a
-  deliberate, documented change driven by the crop-identity merge, not a new
-  variety-specific finding.
+- The 2026-09-28 merger of smooth and curly endive changed the crop reference. The
+  earlier smooth-leaved schedule is superseded. No field holding time could be
+  verified for Anconi.
 
 ## Sources
+
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+- [Landwirtschaftskammer Tirol, endive production guide](https://www.lko.at/media.php?filename=download%3D%2F2020.12.11%2F1607692251041280.pdf&rn=Endivien_Kulturanleitung_Tirol_07_2020.pdf)
 - [Rijk Zwaan - Anconi (German)](https://www.rijkzwaan.de/endivie/ANCONI-11-602-prdCE10018-ctgCrops.endive)
   (search-excerpt only; direct fetch returned HTTP 403)
 - [Rijk Zwaan - Anconi RZ (UK)](https://www.rijkzwaan.co.uk/endive/ANCONI-RZ-prdCE10018-ctgCrops.endive)
@@ -126,6 +130,8 @@ now-removed `escarole.md` on 2026-09-24).
 - General crop sources: see `endive.md`
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The regional guide specifically assigns Anconi to summer and autumn. Durations remain regional crop-level estimates.
 - Researched on: 2026-09-24; re-checked against the merged general note on
   2026-09-28
 - General crop note exists: yes (`endive.md`, Kultur `Endivie`)

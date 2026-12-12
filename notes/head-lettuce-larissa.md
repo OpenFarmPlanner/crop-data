@@ -38,6 +38,10 @@
   °C, with higher temperatures inhibiting germination; thousand kernel mass
   about 1 g.
 
+### Crop timing
+
+German forcing guidance gives two protected cycles: transplant early September to mid-October for October–December heads, or mid-January to late February for March–April. The outdoor summer nursery allowance of four weeks is unsuitable as a fixed winter lead. The general 14-day picking period comes from outdoor butterhead plantings. A holding duration under glass for Larissa remains open. [Beringmeier, forcing lettuce Larissa](https://www.beringmeier.de/blattgemuese-saatgut/blattgemuese-ungebeizt/Kopfsalat-Larissa--Treibsorte.html) [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early March to late
   April; early October to late November in the
@@ -66,10 +70,15 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
+- [Beringmeier, forcing lettuce Larissa](https://www.beringmeier.de/blattgemuese-saatgut/blattgemuese-ungebeizt/Kopfsalat-Larissa--Treibsorte.html)
 - [ReinSaat - Larissa](https://www.reinsaat.at/shop/DE/salate/larissa/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Two protected planting cycles were confirmed. A winter greenhouse holding interval is still unquantified.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`head-lettuce.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

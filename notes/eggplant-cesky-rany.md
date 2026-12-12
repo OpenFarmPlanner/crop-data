@@ -13,10 +13,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open, as for the general crop; no variety-specific culture
-  duration was found.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration for an early-May field planting with fleece uses the general 80
+  days from transplant to first fruit. Allow 56 days of picking per planting.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -44,6 +42,12 @@
 - Repeated picking. Use: grilled, braised, baked.
 
 ## Comparison With General Crop Data
+- The supplier explicitly describes reliable outdoor cropping even at cooler
+  sites. A cool spring can delay the first fruit beyond the German field
+  reference. The [general eggplant](eggplant.md) field schedule uses about 50 days
+  of propagation, 80 days from planting and eight weeks of repeated picking. No
+  variety trial here quantifies a different duration. [Hortipendium – Commercial
+  eggplant schedules](https://www.hortipendium.de/Auberginen_Erwerbsanbau)
 
 - For field eggplants ReinSaat gives rows 60–70 cm apart and plants 50 cm apart.
   The general square layout at 55 × 55 cm provides nearly the same area per plant
@@ -62,15 +66,18 @@
   come from the general crop note only.
 
 ## Sources
+- [Hortipendium – Commercial eggplant schedules](https://www.hortipendium.de/Auberginen_Erwerbsanbau)
 - [ReinSaat - Cesky Rany](https://www.reinsaat.at/shop/DE/melanzani_1/cesky_rany/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Checked the field reference for this selection against the variety
+  description. The durations are crop-level estimates.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`eggplant.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: field growth and harvest duration, spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: none.

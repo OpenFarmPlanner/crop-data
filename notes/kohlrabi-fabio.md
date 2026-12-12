@@ -29,6 +29,7 @@
 - Use: raw or cooked.
 
 ## Comparison With General Crop Data
+- The Swiss breeder’s calendar for this outdoor summer variety shows nursery sowing March–July, field planting April–August and harvest June–October, at month resolution. The chart spans several plantings. Use the general 42-day nursery allowance as a fallback; a summer commercial batch can be shorter (32 days in the nursery and 42 days in the field in the German schedule). A measured Fabio-specific field interval remains open. [Sativa – Fabio growing calendar](https://www.sativa.bio/en/fabio-sat-23-kohlrabi-bioverita-ko53). [Hortipendium – commercial kohlrabi schedule](https://www.hortipendium.de/Kohlrabi_Erwerbsanbau).
 
 - For a mature summer crop, use 40 × 40 cm. Sativa links that wider layout to
   Fabio’s vigorous summer growth. The table on the same page also lists 30 × 30
@@ -45,9 +46,12 @@
   come from the general crop note only.
 
 ## Sources
+- [Hortipendium – commercial kohlrabi schedule](https://www.hortipendium.de/Kohlrabi_Erwerbsanbau)
 - [Sativa - Fabio (SAT 23)](https://www.sativa.bio/en/fabio-sat-23-kohlrabi-bioverita-ko53)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked the Swiss outdoor calendar. Seasonal
+  dates alone cannot establish cultivar-specific field days.
 - Variety spacing checked on 2026-12-12.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`kohlrabi.md`)

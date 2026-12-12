@@ -34,11 +34,13 @@
   nutrient demand.
 
 ## Harvest & Use
+- Minnesota commercial guidance allows weekly picking for up to 12 weeks for a continuously picked kale planting. It does not identify a species or distinguish overwintered *B. napus* from common kale. Keep the Siberian-kale cutting duration open pending a species-specific result. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Harvest leaves and stems at baby-leaf, leaf, or mature stage; suited to
   repeated cut-and-come-again picking.
 - Germination temperature about 15-20 C.
 
 ## Comparison With General Crop Data
+- The Austrian winter guide names Winter Red explicitly. Direct sow in early August to mid-September and cut outside from mid-October to mid-December. Sow under cover in mid- to late September and transplant in late September to mid-October for January–March cutting under protection. Nursery time and field time for these overwintered sets are unquantified. [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4).
 - Crop identity matches the general `Schnittkohl` / `Siberian kale` note: both
   are `Brassica napus var. pabularia`.
 - Spacing deviates from the general crop on purpose: the general crop leaves
@@ -47,10 +49,7 @@
   which gives about 20 plants/m2.
 - Sowing depth deviates on purpose: 1 cm is the variety-specific value; the
   general crop keeps the 1-2 cm range.
-- Harvest duration is left open, as for the general crop. No reliable
-  variety-specific harvest-duration value was found; the general winter
-  cut-and-come-again planning value was intentionally reused and no
-  variety-specific source contradicts it.
+- Harvest duration remains open. Neither a fixed picking period for Winter Red nor a species-specific field-storage period has been established.
 - Yield (1.5 kg/m2) is reused from the general crop. No variety-specific yield
   source was found; the general conservative planning value was intentionally
   reused. Any future value should separate baby-leaf from developed-leaf
@@ -71,8 +70,7 @@
   and baby leaf around 25-30 days. `Winter Red` is a standard Red Russian type
   and no variety-specific source deviates from this range, so the general
   55-day value was intentionally reused rather than inventing a variety value.
-  The previous live record stored 75 days, an older project value without a
-  source; it was replaced with 55 during the 2026-09-04 sync.
+
 - Harvest duration: open, as for the general crop; no variety-specific source
   gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 1.5 kg/m2 (`per_sqm`), reused from the general crop; species-transferred
@@ -85,6 +83,8 @@
 - Sowing depth: 1 cm; direct variety value from ReinSaat.
 
 ## Sources
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4)
 - [ReinSaat - Winter Red](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/winter_red/)
 - [ReinSaat - Grünkohl/Schnittkohl category](https://www.reinsaat.at/shop/DE/kohlgewaechse/gruenkohl_schnittkohl/)
 - [RHS - Brassica napus (Pabularia Group) 'Red Russian'](https://www.rhs.org.uk/plants/173056/brassica-napus-pabularia-group-red-russian/details)
@@ -92,6 +92,8 @@
 - [Open Organic Farm - Grünkohl](https://openorganic.farm/plants/30)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Verified separate winter schedules outdoors
+  and under cover. Days of picking per planting remain open.
 - Researched on: 2026-09-04
 - General crop note exists: yes (`siberian-kale.md`)
 - Open source conflicts: none botanical. Growth duration depends on harvest

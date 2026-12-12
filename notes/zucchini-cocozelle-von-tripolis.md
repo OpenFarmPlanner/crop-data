@@ -18,6 +18,7 @@
   the harvest period of one planting.
 
 ## Sowing & Planting
+- For Cocozelle von Tripolis, the German supplier gives March–May sowing under cover, May–July direct sowing and August–October harvests. The Austrian chart below gives an earlier harvest start. Neither gives a named-variety number of days to the first tender fruit, and slower fruit set can extend the usual 35 field days. [Gönninger Samen – Cocozelle von Tripolis](https://www.goenningersamen.de/gemuese-und-beeren/zucchini-cocozelle-von-tripolis.html).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/zucchini/cocozelle_v._tripolis/),
   in half-month steps. The supplier is in Lower Austria and the chart names no
@@ -41,6 +42,7 @@
 - Repeated picking. Use: cooked, grilled.
 
 ## Comparison With General Crop Data
+- For a spring transplant batch, intentionally use the general German March nursery reference of 19 days (18–20 days). An early-summer nursery may take just 8–10 days. For direct sowing in warmed soil the commercial zucchini table gives 40–45 days to first fruit. These are crop-level timings. The 56-day picking allowance applies to one healthy early planting in the German home-garden schedule. [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau). [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten).
 - Fruit set: medium-late, so the first harvest may come later than the general
   35 days; not changed without a figure.
 - Fruit: long, dark-green striped (`Cocozelle` type).
@@ -55,17 +57,21 @@
   come from the general crop note only.
 
 ## Sources
+- [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau)
+- [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten)
+- [Gönninger Samen – Cocozelle von Tripolis](https://www.goenningersamen.de/gemuese-und-beeren/zucchini-cocozelle-von-tripolis.html)
 - [ReinSaat - Cocozelle v. Tripolis](https://www.reinsaat.at/shop/DE/zucchini/cocozelle_v._tripolis/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Calendar checked 2026-12-12. Nursery age and direct-sown timing were compared with the crop-level field tables. No duration was derived from the season on the packet.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`zucchini.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- Regional harvest charts differ in starting month. The effect of medium-late fruiting on field days for this selection remains unquantified.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

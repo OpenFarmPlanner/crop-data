@@ -45,23 +45,29 @@
 - Use: raw or cooked.
 
 ## Comparison With General Crop Data
+- The Austrian catalogue describes Rocco as a rapid field selection for the entire outdoor season. The 70 days from transplanting are therefore an allowance borrowed from standard kohlrabi. A locally timed spring or summer set may mature earlier. [ReinSaat 2026 catalogue, p. 35](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=35).
+- For the Austrian winter field crop, the variety-specific schedule is sowing in late July, transplanting in mid- to late August and harvesting in November–January. The general 42-day nursery estimate describes a different cycle. The grower’s usual group range is 4–7 weeks (28–49 days), and winter weather determines when the bulbs can actually be lifted. [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5). [ReinSaat 2026 catalogue, p. 35](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=35).
 - Colour: blue-violet skin; the flesh is white as in green kohlrabi.
 - Frost resistance and bolting resistance are supplier claims.
 - Thousand kernel weight: 4.07 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 4.5 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
+- [ReinSaat 2026 catalogue, p. 35](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=35)
 - [ReinSaat - Rocco](https://www.reinsaat.at/shop/DE/kohlgewaechse/rocco/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Verified outdoor and winter scheduling. A
+  cultivar-specific first harvest interval is still missing.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`kohlrabi.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

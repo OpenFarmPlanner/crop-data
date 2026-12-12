@@ -15,10 +15,10 @@
 - Growth duration: 45 days to full development, from ReinSaat; baby leaf after
   about 21 days. The text counts from sowing in the direct-sown baby-leaf
   context; this is read as days from sowing.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Harvest duration: 14 days for repeated baby-leaf cuts from a direct sowing. The winter cutting duration remains open.
 
 ## Sowing & Planting
+- For successive plug crops in a frost-free house, the Austrian leaf-brassica guide allows 3–4 weeks from sowing to planting out (21–28 days). A working nursery allowance is 25 days, the midpoint rounded up. This applies to the mixed leaf-brassica nursery schedule, which includes this crop. [ReinSaat 2026 catalogue, p. 102](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=102).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/garnet_giant/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
@@ -49,6 +49,7 @@
 - Harvested as baby leaf or as larger leaves. Use: salad mixes, briefly cooked.
 
 ## Comparison With General Crop Data
+- The direct-sown crop takes 21 days to baby leaves and 45 to full-sized leaves in an independent supplier’s schedule. For a protected Austrian winter crop, sow in October and transplant mid-October to mid-November for November–March cutting, or direct sow in early November for February–March. A repeat cut does not establish the duration of all cuts from a sowing. [Johnny’s Selected Seeds – Garnet Giant](https://www.johnnyseeds.com/vegetables/greens/mustard-greens/garnet-giant-mustard-green-seed-2797.html). [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13).
 
 - For transplanted mustard grown for mature leaves, 30 cm between rows and 15 cm
   within rows fits the supplier’s range. For a baby-leaf crop, ReinSaat gives a
@@ -66,11 +67,20 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- For repeated baby-leaf cuts from a direct-sown batch, use **14 days per sowing** as the lower end of the Minnesota mustard-greens range of 2–3 weeks (14–21 days). This is a general market-garden allowance; the protected winter schedules above have no measured first-to-last cutting interval. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
+
 ## Sources
+- [ReinSaat 2026 catalogue, p. 102](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=102)
+- [Johnny’s Selected Seeds – Garnet Giant](https://www.johnnyseeds.com/vegetables/greens/mustard-greens/garnet-giant-mustard-green-seed-2797.html)
+- [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [ReinSaat - Garnet Giant](https://www.reinsaat.at/shop/DE/kohlgewaechse/garnet_giant/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. The short picking interval applies to baby
+  leaves. Winter production needs its own schedule.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`mustard-greens.md`)
 - Verified from the variety source: description, growth durations, cultivation

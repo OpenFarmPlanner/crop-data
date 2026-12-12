@@ -15,14 +15,13 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open; ReinSaat calls the variety slow-growing, so the
-  general 70 days for standard types does not fit, and no culture duration was
-  found.
+- Growth duration: 70 days from transplanting to usable bulbs in the Territorial Seed summer-sown crop.
 - Harvest duration: open; the general 10 days for standard kohlrabi does not
   fit a slow giant type that stays tender, and no source gives the harvest
   period of one planting.
 
 ## Sowing & Planting
+- For the Austrian overwintered field crop, sow early to mid-May, transplant mid-June to early July and harvest November–March. A separate Oregon summer-sown crop for autumn harvesting has a documented 70-day field interval. Later winter field storage and the time needed to reach exceptional size are separate from that first usable harvest. [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5). [Territorial Seed – Superschmelz](https://territorialseed.com/products/kohlrabi-superschmelz).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/superschmelz/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
@@ -57,9 +56,7 @@
   ReinSaat explicitly separates Superschmelz from the 30–40 × 30 cm layout for
   standard bulbs. [ReinSaat – Superschmelz](https://www.reinsaat.at/shop/DE/kohlgewaechse/superschmelz/)
 - Type: a giant kohlrabi, unlike the standard types behind the general values.
-- Growth duration and harvest duration: the general values are deliberately not
-  reused because the variety is slow-growing and holds its quality; both stay
-  open.
+- Growth duration: the 70-day field figure comes from the giant variety itself, although it happens to match the general estimate. The 10-day harvest period of a standard field kohlrabi remains unsuitable for unmeasured giant bulbs. [Territorial Seed – Superschmelz](https://territorialseed.com/products/kohlrabi-superschmelz).
 - Piece weight: about 1,000-1,500 g for July plantings (source value); not
   converted into a yield because the general yield refers to standard kohlrabi.
 - Storage until March is storage after harvest, not harvest duration in the
@@ -75,10 +72,14 @@
   come from the general crop note only.
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
+- [Territorial Seed – Superschmelz](https://territorialseed.com/products/kohlrabi-superschmelz)
 - [ReinSaat - Superschmelz](https://www.reinsaat.at/shop/DE/kohlgewaechse/superschmelz/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Verified the summer transplant interval for
+  large bulbs. Field holding remains open.
 - Variety spacing checked on 2026-12-12.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`kohlrabi.md`)
@@ -86,11 +87,6 @@
   window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: sowing depth, germination and site values.
 - Open source conflicts: none found.
-- Open mapping questions: growth duration, harvest duration and yield open for
-  this giant type; in the planner a blank variety value inherits the general
-  crop's growth duration of 70 days and harvest duration of 10 days; no
-  variety-specific number is available to override it, so a sync would show the
-  general value. Decide whether to accept the inherited value or enter one by
-  hand.
+- Open mapping question: a blank harvest duration inherits the general 10-day figure, which lacks confirmation for a giant autumn or winter crop. Yield also remains open.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

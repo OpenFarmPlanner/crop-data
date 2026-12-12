@@ -4,11 +4,10 @@
 - Biennial grown as an annual; one of the longest-season brassica crops, with
   a full cycle commonly described as up to 9 months from sowing to final
   harvest. Frost tolerant; flavor is often considered improved after frost.
-- Growth duration differs strongly by type: early varieties are ready in
-  roughly 6-7 months, late/very frost-hardy varieties need the full 9 months.
-  No single general value is set here (see `Planning Value Derivations`).
+- Field growth differs by maturity group. For mid-early transplants, 160 days is a planning reference; early or late types require their own schedule.
 
 ## Sowing & Planting
+- For commercial production in milder German areas, a heated nursery can shorten the sowing-to-planting interval to 30–31 days. March to early May sowings are planted from mid-April to early June. The table gives 140–185 field days across its maturity groups with first harvests from September to December. The 49-day nursery allowance below is for slower nursery conditions. [Hortipendium – commercial Brussels sprout schedule](https://www.hortipendium.de/Rosenkohl_Erwerbsanbau).
 
 ### Transplants
 - Description: pre-cultivate for an even stand; standard method for this
@@ -70,6 +69,7 @@
 - **Conflicting suggestions.** The [Saarland Chamber of Agriculture](https://www.lwk-saarland.de/fileadmin/landwirtschaftskammer/data/downloads/pflanze/ackerbau-gruenland/Gemuesesortenliste_Publisher2.pdf#page=9) cautions that spinach and Brussels sprouts have different water requirements, whereas Sativa recommends the pair. The [BUND garden table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) advises against potato next to cabbage crops in general. Neither spinach nor potato is rated as an unqualified partner here.
 
 ## Harvest & Use
+- For hand-picked sprouts, a production guide describes removing 10–15 sprouts per plant per pass in cool weather and returning at 3–4-week intervals. It gives no fixed number of passes. The interval between visits does not establish a total picking period. [South African Department of Agriculture – Brussels sprout production, p. 19](https://www.dlrrd.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Production%20Guidelines%20%20Brusselssprouts.pdf#page=19).
 - Harvest sprouts progressively from the bottom of the stem upward as they
   reach usable size, typically from autumn through winter; pinching out the
   growing tip can encourage more even sprout sizing.
@@ -83,9 +83,6 @@
   and is not changed; a large gap usually reflects garden versus commercial
   conditions or a different harvest form.
 
-- Harvest duration review (2026-12-03): One planting is picked from the bottom
-  upward over several weeks; maturity groups are staggered, but each group is
-  picked over roughly two months; kept.
 - Definitions used for all calendar values of Brussels sprouts (general and
   varieties): growth duration is counted from transplanting to first harvest;
   propagation duration is sowing to transplanting; the harvest duration is the
@@ -124,6 +121,7 @@
   range for Brussels sprouts; not previously stated in this note.
 
 ## Sources
+- [South African Department of Agriculture – Brussels sprout production, p. 19](https://www.dlrrd.gov.za/phocadownloadpap/Brochures_and_Production_Guidelines/Production%20Guidelines%20%20Brusselssprouts.pdf#page=19)
 - [Saarland Chamber of Agriculture](https://www.lwk-saarland.de/fileadmin/landwirtschaftskammer/data/downloads/pflanze/ackerbau-gruenland/Gemuesesortenliste_Publisher2.pdf#page=9)
 - [BUND garden table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [University of Minnesota Extension – Growing Brussels sprouts](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-brussels-sprouts)
@@ -140,6 +138,8 @@
 - [Statistisches Bundesamt - Anbau und Erntemenge von Gemüse](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Obst-Gemuese-Gartenbau/Tabellen/betriebe-anbau-erntemenge-gemuese.html)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared maturity groups and nursery
+  schedules. Single-planting field holding remains open.
 - Identified competing recommendations about spinach and water demand. (2026-12-12)
 - 2026-12-12: Added a crop-specific soil pH range and drainage preference.
 - Researched on: 2026-09-18
@@ -150,8 +150,7 @@
 - Open mapping questions: none for identity.
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
-- Harvest duration reviewed on 2026-12-03 (kept; see
-  `docs/harvest-duration-audit.md`).
+
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.

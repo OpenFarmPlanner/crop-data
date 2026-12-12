@@ -13,14 +13,13 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 105 days, the middle of ReinSaat's development time of about
-  100-110 days; the counting basis is not stated (see `Planning Value
-  Derivations`).
+- Growth duration: 105 days from transplanting to cutting (range 100–110 days).
 - Harvest duration: 14 days per planting, reused from the general crop
   (Hortipendium home-garden planning table); no variety-specific source gives
   the harvest period of one planting.
 
 ## Sowing & Planting
+- Tabiro also has a documented winter cycle in Austria: sow in mid-June to late July, transplant in August and cut outdoors in November–December if weather allows. The earlier regional chart below describes the ordinary summer–autumn crop. [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
@@ -32,11 +31,12 @@
 - ReinSaat's cultivation notes on the product page (shared with other varieties
   of the same group, so general guidance rather than a variety trait):
   pre-cultivation February to mid-May; for winter harvest pre-cultivation from
-  mid-June to late July; planting 4-6 weeks after sowing; spacing 60-75 x 50
+  mid-June to late July; planting 4–6 weeks after sowing (28–42 days, midpoint 35 nursery days); spacing 60-75 x 50
   cm; sowing depth 1-2 cm; germination temperature 15-20 °C; thousand kernel
   mass 2.5-3.5 g.
 
 ## Harvest & Use
+- The Minnesota transplant table gives 7–14 days to cut the curds of a single planting in several passes. This independently supports the 14-day allowance for a stand with staggered maturity. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Harvest window (`Erntefenster`, calendar, regional): late June to late
   October in the
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/) chart. This
@@ -56,31 +56,32 @@
   lot of this variety; the general crop note gives 3.5 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
 ## Planning Value Derivations
-- Growth duration: 105 days, the midpoint of ReinSaat's 100-110 days
-  development time (`Entwicklungsdauer`). The text does not say whether it
-  counts from sowing or planting; for a late cauliflower 100-110 days from
-  planting is within the general note's 70-100-day range extended for late
-  types, so it is read as from planting. Uncertain.
+- Growth duration: (100 + 110) ÷ 2 = 105 field days. The British supplier explicitly starts at transplanting. [Tamar Organics – Tabiro](https://tamarorganics.co.uk/product/organic-cauliflower-summer-autumn-tabiro).
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Tamar Organics – Tabiro](https://tamarorganics.co.uk/product/organic-cauliflower-summer-autumn-tabiro)
 - [ReinSaat - Tabiro](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Confirmed the interval to harvest after
+  transplanting and reviewed nursery age.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`cauliflower.md`)
 - Verified from the variety source: description, development time, cultivation
   calendar, harvest window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: spacing, sowing depth, germination, yield and
   site values.
-- Open source conflicts: counting basis of the development time not stated.
+- The 100–110-day field interval is confirmed independently for Tabiro.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

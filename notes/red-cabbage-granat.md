@@ -15,11 +15,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open, as for the general crop; no variety-specific culture
-  duration was found. ReinSaat's red cabbage group notes give harvest after
-  14-21 weeks.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration: 85 days from transplanting for the ReinSaat selection.
+- Harvest duration: 7 days as a general field allowance for cutting mature market heads in several passes.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -44,6 +41,8 @@
 - Use: braised, salad, storage.
 
 ## Comparison With General Crop Data
+- For a stand cut once for firm heads, intentionally use the general cabbage allowance of 7 days (published range 7–14 days). An observation of how long this particular variety remains marketable after maturity is still missing. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
+- Use **85 days from transplanting** for the ReinSaat selection. The red-cabbage table distinguishes it from Rosamund (70 days). Sow in March–April and reuse the red-cabbage nursery range of 5–6 weeks (35–42 days). [ReinSaat 2026 catalogue, p. 31](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=31). [ReinSaat 2026 catalogue, p. 32](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=32).
 - Source: `Granat` is also sold by other organic seed companies; this note uses
   ReinSaat's selection. Seed from another source may differ slightly.
 - Piece weight: 2,000-2,500 g, a variety-specific source value; not converted
@@ -60,15 +59,20 @@
   come from the general crop note only.
 
 ## Sources
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [ReinSaat 2026 catalogue, p. 31](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=31)
+- [ReinSaat 2026 catalogue, p. 32](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=32)
 - [ReinSaat - Granat/Selektion ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/granat_selektion_reinsaat/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Verified 85 days for the Austrian selection.
+  The cutting period is inherited.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`red-cabbage.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: seed may come from another supplier's `Granat`; the

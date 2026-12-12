@@ -41,6 +41,7 @@
 - Repeated picking. Use: cooked, grilled.
 
 ## Comparison With General Crop Data
+- For a spring transplant batch, intentionally use the general German March nursery reference of 19 days (18–20 days). An early-summer nursery may take just 8–10 days. For direct sowing in warmed soil the commercial zucchini table gives 40–45 days to first fruit. These are crop-level timings. The 56-day picking allowance applies to one healthy early planting in the German home-garden schedule. [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau). [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten).
 - Growth duration: 42 days (6 weeks), a variety-specific source value, a week
   longer than the general 35 days although ReinSaat calls the variety early.
 - Thousand kernel weight: 151.58 g, the value ReinSaat gives for its current
@@ -54,14 +55,18 @@
   come from the general crop note only.
 
 ## Planning Value Derivations
+- Use the variety-specific **42 days from transplanting** for the first picking. The independently documented 40–45 days for a warm direct-sown zucchini crop can overlap numerically, but start on a different operation and remain a general estimate for Zuboda. [ReinSaat – Zuboda](https://www.reinsaat.at/shop/DE/zucchini/zuboda/). [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau).
 - Growth duration: 42 days, from 'Erntebeginn ca. 6 Wochen nach der Pflanzung'
   (6 × 7 days), counted from planting as in the general note.
 
 ## Sources
+- [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau)
+- [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten)
 - [ReinSaat - Zuboda](https://www.reinsaat.at/shop/DE/zucchini/zuboda/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Calendar checked 2026-12-12. Nursery age and direct-sown timing were compared with the crop-level field tables. No duration was derived from the season on the packet.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`zucchini.md`)
 - Verified from the variety source: description, start of harvest, cultivation

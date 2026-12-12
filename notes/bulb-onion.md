@@ -6,6 +6,12 @@
 - Place each set with its tip just showing at the soil surface. For mature bulbs the RHS gives rows 20–30 cm apart and 10–15 cm between sets. A plan for ordinary bulbs uses the wider row and the closer in-row spacing, 30 × 10 cm. Allow more space in the row for larger bulbs. Heat-treated sets are less likely to bolt. [Royal Horticultural Society](https://www.rhs.org.uk/vegetables/onions/grow-your-own)
 - Germination values apply to seed. A planted set already contains a growing point and resumes growth from the bulb.
 
+### Crop timing
+
+In the UK, sow bulb onions under cover from midwinter or in the ground in early to mid-spring. Plant out hardened seedlings in spring. Spring sets go straight into the bed and crop from July to September. Overwintering sets planted in autumn mature in June or July. Seed-grown onions can be ready into October. Lift when foliage naturally falls over. [RHS, growing onions](https://www.rhs.org.uk/vegetables/onions/grow-your-own)
+
+For spring transplants, Kansas guidance gives 10–12 weeks from indoor sowing to planting (70–84 days). Sets need no seedling stage. The elapsed time to mature bulbs depends on day-length response and whether the bed starts with seed, a seedling or a set. For transplants, Minnesota growers allow 90 days from planting to first lifting, with a 7-day window for harvesting that planting once. Values for sets and autumn-sown crops remain separate. [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers) [Kansas State University Extension, onion transplants](https://www.butler.k-state.edu/horticulture/gardener-resources/seed-libraries/Onions.html)
+
 ## Site & Plant Health
 - Grow in full sun. A freely draining bed helps protect the roots and bulbs from waterlogging. [Royal Horticultural Society](https://www.rhs.org.uk/vegetables/onions/grow-your-own)
 
@@ -34,6 +40,9 @@
 - For mature bulbs, look for yellowing leaves and tops that fall over naturally. Lift carefully. Cure sound bulbs with air circulating around them until the foliage and outer skins are dry. Use bruised bulbs first. [Royal Horticultural Society](https://www.rhs.org.uk/vegetables/onions/grow-your-own)
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Kansas State University Extension, onion transplants](https://www.butler.k-state.edu/horticulture/gardener-resources/seed-libraries/Onions.html)
 - [Onion Health Management and Production](https://extension.usu.edu/productionhort/files/OnionHealthManagementandProduction.pdf#page=12)
 - [Royal Horticultural Society – growing onions](https://www.rhs.org.uk/vegetables/onions/grow-your-own)
 - [North Carolina State Extension – Allium cepa](https://plants.ces.ncsu.edu/plants/allium-cepa/)
@@ -50,7 +59,9 @@
 - [Grower guidance – Savoy cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Seedling, set and overwintering schedules are separated; 90 field days and a 7-day lift apply to Minnesota transplants.
 - Row and final in-row spacing checked on 2026-12-12.
 - Researched on: 2026-12-12
 - Scope: general bulb onions grown for mature bulbs, including those planted from sets. The green bunching crop is covered in `spring-onion.md`.
-- Open values: cultivar-specific day-length threshold and storage life, seed germination conditions, crop duration and harvest duration of one planting. No single calendar period is assigned.
+- Open values: cultivar-specific day-length threshold and storage life, seed germination conditions, field and harvest duration for autumn crops, direct-sown crops and crops from sets. Use the calendar for the intended planting material and winter or spring cycle.

@@ -12,10 +12,7 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 130 days from sowing, reused from the general crop. ReinSaat
-  calls the variety fast-growing and early to medium-early but gives no figure.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- For early young roots a cultivar record gives 55 days to maturity. For full-size field roots, 130 days is still a general estimate.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -31,6 +28,10 @@
   x 5-10 cm; sowing depth 3-4 cm; thousand kernel mass 14-20 g; seed
   requirement about 200 g per 100 m².
 
+### Crop timing
+
+For summer picking, a US cultivar record gives 55 days to young cylindrical roots. This fits an early fresh-market schedule, distinct from the 130-day general estimate for full-size autumn roots. For young roots the general Minnesota picking interval of 14–21 days is usable. A holding time for full-size Forono remains open. [Cornell Vegetable Varieties for Gardeners, Forono](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=169) [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early July to late
   October in the [ReinSaat](https://www.reinsaat.at/shop/DE/rote_ruebe/forono/)
@@ -39,6 +40,8 @@
 - Use: cooked, sliced, pickled; cylindrical roots suit slicing.
 
 ## Comparison With General Crop Data
+- For early fresh roots use the general 14 days of lifting. The holding period for
+  storage-size roots remains open.
 
 - Rows 30 cm apart with plants thinned to 10 cm fit ReinSaat’s range of 30–50 ×
   5–10 cm and leave room for mature roots. [ReinSaat – Forono](https://www.reinsaat.at/shop/DE/rote_ruebe/forono/)
@@ -57,15 +60,20 @@
   come from the general crop note only.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Cornell Vegetable Varieties for Gardeners, Forono](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=169)
 - [ReinSaat - Forono](https://www.reinsaat.at/shop/DE/rote_ruebe/forono/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The US 55-day maturity listing concerns young roots. Keep storage and young-root holding periods separate.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`beetroot.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: full-size growth duration, spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: lot thousand kernel weight below the supplier's group
   range.

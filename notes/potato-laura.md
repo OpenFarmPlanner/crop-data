@@ -12,7 +12,7 @@
   sprouting tendency
   ([Kartoffel-Müller - Laura](https://www.kartoffel-mueller.de/Laura/3018.1)).
 - Growth duration: 110 days from planting to harvest readiness; harvest
-  window 30 days. Maturity group: mid-early. Sources differ in basis: one
+  duration open. Maturity group: mid-early. Sources differ in basis: one
   gives about 100-120 days to harvest readiness, another about 90 days from
   emergence to technical maturity of the tubers. They are reconciled in
   `Planning Value Derivations`; see `Comparison With General Crop Data`.
@@ -42,6 +42,10 @@
   the row, 60-80 cm between rows); no `Laura`-specific figure was found.
 - Site: full sun, loose, well-drained, nutrient-rich soil, matching the
   general `Kartoffel` crop's requirements.
+
+### Crop timing
+
+The breeder classifies Laura as medium early and notes good dormancy. Keep the 110-day planting-to-harvest estimate for the normal field crop. Dormancy concerns the sprouting of stored seed or ware. It provides no day count for field holding after maturity. [Europlant, Laura](https://www.europlant.biz/sortiment/laura-bio/)
 
 ## Harvest & Use
 - Harvest as a mid-early variety, typically from mid-to-late summer once
@@ -103,11 +107,15 @@
   weeks either way.
 
 ## Sources
+
+- [Europlant, Laura](https://www.europlant.biz/sortiment/laura-bio/)
 - [Kartoffel-Müller - Kartoffel Laura, vorw. festkochend](https://www.kartoffel-mueller.de/Laura/3018.1)
 - [Floragard - Kartoffel 'Laura' Pflanze, Pflege & Tipps](https://www.floragard.de/de-de/pflanzeninfothek/pflanze/gemuese/kartoffel-laura)
 - [EUROPLANT - LAURA Pflanzkartoffel](https://www.europlant.biz/sortiment/laura/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The breeder verifies medium-early maturity. Dormancy concerns stored tubers and yields no field-holding figure.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`potato.md`)
 - Open source conflicts: growth duration given as about 100-120 days in one

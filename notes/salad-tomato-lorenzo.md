@@ -23,18 +23,18 @@
   [Rougella](salad-tomato-rougella.md) in the general `Salattomate` crop
   note - both are yellow-vs-red counterparts of the same round, ~100-135 g,
   truss-harvested slicing-tomato class.
-- Growth duration: 70 days from transplanting; harvest duration open;
-  propagation duration 49 days. No variety-specific figure was found, so the
-  general `Salattomate` planning values are intentionally reused (see `Comparison
-  With General Crop Data`).
+- Growth duration is provisionally 70 days after transplanting for an outdoor
+  crop.
 
 ## Sowing & Planting
 
 ### Transplants
 - Description: Sow indoors, plant out after the last frost with a support
   structure/stake for this indeterminate, vigorous variety.
-- Sowing: 02-01 to 04-15 (reused from the general `Salattomate` window; no
-  Lorenzo-specific sowing date was published in the sources reviewed)
+- For seed-grown garden plants use the Swiss [Sativa Rheinau – Tomato
+  calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
+  as general guidance. Sow under cover in February–April, transplant under glass
+  in March–May or in the field in May–June.
 - Sowing depth: about 0.5 cm, reused from the general `Salattomate` note; no
   `Lorenzo`-specific figure was found.
 - Outdoor planting: from mid-May
@@ -45,6 +45,10 @@
   crops per the breeder source, as well as garden cultivation
 
 ## Harvest & Use
+- General Swiss seasonal reference from [Sativa Rheinau – Tomato
+  calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
+  for tomatoes grown under glass (July–August) or outdoors (August–September). A
+  full yellow truss can be ready later than the first ripe fruit.
 - Harvest by the truss/cluster once fruit is fully yellow and firm.
 - Fresh eating and slicing; described as having good shelf life and a
   pleasant taste.
@@ -56,6 +60,8 @@
   other round truss-type slicing tomatoes.
 
 ## Comparison With General Crop Data
+- Use the general 70 days from planting to first pick as a provisional field
+  value. For seed-grown plants reuse the general 49 days in the nursery.
 - Kultur determination (project task): the task asked for this variety's
   fruit-size/use class to be actively researched rather than assumed.
   Result: `Salattomate` (reusing the Kultur already created for `Rougella`
@@ -68,13 +74,6 @@
   explicitly as "Salattomate" the way Rougella and Sacher were - the
   classification here is inferred from fruit size/shape/growth-habit
   similarity, not a direct retailer label.
-- Growth duration, harvest duration and propagation duration: no
-  `Lorenzo`-specific day counts were found. The general `Salattomate` note gives
-  70 days (transplanting to first harvest), open harvest duration and 49
-  days (sowing to transplanting); these are intentionally reused, and no
-  variety-specific source contradicts them. Qualitative wording about
-  earliness or vigor in the sources was not converted into a number. This is a
-  reuse, not a `Lorenzo`-specific source claim.
 - Spacing: no Lorenzo-specific value found beyond fruit weight; the general
   `Salattomate` spacing is intentionally reused.
 - Yield: the general `Salattomate` note now sets 5.5 kg/m² (see
@@ -84,22 +83,32 @@
   `Lorenzo`-specific source was found.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest duration open, propagation duration
-  49 days: reused from the general `Salattomate` note, where the source basis and
-  derivation are documented. No `Lorenzo` day count was found.
+- [Beekenkamp – Yellow
+  Lorenzo](https://www.beekenkampornamentals.nl/en/product/lorenzo-9825/) gives
+  delivery weeks 8–20 and 3–4 weeks of cultivation for grafted plant material.
+  Those figures describe nursery supply and cannot be used to calculate the first
+  ripe truss.
+- For one indeterminate field crop [University of Minnesota Extension – Field
+  planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives four picks weekly over 8–10 weeks. The midpoint is 9 × 7 = 63 days. Reuse
+  this as a crop estimate. Frost or blight can shorten it, and extended greenhouse
+  cropping needs separate evidence.
 - Field/form constraint: whole integer days.
-- Uncertainty: fits a staked crop planted out in mid-May; protected
-  cultivation or an earlier variety can start about four weeks earlier.
 - Yield: 5.5 kg/m², reused from the general `Salattomate` note.
 - Sowing depth: 0.5 cm, reused from the general `Salattomate` note.
 
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Sativa Rheinau – Tomato calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
 - [Paramount Seeds - Lorenzo F1 Truss Tomato](https://paramountseeds.com/products/lorenzo-truss-tomato)
 - [Beekenkamp Ornamentals - Tomato Round (Indeterminate) Lorenzo](https://www.beekenkampornamentals.nl/en/product/lorenzo-9825/)
 - [Volmary - Stab-Tomate 'Starlias Yellow' (Lorenzo)](https://www.volmary-garten.de/gartenpflanzen/stab-tomate-starlias_r-yellow-lorenzo)
 - [Tomaten-Atlas - Hartschaliger Lorenzo (unrelated red variety, documented for disambiguation only)](https://www.tomaten-atlas.de/sorten/h/6628-hartschaliger-lorenzo)
 
 ## Research Status
+- 2026-12-12 — Reused the indeterminate field picking period. The first pick still
+  needs a measured cultivar-specific interval.
 - Researched on: 2026-09-18
 - General crop note exists: yes (notes/salad-tomato.md)
 - Open source conflicts: the name "Lorenzo" is used for at least two

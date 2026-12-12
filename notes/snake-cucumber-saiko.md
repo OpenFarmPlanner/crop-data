@@ -13,13 +13,14 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 50 days from planting out, reused from the general crop.
+- Growth duration: 40 days from planting out, reused from the general crop.
   ReinSaat calls it early but gives no figure.
 - Harvest duration: 56 days per planting, reused from the general crop
   (Hortipendium home-garden planning table); no variety-specific source gives
   the harvest period of one planting.
 
 ## Sowing & Planting
+- The Swiss supplier shows nursery sowing from mid-March through May, greenhouse planting in late April to mid-May, and outdoor planting from May to mid-June. Harvest spans mid-May to September across these routes. Early greenhouse fruit and later outdoor fruit come from different plantings. [Sativa – Saikó RS calendar](https://www.sativa.bio/de/saik-rs-gurke-bioverita-gu28).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/gurken/saik/), in half-month
   steps. The supplier is in Lower Austria and the chart names no region, so
@@ -46,6 +47,7 @@
 - Repeated picking. Use: raw, in salads.
 
 ## Comparison With General Crop Data
+- Use the general 21-day nursery allowance and 40 field days for a mid-May covered planting. The supplier’s early-maturity description supplies no distinct first-pick interval. The 56-day early-field harvest allowance has no separate confirmation for Saikó under glass. [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten). [Sativa – Saikó RS calendar](https://www.sativa.bio/de/saik-rs-gurke-bioverita-gu28).
 - Identity: ReinSaat files Saikó under Asian cucumbers; it is a long slicing
   cucumber for fresh eating and placed under `Schlangengurke`.
 - Mildew resistance: scope (powdery or downy) not stated.
@@ -60,10 +62,13 @@
   come from the general crop note only.
 
 ## Sources
+- [Sativa – Saikó RS calendar](https://www.sativa.bio/de/saik-rs-gurke-bioverita-gu28)
+- [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten)
 - [ReinSaat - Saikó](https://www.reinsaat.at/shop/DE/gurken/saik/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Calendar checked 2026-12-12. Protected and outdoor routes differ. The one-set picking duration is documented for the outdoor reference crop.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`snake-cucumber.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

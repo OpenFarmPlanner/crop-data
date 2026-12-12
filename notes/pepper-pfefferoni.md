@@ -25,10 +25,8 @@ question, documented here rather than decided silently.
 
 - `Pfefferoni` is **not** a distinct botanical subspecies. It is a use/shape
   group inside `Capsicum annuum`.
-- Crop-calendar logic (long early pre-cultivation, warmth requirement, growth
-  duration, spacing, high nutrient demand) is essentially the same as for sweet
-  pepper. The live records reflect this: `Pfefferoni` growth 75 days, harvest
-  window 90 days, propagation 84 days, spacing 0.60 x 0.45 m, yield ~4 kg/m².
+- Pointed peppers and sweet peppers both require warm propagation. Harvest timing
+  depends on the maturity stage and variety.
 
 Recommended handling:
 
@@ -45,6 +43,15 @@ The crop-species link cannot be set through the sync API token (it is ignored
 on PATCH); this step has to be done in the OpenFarmPlanner UI.
 
 ## Sowing & Planting
+- In the Swiss [Sativa Rheinau – Pepper
+  calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html),
+  greenhouse batches start under cover in January–April and move into the
+  greenhouse in March–May. The field route shows April nursery sowing and May–June
+  planting. Set out after frost when the soil is warm.
+- [University of Maryland Extension – Growing
+  peppers](https://www.extension.umd.edu/resource/growing-peppers-home-garden)
+  allows 8–10 weeks before the local frost-free date, with 12 weeks for some
+  cultivars. Its 70–85 days from transplanting cover most sweet and hot types.
 - Sowing depth: about 1 cm, as stated with its source under `Germination`.
 
 ## Germination
@@ -123,6 +130,9 @@ Listed as poor in these sources:
 - Potato (`Kartoffel`): other.
 
 ## Harvest & Use
+- The Swiss chart marks greenhouse harvests in May–August and field harvests in
+  August. Check colour and intended use before picking. A later colour change on
+  the same fruit affects the start of harvest.
 - Pick at the full size and colour appropriate to the cultivar and use.
   Jalapeños can be picked green and Hungarian wax peppers yellow. Further
   ripening produces the cultivar’s mature colour. Clip the stem on types
@@ -135,13 +145,15 @@ Listed as poor in these sources:
   covers all five cultivated `Capsicum` species together; the sweet pepper
   page gives the same range.
 
-- Harvest duration review (2026-12-03): Repeated picking of one planting from
-  August until the first cold nights, as for sweet pepper (see `pepper-paprika.md`). 90 days, inferred by analogy.
-- No structured values are set from this note. The live `Pfefferoni` records
-  already carry a complete field set; only the official crop-species link is
-  open.
+- For a spring nursery crop, 9 × 7 = 63 days is the midpoint of the Maryland 8–10
+  weeks. The 12-week allowance (84 days) applies to slow cultivars. Count about 78
+  days from transplant as a rounded midpoint of 70–85 days, with the intended
+  colour stage recorded separately.
+- Harvest duration stays open. The chart spans several sowings and the length of
+  picking for a single planting of pointed peppers is unresolved.
 
 ## Sources
+- [University of Maryland Extension – Growing peppers](https://www.extension.umd.edu/resource/growing-peppers-home-garden)
 - [Aswathanarayanareddy et al. – Intercropping and pest infestation in irrigated chilli](https://arccjournals.com/journal/indian-journal-of-agricultural-research/ARCC2789)
 - [University of Minnesota Extension – Growing peppers](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers)
 - [Hortipendium - Chili (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau)
@@ -155,6 +167,8 @@ Listed as poor in these sources:
 - [Wikipedia - Liste der Paprika- und Chilisorten](https://de.wikipedia.org/wiki/Liste_der_Paprika-_und_Chilisorten)
 
 ## Research Status
+- 2026-12-12 — Compared the Swiss protected and outdoor routes with the Maryland
+  range for sweet and hot peppers. Both midpoints are planning estimates.
 - Verified the harvest stage for green and coloured peppers (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
@@ -162,8 +176,6 @@ Listed as poor in these sources:
 - Open mapping questions: which official OpenFarmPlanner crop species
   `Pfefferoni` should link to. Recommendation: a single `Paprika`
   (`Capsicum annuum`) species. Needs a UI decision; not syncable via token.
-- Harvest duration reviewed on 2026-12-03 (added: 90 days; see
-  `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 from the Sativa pepper sheet.
 - Crop rotation section added on 2026-12-03.

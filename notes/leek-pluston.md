@@ -36,6 +36,10 @@
 - Site: full sun, deep fertile soil; last fertilization in August to protect
   winter hardiness (general winter-leek guidance).
 
+### Crop timing
+
+The breeder gives early April to early May for direct sowing and late October to mid-April for lifting. Transplanting from early/mid-June to early August gives its first lifting in early October, with the final successions harvested by mid-April. The winter crop from transplants can stand for lifting over the cold season. Its 120-day estimate is measured from setting young plants, with the 70-day nursery stage added only when planning from seed. The cultivar calendar gives a range across sowings rather than a quantified holding period for one winter stand. [Nunhems, leek production and cultivar calendars](https://www.nunhems.com/dam/jcr%3A4334eb8a-6422-3bf0-8928-82f593e0c5bd/nunhems/www/gb/en/documents/Nunhems%20BASF%20folder%20LEL%20Prei%20-%20EN.pdf) [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+
 ## Harvest & Use
 - Harvest from October and throughout winter until about April, directly from
   the bed; fleece cover can protect against hard frost and ease harvest in
@@ -79,9 +83,6 @@
 
 ## Planning Value Derivations
 
-- Harvest duration review (2026-12-03): A winter leek planting stands in the
-  bed and is harvested from autumn to spring (field storage), so the long
-  value is correct for this type; kept.
 - Definitions: growth duration counts from transplanting; propagation duration
   from sowing to transplanting; harvest duration is the harvest period of one
   planting. All values are winter-group inferences, not `Pluston`-specific
@@ -103,6 +104,9 @@
   found beyond the qualitative "high yield" claim.
 
 ## Sources
+
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+- [Nunhems, leek production and cultivar calendars](https://www.nunhems.com/dam/jcr%3A4334eb8a-6422-3bf0-8928-82f593e0c5bd/nunhems/www/gb/en/documents/Nunhems%20BASF%20folder%20LEL%20Prei%20-%20EN.pdf)
 - [Plantura - Lauchsorten: neue, alte und robuste Porree-Sorten](https://plantura.garden/leserfragen-2/gemuese/lauchsorten-neue-alte-und-robuste-porree-sorten)
 - [Gartengemüsekiosk - Winterporree anbauen](https://www.gartengemuesekiosk.de/winterporree-anbauen/)
 - [Bejo - Porree](https://www.bejosamen.de/porree)
@@ -110,6 +114,8 @@
 - [meine-ernte - Porree](https://www.meine-ernte.de/gemuese-abc/porree/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The breeder distinguishes winter crops from seed and transplants. The duration of one lifting period remains open.
 - Researched on: 2026-09-21
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
@@ -118,10 +124,7 @@
   8-15 cm vs. 50 x 15 cm in the general note. Breeder identity not verified
   (a search summary suggested Nunhems; not confirmed).
 - Open mapping questions: yield (kg/m²) is a reused general-crop value, not
-  variety-specific; growth duration, harvest duration and propagation duration
-  are winter-group inferences, not variety-specific.
-- Harvest duration reviewed on 2026-12-03 (kept; see
-  `docs/harvest-duration-audit.md`).
+  variety-specific; numeric growth and nursery estimates are winter-group inferences. Harvest duration remains open.
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated
   or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; variety-specific source data is thin.

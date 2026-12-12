@@ -124,18 +124,16 @@ Listed as poor in these sources:
 - **Leaf lettuce.** The gardening guide lists bush bean as a companion for leaf lettuce. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
+- The Bavarian season runs from late July through late September for sowings from
+  mid-May to early July. [Bavarian Garden Academy – Bush
+  beans](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php)
+  gives 8–14 days per sowing. Pick before the beans become fibrous.
 - Pick fresh snap beans before the developing seeds form visible bulges.
   Beyond that stage the pod becomes fibrous and less juicy. Filet beans are
   picked especially slender. A bush planting sets much of its crop together,
   but regular picking can prolong production. [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 
 ## Comparison With General Crop Data
-- The earlier live general record carried growth duration 49 days, harvest
-  window 21 days, and yield about 1.3 kg/m² (`per_sqm`). Re-verified on
-  2026-09-21: the 49 days sit below every source found, so the recommended
-  planning values are now growth duration 56 days and harvest duration 11 days
-  (see `Planning Value Derivations`). The live record still needs to be
-  updated in a private sync.
 - Yield re-checked on 2026-09-22: a garden-yield reference table on
   [forum.garten-pur.de](https://forum.garten-pur.de/index.php?topic=28046.0)
   gives "Buschbohnen, grüne Pflück- 0,8-1,4" kg/m² for a first (main) harvest,
@@ -150,13 +148,20 @@ Listed as poor in these sources:
   Value Derivations`).
 - Nutrient demand: sources conflict on classification (see below); `low` is
   kept as the planning value.
-- The variety notes [Maxi](bush-bean-maxi.md) (63 days) and
-  [Rocdor](bush-bean-rocdor.md) (60 days) deviate from the general 56 days
-  and document why; both reuse the harvest duration.
+- The [Maxi](bush-bean-maxi.md) estimate now matches the general 56 days.
+  [Rocdor](bush-bean-rocdor.md) is earlier at about 52 days. Both reuse the 11-day
+  picking duration.
 - Thousand kernel weight: 160 g, matching the live variety record `Faraday`
   (160.72 g); green bush-bean seed is far lighter than large kidney-bean seed.
 
 ## Planning Value Derivations
+- An alternative field schedule for warmer German districts gives 65 days to first
+  pick for sowings from mid-May to early July. It allows ten days of harvest for
+  the May and July sowings and seven days for June. [Hortipendium – Field
+  schedules for bush and pole
+  beans](https://www.hortipendium.de/Bohnen_im_Hausgarten). The 56-day reference
+  below fits an earlier start to picking. For successive batches, calculate each
+  start from its own sowing date.
 - Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
   reference yield level of 120 dt/ha (1.2 kg/m²) for `Buschbohnen` in
@@ -196,6 +201,7 @@ Listed as poor in these sources:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [Hortipendium – Field schedules for bush and pole beans](https://www.hortipendium.de/Bohnen_im_Hausgarten)
 - [Güvenç and Yildirim – Eggplant with bean, cos lettuce and leaf lettuce under glass](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
 - [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -215,16 +221,17 @@ Listed as poor in these sources:
 - [Grower guidance – Sweet wormwood](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
 
 ## Research Status
+- 2026-12-12 — Compared summer sowings with the Bavarian per-sowing reference and
+  reconciled the two variety cross-references.
 - Verified how pod development changes the picking stage for fresh beans (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Calendar values re-verified on: 2026-09-21 (growth 49 to 56 days, harvest
-  window 21 to 11 days).
+  duration 21 to 11 days).
 - Yield and spacing values researched on: 2026-09-22
-- Open source conflicts: none for the general values; the wide species
-  seed-weight range reflects the difference between green and dry types. The
-  `Maxi` suppliers disagree (42-56 vs 70-75 days), documented in the variety
-  note. Nutrient-demand classification conflicts between sources
+- The German planning table gives later first picking than the eight-week
+  estimate. Seed weight differs by market type. Nutrient-demand classification
+  conflicts between sources
   (`Schwachzehrer` vs `Mittelzehrer`); `low` is kept as documented above.
 - Open mapping questions: none outstanding for the structured fields.
 - Germination and companion planting researched on: 2026-11-26

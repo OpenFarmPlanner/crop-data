@@ -15,8 +15,7 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open, as for the general crop; no source gives a culture
-  duration for this variety.
+- Growth duration: 40 days from transplanting for a small spring head.
 - Harvest duration: open, as for the general crop; no variety-specific source
   gives the harvest period of one planting (decision of 2026-12-08).
 
@@ -26,6 +25,10 @@
   steps. The supplier is in Lower Austria and the chart names no region, so
   read it as guidance for Central European lowland conditions.
   - Sowing or planting outdoors: early February to early August.
+
+### Crop timing
+
+For this small-headed strain the US supplier’s crop-specific instructions count 40 days from a cool spring transplant. Subtract 10–14 days for warm transplants or add about 14 for direct sowing (about 54 days). Raise spring plugs 3–4 weeks. These numbers target the supplier’s Little Gem head. Allow local observations to determine when the larger Austrian market size is reached. The guide compares field holding qualitatively but gives no days. [Johnny’s Selected Seeds, Little Gem growing information](https://www.johnnyseeds.com/vegetables/lettuce/bibb-lettuce/little-gem-organic-lettuce-seed-4120G.11.html)
 
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early April to early
@@ -37,6 +40,8 @@
 - Use: salad hearts.
 
 ## Comparison With General Crop Data
+
+- The general crop has no single field duration. For this variety use 40 days from transplanting for a small spring head.
 - Identity: ReinSaat files Little Gem as `Lactuca sativa var. longifolia` under
   romaine lettuce, so it is not a butterhead (`Kopfsalat`) even though it forms
   a small closed head.
@@ -52,17 +57,21 @@
   lot of this variety; the general crop note gives 0.8-1.2 g. Lot values vary
   from year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no other variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
 ## Sources
+
+- [Johnny’s Selected Seeds, Little Gem growing information](https://www.johnnyseeds.com/vegetables/lettuce/bibb-lettuce/little-gem-organic-lettuce-seed-4120G.11.html)
 - [ReinSaat - Little Gem](https://www.reinsaat.at/shop/DE/salate/little_gem/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The crop instructions distinguish 40 days after cool-season planting from approximately 54 days after direct sowing.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`romaine-lettuce.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

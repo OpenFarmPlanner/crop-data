@@ -17,9 +17,8 @@
   hybrids.
 - Growth duration: 70 days from sowing, reused from the general crop. No
   variety-specific culture duration was found.
-- Harvest duration: 30 days per sowing, reused from the general crop
-  (Hortipendium home-garden planning table). ReinSaat's statement that the pods
-  stay tender for a particularly long time supports at least this value.
+- Allow 30 days of picking per sowing for green pods. This is the general pole
+  bean estimate. The variety description gives no numerical minimum.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -45,6 +44,13 @@
 - Repeated picking of green pods; ripe seeds as dry beans. Use: cooked.
 
 ## Comparison With General Crop Data
+- For a fresh crop, apply the 70 days from sowing and 30 days of picking from the
+  [general crop](pole-bean.md). [Hortipendium – Field schedules for bush and pole
+  beans](https://www.hortipendium.de/Bohnen_im_Hausgarten) places the first
+  harvest of a mid-June outdoor sowing in late August in warmer German regions.
+  Justi’s long tenderness can help with picking intervals. For dry seed, leave
+  pods on the plant to mature and schedule a separate lift. The dry-seed interval
+  is unknown.
 - Warmth requirement: described as warmth-loving; choose a warm site.
 - Dual use: green pods and dry beans.
 - Thousand kernel weight: 420 g, the value ReinSaat gives for its current seed
@@ -58,10 +64,13 @@
   come from the general crop note only.
 
 ## Sources
+- [Hortipendium – Field schedules for bush and pole beans](https://www.hortipendium.de/Bohnen_im_Hausgarten)
 - [ReinSaat - Kipflerbohne Justi](https://www.reinsaat.at/shop/DE/bohnen/stangenbohnen/kipflerbohne_justi/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Checked the two harvest uses separately and restricted the
+  inherited timing to fresh pods.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pole-bean.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
@@ -69,6 +78,7 @@
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
-- Open mapping questions: none.
+- The green and dry harvest stages need different dates. The supplier’s group
+  calendar alone cannot establish a dry maturity date.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

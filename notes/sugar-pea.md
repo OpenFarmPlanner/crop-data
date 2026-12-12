@@ -2,13 +2,20 @@
 - Sugar / snow pea (`Zuckererbse`) is the edible-pod form of `Pisum sativum`,
   a cool-season legume; fixes nitrogen, so nutrient demand is low.
 - Prefers cool moist conditions; suffers in heat and drought.
-- Growth duration: about 12-14 weeks from sowing to the first pods.
+- Growth duration for flat pods in mild Central European conditions varies from 65
+  days for summer sowings to 105 days for the earliest protected sowing. Use 75
+  days for a mid-April field sowing.
 - Life cycle: annual ([NaturaDB -
   Erbse](https://www.naturadb.de/pflanzen/pisum-sativum/)).
 
 ## Sowing & Planting
 
 ### Direct Sowing
+- In the mild German schedule, March sowings under fleece start cropping in
+  mid-June. April field sowings start in late June, May sowings in July and June
+  to mid-July sowings in August or September. The late sets depend on local summer
+  conditions. [Hortipendium – Sugar pea
+  sowings](https://www.hortipendium.de/Zuckererbsen_Erwerbsanbau)
 - Description: direct sow early; peas dislike transplanting.
 - Sowing: about March to early June; an early sowing gives the best crop before
   summer heat and mildew.
@@ -115,18 +122,15 @@ Listed as poor in these sources:
   retailer garden magazine, gardening tradition).
 
 ## Harvest & Use
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- Harvest duration for snow peas picked repeatedly from one spring sowing is about
+  3–4 weeks in a North Carolina example. The regional harvest season can span many
+  sowings.
 - For snow peas, wait until pods reach their cultivar’s full length while
   the individual peas are barely visible. For snap peas, let the peas
   nearly fill the pod and sample for tenderness. Chill both types promptly
   after picking. [University of Minnesota Extension – Growing peas in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas)
 
 ## Comparison With General Crop Data
-- The live general record already carries growth duration 90 days and harvest
-  window 30 days. Thousand kernel weight, yield and within-row distance were
-  missing or unverified; see `Planning Value Derivations`.
 - Thousand kernel weight: 165 g, matching the live variety record `Norli`
   (165.76 g).
 - Yield re-checked 2026-09-22: the previous live value (1.5 kg/m²) is not
@@ -136,10 +140,20 @@ Listed as poor in these sources:
 
 ## Planning Value Derivations
 
-- Harvest duration review (2026-12-03): Repeated picking of young pods. No
-  sugar-pea-specific duration was found; the shelling-pea source for one
-  sowing (2-3 weeks of picking every 2-3 days) applies to the same plant
-  habit. 21 days, inferred by analogy.
+- Growth duration from direct sowing to first pods follows the individual rows in
+  [Hortipendium – Sugar pea
+  sowings](https://www.hortipendium.de/Zuckererbsen_Erwerbsanbau). Allow 90–105
+  days under fleece in March, 80 days outdoors in early April, 75 in mid-April, 70
+  in early May and 65 from mid-May to mid-July. The former 12–14 weeks chiefly
+  describe early sowings.
+- Harvest duration for repeated hand picking of flat pods uses the lower end of
+  the 3–4 weeks per planting reported by [NC State Extension – Snap and snow pea
+  harvests](https://richmond.ces.ncsu.edu/news/snap-peas/) for snow and snap peas,
+  or 3 × 7 = 21 days. This is a field example from the North Carolina Sandhills.
+  [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives just 1–2 weeks for snap peas in Minnesota. Use the shorter range for that
+  production system.
 - Thousand kernel weight: 165 g as a planning value. Pea seed spans a wide
   range by type (small wrinkled sugar types roughly 150-250 g per thousand,
   large types more); the project's `Norli` record measures 165.76 g, so 165 g
@@ -164,6 +178,9 @@ Listed as poor in these sources:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [Hortipendium – Sugar pea sowings](https://www.hortipendium.de/Zuckererbsen_Erwerbsanbau)
+- [NC State Extension – Snap and snow pea harvests](https://richmond.ces.ncsu.edu/news/snap-peas/)
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Appalachian Sustainable Development – Growers Manual, peas](https://www.asdevelop.org/wp-content/uploads/2022/03/2022-Growers-Manual-2-1.pdf#page=78)
 - [Sullivan et al. – Integrated crop management of snow peas in Guatemala](https://www.ircwash.org/sites/default/files/210-00ST-16256.pdf#page=109)
 - [University of Minnesota Extension – Growing peas in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas)
@@ -179,6 +196,8 @@ Listed as poor in these sources:
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)
 
 ## Research Status
+- 2026-12-12 — Replaced the shelling-pea analogy with a reported picking period
+  per sowing and distinguished protected and open-field cycles.
 - Verified separate harvest cues for snow and snap cultivars (2026-12-12).
 - Researched on: 2026-09-04
 - Yield and spacing values researched on: 2026-09-22
@@ -188,8 +207,6 @@ Listed as poor in these sources:
   has been corrected to 1.0 kg/m²; documented as a correction, not a silent
   overwrite.
 - Open mapping questions: none outstanding for the structured fields.
-- Harvest duration reviewed on 2026-12-03 (added: 21 days; see
-  `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 from the DLR row `Zuckererbsen`,
   cross-checked with the BUND `Erbsen` rows. `Rüben`, `Salat` and
@@ -200,7 +217,5 @@ Listed as poor in these sources:
   this note; open items are marked in the section.
 - Winter hardiness added on 2026-12-03 from NaturaDB.
 - Life cycle added on 2026-12-03.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: yield corrected and within-row distance added; needs
   review before the next private sync.

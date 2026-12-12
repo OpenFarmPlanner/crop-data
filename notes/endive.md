@@ -30,7 +30,7 @@
   cell/pot, kept warm (germinates best around 16-20 °C; a cold shock during
   young-plant growth can trigger bolting). Sow shallow; the seed germinates
   poorly in warm soil above about 20 °C.
-- Sowing: 2026-05-16 to 2026-07-17 (averaged main-crop window; the two leaf
+- Sowing: mid-May to mid-July (averaged main-crop window; the two leaf
   types were separately sourced at early June-late July and early May-mid
   July, see "Planning Value Derivations").
 - Outdoor planting: 3-5 weeks after sowing (range covers both leaf types'
@@ -50,6 +50,12 @@
   moisture, ideally sandy-loam to gravelly-loam, neutral to slightly alkaline
   pH of about 6.5-7. Avoid excess nitrogen, which is linked to crown rot and
   leaf-edge burn in different sources. Mature plants tolerate some frost.
+
+### Crop timing
+
+In Tyrol, March transplants under cover need 65–70 days, compared with 60 days for April through early July, 65 for late July and 70 for early August. These successive plantings start yielding heads from early May to mid-October. [Landwirtschaftskammer Tirol, endive production guide](https://www.lko.at/media.php?filename=download%3D%2F2020.12.11%2F1607692251041280.pdf&rn=Endivien_Kulturanleitung_Tirol_07_2020.pdf)
+
+The Swiss nursery benchmark is 8–10 weeks in spring, 3–5 in summer and 4–5 in autumn. The 27-day general estimate therefore fits summer sowing. The Tyrol table gives the beginning of harvest only, so the duration of a single planting remains open. [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 
 ## Germination
 - Optimal germination temperature: 20-25 °C; minimum: 12 °C
@@ -246,7 +252,7 @@ merge.
   [the merge migration note](../docs/endive-merge-2026-09-28.md).
   - Growth duration: (70 + 49) / 2 = 59.5, rounded to 60 days.
   - Propagation duration: (25 + 28) / 2 = 26.5, rounded to 27 days.
-  - Harvest duration: (21 + 14) / 2 = 17.5, rounded to 18 days.
+  - No per-planting duration is carried forward from the two former estimates.
   - Row spacing: (35 + 30) / 2 = 32.5, rounded to 33 cm; within-row spacing
     was 30 cm for both types, unchanged.
   - Yield: (6 + 3.5) / 2 = 4.75 kg/m², kept unrounded (one decimal place is
@@ -277,6 +283,9 @@ merge.
   which lists "Endivie" as Mittelzehrer without separating leaf types.
 
 ## Sources
+
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+- [Landwirtschaftskammer Tirol, endive production guide](https://www.lko.at/media.php?filename=download%3D%2F2020.12.11%2F1607692251041280.pdf&rn=Endivien_Kulturanleitung_Tirol_07_2020.pdf)
 - [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Endivien](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/endivien.html)
@@ -316,6 +325,8 @@ merge.
   (2026-09-28 research: independent frisée-only yield figure, 2-3 kg/m²)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Tyrol field intervals and Swiss seasonal propagation lengths confirm the midseason plan. Field holding of whole heads stays open.
 - Checked the named pole bean, leek and kohlrabi entries in the BUND table. (2026-12-12)
 - 2026-12-12: Verified a germination time with the corresponding temperature on the grower’s endive sheet.
 - Researched on: 2026-09-18 (original), 2026-09-24 (split into two Kulturen,
@@ -333,7 +344,7 @@ merge.
     different ranges per type; treated as source-range noise, not a
     confirmed botanical difference, hence merged/averaged.
 - Open mapping questions:
-  - The averaged sowing window (2026-05-16 to 2026-07-17) is a date-midpoint
+  - The averaged sowing window (mid-May to mid-July) is a date-midpoint
     simplification and may not suit either leaf type's actual optimum;
     revisit if field feedback or a better source is found.
   - Botanical rank of `var. latifolium` vs `var. crispum` (cultivar group or

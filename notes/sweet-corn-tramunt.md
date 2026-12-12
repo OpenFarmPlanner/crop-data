@@ -12,10 +12,15 @@
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
 - Growth duration: 105 days from sowing, as stated by ReinSaat.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Harvest duration uses the general seven days for two passes through one
+  planting. No separate picking duration is given for this cultivar.
 
 ## Sowing & Planting
+- For Central European conditions, [Sativa – Tramunt
+  KS](https://www.sativa.bio/de/tramunt-ks-zuckermais-bioverita-zu60) shows
+  nursery sowing from mid-April into May, planting out in May to mid-June, direct
+  sowing from May to mid-June and harvest in August and September. These are
+  seasonal options for separate batches.
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/mais/tramunt/), in half-month
   steps. The supplier is in Lower Austria and the chart names no region, so
@@ -37,13 +42,19 @@
 - Usual harvest unit: pieces (cobs). Use: cooked or grilled cobs.
 
 ## Comparison With General Crop Data
+- The [sweet corn](sweet-corn.md) short nursery route allows 10–14 days. The
+  variety maturity figure starts at sowing. Counting the full interval again after
+  transplanting would duplicate the nursery period. The seven-day picking
+  allowance is a field reference across plants.
 
 - For a garden block, 80 × 25 cm fits the University of Illinois’s guidance of
   30–36 inches between rows and 9–12 inches between plants. Sativa lists a denser
   40 × 20 cm layout for Tramunt. The garden layout can be reused for this
   cultivar. [University of Illinois Extension – Growing corn](https://extension.illinois.edu/gardening/corn) [Sativa – Tramunt KS](https://www.sativa.bio/de/tramunt-ks-zuckermais-bioverita-zu60)
-- Growth duration: 105 days from sowing, a variety-specific source value; the
-  general crop has no value.
+- The early end of the range is about 100 days from sowing in [Sativa – Tramunt
+  KS](https://www.sativa.bio/de/tramunt-ks-zuckermais-bioverita-zu60). ReinSaat
+  gives about 105 days from the same starting point. Keep 105 days as the later
+  estimate for bed planning and check the milk stage from around day 100.
 - Supplier: Tramunt is also sold by other organic seed companies (for example
   Bingenheimer Saatgut); this note uses ReinSaat's description. Lot values such
   as thousand kernel weight differ between suppliers.
@@ -64,6 +75,8 @@
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Confirmed the sowing basis and checked the cultivar calendar
+  against the other maturity group. The two suppliers differ by about five days.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`sweet-corn.md`)
 - Verified from the variety source: description, growth duration, cultivation

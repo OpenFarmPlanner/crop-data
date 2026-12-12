@@ -6,7 +6,7 @@
   Retail sources describe round, smooth roots with a fine taproot, well suited
   to bunching and to pickling whole when harvested young.
 - Growth duration: 50 days from sowing (catalog value for a very early type);
-  harvest duration open (see `Planning Value Derivations`).
+  see Crop timing for the harvest duration at each market size.
 
 ## Sowing & Planting
 
@@ -25,12 +25,19 @@
 - Site: sun to partial shade; humus-rich, evenly moist, well-drained soil
   (general crop guidance; no variety-specific deviation found).
 
+### Crop timing
+
+For an early fresh-root crop, count 50 days from direct sowing. This is close to the 50–55-day Minnesota beet programme, which gives one lifting pass per root over 14–21 days for a planting. Use 14 days for that early-market cycle. The longer storage-root calendar would miss the intended stage. [Runåbergs Fröer, Alvro Mono](https://en.runabergsfroer.se/?p=824) [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
 ## Harvest & Use
 - Harvest from early July to end of November; suited to an early, tightly
   bunched harvest and to whole-root pickling when pulled young.
 - Eaten cooked, pickled whole, or raw.
 
 ## Comparison With General Crop Data
+- For early fresh roots use the general 14 days of lifting. The holding period for
+  storage-size roots remains open.
+
 - Crop identity matches the general `Rote Bete` / beetroot note: both are
   `Beta vulgaris` subsp. `vulgaris`.
 - Monogerm seed and earliness are the variety's defining deviations from the
@@ -38,12 +45,10 @@
   thinning, while `Alvro Mono` is bred as single-seedling seed for direct
   stand-establishment and for the earliest harvest slot. Documented explicitly
   because it changes both the seed-requirement logic and the harvest-window
-  positioning, even though no numeric growth-duration source was found.
+  positioning.
 - Growth duration: 50 days vs. 130 days in the general note; deliberate
   deviation because the general value fits storage-size roots and this is the
   fastest type in the source trials.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 - Spacing and sowing depth: no variety-specific figures were found; the
   general crop's values are intentionally reused, since no contradicting
   variety-specific source was found.
@@ -63,6 +68,10 @@
   not a silent reuse.
 
 ## Planning Value Derivations
+- The [Minnesota field
+  table](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows two to three weeks for lifting one direct-sown crop (14–21 days). Use the
+  lower end only for the fresh-market schedule.
 - Definitions: growth duration counted from sowing (direct sown), as in the
   general note.
 - Growth duration: 50 days, from [Runåbergs fröer](https://en.runabergsfroer.se/?p=824)
@@ -72,8 +81,6 @@
   with successive sowings. Other retail listings (for example [Kings Seeds](https://www.kingsseeds.com/products/organic-vegetable-seeds/beet/beetroot-alvro-mono-organic-seed))
   are reported to give 55-65 days but could not be opened during this pass, so
   they are not used. Full-size roots need longer.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole days.
 - Yield: reused from the general note (2.7 kg/m²); see above for the
   bunching-size caveat.
@@ -82,6 +89,8 @@
   of the general note's multi-germ cluster figure; see above.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [VOLTZ Maraîchage - Rote Bete Alvro Mono](https://de.de-shop.voltz-maraichage.com/bio-saatgut/gemuserube-alvro-mono?fc=204)
 - [Runåbergs fröer - Alvro Mono](https://en.runabergsfroer.se/?p=824)
 - [Tamar Organics - Organic Beetroot Alvro Mono](https://tamarorganics.co.uk/product/beetroot-alvro-mono)
@@ -89,6 +98,8 @@
 - [Hortipendium - Speise Bete Erwerbsanbau](https://www.hortipendium.de/Speise_Bete_Erwerbsanbau)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The 50-day cultivar schedule fits the general early fresh-root lifting interval of 14–21 days.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`beetroot.md`)
 - Open source conflicts: none found.
@@ -98,8 +109,7 @@
 - Yield and spacing values researched on: 2026-09-22 (thousand kernel weight
   deliberately set differently from the general crop due to the monogerm
   trait, documented above)
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
+- Earlier unsourced harvest estimates were withdrawn on 2026-12-08; the evidence for specific market stages is recorded in Crop timing.
 - Public-readiness: needs review (growth duration from one source; yield
   reused from the general crop; thousand kernel weight variety-specific); no
   live sync performed.

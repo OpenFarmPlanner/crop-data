@@ -19,6 +19,7 @@
   the harvest period of one planting.
 
 ## Sowing & Planting
+- For an unheated greenhouse, this supplier gives sowings from late January to late February and from late August to early September. Outdoors, sow from early March under cover through mid-August. These are large-radish group windows on the cultivar page. [ReinSaat – Münchner Bier growing instructions](https://www.reinsaat.at/shop/EN/vegetables/radish/black_radish/muenchner_bier/).
 - ReinSaat's cultivation notes on the product page (shared with other varieties
   of the same group, so general guidance rather than a variety trait): direct
   sowing in the greenhouse from January and outdoors from early March depending
@@ -31,23 +32,28 @@
 - Use: raw, sliced and salted, traditionally with beer.
 
 ## Comparison With General Crop Data
+- The 65–75-day range belongs to this white autumn radish in the Austrian direct-sowing catalogue. Plan about 70 days from field sowing and omit the nursery phase. The winter-production group is sown in July–August; cultivar text supports an autumn lifting season without a measured autumn field-holding period. [ReinSaat 2026 catalogue, p. 82](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=82).
 - Growth duration: 70 days, close to the general 65 days.
 - Bolting resistance depends on spacing and watering according to the supplier.
 - Thousand kernel weight: 11.9 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 11 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
 ## Sources
+- [ReinSaat – Münchner Bier growing instructions](https://www.reinsaat.at/shop/EN/vegetables/radish/black_radish/muenchner_bier/)
+- [ReinSaat 2026 catalogue, p. 82](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=82)
 - [ReinSaat - Münchner Bier](https://www.reinsaat.at/shop/DE/radies_rettich/muenchner_bier/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Confirmed 65–75 days for direct sowing. The
+  picking period remains a general estimate.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`large-radish.md`)
 - Verified from the variety source: description, development time and thousand

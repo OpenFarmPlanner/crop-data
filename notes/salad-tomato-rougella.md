@@ -13,19 +13,23 @@
   intensely red, firm fruit described as having "gardener resistance" - i.e.
   fruit holds well on the plant if picking is delayed.
 - F1 hybrid; commonly sold as grafted ("veredelt") young plants.
-- Growth duration: 70 days from transplanting; harvest duration open;
-  propagation duration 49 days. No variety-specific figure was found, so the
-  general `Salattomate` planning values are intentionally reused (see `Comparison
-  With General Crop Data`).
+- Growth duration is provisionally 70 days after transplanting for an outdoor
+  crop.
 
 ## Sowing & Planting
+- The German nursery [Bio-Jungpflanzen – Grafted
+  Rougella](https://www.bio-jungpflanzen.com/Bio-Tomatenpflanze-Rougella-veredelt-im-12-cm-Topf/50403-12VGS)
+  gives April–May for planting its grafted stock. Outdoors wait until frost risk
+  has passed. The earlier March slot below assumes a heated structure.
 
 ### Transplants
 - Description: Suitable for lightly heated greenhouse cultivation on
   rockwool or in soil, plantable from March in protected structures;
   outdoor planting after the last frost.
-- Sowing: 02-01 to 04-15 (reused from the general `Salattomate` window; no
-  Rougella-specific sowing date was published in the sources reviewed)
+- If raising plants from seed, use February–April under cover as in the Swiss
+  [Sativa Rheinau – Tomato
+  calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html).
+  When buying grafted plants start the plan at transplanting.
 - Sowing depth: about 0.5 cm, reused from the general `Salattomate` note; no
   `Rougella`-specific figure was found.
 - Outdoor planting: from mid-May outdoors; from March under protection
@@ -36,6 +40,9 @@
   cultivation
 
 ## Harvest & Use
+- [Bio-Jungpflanzen – Grafted
+  Rougella](https://www.bio-jungpflanzen.com/Bio-Tomatenpflanze-Rougella-veredelt-im-12-cm-Topf/50403-12VGS)
+  lists July–October as the seasonal harvest window in Germany.
 - Harvest either as loose single fruit or as a whole truss/cluster.
 - Fresh eating and slicing; firm flesh and good shelf life on the plant are
   highlighted by the sources.
@@ -45,6 +52,8 @@
   useful for home gardeners who cannot pick daily.
 
 ## Comparison With General Crop Data
+- Use the general 70 days from planting to first pick as a provisional field
+  value. For seed-grown plants reuse the general 49 days in the nursery.
 - Kultur choice: the task flagged `Salattomate` as a best guess needing
   verification for Rougella, since ReinSaat has no separate "Strauchtomate"
   subcategory. This research confirms `Salattomate` is at least one
@@ -55,13 +64,6 @@
 - Spacing and sowing window: no Rougella-specific values were found, so the
   general `Salattomate` values are intentionally reused; no contradicting
   variety-specific source was found.
-- Growth duration, harvest duration and propagation duration: no
-  `Rougella`-specific day counts were found. The general `Salattomate` note gives
-  70 days (transplanting to first harvest), open harvest duration and 49
-  days (sowing to transplanting); these are intentionally reused, and no
-  variety-specific source contradicts them. Qualitative wording about
-  earliness or vigor in the sources was not converted into a number. This is a
-  reuse, not a `Rougella`-specific source claim.
 - Yield: the general `Salattomate` note now sets 5.5 kg/m² (see
   `salad-tomato.md`). No concrete `Rougella`-specific value was found, so
   the general value is intentionally reused; no variety-specific source
@@ -70,21 +72,29 @@
   `Rougella`-specific source was found.
 
 ## Planning Value Derivations
-- Growth duration 70 days, harvest duration open, propagation duration
-  49 days: reused from the general `Salattomate` note, where the source basis and
-  derivation are documented. No `Rougella` day count was found.
+- Very early ripening could bring the first pick forward. Holding ripe fruit on
+  the vine and picking loose fruit or whole trusses give no duration for one
+  planting.
+- If the plants are indeterminate and grown outdoors, [University of Minnesota
+  Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives 8–10 weeks of picking (56–70 days, midpoint 63) per planting. Confirm the
+  habit before use. Leave the protected picking period open.
 - Field/form constraint: whole integer days.
-- Uncertainty: fits a staked crop planted out in mid-May; protected
-  cultivation or an earlier variety can start about four weeks earlier.
 - Yield: 5.5 kg/m², reused from the general `Salattomate` note.
 - Sowing depth: 0.5 cm, reused from the general `Salattomate` note.
 
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Sativa Rheinau – Tomato calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/tomaten.html)
 - [Rijk Zwaan - Tomate ROUGELLA F1](https://www.rijkzwaan.de/tomate/ROUGELLA-F1-prdSL11023-ctgCrops.tomato)
 - [bio-jungpflanzen.com - Bio Tomatenpflanze 'Rougella', veredelte Salattomate](https://www.bio-jungpflanzen.com/Bio-Tomatenpflanze-Rougella-veredelt-im-12-cm-Topf/50403-12VGS)
 - [Hartmann-Brockhaus - Tomate Rougella F1](https://www.hartmann-brockhaus.de/detail/Tomate-Rougella-F1)
 
 ## Research Status
+- 2026-12-12 — Documented a conditional field estimate and a separate German
+  harvest calendar. The first pick still needs a measured cultivar-specific
+  interval.
 - Researched on: 2026-09-18
 - General crop note exists: yes (notes/salad-tomato.md)
 - Open source conflicts: none found.

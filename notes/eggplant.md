@@ -4,14 +4,19 @@
   warm sheltered spot.
 - High nutrient demand, warmth-dependent, steady water and feeding during
   fruiting.
-- Growth duration is long: roughly 60-90 days from transplant to first fruit,
-  plus a long pre-cultivation phase.
+- Growth duration depends on cover. For a field planting with fleece in early May
+  allow 80 days to the first fruit, followed by 56 days of picking. See the
+  separate tunnel schedule below.
 - Life cycle: annual ([NaturaDB -
   Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/)).
 
 ## Sowing & Planting
 
 ### Transplants
+- In the German commercial schedule, raise plants for about 50 days for outdoor
+  beds and about 60 days for greenhouse production. The longer garden allowance
+  below includes waiting for a warm planting site. [Hortipendium – Commercial
+  eggplant schedules](https://www.hortipendium.de/Auberginen_Erwerbsanbau)
 - Description: pre-cultivate early and warm (about 22-26 C for germination);
   eggplant needs a long head start.
 - Sowing: about February to March under warm protection.
@@ -99,14 +104,31 @@ Listed as good in these sources:
 - **Brussels sprouts.** The gardening guide lists eggplant as a companion for Brussels sprouts. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
 
 ## Harvest & Use
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- For a mild German site, a late-April planting started under a low tunnel can
+  yield from mid-July for nine weeks. The early-May fleece crop starts in July and
+  lasts seven to eight weeks. Heated or temperate greenhouse crops planted in
+  March or April start in May or June. A mid-May planting in a cold house or
+  polytunnel starts in July.
 - Cut glossy fruit from the plant with shears or a sharp knife. Dull skin
   and brown seeds indicate overripeness. Leaving mature fruit on the plant
   reduces subsequent production. [University of Maryland Extension – Growing eggplant](https://extension.umd.edu/resource/growing-eggplant-home-garden)
 
 ## Planning Value Derivations
+- Field reference from [Hortipendium – Commercial eggplant
+  schedules](https://www.hortipendium.de/Auberginen_Erwerbsanbau), using the
+  early-May fleece row as a complete cycle. Raise for about 50 days, allow 80 days
+  in the bed to first picking and 8 × 7 = 56 days of harvest. The adjacent rows
+  give 49–63 days of picking. The printed field start dates are approximate and
+  the last row’s dates span fewer than its stated 80 days.
+- Under cover the same source gives 55–60 days from planting and four months of
+  picking per planting. The unheated tunnel example uses 55 days. Month lengths
+  vary, so keep the four months as guidance.
+- [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives 28–35 days in the nursery, 50–70 days from transplant and 8–10 weeks of
+  picking in its Minnesota system. The [Maryland
+  guide](https://extension.umd.edu/resource/growing-eggplant-home-garden) gives
+  55–80 days from transplant. These are separate regional comparisons.
 - The general thousand-seed planning weight is 4.3 g. As an independent
   reference, [Osborne Seed – Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart) lists
   approximately 6,250 eggplant seeds per ounce. Using 28.35 g per ounce,
@@ -116,6 +138,8 @@ Listed as good in these sources:
   weight where available.
 
 ## Sources
+- [Hortipendium – Commercial eggplant schedules](https://www.hortipendium.de/Auberginen_Erwerbsanbau)
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Aswathanarayanareddy et al. – Intercropping and pest infestation in irrigated chilli](https://arccjournals.com/journal/indian-journal-of-agricultural-research/ARCC2789)
 - [Güvenç and Yildirim – Eggplant with bean, cos lettuce and leaf lettuce under glass](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
 - [Cornell IPM – Colorado potato beetle](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/colorado-potato-beetle-leptinotarsa-decemlineata-vegetable-ipm-fact-sheet)
@@ -131,6 +155,8 @@ Listed as good in these sources:
 - [Grower guidance – Brussels sprouts](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
 
 ## Research Status
+- 2026-12-12 — Established separate outdoor and protected crop cycles. Selecting a
+  single duration across both environments remains an open mapping question.
 - Checked harvest maturity and converted the supplier’s seed count from ounces (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
@@ -139,14 +165,10 @@ Listed as good in these sources:
   eggplant guide recommends four years.
 - Open mapping question: the eggplant guide groups all tomatoes together.
   It provides no evidence specific to the separate tomato market types.
-- Harvest duration reviewed on 2026-12-03 (added: 75 days; see
-  `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 from partner entries on other Sativa sheets (one-sided).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Life cycle added on 2026-12-03.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: the general seed weight is approximate.

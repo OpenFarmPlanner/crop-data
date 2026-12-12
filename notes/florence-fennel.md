@@ -25,6 +25,12 @@
 - Site: full sun, deep humus-rich moisture-retentive soil. Even watering and,
   once bulbs reach a few cm, earthing up support growth and blanching.
 
+### Crop timing
+
+In Switzerland, allow 8–9 weeks in the nursery for spring plantings and 5–6 weeks for summer plantings. The general 42 days fits the summer schedule. [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+
+The German field table gives about 75–80 days for early spring plants under fleece and 60–61 for June–July plantings, with first bulbs from late May through mid-October across successive plantings. One planting has 14 days for most dates, rising to 16–17 for August transplants. [Hortipendium, Florence fennel planting table](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten)
+
 ## Germination
 - Optimal germination temperature: 22-30 °C; minimum: 6 °C
 - Germination time: 12-16 days
@@ -157,6 +163,8 @@ Bad neighbours:
   other varieties.
 
 ## Sources
+
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 - [University of Wisconsin–Madison Extension – fennel](https://hort.extension.wisc.edu/articles/fennel-foeniculum-vulgare/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Fenchel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/fenchel.html)
@@ -177,6 +185,8 @@ Bad neighbours:
 - [Grower guidance – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Seasonal nursery periods and planting-to-first-lift and first-to-last-lift intervals were checked separately.
 - Harvest and regrowth checked for bulb fennel (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note,

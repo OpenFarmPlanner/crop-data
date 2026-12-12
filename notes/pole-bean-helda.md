@@ -13,12 +13,9 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 70 days from sowing, reused from the general crop. No
-  variety-specific culture duration was found.
-- Harvest duration: 30 days per sowing, reused from the general crop
-  (Hortipendium home-garden planning table). ReinSaat's mention of a long
-  harvest window (`langes Erntefenster`, meaning one sowing can be picked for a
-  long time) supports at least this value.
+- Growth duration for fresh pods is about 56 days from direct sowing.
+- Allow 30 days of picking per sowing for green pods. This is the general pole
+  bean estimate. The variety description gives no numerical minimum.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -44,6 +41,13 @@
 - Repeated picking. Use: cooked, cut into pieces.
 
 ## Comparison With General Crop Data
+- [Hensley’s Seed Co. –
+  Helda](https://hensleyseeds.com/products/helda-organic-bean-seed) gives 56 days
+  from sowing, two weeks earlier than the 70-day general plan. [Cornell –
+  Helda](https://www.vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=1812)
+  lists 58 days. Use the explicitly sowing-based figure. The long picking season
+  is qualitative, so retain the general 30 days for repeated harvests pending a
+  local measure.
 - Pod type: flat, wide pods (about 25 x 2.5 cm) instead of round pods.
 - Suited to greenhouse as well as outdoor growing.
 - Thousand kernel weight: 507.1 g, the value ReinSaat gives for its current
@@ -57,17 +61,22 @@
   come from the general crop note only.
 
 ## Sources
+- [Hensley’s Seed Co. – Helda](https://hensleyseeds.com/products/helda-organic-bean-seed)
+- [Cornell – Helda](https://www.vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=1812)
 - [ReinSaat - Helda](https://www.reinsaat.at/shop/DE/bohnen/stangenbohnen/helda/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Checked the variety-specific start for green pods. First picking
+  under glass may differ.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pole-bean.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: harvest duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- Two North American Helda profiles are within two days of each other and earlier
+  than the generic German schedule.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

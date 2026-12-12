@@ -18,6 +18,7 @@
   rocket (see `Planning Value Derivations`).
 
 ## Sowing & Planting
+- In Tyrol, direct-sown wild rocket takes 60–70 days from an early-March sowing, 30–40 days from mid-May to early August, and 50–65 days from an early-September sowing. Leaf size at cutting affects the result. For Austrian winter transplants, sow in late October and plant under protection in mid-November for January–March cutting. Nursery length depends on that route. [Tyrol Chamber of Agriculture – wild rocket production, p. 2](https://ooe.lko.at/media.php?filename=download%3D%2F2018.07.04%2F1530702110827643.pdf&rn=Rucola_Kulturanleitung_Tirol_03_2018.pdf#page=2). [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12).
 
 ### Direct Sowing
 - Description: mostly direct sown in rows; for a steady supply, sow every
@@ -110,6 +111,8 @@
 - Field/form constraint: whole days.
 
 ## Sources
+- [Tyrol Chamber of Agriculture – wild rocket production, p. 2](https://ooe.lko.at/media.php?filename=download%3D%2F2018.07.04%2F1530702110827643.pdf&rn=Rucola_Kulturanleitung_Tirol_03_2018.pdf#page=2)
+- [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12)
 - [Bingenheimer Saatgut – Wild rocket, p. 40](https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf#page=40)
 - [Kleemann and colleagues – seed germination of perennial wall rocket](https://agris.fao.org/search/en/records/671222d77f591113e2a460eb)
 - [ReinSaat - Rucola selvatica](https://www.reinsaat.at/shop/DE/salate/rucola_selvatica/)
@@ -122,6 +125,8 @@
 - [UMass Extension, brassica flea beetles](https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/brassica-flea-beetles)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked the effect of sowing season on days
+  to first cut in Tyrol.
 - Verified final spacing for a direct-sown cutting bed and distinguished it from transplant spacing (2026-12-12).
 - Sowing depth and emergence checked in a species-specific trial (2026-12-12).
 - Researched on: 2026-12-09

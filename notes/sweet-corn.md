@@ -6,6 +6,16 @@
   Mais](https://www.naturadb.de/pflanzen/zea-mays/)).
 
 ## Sowing & Planting
+- [Hortipendium – Sweet corn in
+  Germany](https://www.hortipendium.de/Zuckermais_im_Hausgarten) places covered
+  direct sowings from late April, the usual outdoor sowings in mid- to late May
+  and milk-stage harvests from August. The Swiss [Sativa Rheinau
+  calendar](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckermais.html)
+  shows May–June field sowings and August–September harvests.
+- For an early transplanted crop, [University of New Hampshire Extension – Sweet
+  corn](https://extension.unh.edu/resource/growing-sweet-corn-fact-sheet) advises
+  planting out within 10–14 days of sowing to avoid root binding. Use a short
+  nursery cycle only when conditions permit rapid emergence.
 - Plant several short rows together so pollen reaches the silks throughout
   the block. When growing different sweetness types, check cultivar
   compatibility. Overlapping pollen shed can affect the eating quality of
@@ -117,9 +127,11 @@ Listed as poor in these sources:
 - Usual harvest unit: pieces (cobs). [Hortipendium - Zuckermais
   Erwerbsanbau](https://www.hortipendium.de/Zuckermais_Erwerbsanbau) says
   sweet corn is sold as freshly harvested cobs. No cob weight is given.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- Allow two passes in one week for one field sowing. Check daily near milk stage.
+  When daytime temperatures consistently exceed 30 °C, individual ears may stay at
+  peak quality for only one or two days. [Utah State University Extension – Sweet
+  corn
+  harvest](https://extension.usu.edu/vegetableguide/sweet-corn/harvest-handling)
 - Most plants carry one or two usable cobs, so one planting is picked over a
   short period.
 
@@ -143,11 +155,16 @@ Listed as poor in these sources:
   states the yield level its nitrogen demand values refer to; it is a
   reference for commercial field production, not a measured garden yield, and
   garden yields are often lower.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- For the whole planting, the [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  list two picks in one week, equivalent to 7 days. The time a single ear remains
+  sweet can be shorter.
 
 ## Sources
+- [Hortipendium – Sweet corn in Germany](https://www.hortipendium.de/Zuckermais_im_Hausgarten)
+- [University of New Hampshire Extension – Sweet corn](https://extension.unh.edu/resource/growing-sweet-corn-fact-sheet)
+- [Utah State University Extension – Sweet corn harvest](https://extension.usu.edu/vegetableguide/sweet-corn/harvest-handling)
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Nurjanah et al. – Weed growth and sweet corn yield in organic intercrops](https://doi.org/10.1088/1755-1315/694/1/012019)
 - [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
 - [Yu et al. – Competition in sweet corn and soybean intercrops](https://mdpi-res.com/d_attachment/agronomy/agronomy-13-02268/article_deploy/agronomy-13-02268.pdf)
@@ -166,6 +183,8 @@ Listed as poor in these sources:
 - [Grower guidance – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
 
 ## Research Status
+- 2026-12-12 — Checked direct sowing and short plug production. The harvest
+  allowance covers two passes through a planting.
 - Verified the cultivar maturity range, pollination layout and milk-stage test (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
@@ -173,7 +192,7 @@ Listed as poor in these sources:
   germination, crop rotation, site and plant health, companion planting where
   a source exists. Spacing added on 2026-12-03 from Sativa Rheinau; still
   open: a single general growth duration, thousand kernel weight and seed requirement
-  (type-dependent). Region-dependent sowing windows are out of scope.
+  (type-dependent). Seasonal windows here refer to German and Swiss guidance.
 - Open source conflicts: none beyond those named above.
 - Companion mapping notes: The table says `Mais`; in a vegetable table this is
   read as sweet corn. Companion conflict: the table lists `Tomaten` as both
@@ -188,6 +207,4 @@ Listed as poor in these sources:
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
 - Life cycle added on 2026-12-03.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review (partial note).

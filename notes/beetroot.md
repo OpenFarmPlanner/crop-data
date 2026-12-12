@@ -8,8 +8,7 @@
 - Growth duration: about 120-150 days from sowing to full-size harvest is a
   commonly cited general range; early bunching types and baby-beet harvest are
   much faster (see variety notes for concrete values).
-- Planning values: growth duration 130 days and harvest duration open, both
-  from sowing (direct sown; no propagation).
+- For full-size roots, allow 130 days from direct sowing. First and last lifting of tender fresh roots require a separate schedule below.
 
 ## Sowing & Planting
 
@@ -23,6 +22,14 @@
 - Spacing: about 25-50 cm between rows, 5-10 cm within the row after thinning
   (wider spacing for later, larger storage roots; tighter for bunching types).
 - Site: sun to partial shade; humus-rich, evenly moist, well-drained soil.
+
+### Crop timing
+
+For Minnesota market beds, the crop table gives 24 nursery days plus 40–55 days to first harvest for transplants, then a 14-day lifting window. Direct-sown fresh roots take 50–55 days and can be lifted over 14–21 days. A 14-day lower bound is appropriate for this once-over market crop. The Michigan home-garden row below is picked over a wider size range. [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
+For full-sized roots the German garden table gives 120–130 days for open-ground sowings from early May to mid-July, with lifting from September into November. The earliest mid-March sowing under fleece takes 170 days. This supports 130 days as a full-size planning choice. The arithmetic midpoint of 120–150 days would be 135. [Hortipendium, beetroot sowing and harvest table](https://hortipendium.de/Speisebete_im_Hausgarten)
+
+For fresh roots about 2.5–5 cm across, the Michigan guide gives 50–100 days from seed, or 4–6 weeks in modules followed by 35–45 days in the bed. One row can be picked for 4–6 weeks (28–42 days) depending on weather. For a garden row picked at successive sizes, 28 days is the lower bound. A holding time after storage-size roots mature remains unverified. [Michigan State University Extension, growing beets](https://www.canr.msu.edu/uploads/resources/pdfs/beets2011.pdf)
 
 ## Germination
 - Optimal germination temperature: 16-22 °C; minimum: 2 °C
@@ -140,27 +147,10 @@ Listed as poor in these sources:
   field production. The yield value of this note comes from its own sources
   and is not changed; a large gap usually reflects garden versus commercial
   conditions or a different harvest form.
-- Definitions used for all calendar values of beetroot (general and
-  varieties): beetroot is direct sown, so growth duration is counted from
-  sowing to first harvest of full-size roots; propagation duration is left
-  empty.
-- Growth duration: 130 days used as the whole-day midpoint of the commonly
-  cited 120-150 day general range from garden sources
-  ([Ackerhelden](https://ackerhelden.de/blogs/bio-garten-blog/rote-bete-anbau-pflege-ernte),
-  [erntefibel](https://www.erntefibel.de/gem%C3%BCse-a-z/rote-beete-1/aussaat-rote-beete/)).
-  Documented as an inferred midpoint, not a direct single-source value; it
-  fits a storage-size crop. Early bunching types and baby-beet harvest
-  (about 35-60 days) deviate strongly below this, see the variety notes.
-- Cross-check 2026-09-21: [ReinSaat](https://www.reinsaat.at/shop/EN/rote_ruebe/tonda_di_chioggia/)
-  (fetched directly) gives 120-150 days from sowing for full-size roots and
-  a minimum of 70 days for baby beets, confirming the 130-day midpoint for a
-  storage-size crop. Variety values (75 days for `Golden Eye`, 100 days for
-  `Chioggia`) describe earlier first harvests of medium roots and are
-  documented in the variety notes; US catalog figures of 55-65 days count to
-  small harvest size and were not used.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- From direct sowing, count to the chosen root size. For plugs, record days in the nursery and field separately.
+- Growth duration for full-size roots: 130 days, the May field value in [Hortipendium, beetroot sowing and harvest table](https://hortipendium.de/Speisebete_im_Hausgarten). The same table gives 120 days for June sowings.
+- The Austrian variety guide gives 120–150 days for full-size Chioggia roots and a minimum of 70 days for baby roots. [ReinSaat, Tonda di Chioggia](https://www.reinsaat.at/shop/DE/beetroot/tonda_di_chioggia/)
+- One planting of fresh roots: see the Michigan and Minnesota picking periods under Crop timing. The duration of holding full-size storage roots remains open.
 - Field/form constraint: whole days.
 - Yield: 2.7 kg/m² (`per_sqm`) is used as the planning value, taken from a
   2016 variety trial by the North Rhine-Westphalia Chamber of Agriculture
@@ -187,6 +177,12 @@ Listed as poor in these sources:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [ReinSaat – Tonda di
+  Chioggia](https://www.reinsaat.at/shop/DE/beetroot/tonda_di_chioggia/)
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Michigan State University Extension, growing beets](https://www.canr.msu.edu/uploads/resources/pdfs/beets2011.pdf)
+- [Hortipendium, beetroot sowing and harvest table](https://hortipendium.de/Speisebete_im_Hausgarten)
 - [Guerra et al. – Two lettuce crops intercropped with beetroot](https://www.scielo.br/j/hb/a/qYcj4vBcPQZ5H7PzSypLKvt/?lang=en)
 - [University of Maryland Extension – Beet and spinach leafminers](https://extension.umd.edu/resource/beet-and-spinach-leafminers)
 - [Utah State University Extension – Growing beets](https://extension.usu.edu/yardandgarden/research/beets-in-the-garden)
@@ -208,6 +204,8 @@ Listed as poor in these sources:
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Full-sized field crops, transplanted fresh beets and market or home-garden picking were checked separately.
 - Verified moisture-related root defects and cold storage of trimmed roots (2026-12-12).
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
@@ -231,8 +229,7 @@ Listed as poor in these sources:
   this note; open items are marked in the section.
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
+- Earlier unsourced harvest estimates were withdrawn on 2026-12-08; the evidence for specific market stages is recorded in Crop timing.
 - Public-readiness: needs review (calendar values inferred, yield now a
   single documented planning value with a noted source conflict; no live
   sync performed).

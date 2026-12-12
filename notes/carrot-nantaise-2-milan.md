@@ -15,8 +15,7 @@
   hybrids.
 - Growth duration: 100 days from sowing, the middle of ReinSaat's 90-110-day
   development time.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- For fresh standard-sized roots, two North American field guides overlap at 21 days for lifting one planting. Storage-size roots and winter field holding require separate evidence.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -30,6 +29,10 @@
   depth 1-2 cm; thousand kernel mass 0.8-2 g; seed requirement 8-20 g per 100
   m².
 
+### Crop timing
+
+Count the variety’s 90–110 days from direct sowing for the normal bunching or washed-carrot crop. For standard fresh roots the two US extension schedules overlap at 21 days of harvest per planting. This is a general-crop value. A bunch harvested very young has no Milan-specific holding time. [Illinois Extension, harvesting carrots](https://extension.illinois.edu/gardening/carrots) [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early July to early
   October in the
@@ -39,6 +42,8 @@
 - Use: bunched or washed fresh carrots, storage carrots.
 
 ## Comparison With General Crop Data
+
+- For fresh roots reuse the general 21-day field harvest interval. The length of field storage for this selection remains unverified.
 - Growth duration: 100 days, a variety-specific value within the general range.
 - Name: ReinSaat's product name is `Nantaise 2/Milan`; seed lists may shorten
   it to `Nantaise 2`. Both names refer to this selection.
@@ -53,10 +58,15 @@
   come from the general crop note only.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Illinois Extension, harvesting carrots](https://extension.illinois.edu/gardening/carrots)
 - [ReinSaat - Nantaise 2/Milan](https://www.reinsaat.at/shop/DE/karotten_moehren_1/nantaise_2_milan/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The named variety’s 90–110 growing days and the general fresh lifting interval were checked separately.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`carrot.md`)
 - Verified from the variety source: description, development time, cultivation

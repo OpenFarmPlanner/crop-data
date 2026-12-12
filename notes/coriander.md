@@ -8,7 +8,15 @@
 
 ## Sowing & Planting
 
+### Transplants
+- Where transplants are used, allow six weeks from sowing to planting
+  out. [NC State – cilantro](https://stem.plantsforhumanhealth.ncsu.edu/school-gardens/crop-guides/crop-guide-cilantro/) also gives 45–70 days from sowing to leaf harvest.
+  This timing includes nursery growth.
+
 ### Direct Sowing
+- In an unheated tunnel in Styria, a late March sowing of ‘Atlas’ and
+  a local strain preceded the usual field window. Both were cut equally
+  often, with no cutting dates specified. [Styria – 2019 leaf coriander trial](https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/d829f963/T%C3%A4tigkeitsbericht%202019.pdf#page=78).
 - Description: direct sow in rows; coriander has a taproot and dislikes
   transplanting. Repeat sowings every about 2 weeks.
 - Sowing: about late April to July outdoors; earlier and later under
@@ -90,6 +98,14 @@ Bad neighbours:
 - The BUND gardening chart lists dill and coriander as unfavourable neighbours. It gives no trial or mechanism for this pairing. [BUND, Mischkultur – Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
+- For a separate seed crop, [Plantura – coriander harvest](https://www.plantura.garden/kraeuter/koriander/koriander-ernten)
+  gives 20–28 weeks from sowing in its German guide. The winter crop
+  in Myanmar takes 90–105 days to seed harvest. [Rakhine Winter Crops Project – coriander, pp. 38–39](https://www.themimu.info/sites/themimu.info/files/assessment_file_attachments/croptipseng.pdf#page=38).
+- For commercial bunches in Rhineland-Palatinate the harvest stage is
+  20–30 cm. Weekly direct sowings from April to early August spread the
+  harvest. A mid-June sowing reaches cutting in early August, and an early
+  August sowing in late September. Bolting often limits a stand to a single
+  cut. [DLR Rheinland-Pfalz – leaf coriander](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)
 - For coriander seed, allow the plants to flower. Cut the umbels as the heads turn brown and finish drying them in a paper bag to catch the seed as it detaches. [Utah State University Extension – cilantro and coriander](https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden.pdf)
 - Usual harvest unit: bunches, for the fresh herb. [Hortipendium - Koriander
   Erwerbsanbau](https://www.hortipendium.de/Koriander_Erwerbsanbau) shows
@@ -106,15 +122,17 @@ Bad neighbours:
   sowing to harvest start for commercial fresh-market sets (50 days for
   sowings from mid May to mid June, longer in spring and autumn), much longer
   than the garden value used here.
-- Growth duration: 30 days as a planning value for a first leaf cut. Garden
-  sources give about 4-5 weeks (roughly 28-35 days) to leaf harvest
-  ([meine-ernte](https://www.meine-ernte.de/pflanzen-a-z/kraeuter/koriander/),
-  [Plantura](https://www.plantura.garden/kraeuter/koriander/koriander-ernten)).
-  30 days is a whole-day value near the lower end for a first cut. The live
-  variety record `Blattkoriander Thai` stores 35 days.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- For a small first picking, allow 30 days from direct sowing.
+  [Missouri Botanical Garden – coriander](https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=275984) gives this figure for
+  young leaves. It fits the 4–5 weeks (28–35 days) in the German
+  schedule from [MDR Garten – growing coriander](https://www.mdr.de/mdr-garten/pflanzen/koriander-anbauen-ernten-verwenden-wanzenkraut-100.html).
+- In Myanmar, the [Rakhine Winter Crops Project – coriander, pp. 38–39](https://www.themimu.info/sites/themimu.info/files/assessment_file_attachments/croptipseng.pdf#page=38)
+  describes cutting or lifting fresh plants about 30–55 days after
+  direct sowing. This gives a market-dependent harvest period of about
+  25 days (55 − 30) for that crop. Flowering starts around day 45–55.
+  Keep the duration for Central European leaf crops open, as the German
+  commercial schedule only reaches bunch size towards the end of that
+  interval or later.
 - Yield: 1.2 kg/m² (`per_sqm`). The DLR sheet gives 120 dt fresh mass per
   hectare as yield (equal to the amount removed from the field) in its
   fertiliser data from LfL Freising, for a single cut of a commercial
@@ -122,9 +140,15 @@ Bad neighbours:
 - Seed requirement (direct sowing): 1.4 g/m², the midpoint of the 10-18 kg/ha
   in the DLR sheet, which aims at about 100 plants/m² with rows 12-30 cm
   apart.
-- Propagation duration: left empty. Coriander is direct sown.
+- Propagation duration for the optional transplant method is 42 days
+  (6 weeks × 7 per [NC State – cilantro](https://stem.plantsforhumanhealth.ncsu.edu/school-gardens/crop-guides/crop-guide-cilantro/)). Direct sowings need no nursery phase.
 
 ## Sources
+- [Rakhine Winter Crops Project – coriander, pp. 38–39](https://www.themimu.info/sites/themimu.info/files/assessment_file_attachments/croptipseng.pdf#page=38)
+- [Missouri Botanical Garden – coriander](https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&letter=C&taxonid=275984)
+- [MDR Garten – growing coriander](https://www.mdr.de/mdr-garten/pflanzen/koriander-anbauen-ernten-verwenden-wanzenkraut-100.html)
+- [Styria – 2019 leaf coriander trial](https://www.agrar.steiermark.at/cms/dokumente/10555164_95125/d829f963/T%C3%A4tigkeitsbericht%202019.pdf#page=78)
+- [NC State – cilantro](https://stem.plantsforhumanhealth.ncsu.edu/school-gardens/crop-guides/crop-guide-cilantro/)
 - [Utah State University Extension – cilantro and coriander](https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden.pdf)
 - [Hortipendium - Koriander (Erwerbsanbau)](https://www.hortipendium.de/Koriander_Erwerbsanbau)
 - [Bingenheimer Saatgut Gemüsebauportal - Topfkräuterproduktion mit Saatscheiben](https://gemuesebauportal.bingenheimersaatgut.de/topfkraeuter-aus-saatscheiben-produzieren)
@@ -133,22 +157,21 @@ Bad neighbours:
 - [Hortipendium - Koriander](https://www.hortipendium.de/Koriander)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 - [DLR Rheinland-Pfalz - Anbau- und Sortenhinweise Koriander, Blatt](https://www.dlr.rlp.de/Internet/global/themen.nsf/71d722c50f66ecc3c12581210042df58/1ef319fcf05534dbc125876e002d5a6f/$FILE/Koriander,%20Blatt.pdf)
-- [meine-ernte - Koriander](https://www.meine-ernte.de/pflanzen-a-z/kraeuter/koriander/)
 - [Plantura - Koriander ernten](https://www.plantura.garden/kraeuter/koriander/koriander-ernten)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 - [Togni et al., tomato and coriander field trial](https://orgprints.org/id/eprint/20342/1/Togni_din%C3%A2mica.pdf#page=1)
 - [BUND, Mischkultur – Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Research Status
+- Checked commercial bunching alongside early leaf cutting and the optional transplant method. (2026-12-12)
 - Seed harvest stage checked separately from leaf harvest (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
-- Open source conflicts: none of substance; timing varies with heat.
+- Commercial bunches and young leaf pickings differ in timing. The
+  germination light requirement is disputed.
 - Open mapping questions: leaf yield and harvest method are unresolved; the
   `crop_display_language_code` and crop-species link are not set and cannot be
   set through the sync token.
-- Harvest duration re-researched on 2026-12-03 (60 -> 14 days; see
-  `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03 (DLR coriander sheet).
 - Companion planting added on 2026-12-03 from a Plantura page (retailer
   magazine; flagged as gardening tradition). The BUND and DLR neighbour tables

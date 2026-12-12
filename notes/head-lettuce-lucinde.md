@@ -33,6 +33,10 @@
   °C, with higher temperatures inhibiting germination; thousand kernel mass
   about 1 g.
 
+### Crop timing
+
+The seed packet places outdoor transplanting in mid-March to mid-August. Use 6–7 nursery weeks in spring or 3–4 in summer, the general Swiss butterhead ranges. The 50-day field estimate fits a cool spring planting. The German outdoor table gives about 40 days in June–July and roughly two weeks to cut a planting. [Bingenheimer Saatgut, Lucinde seed packet](https://m.media-amazon.com/images/I/91aq3QDk5nL.pdf) [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8) [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late May to early
   October in the [ReinSaat](https://www.reinsaat.at/shop/DE/salate/lucinde/)
@@ -57,10 +61,16 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+- [Bingenheimer Saatgut, Lucinde seed packet](https://m.media-amazon.com/images/I/91aq3QDk5nL.pdf)
 - [ReinSaat - Lucinde](https://www.reinsaat.at/shop/DE/salate/lucinde/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The outdoor packet dates are cultivar-specific. The nursery and cutting durations are general seasonal values.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`head-lettuce.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

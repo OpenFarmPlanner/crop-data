@@ -19,6 +19,12 @@
 - Site: sun to light shade; cool conditions; humus-rich, moisture-retentive
   soil. Warm long days trigger bolting.
 
+### Crop timing
+
+In Minnesota spring field rows, first cutting is 30–40 days after direct sowing. A planting is cut once or several times over 3–4 weeks. For a repeated-cut spring plan use 21 days, the lower bound. This is separate from overwintered processing spinach cut as a single crop. [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
+In the UK, direct sow in mid- to late spring for late spring/summer leaves and sow hardy varieties in late summer or early autumn for autumn/early spring. Young plants can also be set out, but the main-season 50-day estimate counts from seed. A Dresden winter trial found 5 days of field holding for Melville. Several other smooth-leaf entries held 7–11 days. These industrial winter stands do not establish a general duration for spring garden crops or repeated leaf picking. [RHS, growing spinach](https://www.rhs.org.uk/vegetables/spinach/grow-your-own) [Saxon State Office for Agriculture, Dresden-Pillnitz winter spinach trial, table 1](https://www.gartenbau.sachsen.de/download/Spinat_Winter_2020.pdf)
+
 ## Germination
 - Optimal germination temperature: 10-20 °C; minimum: 2 °C
 - Germination time: 6-15 days
@@ -127,12 +133,9 @@ Bad neighbours:
   plant but note a usable leaf harvest after roughly 6-8 weeks
   ([meine-ernte](https://www.meine-ernte.de/pflanzen-a-z/gemuese/spinat/),
   [Plantura](https://www.plantura.garden/gemuese/spinat/spinat-anbauen)).
-  50 days sits at the leaf-harvest end and is documented as inferred. The live
-  variety record `Matador` stores 49 days. Overwintering sowings take much
+  50 days sits at the leaf-harvest end and is documented as inferred. Overwintering sowings take much
   longer in calendar terms.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- For repeated spring cuts use 21 days from the documented crop-level 21–28-day window. Winter field holding depends on cultivar and harvest method.
 - Yield: about 2.5 kg/m² is the stored general value; corroborated, not
   re-derived, on 2026-09-22 by independent trial figures: a mid-early spinach
   variety trial reports `Disko` and `Timor` at about 2.5 kg/m² each, and a
@@ -153,6 +156,10 @@ Bad neighbours:
 - Propagation duration: left empty. Spinach is direct sown.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Saxon State Office for Agriculture, Dresden-Pillnitz winter spinach trial, table 1](https://www.gartenbau.sachsen.de/download/Spinat_Winter_2020.pdf)
+- [RHS, growing spinach](https://www.rhs.org.uk/vegetables/spinach/grow-your-own)
 - [University of Minnesota Extension – spinach and Swiss chard](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
@@ -174,6 +181,8 @@ Bad neighbours:
 - [Grower guidance – Savoy cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Fresh spring cuts and the overwintered processing crop have distinct durations and field endpoints.
 - Day-length response and bolting checked (2026-12-12).
 - Researched on: 2026-09-04
 - Yield and spacing values researched on: 2026-09-22
@@ -197,7 +206,6 @@ Bad neighbours:
   beans and cabbages as good neighbours (broad groups, not listed) and
   confirms chard and beetroot as bad neighbours.
 - Life cycle added on 2026-12-03.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
+- Earlier unsourced harvest estimates were withdrawn on 2026-12-08; the evidence for specific market stages is recorded in Crop timing.
 - Public-readiness: calendar values inferred; seed weight set from a
   seed-count chart.

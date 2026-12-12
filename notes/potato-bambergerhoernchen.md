@@ -9,7 +9,7 @@
   cooking type ("festkochend")
   ([Utopia - Bamberger Hörnchen](https://utopia.de/ratgeber/bamberger-hoernchen-anbau-ernte-und-wissenswertes-zur-kartoffelsorte_162984/)).
 - Growth duration: 130 days from planting to harvest readiness; harvest
-  window 30 days (see `Planning Value Derivations`).
+  duration open (see `Planning Value Derivations`).
 - Maturity group: sources conflict. One source describes it as a late
   variety, cultivated from April until the foliage dies back in October; a
   different source instead gives a 120-140 day vegetation period, which
@@ -43,6 +43,10 @@
   ([Stadtverband Leipzig der Kleingärtner - Bamberger Hörnchen](https://www.stadtverband-leipzig.de/pflanzenraritaeten-bamberger-hoernchen/)).
 - Site: full sun, loose, well-drained, nutrient-rich soil, matching the
   general `Kartoffel` crop's requirements.
+
+### Crop timing
+
+Franconian guidance places lifting in September and reports that stored tubers may keep into the following June. This agrees with a separate autumn crop from spring-planted seed tubers. The storage months cannot be used to extend the bed occupation beyond lifting. A measured in-ground period after maturity remains open. [Utopia, Bamberger Hörnchen production and harvest](https://utopia.de/ratgeber/bamberger-hoernchen-anbau-ernte-und-wissenswertes-zur-kartoffelsorte_162984/)
 
 ## Harvest & Use
 - Cultivation runs from April until the foliage dies back in October,
@@ -117,11 +121,14 @@
   not confirmed by a source.
 
 ## Sources
+
 - [Utopia - Bamberger Hörnchen: Anbau, Ernte und Wissenswertes zur Kartoffelsorte](https://utopia.de/ratgeber/bamberger-hoernchen-anbau-ernte-und-wissenswertes-zur-kartoffelsorte_162984/)
 - [Stadtverband Leipzig der Kleingärtner - Pflanzenraritäten: Bamberger Hörnchen](https://www.stadtverband-leipzig.de/pflanzenraritaeten-bamberger-hoernchen/)
 - [derkleinegarten.de - 'Bamberger Hörnchen' Gourmet-Kartoffel, festkochend, spät](https://www.derkleinegarten.de/nutzgarten-kleingarten/gemuesegarten-anlegen/kartoffelanbau/speisekartoffeln-sorten/bamberger-hoernchen.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. September lifting and storage until spring are distinct. Holding in the field remains unquantified.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`potato.md`)
 - Open source conflicts: maturity classification ("late" full-season vs.

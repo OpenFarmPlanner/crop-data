@@ -16,6 +16,10 @@
 - Plant young vines 50 cm apart in both directions and provide climbing support. [Association Kokopelli – Caucasian spinach](https://kokopelli-semences.fr/en/p/hablitzia-tamnoides)
 
 ### Transplants
+- In the UK, sow in pots in a cold frame from October to January.
+  Spring sowings need a separate cold treatment. Pot seedlings on and
+  transplant when large enough to handle outdoor conditions. Emergence
+  varies, so the nursery interval stays open. [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/)
 - Description: sow in pots and plant out; seedlings grow slowly in the first
   year and must not be exposed to heat and drought (Fedco).
 - A trellis, pergola, wigwam or tree can support the climbing stems (RHS).
@@ -53,8 +57,11 @@
   early summer (RHS, Fedco). No dates found that are precise enough for the
   planner's yearly harvest window.
 - On established crowns, pick some early shoots and leave others to climb. These shoots carry the later leaf harvest. [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/)
-- Years to first harvest: open; RHS gives 2-5 years to maturity, while Fedco
-  says the plant grows 2-3 m in 2-3 months once it is established.
+- [Urbane Waldgärten – Hablitzia](https://www.urbane-waldgaerten.de/hablitzia-tamnoides/) gives March–June for leaves in Germany.
+  [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/) also describes summer picking on mature vines in Britain.
+- [Taraxa – Caucasian spinach](https://www.taraxa.ch/data/files/mehrj--hriges-gem--se/kaukasischer_rankspinat_details.pdf#page=1) advises waiting 2–3 years and checking for numerous
+  shoots before harvesting. The date at which the plant reaches full
+  size and the time to regrow from a mature crown describe other stages.
 - Usual harvest unit: kg (shoots and leaves).
 - Use: raw or cooked like spinach.
 
@@ -69,12 +76,15 @@
   created.
 
 ## Sources
+- [Taraxa – Caucasian spinach](https://www.taraxa.ch/data/files/mehrj--hriges-gem--se/kaukasischer_rankspinat_details.pdf#page=1)
+- [Urbane Waldgärten – Hablitzia](https://www.urbane-waldgaerten.de/hablitzia-tamnoides/)
 - [Association Kokopelli – Caucasian spinach](https://kokopelli-semences.fr/en/p/hablitzia-tamnoides)
 - [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/)
 - [RHS - Hablitzia tamnoides](https://www.rhs.org.uk/plants/114111/hablitzia-tamnoides/details)
 - [Fedco Seeds - Caucasian Mountain Spinach](https://fedcoseeds.com/seeds/caucasian-mountain-spinach-eco-perennial-greens-2590)
 
 ## Research Status
+- Verified a regional leaf season and a 2–3 year establishment recommendation. Exact annual dates and a single delay remain open. (2026-12-12)
 - Row and final in-row spacing checked on 2026-12-12.
 - Sowing depth, dormancy treatments and crown harvest checked (2026-12-12).
 - Researched on: 2026-12-09

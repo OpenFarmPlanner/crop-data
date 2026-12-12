@@ -25,6 +25,12 @@
 - Site: full sun, deep moisture-retentive soil. Winter types with protection
   can stand into February.
 
+### Crop timing
+
+For red heading chicory (Cicorino) the Swiss transplant table gives 6–8 nursery weeks in spring and 4–5 in summer. Use the latter range for summer starts of autumn radicchio. [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+
+In German garden guidance, direct sow in early May to early July or start plugs from late April to early July. The guide gives outdoor planting from mid/late May to late July. The planting table additionally covers protected March crops. Summer transplants take about 65 field days to the first heads. Harvest each planting in two or three passes over 2–3 weeks, consistent with the 21-day general value. [Hortipendium, radicchio in the garden](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+
 ## Germination
 - Optimal germination temperature: 22-28 °C; minimum: 12 °C
 - Germination time: not given by the source.
@@ -120,6 +126,8 @@
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 - [Hortipendium](https://www.hortipendium.de/Radicchio_im_Hausgarten)
 - [InOrto’s catalogna growing guide](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
 - [Pacific Northwest Plant Disease Management Handbook – Sclerotinia cottony rot of radicchio](https://pnwhandbooks.org/plantdisease/host-disease/radicchio-cichorium-intybus-sclerotinia-cottony-rot)
@@ -134,6 +142,8 @@
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Seasonal nursery and field durations and the two- to three-week cutting interval were verified.
 - Checked the garden pairings and the reverse recommendation in the catalogna guide. (2026-12-12)
 - 2026-12-12: Verified crop-specific infection conditions for Sclerotinia cottony rot.
 - Researched on: 2026-09-04

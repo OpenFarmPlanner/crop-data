@@ -12,10 +12,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 70 days from transplanting, reused from the general crop. No
-  variety-specific culture duration was found.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration is provisionally 70 days after transplanting for an outdoor
+  crop.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -44,6 +42,8 @@
 - Use: fresh.
 
 ## Comparison With General Crop Data
+- Use the general 70 days from planting to first pick as a provisional field
+  value. For seed-grown plants reuse the general 49 days in the nursery.
 - Fruit size: 40-50 g, between cherry and salad tomatoes. ReinSaat lists it
   under both cocktail and salad tomatoes and its text calls it a salad tomato,
   so it is filed here.
@@ -52,24 +52,48 @@
   lot of this variety; the general crop note gives 3.25 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The [ReinSaat – 2026
+  catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+  describes To 12 as a mid-season indeterminate with 45 g fruits. [Thresh Seed –
+  Marglobe](https://www.threshseed.com/products/marglobe-tomato) describes compact
+  vines, gives 80 days from transplanting in the summary and about 75 in the text.
+  The American [Cornell vegetable variety
+  entry](https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=3854) also
+  describes much larger fruit. These entries are poor matches for the Austrian
+  selection.
+- For one indeterminate field crop [University of Minnesota Extension – Field
+  planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives four picks weekly over 8–10 weeks. The midpoint is 9 × 7 = 63 days. Reuse
+  this as a crop estimate. Frost or blight can shorten it, and extended greenhouse
+  cropping needs separate evidence.
+
 ## Sources
+- [ReinSaat – 2026 catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Thresh Seed – Marglobe](https://www.threshseed.com/products/marglobe-tomato)
+- [Cornell vegetable variety entry](https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=3854)
 - [ReinSaat - Marglobe](https://www.reinsaat.at/shop/DE/tomaten_paradeiser/marglobe/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Reused the indeterminate field picking period. The first pick still
+  needs a measured cultivar-specific interval.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`salad-tomato.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- Open source conflicts: Growth habit and fruit size differ across Marglobe
+  sources. Do not assign the US day counts to the small-fruited line.
 - Open mapping questions: ReinSaat lists Marglobe in two groups (cocktail and
   salad tomatoes).
 - Public-readiness: needs review; most planning values are reused from the

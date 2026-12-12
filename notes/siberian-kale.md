@@ -19,6 +19,7 @@
   before the rosettes bolt to flower.
 
 ## Sowing & Planting
+- For Russian Frills and Winter Red in Austria, sow directly in early August to mid-September for outdoor cuts from mid-October to mid-December. For protected winter cropping, sow in mid- to late September and transplant in late September to mid-October for January–March cuts. The usual 55-day developed-leaf reference comes from spring direct sowing. [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4).
 
 ### Transplants
 - Description: pre-cultivate for a set stand, especially for spring plantings
@@ -81,15 +82,13 @@
 - [University of Vermont Extension](https://www.uvm.edu/vtvegandberry/factsheets/fleabeetle.html) explicitly lists red Russian kale as a flea-beetle host. That host record alone provides no specific beneficial or harmful neighbour to enter for Siberian kale.
 
 ## Harvest & Use
+- Minnesota commercial guidance allows weekly picking for up to 12 weeks for a continuously picked kale planting. It does not identify a species or distinguish overwintered *B. napus* from common kale. Keep the Siberian-kale cutting duration open pending a species-specific result. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Harvest young leaves and tender stems at several development stages: baby leaf
   for salads, larger leaves as a cooked vegetable.
 - Suited to repeated cut-and-come-again harvest over a long window.
 
 ## Planning Value Derivations
 
-- Harvest duration review (2026-12-03): One planting is cut repeatedly through
-  winter (field storage); the value was taken from a category range but
-  matches this logic; kept.
 - Crop identity: use `Schnittkohl` / `Siberian kale` (`Brassica napus var.
   pabularia`), not `Grünkohl/Schnittkohl`. The supplier category combines
   `Brassica oleracea` curly-kale varieties (for example `Rosco`,
@@ -124,6 +123,8 @@
   lighter at about 2.86 g.
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Kale companion-plant field study](https://academicjournals.org/journal/AJAR/article-full-text/637C69059568)
 - [University of Vermont Extension](https://www.uvm.edu/vtvegandberry/factsheets/fleabeetle.html)
 - [Seed Ambassadors Project – Russian and Siberian kale](https://www.seedambassadors.org/all-about-russian-siberian-kale-napus-kale/)
@@ -137,6 +138,8 @@
 - [Open Organic Farm - Grünkohl](https://openorganic.farm/plants/30)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. A general kale picking reference lacks a
+  species-specific duration for this crop.
 - Distinguished evidence for Siberian kale as a flea beetle host from trials on other kale species. (2026-12-12)
 - 2026-12-12: Verified the germination temperature, moderate water demand and suitable light exposure directly for leaf-harvested Brassica napus.
 - Researched on: 2026-09-04
@@ -151,8 +154,7 @@
     set. Needs the OpenFarmPlanner publish/crop-species step in the UI.
   - Yield (1.5 kg/m²) is species-transferred from curly kale and should be
     replaced when a Siberian-kale-specific source is found.
-- Harvest duration reviewed on 2026-12-03 (kept; see
-  `docs/harvest-duration-audit.md`).
+
 - The crop-specific host record does not establish a neighbouring crop effect for Siberian kale.
 - Germination time remains open. The ProSpecieRara table has no row for this crop.
 - Crop rotation section added on 2026-12-03.

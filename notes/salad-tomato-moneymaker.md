@@ -11,10 +11,7 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 70 days from transplanting, reused from the general crop. No
-  variety-specific culture duration was found.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Named variety references put first harvest at 70–75 days after transplanting.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -43,29 +40,54 @@
 - Use: fresh.
 
 ## Comparison With General Crop Data
+- Keep 70 days for first harvest, matching the general estimate and the earlier
+  named reference. Allow another five days under the second schedule. For
+  seed-grown plants reuse the general 49 days in the nursery.
 - Piece weight: about 80 g.
 - Thousand kernel weight: 2.46 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 3.25 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- [Heritage Harvest Seed –
+  Moneymaker](https://heritageharvestseed.com/products/moneymaker-tomato-seeds-1913)
+  gives 70 days and [True Leaf Market –
+  Moneymaker](https://trueleafmarket.com/products/tomato-seeds-moneymaker?variant=32095514198131)
+  gives 75, both after transplanting. The [ReinSaat – 2026
+  catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+  rates To 24 medium-early.
+- For one indeterminate field crop [University of Minnesota Extension – Field
+  planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives four picks weekly over 8–10 weeks. The midpoint is 9 × 7 = 63 days. Reuse
+  this as a crop estimate. Frost or blight can shorten it, and extended greenhouse
+  cropping needs separate evidence.
+
 ## Sources
+- [ReinSaat – 2026 catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Heritage Harvest Seed – Moneymaker](https://heritageharvestseed.com/products/moneymaker-tomato-seeds-1913)
+- [True Leaf Market – Moneymaker](https://trueleafmarket.com/products/tomato-seeds-moneymaker?variant=32095514198131)
 - [ReinSaat - Moneymaker](https://www.reinsaat.at/shop/DE/tomaten_paradeiser/moneymaker/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Reused the indeterminate field picking period. Confirmed a
+  transplant-based range for Moneymaker.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`salad-tomato.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- Open source conflicts: Two seed sources differ by five days from the same
+  starting point. Allow for site and seed-line differences.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

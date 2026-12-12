@@ -38,6 +38,10 @@
 - Spacing: 30 cm between rows and 35 cm within the row (Hortipendium home
   garden page). The commercial density is about 7 plants/m².
 
+### Crop timing
+
+In Rhineland-Palatinate garden guidance, plant outside from early April to early July and cut heads from mid-May to early September. The German butterhead planning table separately gives about 50 days for *iceberg* in summer. The numeric harvest-duration column in that table covers butterhead. It does not supply a field-holding duration for iceberg. [Hortipendium, iceberg lettuce in the garden](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten) [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
+
 ## Germination
 - Optimal germination temperature: 15-18 °C (Hortipendium seed table for
   iceberg lettuce).
@@ -136,6 +140,8 @@
 - Field/form constraint: whole days.
 
 ## Sources
+
+- [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
 - [Resende et al.](https://www.actahort.org/books/607/607_14.htm)
 - [Embrapa cultivar guide](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/780841/1/alface-organico-CT56-2007.pdf#page=6)
 - [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
@@ -151,6 +157,8 @@
 - [Intercropping trial – Beetroot](https://www.scielo.br/j/hb/a/qYcj4vBcPQZ5H7PzSypLKvt/?lang=en)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. A full-head summer field estimate and planting and harvesting months were checked; per-planting field holding stays open.
 - Verified the radish intercropping experiment and the identity of its crisphead cultivar. (2026-12-12)
 - 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09

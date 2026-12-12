@@ -18,10 +18,7 @@
   durations in `notes/leaf-lettuce.md` (Hortipendium: about 60 days in spring,
   36 in summer and 58 in autumn for about 400 g heads). No variety-specific
   culture duration was found.
-- Harvest duration: open; no source gives the harvest period of one planting
-  (decision of 2026-12-08). ReinSaat states good field holding
-  (`Feldhaltbarkeit`), which supports a longer-than-average harvest period of
-  one planting but gives no number.
+- A planned two-cut leaf crop has 21–28 days between cuts. For a single mature rosette or a longer run of individual leaves the holding time is open.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -30,6 +27,12 @@
   read it as guidance for Central European lowland conditions.
   - Sowing or planting outdoors: late March to early June; late July to early
     August.
+
+### Crop timing
+
+If this lettuce is grown for exactly two cuts, the general 21–28 days from the first cut to the regrowth cut can be used. The source does not measure standing time for a mature whole rosette or the duration of picking individual outer leaves. [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+
+For a whole oak-leaf rosette, keep the documented 50-day regional field estimate. A North Carolina leaf crop reaches commercial size sooner, in 30–45 days after transplanting or 50–60 from direct seed. Separate that target from repeated picking of young leaves. No Bijella-specific length of the picking period was located. [North Carolina State Extension, lettuce production](https://content.ces.ncsu.edu/lettuce)
 
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late May to early July;
@@ -55,10 +58,15 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+- [North Carolina State Extension, lettuce production](https://content.ces.ncsu.edu/lettuce)
 - [ReinSaat - Bijella](https://www.reinsaat.at/shop/DE/salate/bijella/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Whole-rosette and repeated-cut schedules differ. The two-cut interval is a crop-level benchmark.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`leaf-lettuce.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

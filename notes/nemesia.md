@@ -7,10 +7,19 @@
   over many summer weeks from June to September; very good for window boxes.
 - Pre-cultivation from February, direct sowing from late April.
 - Life cycle: annual.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- The interval from planting out to first bloom remains open. Bedding
+  plants have no harvest period here.
 
 ## Sowing & Planting
+- For nemesia, [University of Minnesota Extension – indoor starts](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors)
+  gives a mid-February start and 12–13 weeks indoors. ReinSaat also
+  allows a February start in the text, earlier than the March–April
+  chart. For tender plants, the [RHS – growing nemesia](https://www.rhs.org.uk/plants/nemesia/how-to-grow-nemesia)
+  recommends waiting until early summer in the UK to avoid frost.
+- For commercial pots of ‘Sundrops Mixture’ (*N. strumosa*), [PanAmerican Seed – Nemesia Sundrops Mixture](https://www.panamseed.com/utility/CultureSheetPDF.aspx?pagename=culture.aspx&txtphid=043900001026298&type=Ann#page=1)
+  gives 4 weeks to produce a plug and 8 more weeks after potting up.
+  The plug is an intermediate stage. Neither interval measures outdoor
+  growth of the unnamed Austrian mix.
 - Cultivation calendar from [ReinSaat -
   Elfenspiegel](https://www.reinsaat.at/shop/DE/blumen_1/elfenspiegel/) in
   half-month steps (Central European lowland conditions; the supplier is in
@@ -41,6 +50,8 @@
   particular crop benefits or harms that neighbour. [NC State Extension – pouch nemesia](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/).
 
 ## Harvest & Use
+- Hot weather can interrupt flowering. A second sowing can provide
+  autumn flowers after the first display fades. [RHS – growing nemesia](https://www.rhs.org.uk/plants/nemesia/how-to-grow-nemesia).
 - Pinching the growing tips encourages branching. Remove faded flowers to
   encourage further bloom. [NC State Extension – Nemesia strumosa](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/).
 - Flowering period (calendar, regional): early June to late September in the
@@ -54,16 +65,20 @@
   question.
 
 ## Sources
+- [University of Minnesota Extension – indoor starts](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors)
+- [RHS – growing nemesia](https://www.rhs.org.uk/plants/nemesia/how-to-grow-nemesia)
+- [PanAmerican Seed – Nemesia Sundrops Mixture](https://www.panamseed.com/utility/CultureSheetPDF.aspx?pagename=culture.aspx&txtphid=043900001026298&type=Ann#page=1)
 - [ReinSaat - Elfenspiegel](https://www.reinsaat.at/shop/DE/blumen_1/elfenspiegel/)
 - [NC State Extension – Nemesia strumosa](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/)
 - [Bruno Nebelung – Nemesia strumosa mix](https://www.nebelung.de/Elfenspiegel-Nemesia-Mischung/01014600-000-00)
 
 ## Research Status
+- Distinguished the indoor bedding schedule from commercial plug production. (2026-12-12)
 - Researched on: 2026-12-12
 - Site moisture, light and the response to pinching are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Sowing depth, germination temperature and time, pests and diseases,
   nutrient demand and rotation break remain open.
-- Open source conflicts: none found.
+- The earliest indoor start differs between the supplier text and chart.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

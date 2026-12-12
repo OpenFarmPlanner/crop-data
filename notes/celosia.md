@@ -8,10 +8,17 @@
   flower in floristry.
 - Grown as an annual for cut flowers. Wheat celosia can also persist as a
   short-lived tender perennial in frost-free conditions. [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- For ‘Flamingo Pink’, the available calendar covers flowering. The
+  production schedules below give different nursery lead times.
 
 ## Sowing & Planting
+- For ‘Flamingo Pink’ in Germany, [Gaißmayer – Flamingo Pink](https://xn--pflanzenversand-gaimayer-o7b.de/web/shop/gestaltung/verwendungsschwerpunkte/schnittstauden-slowflower/einjaehrige/1080/saatgut-bio-celosia-argentea-spicata-flamingo-pink/12446/) suggests
+  a February windowsill start or direct sowing from late April.
+  [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/) starts indoors 6–8 weeks before the local last
+  frost and waits until frost risk passes for direct sowing.
+- For greenhouse-raised cut flowers, [University of Maryland Extension – cut-flower celosia](https://extension.umd.edu/resource/production-celosia-cut-flower) sets out young
+  plants at two to four leaves, about four weeks from sowing, once
+  nights are consistently warm. Avoid holding root-bound plugs.
 - Sow about 3 mm deep (⅛ inch) and handle transplants gently to protect
   the roots. [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
 - For ‘Flamingo Pink’ in a flower bed, use 25 cm between plants. On a square
@@ -39,6 +46,10 @@
   flowers and did not measure the performance of a neighbouring crop. [Nobes et al. – insect visitors of high-tunnel cut flowers](https://pmc.ncbi.nlm.nih.gov/articles/PMC9175293/).
 
 ## Harvest & Use
+- [Gaißmayer – Flamingo Pink](https://xn--pflanzenversand-gaimayer-o7b.de/web/shop/gestaltung/verwendungsschwerpunkte/schnittstauden-slowflower/einjaehrige/1080/saatgut-bio-celosia-argentea-spicata-flamingo-pink/12446/) gives July–October flowering in Germany.
+  Another wheat celosia, ‘Flamingo Feather’, takes 90–95 days from seed
+  to harvest ([Johnny’s Selected Seeds – Flamingo Feather](https://www.johnnyseeds.com/flowers/celosia/flamingo-feather-celosia-seed-4407.54.html)). This comparison gives no cultivar-specific
+  day count for ‘Flamingo Pink’.
 - Use: cut flower, bedding.
 
 ## Identity And Mapping Note
@@ -54,6 +65,8 @@
   product page gives no cultivation calendar.
 
 ## Sources
+- [Gaißmayer – Flamingo Pink](https://xn--pflanzenversand-gaimayer-o7b.de/web/shop/gestaltung/verwendungsschwerpunkte/schnittstauden-slowflower/einjaehrige/1080/saatgut-bio-celosia-argentea-spicata-flamingo-pink/12446/)
+- [Johnny’s Selected Seeds – Flamingo Feather](https://www.johnnyseeds.com/flowers/celosia/flamingo-feather-celosia-seed-4407.54.html)
 - [ReinSaat - Flamingo Pink](https://www.reinsaat.at/shop/DE/blumen_1/flamingo_pink/)
 - [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/)
 - [Promesse de Fleurs – Flamingo Pink wheat celosia](https://de.promessedefleurs.ch/balkonblumen/blumensamen/blumensamen-nach-sorten/celosiasamen-silber-brandschopf/celosia-argentea-var-spicata-flamingo-pink-silber-brandschopf.html)
@@ -61,11 +74,12 @@
 - [Nobes et al. – insect visitors of high-tunnel cut flowers](https://pmc.ncbi.nlm.nih.gov/articles/PMC9175293/)
 
 ## Research Status
+- Verified two nursery schedules and the regional bloom season for ‘Flamingo Pink’. Its first cut and period of stem production remain open. (2026-12-12)
 - Researched on: 2026-12-12
 - The wheat-spiked taxon and its seed propagation are documented separately from plumed cockscomb.
 - General crop note exists: not applicable (this is the general crop note)
 - Optimum germination temperature, nutrient demand and rotation
   break remain open.
-- Open source conflicts: none found.
+- Field start depends on local warmth and the nursery system described above.
 - Open mapping questions: variety `Flamingo Pink` recorded in the general note.
 - Public-readiness: needs review; thin ornamental note.

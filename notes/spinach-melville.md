@@ -5,10 +5,7 @@
 - Thick, round leaves with notably uniform plant development; relatively
   late bolting for its maturity class; good post-harvest shelf life; bred
   for resistance to powdery mildew (pathotypes Pfs 1-15+17).
-- Growth duration: 50 days from direct sowing and harvest duration open;
-  both are intentionally reused from the general crop because no variety-specific
-  day count was found (see `Comparison With General Crop Data`). No
-  propagation duration; direct sown.
+- Spring leaf production uses the general 50-day growth estimate. For an overwintered processing stand, the Dresden-Pillnitz trial documents 219 days from sowing to processing maturity and five more days of field holding.
 
 ## Sowing & Planting
 
@@ -31,6 +28,10 @@
   spring sowing window than a bolt-prone variety, but this is not converted
   into a separate sowing-window value here.
 
+### Crop timing
+
+In the Dresden-Pillnitz winter trial, direct sowing in mid-September 2019 produced a processing crop in late April 2020, 219 days later. The table gives five days of field holding beyond the first marketable cut, until flower initials became visible. Use five days for this overwintered industrial crop. A spring planting for repeated fresh-leaf cuts follows a different schedule. [Saxon State Office for Agriculture, Dresden-Pillnitz winter spinach trial, table 1](https://www.gartenbau.sachsen.de/download/Spinat_Winter_2020.pdf)
+
 ## Harvest & Use
 - Cut whole young plants or pick outer leaves, as for the general crop.
   Good post-harvest shelf life is reported for this variety, relevant for
@@ -47,60 +48,45 @@
 ## Comparison With General Crop Data
 - Crop identity matches the general `Spinat`/spinach note: both are
   `Spinacia oleracea`.
-- Growth duration (50 days) is intentionally reused from the general crop's
-  inferred leaf-harvest planning value; no reliable `Melville F1`-specific
-  day count was found, and the variety's "early to mid-early maturing"
-  classification does not contradict the general value, so no reliable
-  variety-specific value exists to override it.
-- Harvest duration is left open, as for the general crop, for
-  the same reason: no variety-specific figure was found, and nothing
-  contradicts the general planning value.
+- The general 50-day value is a spring fresh-leaf estimate. The variety trial measured the separate overwintering cycle.
+- One winter processing stand held for five days after reaching the cutting criterion, a measured cultivar-specific result.
 - Sowing depth (2-3 cm) and spacing (20-25 cm rows) are intentionally reused
   from the general crop; the variety source gives no spacing or depth
   figures at all.
 - Thousand kernel weight (12 g) is intentionally reused from the general
   crop; no variety-specific seed-weight figure was found for `Melville F1`.
 - Yield (2.5 kg/m², the general crop's stored value) is intentionally
-  reused; no variety-specific yield figure was found. The general value was
+  reused; the winter processing trial measured 2.19 kg/m² for this variety, a different crop from fresh spring leaves. The general value was
   further corroborated on 2026-09-22 against independent trial data (see
   `spinach.md`), strengthening confidence in the reused figure without
   making it `Melville F1`-specific.
 - Nutrient demand (medium/moderate) is intentionally reused from the general
   crop, which is confirmed by the BUND Region Hannover Mittelzehrer
   classification; no variety-specific source found.
-- No value in this note deviates from the general crop; every planning
-  value is a documented reuse rather than a variety-specific source claim.
+- The overwintered field-holding result is cultivar-specific; the spring growth value is reused.
 
 ## Planning Value Derivations
-- Growth duration: 50 days, reused from the general crop (`spinach.md`); no
-  reliable `Melville F1`-specific value found, and no variety-specific
-  source contradicts it.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- For spring use the general 50-day estimate. For the Dresden autumn sowing, elapsed time to processing harvest was 219 days.
+- Harvest duration: 5 days after processing maturity in the overwintered crop, directly measured in table 1 of the Saxon trial.
 - Thousand kernel weight: 12 g, reused from the general crop for the same
   reason.
 - Yield: 2.5 kg/m², reused from the general crop for the same reason.
 
 ## Sources
+
+- [Saxon State Office for Agriculture, Dresden-Pillnitz winter spinach trial, table 1](https://www.gartenbau.sachsen.de/download/Spinat_Winter_2020.pdf)
 - [Hartmann + Brockhaus - Spinat Melville F1 (SV 5044 VC)](https://www.hartmann-brockhaus.de/detail/Spinat-Melville-F1)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The Saxon winter trial measured five days of field holding. Timing for fresh spring leaves remains a general estimate.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
-- Calendar research note: a further search for variety-specific days to
-  harvest (breeder and seed-shop pages, including the
-  [Bayer Vegetables Melville page](https://www.vegetables.bayer.com/es/es-es/productos/espinaca/details.html/spinach_melville_spain_seminis_all_open_field_fresh_market_all.html))
-  found no day count, so the reuse stands. Early to mid-early maturity
-  suggests it may be slightly faster than the general 50 days, but this is
-  not quantifiable.
+- Spring duration for fresh leaves remains a general estimate. Direct evidence for the winter processing crop is recorded under Crop timing.
 - General crop note exists: yes (`spinach.md`)
-- Open source conflicts: none found; only one variety-specific source was
-  reviewed, and it did not contradict any general crop value.
+- Maturity class varies by source: the seed listing describes early to mid-early growth, while the winter processing trial groups Melville as medium-late.
 - Open mapping questions: none beyond those already open in the general crop
   note (overwintering duration, type-vs-measured seed weight).
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
-- Public-readiness: needs review; based on a single variety-specific source
-  with all planning values reused from the general crop rather than
-  independently confirmed.
+- Earlier unsourced harvest estimates were withdrawn on 2026-12-08; the evidence for specific market stages is recorded in Crop timing.
+- Public-readiness: spring values remain general estimates; the overwintered processing trial is directly sourced.

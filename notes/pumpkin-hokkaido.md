@@ -10,17 +10,18 @@
   professional growers, market gardeners, and home gardeners. Seeds are
   sensitive to excess moisture and cold
   ([ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)).
-- Growth duration: 100 days from planting out to first harvest; harvest
-  window 28 days; propagation duration 21 days (see `Planning Value
-  Derivations`).
+- For Hokkaido Orange allow 21 days in pots and about 100 days from planting out
+  to ripe fruit. Both are Hokkaido-type estimates.
 
 ## Sowing & Planting
 
 ### Transplants
 - Description: pre-cultivate in pots from late April, keeping warm; transplant
   after the last frosts once soil has warmed.
-- Sowing: late April through May for pot pre-cultivation
-  ([ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)).
+- Sow in pots from late April to mid-May in the Austrian schedule of [ReinSaat –
+  German Hokkaido Orange
+  sheet](https://www.reinsaat.at/shop/DE/kuerbis/hokkaido_orange/). The English
+  sheet linked below extends sowing through May.
 - Outdoor planting: from mid-May, once soil temperature reaches at least
   10-12 °C and frost risk has passed
   ([ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)).
@@ -53,6 +54,7 @@
   ([ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)).
 
 ## Comparison With General Crop Data
+- Use the general 14 days for gathering mature winter squash.
 
 - ReinSaat’s German crop sheet supports a general pumpkin layout of 150 × 100 cm
   for Hokkaido Orange. Its English sheet gives the wider alternative of 200 ×
@@ -67,8 +69,6 @@
   earlier-maturing type.
 - Propagation duration deviates: 21 days versus 28 days, based on
   [Plantura](https://www.plantura.garden/gemuese/kuerbis/hokkaido-kuerbis) (seedlings planted out about 3 weeks after sowing).
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: no reliable kg/m² figure specific to `Hokkaido` was found. Fruit
   weight is 2-3 kg per source ([ReinSaat](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)),
   and generic garden sources mention 0.5-1.5 kg fruits with 4 or more fruits
@@ -85,6 +85,11 @@
   cross-check depends on unreliable sources for fruit count and size.
 
 ## Planning Value Derivations
+- For one field planting [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows one or two harvests weekly for two weeks (14 days). This is a general
+  field schedule, with no cultivar-specific measurement. Exclude curing and
+  storage.
 
 - Propagation duration: 21 days, from [Plantura](https://www.plantura.garden/gemuese/kuerbis/hokkaido-kuerbis) (planting out about
   3 weeks after sowing). Used as given.
@@ -96,13 +101,12 @@
   the sowing-based range, rounded to 100 days, is used. Inferred, not a
   direct source value. Uncertainty: about +/- 15 days with summer warmth; a
   cool year delays ripeness.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 - Yield: 7 kg/m², reused unchanged from the general crop's 2026-09-22 planning
   value (see `pumpkin.md`); see `Comparison With General Crop Data` for the
   lower informal per-plant cross-check that is documented but not used.
 
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [ReinSaat – Uchiki Kuri](https://www.reinsaat.at/shop/DE/kuerbis/uchiki_kuri/)
 - [ReinSaat – Hokkaido Orange, German crop sheet](https://www.reinsaat.at/shop/DE/kuerbis/hokkaido_orange/)
 - [ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)
@@ -113,6 +117,8 @@
 - [oekolandbau.nrw.de - Unterschiedliche Pflanzweiten bei Hokkaido-Kürbis](https://www.oekolandbau.nrw.de/projekt/unterschiedliche-pflanzweiten-bei-hokkaido-kuerbis)
 
 ## Research Status
+- 2026-12-12 — Reused the winter squash harvest period for ripe fruit. Kept
+  Hokkaido Orange separate from Uchiki Kuri when checking maturity.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
@@ -123,8 +129,6 @@
   yield cross-check for the wider layout falls below the general yield value.
 - Open mapping questions: species difference from `Butternut` (`C. maxima` vs.
   `C. moschata`) despite shared shop category - see general `Kürbis` note.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield is an intentional reuse of the general
   crop with a documented lower cross-check. The two supplier layouts are
   documented above. Calendar values are planning values.

@@ -11,11 +11,12 @@
 - Dark green, slender fruits about 25-30 cm long with a small core and firm,
   crisp flesh
   ([ReinSaat - Tanja](https://www.reinsaat.at/shop/EN/gurken/salatgurken/tanja/)).
-- Growth duration: 50 days from planting out, harvest duration 56 days,
+- Growth duration: 40 days from planting out, harvest duration 56 days,
   propagation duration 21 days; all intentionally reused from the general
   `Schlangengurke` crop (see `Comparison With General Crop Data`).
 
 ## Sowing & Planting
+- The Swiss supplier shows nursery sowing from mid-March through May, greenhouse planting in late April to mid-May, and outdoor planting from May to mid-June. Harvest spans mid-May to September across these routes. Early greenhouse fruit and later outdoor fruit come from different plantings. [Sativa – Tanja calendar](https://www.sativa.bio/de/tanja-gurke-gu24).
 
 ### Transplants
 - Description: pre-cultivate in a cold greenhouse or cold frame; germination
@@ -57,7 +58,7 @@
   crop's open range.
 - Sowing depth (about 2 cm) matches the general crop's 2-3 cm guidance; no
   meaningful deviation.
-- Growth duration (50 days), harvest duration (56 days) and propagation
+- Growth duration (40 days), harvest duration (56 days) and propagation
   duration (21 days) are intentionally reused from the general crop; no
   `Tanja`-specific day count was found and nothing variety-specific
   contradicts them. The [ReinSaat](https://www.reinsaat.at/shop/EN/gurken/salatgurken/tanja/) timeline (transplant sowing mid-April,
@@ -72,20 +73,16 @@
 
 ## Planning Value Derivations
 
-- Growth duration, harvest duration, propagation duration: 50 days, 60 days and
-  21 days, reused from the general crop and defined identically (growth
-  duration from planting out to first harvest). Source basis for the
-  propagation figure: the sowing and planting dates in
-  [ReinSaat](https://www.reinsaat.at/shop/EN/gurken/salatgurken/tanja/). No variety-specific harvest data exist; the source only
-  calls the variety high-yielding. For direct sowing (end of April to early
-  May) allow roughly 10-14 days more from sowing. Uncertainty: about +/- 10
-  days.
+- For a covered mid-May field planting, use the general 40 days from transplanting and at least 56 days of picking for a healthy stand. The 21-day nursery reference is consistent with the April–May sowing and planting sequence. The Swiss greenhouse and field calendar does not establish a day count for direct-sown Tanja. [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten). [Sativa – Tanja calendar](https://www.sativa.bio/de/tanja-gurke-gu24).
 
 ## Sources
+- [Sativa – Tanja calendar](https://www.sativa.bio/de/tanja-gurke-gu24)
+- [Hortipendium – outdoor cucumber schedule](https://www.hortipendium.de/Gurken_im_Hausgarten)
 - [ReinSaat - Tanja](https://www.reinsaat.at/shop/EN/gurken/salatgurken/tanja/)
 - [Grünteam Versand - Reinsaat Freilandgurke Tanja](https://www.gruenteam-versand.de/reinsaat-freilandgurke-tanja)
 
 ## Research Status
+- Calendar checked 2026-12-12. Protected and outdoor routes differ. The one-set picking duration is documented for the outdoor reference crop.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22

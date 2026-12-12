@@ -13,8 +13,6 @@
   hybrids.
 - Growth duration: 130 days from sowing, reused from the general crop. ReinSaat
   calls the variety late-maturing but gives no figure.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -30,6 +28,10 @@
   x 5-10 cm; sowing depth 3-4 cm; thousand kernel mass 14-20 g; seed
   requirement about 200 g per 100 m².
 
+### Crop timing
+
+For the late-April to early-July outdoor schedule, use the general German table for the storage-size endpoint: 120–130 days for May–July sowings. If grown for small fresh roots, one Michigan row is harvested over 4–6 weeks. No evidence establishes that duration for mature Karmazyn roots destined for storage. [Hortipendium, beetroot sowing and harvest table](https://hortipendium.de/Speisebete_im_Hausgarten) [Michigan State University Extension, growing beets](https://www.canr.msu.edu/uploads/resources/pdfs/beets2011.pdf)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early July to late
   October in the
@@ -39,6 +41,8 @@
 - Use: storage beets, cooked.
 
 ## Comparison With General Crop Data
+- For a storage harvest, the field holding period remains open. The general
+  fresh-root schedule applies only to earlier lifting.
 
 - Rows 30 cm apart with plants thinned to 10 cm fit ReinSaat’s range of 30–50 ×
   5–10 cm and leave room for mature roots. [ReinSaat – Karmazyn](https://www.reinsaat.at/shop/DE/rote_ruebe/karmazyn/)
@@ -54,11 +58,23 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The [Minnesota field
+  table](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows two to three weeks for lifting one direct-sown crop (14–21 days). Use the
+  lower end only for the fresh-market schedule.
+
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Michigan State University Extension, growing beets](https://www.canr.msu.edu/uploads/resources/pdfs/beets2011.pdf)
+- [Hortipendium, beetroot sowing and harvest table](https://hortipendium.de/Speisebete_im_Hausgarten)
 - [ReinSaat - Karmazyn](https://www.reinsaat.at/shop/DE/rote_ruebe/karmazyn/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. A full-size variety-specific harvest duration is still missing; German general planting dates support the storage-root example.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`beetroot.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

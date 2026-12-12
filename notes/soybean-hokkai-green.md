@@ -12,13 +12,18 @@
   calls it robust and uncomplicated, with particularly large seeds, to be sown
   into well-warmed soil about 2 cm deep.
 - Seed type: open (blank); none of the sources states it.
-- Growth duration: 80 days from sowing, reused from the general crop. No
-  variety-specific culture duration was found.
-- Harvest duration: 10 days per sowing, from the Bingenheimer product text
-  quoted by Violey: the harvest period is relatively short at about 10 days, so
-  staggered sowings are advised (see `Planning Value Derivations`).
+- For direct sowing, allow about 93 days to green pods as a provisional midpoint
+  of the 90–95 days listed by Sativa.
+- Harvest duration is about ten days from one sowing. [ReinSaat – 2026
+  catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+  (p. 15, Bo 73) attributes this to delayed starch formation.
 
 ## Sowing & Planting
+- The [Sativa – Hokkai Green
+  calendar](https://www.sativa.bio/de/hokkai-green-edamame-sojabohne-bo97) for
+  Central European gardens shows direct sowing from May to mid-June and harvesting
+  from mid-July through September. The retailer below allows earlier April sowings
+  but calls for warm soil. Stagger sowings to extend the fresh season.
 - Cultivation calendar from the Bingenheimer product text quoted by [Violey -
   Bingenheimer Saatgut Edamame Hokkai
   Green](https://www.violey.com/en/bingenheimer-saatgut-organic-seeds-of-edamame-hokkai-green_p_53231.html)
@@ -37,6 +42,8 @@
 - Harvest pods when well filled and still green. Use: cooked in the pod.
 
 ## Comparison With General Crop Data
+- The variety’s 90–95 days exceed the general edamame estimate of 80 days. The
+  calendar specifies direct field sowing, with no separate raising period.
 - Harvest duration: 10 days, a variety-specific source value; the general crop
   has no value.
 - Sowing depth: 2 cm and 3-4 cm in two variety sources versus 2-5 cm in the
@@ -54,6 +61,9 @@
   come from the general crop note only.
 
 ## Planning Value Derivations
+- Use (90 + 95) ÷ 2 = 92.5, rounded to 93 days. The source lists development time
+  alongside direct sowing and fresh use. Counting from sowing to green pods is an
+  interpretation, with no measured time from emergence given.
 - Harvest duration: 10 days, taken from the statement 'harvest period is
   relatively short at approx. 10 days' in the Bingenheimer product text as
   published by [Violey - Bingenheimer Saatgut Edamame Hokkai
@@ -62,19 +72,23 @@
   text could only be read on the retailer page.
 
 ## Sources
+- [ReinSaat – 2026 catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+- [Sativa – Hokkai Green calendar](https://www.sativa.bio/de/hokkai-green-edamame-sojabohne-bo97)
 - [Sativa - Hokkai Green](https://www.sativa.bio/en/hokkai-green-edamame-soy-bean-bo97)
 - [Violey - Bingenheimer Saatgut Edamame Hokkai Green](https://www.violey.com/en/bingenheimer-saatgut-organic-seeds-of-edamame-hokkai-green_p_53231.html)
 
 ## Research Status
+- 2026-12-12 — Rechecked both durations against the variety entry. The 10-day
+  harvest period has a direct seed supplier source.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`soybean.md`)
 - Verified from the variety source: description from Sativa; sowing and harvest
   calendar, sowing depth and harvest period from the Bingenheimer text on
   Violey.
-- Reused from the general crop: growth duration, yield and site values.
+- Reused from the general crop: yield and site values.
 - Open source conflicts: sowing depth 2 cm (Bingenheimer text) versus 3-4 cm
   (Sativa).
-- Open mapping questions: the harvest-duration source is a retailer copy of the
-  supplier text.
+- The start of the supplier’s development interval is implicit. The catalogue and
+  retailer agree on the harvest duration.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

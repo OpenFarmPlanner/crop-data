@@ -6,8 +6,8 @@
 - Mid-early, robust, upright-growing, high-yielding variety with long, round,
   completely string-free pods about 17-20 cm long; light brown seed. Tolerant
   to bean mosaic virus.
-- Growth duration: about 63 days from sowing to first pods (conflicting seed-catalog
-  figures of 42-56 and 70-75 days, see `Planning Value Derivations`).
+- Growth duration is about 56 days from direct sowing, within the variety range of
+  50–60 days.
 
 ## Sowing & Planting
 
@@ -40,11 +40,12 @@
   crop's "about 40 cm between rows" guidance; the 8-10 cm in-row figure is
   more specific than the general note's "every few cm" and is kept as the
   variety-specific value.
-- Growth duration deviates from the general crop: `Maxi` uses 63 days,
-  whereas the general note (`bush-bean.md`) now carries 56 days (corrected
-  from an earlier 49 days on 2026-09-21). The 7-day deviation follows the
-  supplier figures for this mid-early variety (see `Planning Value
-  Derivations`).
+- The general crop’s 56 days fall within the 50–60 days for Maxi listed by
+  [OrganicSeeds –
+  Maxi](https://www.organicseeds.eu/en/organic-vegetable-seeds/979-french-bean-maxi).
+  [Sativa – Maxi](https://www.sativa.bio/de/maxi-buschbohne-bo36) also describes
+  it as early. Its Central European chart shows direct sowing from May through
+  July and harvest from July into early October.
 - Harvest duration and yield are reused from the general crop note (11 days
   harvest duration, about 1.3 kg/m², re-confirmed against garden and trial
   sources on 2026-09-22). No `Maxi`-specific figures for these were found;
@@ -63,38 +64,31 @@
 
 ## Planning Value Derivations
 
-- Growth duration: 63 days, measured from direct sowing to first pods (no
-  propagation). Source conflict, documented explicitly:
-  [Sperli](https://www.sperli.de/buschbohnensamen-maxi-80091/) states about
-  70-75 days, while [ReinSaat](https://www.reinsaat.at/shop/EN/bohnen/buschbohnen/gruenhuelsige_buschbohnen/maxi/)
-  states about 6-8 weeks (42-56 days). General guidance sits in between:
-  [Gärtner Pötschke](https://www.poetschke.de/buschbohnen-anbauen-aussaat-pflege-und-ernte/)
-  gives about eight weeks (56 days), and a general guide summary gives 50-60
-  days under good conditions; the early bush bean `Saxa` is quoted at 60-66
-  days ([raimund Biogartenbedarf](https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/buschbohne-saxa/)),
-  and `Maxi` is described as mid-early, so it should not be faster than `Saxa`.
-  63 days is the gap midpoint between the ReinSaat upper bound (56) and the
-  Sperli lower bound (70); it is an inferred planning value, not a direct
-  source value. Uncertainty: about plus/minus 7 days depending on sowing date
-  and soil warmth.
+- Growth duration uses the eight-week general reference (8 × 7 = 56 days) for
+  direct sowing. The previous estimate of 63 days relied on an attributed 70–75
+  days for which the current Sperli listing supplies only a seasonal calendar.
+  ReinSaat’s six to eight weeks describe a group of bush beans.
 - Harvest duration: 11 days, reused from the general crop (LWG Veitshöchheim
   gives 8-14 days per sowing; see above);
   inferred, not a variety-specific source value.
 
 ## Sources
+- [OrganicSeeds – Maxi](https://www.organicseeds.eu/en/organic-vegetable-seeds/979-french-bean-maxi)
+- [Sativa – Maxi](https://www.sativa.bio/de/maxi-buschbohne-bo36)
 - [Sperli - Buschbohne Maxi](https://www.sperli.de/buschbohnensamen-maxi-80091/)
 - [Saatgut Dillmann - Buschbohne Maxi, grün (Bio)](https://saatgut-dillmann.de/produkt/buschbohne-maxi-gruen-bio-saatgut/)
 - [Lagerhaus - Buschbohnen Maxi, Gluckentyp, grün](https://lagerhaus.at/shop/p/BaseProduct_1015755/9438493)
 
 ## Research Status
+- 2026-12-12 — Rechecked the named variety and removed an unsupported midpoint
+  between different sources.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Calendar values re-verified on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: yes (`bush-bean.md`)
-- Open source conflicts: `Maxi` seed suppliers disagree (Sperli 70-75 days,
-  ReinSaat 42-56 days); 63 days chosen as an inferred compromise. The general crop
-  growth duration was corrected from 49 to 56 days on 2026-09-21.
+- The earlier attribution of 70–75 days to Sperli could not be reproduced. The
+  variety range and early maturity class support reusing the general 56 days.
 - Open mapping questions: whether the general crop's 160 g thousand-kernel
   weight applies to `Maxi` specifically is unresolved; no variety-specific
   seed-weight source was found to confirm or contradict it.

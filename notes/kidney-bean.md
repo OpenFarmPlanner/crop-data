@@ -94,6 +94,10 @@ Listed as poor in these sources:
 - Onion (`Zwiebel`): other.
 
 ## Harvest & Use
+- The Central European supplier calendars for [Black
+  Turtle](kidney-bean-black-turtle.md) and [Canadian
+  Wonder](kidney-bean-canadian-wonder.md) show September–October for dry beans.
+  Check maturity before autumn rain. The crop occupies its bed until lifting.
 - Dry beans are ready to thresh when the seeds rattle in the dry pods. If
   wet, cold weather interrupts field drying, lift the whole plants and hang
   them upside down under cover. Shell when both pods and seeds have dried.
@@ -102,11 +106,14 @@ Listed as poor in these sources:
   matures.
 
 ## Planning Value Derivations
+- A Canadian [dry-bean production
+  guide](https://www.gov.nl.ca/ffa/files/agrifoods-plants-pdf-beans-dry.pdf#page=1)
+  gives 100–120 days from sowing to maturity. The 100 days below sit at the early
+  end. In the [Canadian Wonder](kidney-bean-canadian-wonder.md) schedule the
+  longer cycle reflects an extra interval to emergence. A dry crop can finish
+  curing under cover after removal from the bed. [Fedco – Harvesting dry
+  beans](https://fedcoseeds.com/seeds/black-turtle-organic-shell-and-dry-bush-bean-385)
 
-- Harvest duration review (2026-12-03): Single harvest of dry beans: pods of
-  one planting are pulled once most pods are dry, ideally before autumn rain;
-  uneven ripening gives about two weeks, not two months. Inferred; the earlier
-  60 days was an unsourced stored value.
 - Growth duration: 100 days as an inferred planning value for dry-seed harvest
   from a spring sowing. General garden sources give roughly 8-10 weeks to green
   pods and about four months to a dry harvest
@@ -114,7 +121,8 @@ Listed as poor in these sources:
   [Plantura](https://www.plantura.garden/gemuese/bohnen/bohnen-ernten)).
   100 days is a whole-day value between the ~90-day fast dry types and the
   ~120-day slow ones; documented as inferred, not a direct source value.
-  The live variety record `Canadian Wonder` stores 110 days, a late type.
+  The later [Canadian Wonder](kidney-bean-canadian-wonder.md) takes about 110 days
+  from emergence, or roughly 120 days from sowing after allowing for germination.
 - Harvest duration: open. No source gives how long one planting can be
   harvested before quality drops; the calendar harvest season from seed
   catalogues is not converted into days (decision of 2026-12-08).
@@ -128,6 +136,8 @@ Listed as poor in these sources:
 - Propagation duration: left empty. Kidney beans are direct sown.
 
 ## Sources
+- [Fedco – Harvesting dry beans](https://fedcoseeds.com/seeds/black-turtle-organic-shell-and-dry-bush-bean-385)
+- [Newfoundland and Labrador – Beans (Dry)](https://www.gov.nl.ca/ffa/files/agrifoods-plants-pdf-beans-dry.pdf#page=1)
 - [Nurjanah et al. – Weed growth and sweet corn yield in organic intercrops](https://doi.org/10.1088/1755-1315/694/1/012019)
 - [Sullivan et al. – Integrated crop management of snow peas in Guatemala](https://www.ircwash.org/sites/default/files/210-00ST-16256.pdf#page=109)
 - [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
@@ -139,14 +149,14 @@ Listed as poor in these sources:
 - [inhortas - Buschbohnen Aussaat und Ernte in Tagen](https://inhortas.de/buschbohnen-aussaatdatum-und-ernte/)
 
 ## Research Status
+- 2026-12-12 — Verified a sowing-to-dry-maturity range. A field holding duration
+  after dry maturity remains open.
 - Verified maturity and handling of dry bean plants before threshing (2026-12-12).
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: garden sources give broad ranges (8 weeks green to
   4 months dry); no direct conflict.
 - Open mapping questions: a firmer dry-seed yield value still needs a source.
-- Harvest duration reviewed on 2026-12-03 (60 -> 14 days; see
-  `docs/harvest-duration-audit.md`).
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 from the Sativa bean sheets.
 - Crop rotation section added on 2026-12-03.

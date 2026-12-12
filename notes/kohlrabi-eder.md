@@ -35,6 +35,7 @@
 - Eaten raw or cooked.
 
 ## Comparison With General Crop Data
+- The breeder identifies spring crops grown in the open or under glass in western and northeastern Germany. The inferred 56 nursery days and 60 field days apply to the early schedule. A German commercial table independently lists 55–60 nursery days and 54–63 field days for January sowings under fleece, falling to 32 + 42 days for a late-April sowing. This seasonal difference limits transfer of the early estimates. [Rijk Zwaan – Eder F1](https://www.rijkzwaan.de/kohlrabi/EDER-F1-prdBO10031-ctgCrops.kohlrabi). [Hortipendium – commercial kohlrabi schedule](https://www.hortipendium.de/Kohlrabi_Erwerbsanbau).
 - Crop identity matches the general `Kohlrabi` note: both are
   `Brassica oleracea var. gongylodes`.
 - Earliness/greenhouse suitability is `Eder`'s distinguishing trait: the
@@ -82,6 +83,7 @@
 - Field/form constraint: whole days.
 
 ## Sources
+- [Hortipendium – commercial kohlrabi schedule](https://www.hortipendium.de/Kohlrabi_Erwerbsanbau)
 - [Rijk Zwaan - Kohlrabi EDER F1](https://www.rijkzwaan.de/kohlrabi/EDER-F1-prdBO10031-ctgCrops.kohlrabi)
 - [Beringmeier - Kohlrabi Eder F1 Bio](https://www.beringmeier.de/kohl-saatgut/oeko-kohl/kohlrabi-eder-rz-f1-oeko.html)
 - [Der kleine Garten - Treibgemüse im Frühbeet](https://www.derkleinegarten.de/nutzgarten-kleingarten/treibhaus/treibgemuese.html)
@@ -89,6 +91,8 @@
   depth reuse)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. The breeder identifies spring production.
+  Propagation and field days remain calendar estimates.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`kohlrabi.md`)
 - Open source conflicts: none found.

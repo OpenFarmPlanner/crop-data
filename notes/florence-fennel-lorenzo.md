@@ -35,6 +35,10 @@
   temperature 20-22 °C; sowing depth 1-2 cm; thousand kernel mass 3-5 g;
   harvest 90-120 days after sowing.
 
+### Crop timing
+
+For the spring succession the German crop table gives 70–80 field days for March to mid-April transplanting. Late July to early August plantings take about 60–62. Nursery time is likewise seasonal: 8–9 weeks in spring, 5–6 in summer in Swiss production. The general 14-day harvest duration is representative of the main season. The earliest and latest plantings allow 15–17 days. [Hortipendium, Florence fennel planting table](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten) [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late May to late June;
   late September to late October in the
@@ -59,10 +63,15 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
+- [Hortipendium, Florence fennel planting table](https://www.hortipendium.de/Knollenfenchel_im_Hausgarten)
 - [ReinSaat - Lorenzo](https://www.reinsaat.at/shop/DE/knollenfenchel/lorenzo/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Use seasonal crop nursery and field figures for the two named successions; no per-planting cultivar holding trial was found.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`florence-fennel.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

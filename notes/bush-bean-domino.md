@@ -19,9 +19,8 @@
 - Growth duration: 56 days from sowing, reused from the general crop. ReinSaat
   calls Domino late-maturing but gives no figure; its group notes give harvest
   6-8 weeks after sowing.
-- Harvest duration: 11 days per sowing, reused from the general crop (garden
-  sources, midpoint of 8-14 days); no variety-specific source gives the harvest
-  period of one sowing.
+- Harvest duration for the intended one-pass crop remains open. The actual harvest
+  is one operation.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -51,14 +50,20 @@
   pv. phaseolicola`), `BCMV` bean common mosaic virus.
 
 ## Comparison With General Crop Data
+- Schedule separate sowings at the 14-day interval specified for Domino. A single
+  pass through the evenly ripening crop is a different operation from repeated
+  hand picking. For example, [Hortipendium – Field schedules for bush and pole
+  beans](https://www.hortipendium.de/Bohnen_im_Hausgarten) allows seven picking
+  days for a generic June sowing in warm German districts. Neither this nor the
+  general 11 days measures how long ripe Domino pods can wait for the single pass.
 
 - For a crop of fresh pods, rows 50 cm apart with 8 cm between plants fit
   ReinSaat’s row-sown bush-bean range of 40–60 × 5–10 cm. The general row spacing
   can be reused. [ReinSaat – Domino](https://www.reinsaat.at/shop/DE/bohnen/buschbohnen/domino/)
 - Maturity: late, so the first harvest may come later than the general 56 days;
   not changed without a figure.
-- Harvest form: bred for a single harvest; the general 11-day harvest duration
-  is reused, a single pass may be shorter.
+- A blank variety duration can display the general 11 days. Check the planned end
+  against the one-pass harvest date.
 - Resistances are supplier claims (`resistant`).
 - Thousand kernel weight: 173.8 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives 160 g. Lot values vary
@@ -71,10 +76,13 @@
   come from the general crop note only.
 
 ## Sources
+- [Hortipendium – Field schedules for bush and pole beans](https://www.hortipendium.de/Bohnen_im_Hausgarten)
 - [ReinSaat - Domino](https://www.reinsaat.at/shop/DE/bohnen/buschbohnen/domino/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Separated the documented sowing interval from time to maturity and
+  from field holding in the single-pass system.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`bush-bean.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
@@ -82,6 +90,6 @@
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
-- Open mapping questions: none.
+- The suitable holding period before a single pass remains unknown.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

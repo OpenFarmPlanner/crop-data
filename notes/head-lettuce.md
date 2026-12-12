@@ -9,14 +9,8 @@
 - Growth duration: 50 days from transplanting to harvest as a general
   planning value; it varies strongly with season and head type (about 36-60
   days). See `Planning Value Derivations`.
-- Harvest duration: 14 days per planting. [Hortipendium - Kopfsalat im
-  Hausgarten](https://www.hortipendium.de/Kopfsalat_im_Hausgarten): the
-  planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
-  about 2 weeks for every planting date, and the text says the harvest of one
-  planting lasts one to two weeks. Commercial production cuts a field within
-  3-4 days ([Land schafft
-  Leben](https://www.landschafftleben.at/lebensmittel/salat/herstellung/ernte-und-verkauf));
-  the garden value is used.
+- Allow about 14 days to cut a garden planting. Commercial crews can clear a field
+  in a few days.
 - Propagation duration: 28 days of pre-cultivation.
 - Expected yield: 4.0 kg/m² as a derived general planning value (see
   `Planning Value Derivations`).
@@ -39,6 +33,10 @@
 - Site: sunny, to form firm heads; permeable, humus- and nutrient-rich soil.
   Plant shallowly - deep planting prevents proper heading and increases risk
   of soil-borne fungal or bacterial infection.
+
+### Crop timing
+
+Swiss nursery production takes 6–7 weeks in spring, 3–4 in summer and 5–7 in autumn. The general 28-day nursery estimate is suited to summer. In the warmer German wine-growing areas, allow 50–55 field days for March plantings under fleece, about 40 for May–July and 45–55 in August. Most plantings can be cut for about 14 days. The late-August planting finishes at first frost. [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8) [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
 
 ## Germination
 - Optimal germination temperature: 15-18 °C; minimum: 4 °C
@@ -212,7 +210,7 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - Harvest duration: 14 days per planting. [Hortipendium - Kopfsalat im
   Hausgarten](https://www.hortipendium.de/Kopfsalat_im_Hausgarten): the
   planning table by J. Schlaghecken (DLR Rheinpfalz) gives a harvest period of
-  about 2 weeks for every planting date, and the text says the harvest of one
+  about 2 weeks for most planting dates, with the last crop cut until frost, and the text says the harvest of one
   planting lasts one to two weeks. Commercial production cuts a field within
   3-4 days ([Land schafft
   Leben](https://www.landschafftleben.at/lebensmittel/salat/herstellung/ernte-und-verkauf));
@@ -236,6 +234,9 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - Thousand kernel weight: left open; not found in this research pass.
 
 ## Sources
+
+- [Hortipendium, butterhead lettuce planting table](https://www.hortipendium.de/Kopfsalat_im_Hausgarten)
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 - [University of Illinois Extension – lettuce](https://extension.illinois.edu/gardening/lettuce)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
@@ -261,18 +262,20 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - [Intercropping trial – Nasturtium](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Seasonal nursery and field times are documented. The 14 days of cutting one planting comes from German garden production.
 - Harvest cues checked for butterhead lettuce (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
-- Calendar values re-verified on: 2026-09-21 (harvest duration 7 days kept after a second search round; only a 3-4 day commercial figure and qualitative "few days" statements exist; season dependence documented)
+- The former 7-day harvest estimate has been superseded by the grower table’s 14-day per-planting interval.
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: not applicable (this is the general crop note)
 - Open source conflicts: sources give differing growth durations by season
   and head type (36-60 days from planting in the Hortipendium table, "about
   8 weeks" elsewhere); the 50-day value is a documented average, not a
   resolution.
-- Open mapping questions: whether the harvest duration should be split by season type (summer about 4 days vs spring/autumn about 7-10); thousand kernel weight is left open;
-  growth duration, harvest duration and propagation duration are inferred
+- Open mapping questions: the commercial cutting period can be shorter than the garden 14 days; thousand kernel weight is left open;
+  growth duration and propagation duration are inferred
   seasonal averages; yield (4.0 kg/m²) is derived from density and target
   head weight, not a direct source figure. Splitting head lettuce by head
   type is resolved (2026-10-02): `Eisbergsalat` and `Römersalat` are separate

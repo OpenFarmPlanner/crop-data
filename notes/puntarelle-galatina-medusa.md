@@ -27,6 +27,10 @@
 - No cultivation calendar or cultivation notes on the product page; the
   description gives sowing in early July and planting in early August.
 
+### Crop timing
+
+In the Austrian supplier trial, early July sowing and early August planting imply a nursery stage of about one month. With about 70 field days that places the first shoot-cluster harvest in October, around 100 days from sowing. Both timings refer to the early Medusa selection, not the first cutting of outer leaves. No trial endpoint for field holding is given. [ReinSaat, Galatina/Medusa](https://www.reinsaat.at/shop/DE/salate/catalogna_puntarelle_di_galatina_medusa/)
+
 ## Harvest & Use
 - Harvest the shoot cones before they elongate. Use: raw, cut into thin strips,
   traditionally with anchovy dressing.
@@ -48,15 +52,18 @@
   come from the general crop note only.
 
 ## Sources
+
 - [ReinSaat - Catalogna Puntarelle di Galatina/Medusa](https://www.reinsaat.at/shop/DE/salate/catalogna_puntarelle_di_galatina_medusa/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The Austrian trial implies about four nursery weeks, then about 70 field days to shoots.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`puntarelle.md`)
 - Verified from the variety source: description, timing and thousand kernel
   weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: ReinSaat's 70 days have no stated counting basis
   (sowing or planting).

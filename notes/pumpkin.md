@@ -19,11 +19,9 @@
   and `C. moschata` share broadly similar cultivation needs (warm soil, full
   sun, high nutrient and water demand, large spacing), which is why this note
   is not split by species.
-- Growth duration: 105 days from planting out to first harvest; harvest
-  window 28 days; propagation duration 28 days. Values are measured from
-  planting out and represent a mid-season compromise between `Hokkaido` type
-  (100 days) and `Butternut` type (110 days); see `Planning Value
-  Derivations`.
+- Growth duration for ripe storage fruit is provisionally 105 days from planting
+  out, with 28 days of propagation. Allow 14 days to gather one transplanted crop.
+  Use the variety schedule when available.
 - Life cycle: annual ([NaturaDB -
   Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/); [NaturaDB
   - Riesenkürbis](https://www.naturadb.de/pflanzen/cucurbita-maxima/)).
@@ -201,11 +199,20 @@ Listed as poor in these sources:
   compromise leaning to the calendar since fruits should be fully ripe, skin
   hardened and stem corked. The variety values are 100 (`Hokkaido`) and 110
   (`Butternut`). Uncertainty: about +/- 15 days, mainly with summer warmth.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- Harvest duration for mature winter squash is 14 days. The winter squash row in
+  [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  gives one or two passes weekly over two weeks for one transplanting (2 × 7
+  days). This is a field work estimate. Picking may finish in one pass if all
+  fruits are ripe or frost threatens. Curing and storage follow harvest.
+- The same Minnesota schedule allows 14–21 days in the nursery and 75–80 days from
+  planting out to first harvest. This shorter US schedule illustrates why the
+  105-day Central European estimate above needs checking against the actual
+  cultivar and local heat supply. For direct sowing, use a seed-to-maturity figure
+  for the variety where available.
 
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
 - [University of Minnesota Extension – Growing pumpkins and winter squash in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pumpkins-and-winter-squash)
 - [NaturaDB - Riesenkürbis](https://www.naturadb.de/pflanzen/cucurbita-maxima/)
@@ -224,6 +231,9 @@ Listed as poor in these sources:
 - [Grower guidance – Kohlrabi](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Research Status
+- 2026-12-12 — Added a field harvest period per planting for winter squash. First
+  maturity remains type- and climate-dependent. Timing for young squash needs a
+  separate schedule.
 - Verified flower sequence and pollination in fruiting pumpkin plants (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
@@ -253,8 +263,6 @@ Listed as poor in these sources:
 - Germination light requirement added on 2026-12-03 from the Sativa Rheinau
   culture sheet.
 - Life cycle added on 2026-12-03.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; calendar values, yield and spacing are
   documented planning compromises given type diversity; thousand kernel
   weight is intentionally left open.

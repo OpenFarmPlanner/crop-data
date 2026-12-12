@@ -12,10 +12,11 @@
 - Growth duration: open as one value. ReinSaat's group notes for its Asian
   leaf vegetables give a first cut after 2-3 weeks in the main season and
   after 8-9 weeks in winter (see `Planning Value Derivations`).
-- Harvest duration: open; no source gives the harvest period of one planting
+- Harvest duration: open; the RHS gives a number of pickings, without an elapsed first-to-last period
   (decision of 2026-12-08).
 
 ## Sowing & Planting
+- In the UK, direct sow March–August or start under cover from February. Pick a few outer baby leaves at about one month or cut whole rosettes at 6–8 weeks (42–56 days). One plant can yield up to five pickings before flowering; the interval between them is unspecified. In Austria, a late-September nursery sowing transplanted in early October gives an outdoor November crop. Direct sowing in early November under cover gives a February–March harvest instead. [Royal Horticultural Society – mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own). [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13).
 The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mizuna/) give a shared sowing calendar for Asian leaf vegetables in Central European lowland conditions. The outdoor thinning distances below come from the Royal Horticultural Society’s guide to both mizuna and mibuna.
 
 ### Direct Sowing
@@ -87,12 +88,15 @@ The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiat
   precise across these harvest forms.
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 13](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=13)
 - [Organic Farming Research Foundation field report](https://hub.ofrf.org/wp-content/uploads/1997/03/smith_97-39.pdf#page=4)
 - [Royal Horticultural Society – Growing mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 - [ReinSaat - Mizuna](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mizuna/)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared protected starts with direct
+  sowings and reviewed cutting stages.
 - Verified the timing of the parsnip and potato intercrops and reviewed flea beetle trials. (2026-12-12)
 - Verified final spacing for direct-sown plants grown for larger leaves (2026-12-12).
 - 2026-12-12: Verified emergence time, light exposure and soil moisture advice for both crops.

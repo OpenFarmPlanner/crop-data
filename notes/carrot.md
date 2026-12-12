@@ -17,6 +17,14 @@
   5 cm for late carrots ([Biogemüse Augsburg - Kulturdaten
   Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)).
 
+### Crop timing
+
+The Minnesota commercial schedule allows 14–21 days to lift a direct-sown crop. Illinois gives 21–28 days at fresh-market size, so 21 days is common to both sources. [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
+Direct sow in the final row. British garden crops generally reach usable size after 12–16 weeks (84–112 days). Sowing small batches every 3–4 weeks extends supply. Maincrop roots can be left into winter in suitable soil. [RHS, growing carrots](https://www.rhs.org.uk/vegetables/carrots/grow-your-own)
+
+Illinois guidance gives a 3–4 week lifting period for standard carrots once roots reach about 2 cm in diameter. Use 21 days as the lower bound for that fresh-market size. A later storage crop and much smaller finger carrots have different endpoints. Their holding times remain open. [Illinois Extension, harvesting carrots](https://extension.illinois.edu/gardening/carrots)
+
 ## Germination
 - Optimal germination temperature: 18-25 °C; minimum: 3 °C
 - Germination time: 15-25 days (slow)
@@ -118,9 +126,6 @@ Listed as poor in these sources:
 - **Savoy cabbage.** The gardening guide lists carrot as a companion for savoy cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Harvest & Use
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
 - Harvest window (calendar, Central Europe): bunching carrots from early
   summer, storage carrots lifted in autumn before hard frost; this spans
   sowings and types.
@@ -149,11 +154,13 @@ Listed as poor in these sources:
 - Growth duration: left as a source range (80-100 days early, 100-150 days
   late); a single general value would be falsely precise. Variety notes should
   give their own value.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- For fresh standard-sized roots, two North American field guides overlap at 21 days for lifting one planting. Storage-size roots and winter field holding require separate evidence.
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Illinois Extension, harvesting carrots](https://extension.illinois.edu/gardening/carrots)
+- [RHS, growing carrots](https://www.rhs.org.uk/vegetables/carrots/grow-your-own)
 - [Salgado et al. – Organic lettuce with carrots or radishes](https://apct.sede.embrapa.br/pab/en/article/view/7257)
 - [Uvah and Coaker – Effects of mixed cropping on pests of carrots and onions](https://agris.fao.org/search/en/providers/122535/records/65deb2ea0f3e94b9e5d08c14)
 - [Varis – Seven years of carrot–onion intercropping trials](https://journal.fi/afs/article/download/72420/34216/96504)
@@ -181,6 +188,8 @@ Listed as poor in these sources:
 - [Grower guidance – Savoy cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Fresh-root harvesting is documented for one planting. Field storage remains weather-dependent.
 - Verified early taproot development and care during emergence (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
@@ -200,6 +209,5 @@ Listed as poor in these sources:
 - Yield added on 2026-12-03 from the reference yield level in the German
   fertiliser ordinance (DüV, Anlage 4); flagged as a commercial reference, not
   a garden yield.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
+- Earlier unsourced harvest estimates were withdrawn on 2026-12-08; the evidence for specific market stages is recorded in Crop timing.
 - Public-readiness: needs review (partial note).

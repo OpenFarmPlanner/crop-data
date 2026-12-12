@@ -14,12 +14,12 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 160 days, reused from the general crop's value for mid-early
-  types; ReinSaat calls Groninger early but gives no figure.
+- Growth duration: 180 days from field planting for the stock compared by Voltz.
 - Harvest duration: open, as for the general crop; no variety-specific source
   gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sowing & Planting
+- For an Austrian winter crop, sow under cover in mid- to late April, transplant in May to early June and pick from November through March where conditions permit. The months describe the regional harvest season. [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4).
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/groninger/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
@@ -41,9 +41,9 @@
 - Repeated picking from the bottom up. Use: cooked.
 
 ## Comparison With General Crop Data
-- Earliness: ReinSaat calls the variety early; the general value refers to the
-  mid-early group, so the variety may be ready somewhat sooner. Not changed
-  without a figure.
+- For nursery scheduling, use the general 49-day garden allowance as a fallback outside the faster spring-plug system. A numerical age for the Austrian winter planting is still open.
+- The Voltz comparison lists Groninger at 180 days in a May-planted crop and Nautic at 160. Use **180 days from field planting** for the listed stock. This is longer than the general 160-day mid-early estimate and differs from ReinSaat’s qualitative early label. The table gives no first-to-last picking duration. [Voltz – organic Brussels sprouts comparison, p. 89](https://cs.cz.voltz-maraichage.com/sites/default/files/2023-02/lgdm_bio_dk_2023.pdf#page=89).
+
 - Winter behaviour: sprouts keep ripening above about -10 °C, a supplier
   statement.
 - Thousand kernel weight: 3.84 g, the value ReinSaat gives for its current seed
@@ -57,17 +57,21 @@
   come from the general crop note only.
 
 ## Sources
+- [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4)
+- [Voltz – organic Brussels sprouts comparison, p. 89](https://cs.cz.voltz-maraichage.com/sites/default/files/2023-02/lgdm_bio_dk_2023.pdf#page=89)
 - [ReinSaat - Groninger](https://www.reinsaat.at/shop/DE/kohlgewaechse/groninger/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. The named catalogue stock needs 180 field
+  days. Its picking duration is open.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`brussels-sprouts.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- Open source conflict: the qualitative early label and 180-day catalogue field period refer to different descriptions of Groninger.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

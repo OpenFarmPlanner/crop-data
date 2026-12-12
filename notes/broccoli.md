@@ -15,6 +15,7 @@
   Value Derivations`).
 
 ## Sowing & Planting
+- In Lower Austria, raise spring broccoli from mid-March through April and transplant after 4–6 weeks (28–42 days). For a November–December field harvest, the winter guide names Ramoso Calabrese and Limba: sow in early to mid-July and plant in early to mid-August. These dates concern these late crops. [ReinSaat 2026 catalogue, p. 27](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=27). [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4).
 
 ### Transplants
 - Allow about 4–5 weeks from indoor sowing to planting out. Older, root-bound
@@ -79,6 +80,7 @@
 - **Nasturtium.** Broccoli planted with nasturtiums showed little cabbage looper injury in a one-season Iowa field trial. [Intercropping trial](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Harvest & Use
+- A Minnesota field planting supplies central heads for 7–14 days when checked three times weekly. The same schedule allows 21–28 days for side shoots. Keep the 7-day main-head value for a once-cut crop and plan the longer picking operation separately when side shoots are marketed. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Harvest the main head in the bud stage, before the buds open; in Europe
   usually at about 500 g. Check what share of the stand has reached the
   target weight before starting (Hortipendium).
@@ -111,6 +113,9 @@
 - Field/form constraint: whole days.
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 27](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=27)
+- [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Santos et al., broccoli intercropping experiments](https://agris.fao.org/search/en/providers/122535/records/65dfdb4f63b8185d9caf809a)
 - [Yıldırım and Turan](https://psa.pastic.gov.pk/article/9371/growth-yield-and-mineral-content-of-broccoli-intercropped-with-lettuce)
 - [Yıldırım et al., broccoli and onion trial](https://czasopisma.up.lublin.pl/asphc/article/view/2123)
@@ -125,6 +130,8 @@
 - [Intercropping trial – Nasturtium](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked field production of central heads
+  and later side shoots separately.
 - Verified broccoli–potato and broccoli–leaf lettuce trials and reviewed the conflicting onion advice. (2026-12-12)
 - Verified the bed layout for 500 g heads (2026-12-12).
 - 2026-12-12: Added a transplant production interval and the effect of overgrown transplants on head development.

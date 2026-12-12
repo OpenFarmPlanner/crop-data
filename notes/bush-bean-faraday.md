@@ -16,8 +16,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 56 days from sowing, reused from the general crop. No
-  variety-specific culture duration was found.
+- Growth duration is provisionally 68 days from direct sowing to first pods,
+  subject to confirmation of seed identity.
 - Harvest duration: open; no source gives the harvest period of one sowing in
   days (decision of 2026-12-08). ReinSaat's description mentions a long harvest
   window (`langes Erntefenster`), which in the supplier's wording means one
@@ -53,6 +53,13 @@
   pv. phaseolicola`), `BCMV` bean common mosaic virus.
 
 ## Comparison With General Crop Data
+- [Agronom – Faraday variety
+  profile](https://agronom.cc/en/sorta/phaseolus-vulgaris/faraday) gives 65–70
+  days from sowing to harvest for the dwarf fine-podded bean. This is longer than
+  the general 56 days. The 13–15 cm pods and long production period match the type
+  described above, but the supplier strain still needs confirmation. [Kiepenkerl –
+  Faraday](https://www.kiepenkerl.de/buschbohnensamen-faraday-1000980/) gives
+  May–July sowing and July–September harvest in Germany.
 - Thousand kernel weight: the general note's 160 g was taken from an earlier
   record of this variety; ReinSaat's current lot is 160.72 g.
 - Harvest duration: left open instead of reusing 11 days, because the supplier
@@ -68,16 +75,25 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The variety profile midpoint is (65 + 70) ÷ 2 = 67.5 days, rounded to 68.
+  ReinSaat’s 6–8 weeks apply to the bush-bean group. The first pick can vary with
+  sowing date and the intended pod size.
+
 ## Sources
+- [Agronom – Faraday variety profile](https://agronom.cc/en/sorta/phaseolus-vulgaris/faraday)
+- [Kiepenkerl – Faraday](https://www.kiepenkerl.de/buschbohnensamen-faraday-1000980/)
 - [ReinSaat - Faraday](https://www.reinsaat.at/shop/DE/bohnen/buschbohnen/faraday/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — The secondary variety profile gives a longer cycle than the group
+  guidance. Confirm the accession before using 68 days as a variety override.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`bush-bean.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: resistance code `BSMV` on the supplier page (probably
   `BCMV`).

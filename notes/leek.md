@@ -33,6 +33,12 @@
 - Site: full sun, deep, fertile, well-drained soil; consistent moisture
   supports shaft development.
 
+### Crop timing
+
+In mild Sonoma County, mature leeks can remain in the bed for several months. The county guide does not specify a number of days or a Central European winter threshold. Keep field holding conditional on climate and variety. [University of California, Sonoma County leek guide](https://ucanr.edu/site/uc-master-gardener-program-sonoma-county/leeks)
+
+The Swiss nursery table gives 12–14 weeks for spring and 8–10 for summer (84–98 and 56–70 days). British garden transplants can be ready after around eight weeks at 20 cm high and pencil thick. The UK guide also describes sowing into the final row, including later sorts in May–June for winter/spring lifting. A transplant-based field duration cannot be used from that sowing date. [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8) [RHS, growing leeks](https://www.rhs.org.uk/vegetables/leeks/grow-your-own)
+
 ## Germination
 - Optimal germination temperature: 20-25 °C; minimum: 2 °C
 - Germination time: 15-20 days
@@ -147,9 +153,6 @@ Bad neighbours:
   mass (300-400 seeds per gram) given by [Hortipendium - Porree
   (Erwerbsanbau)](https://www.hortipendium.de/Porree_Erwerbsanbau).
 
-- Harvest duration review (2026-12-03): Compromise between summer and winter
-  types; each planting stands in the bed and is harvested over weeks to months
-  (field storage); kept.
 - All values below are inferred planning values, not direct source figures.
   Definitions: growth duration counts from transplanting; propagation
   duration counts from sowing to transplanting; harvest duration is the length
@@ -194,6 +197,9 @@ Bad neighbours:
   independently confirmed.
 
 ## Sources
+
+- [University of California, Sonoma County leek guide](https://ucanr.edu/site/uc-master-gardener-program-sonoma-county/leeks)
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 - [Royal Horticultural Society – growing leeks](https://www.rhs.org.uk/vegetables/leeks/grow-your-own)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
@@ -220,6 +226,8 @@ Bad neighbours:
 - [Grower guidance – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Swiss seasonal nursery durations and the direct-sowing alternative were checked. No fixed holding interval for Central European winter beds was established.
 - Quality at bolting checked (2026-12-12).
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
@@ -240,8 +248,6 @@ Bad neighbours:
   `notes/bush-bean.md`); pole bean has no confirmed crop note here
   yet. The other side of each pair is now recorded in the partner notes
   (2026-12-03).
-- Harvest duration reviewed on 2026-12-03 (kept; see
-  `docs/harvest-duration-audit.md`).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

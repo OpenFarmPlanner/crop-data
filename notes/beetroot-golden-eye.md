@@ -7,7 +7,7 @@
   advantage repeatedly mentioned is that it does not "bleed" red color, making
   it useful for salads.
 - Growth duration: 75 days from sowing (catalog development time); harvest
-  window 30 days (see `Planning Value Derivations`).
+  duration 14 days for young fresh roots (general field benchmark).
 
 ## Sowing & Planting
 
@@ -22,6 +22,10 @@
 - Site: sun to partial shade; humus-rich, moist garden soil (general crop
   guidance; no variety-specific deviation found).
 
+### Crop timing
+
+For an April–July direct sowing in German supplier guidance, young roots can be lifted about 60–70 days after sowing. This provides an earlier fresh-root option alongside the existing 75-day catalogue maturity. For a once-over fresh market size, use the general 14–21-day lifting interval as a benchmark. No Golden Eye holding trial was found. [Bobby-Seeds, Golden Eye](https://www.bobby-seeds.com/gemuesesamen/rote-bete-samen/2374/bete-golden-eye-gelbe-bete) [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+
 ## Harvest & Use
 - Harvest about 5-6 weeks after sowing for baby beets, or about 3-4 months
   after sowing for full-size roots.
@@ -30,6 +34,9 @@
   color does not bleed.
 
 ## Comparison With General Crop Data
+- For early fresh roots use the general 14 days of lifting. The holding period for
+  storage-size roots remains open.
+
 - Crop identity matches the general `Rote Bete` / beetroot note: both are
   `Beta vulgaris` subsp. `vulgaris`.
 - Flesh/skin color is the variety's defining deviation from the general crop:
@@ -41,8 +48,6 @@
   harvest at moderate root size, while the general value fits storage-size
   roots. Retail pages also mention 3-4 months for full-size roots, which is
   consistent with the general note.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 - Spacing: no variety-specific figure was found; the general crop's range is
   intentionally reused because no contradicting variety-specific source was
   found.
@@ -58,6 +63,10 @@
   (standard multi-germ beet seed); no variety-specific figure found.
 
 ## Planning Value Derivations
+- The [Minnesota field
+  table](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows two to three weeks for lifting one direct-sown crop (14–21 days). Use the
+  lower end only for the fresh-market schedule.
 - Definitions: growth duration counted from sowing (direct sown), as in the
   general note.
 - Growth duration: 75 days, taken from [Impecta](https://www.impecta.de/samen/gemuse/gelbe-bete-golden-eye)
@@ -76,22 +85,22 @@
   for baby beets of Chioggia (see `beetroot-chioggia.md`), which matches 75
   days here. 75 days is kept as the best-supported value: it is a direct
   variety-specific number, it counts from sowing, and it describes the first
-  harvest of medium roots. The 30-day harvest duration then reaches about 105
-  days; full-size roots (3-4 months, comparable to the general 130 days)
-  come after that. Baby-beet harvest (about 35-42 days) is kept in `Harvest
+  harvest of medium roots. For this fresh-root stage the crop-level market schedule allows 14–21 days to lift a planting. Full-size storage roots have a separate endpoint. Baby-beet harvest (about 35-42 days) is kept in `Harvest
   & Use`.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
 - Field/form constraint: whole days.
 - Yield and thousand kernel weight: reused from the general note (see
   `Comparison With General Crop Data`).
 
 ## Sources
+
+- [University of Minnesota Extension, field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Impecta - Gelbe Bete 'Golden Eye'](https://www.impecta.de/samen/gemuse/gelbe-bete-golden-eye)
 - [bobby-seeds - Golden Eye, gelbe Bete](https://www.bobby-seeds.com/gemuesesamen/rote-bete-samen/2374/bete-golden-eye-gelbe-bete)
 - [Quedlinburger Saatgut - Rote/Gelbe Rüben Golden Eye](https://www.quedlinburger-saatgut.de/saatgut/artikel/rote-gelbe-rueben-golden-eye-290721.html)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The 60–70-day fresh-root estimate and existing 75-day catalogue maturity are both recorded.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`beetroot.md`)
 - Open source conflicts: 75 days (Impecta catalog, first harvest of medium
@@ -102,8 +111,7 @@
 - Calendar values re-verified on: 2026-09-21 (75 days kept; confirmed as from sowing, medium-root size)
 - Open mapping questions: none.
 - Yield and spacing values researched on: 2026-09-22
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
+- Earlier unsourced harvest estimates were withdrawn on 2026-12-08; the evidence for specific market stages is recorded in Crop timing.
 - Public-readiness: needs review (calendar values derived, spacing, yield and
   thousand kernel weight reused from the general crop; no live sync
   performed).

@@ -29,6 +29,10 @@
 ## Sowing & Planting
 - No cultivation calendar or cultivation notes on either product page.
 
+### Crop timing
+
+For a summer-raised plug, Swiss Cicorino nursery guidance gives 4–5 weeks (28–35 days), versus 6–8 weeks in spring. Add this to the named selection’s own field interval: 60–65 days for Pasqualino or about 90 for Romeo. Keep the 21-day crop-level harvest period conditional on fresh heads in comparable weather. [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8) [Hortipendium, radicchio in the garden](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+
 ## Harvest & Use
 - Use: raw in salads, braised or grilled.
 
@@ -50,12 +54,17 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Hortipendium, radicchio in the garden](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- [Schweizerische Zentralstelle für Gemüsebau, transplant production table](https://www.szg.ch/fileadmin/PDF/Dienstleistungen/Betriebswirtschaft_Gemuese/BW_25_Kosten_Jungpflanzenanzucht.pdf#page=8)
 - [ProSpecieRara – Rossa di Verona](https://www.prospecierara.ch/pflanzen/sortenfinder/GE-1315)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 - [ReinSaat - Rossa di Verona/Pasqualino](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_pasqualino/)
 - [ReinSaat - Rossa di Verona/Romeo](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_romeo/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. Keep Pasqualino and Romeo field intervals separate; summer nursery lead and standing interval are crop-level values.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`radicchio.md`)
 - Verified from the variety source: descriptions, maturity figures and thousand

@@ -17,6 +17,7 @@
   `Planning Value Derivations`).
 
 ## Sowing & Planting
+- For UK direct sowings, early roots can be ready after about 6 weeks (42 days), and maincrops after about 10 weeks (70 days). Harvest at the intended eating size. In mild sites roots can remain under cover into winter; hard frost can damage exposed late crops. The 75-day reference below is from the German May-turnip schedule. [Royal Horticultural Society – turnips](https://www.rhs.org.uk/vegetables/turnips/grow-your-own).
 
 ### Direct Sowing
 - Description: direct sown in several sets; for a steady supply sow about
@@ -122,6 +123,7 @@ question. No bad neighbours are named.
 - Field/form constraint: whole days.
 
 ## Sources
+- [Royal Horticultural Society – turnips](https://www.rhs.org.uk/vegetables/turnips/grow-your-own)
 - [Ruhanen et al. – Turnip trap crops around white cabbage in Finland](https://doi.org/10.1016/j.biocontrol.2023.105389)
 - [Landwirtschaftskammer Steiermark – Turnip growing guide, p. 2](https://ooe.lko.at/media.php?filename=download%3D%2F2018.07.04%2F1530702114595462.pdf&rn=Speiser%C3%BCbe_Kulturanleitung_Stmk_03_2018.pdf#page=2)
 - [Utah State University Extension – Growing rutabagas and turnips](https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden)
@@ -132,6 +134,8 @@ question. No bad neighbours are named.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared early direct sowings with maincrop
+  roots.
 - Verified a spring turnip spacing separately from autumn and Teltow types (2026-12-12).
 - Verified soil temperature for germination and the time to seedling emergence (2026-12-12).
 - Researched on: 2026-12-09

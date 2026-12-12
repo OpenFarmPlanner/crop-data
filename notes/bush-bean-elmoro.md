@@ -51,6 +51,12 @@
   pv. phaseolicola`), `BCMV` bean common mosaic virus.
 
 ## Comparison With General Crop Data
+- [Sativa – Elmoro](https://www.sativa.bio/de/elmoro-filetbohne-buschbohne-bo56)
+  describes prolonged flowering. Its Central European chart extends outdoor sowing
+  into late July and picking into early October, later than the Austrian calendar
+  above. The [general crop](bush-bean.md) interval of 56 days to first pods is
+  usable for direct sowing. Flowering can continue while the first pods are
+  picked.
 
 - For a crop of fresh pods, rows 50 cm apart with 8 cm between plants fit
   ReinSaat’s row-sown bush-bean range of 40–60 × 5–10 cm. The general row spacing
@@ -69,17 +75,21 @@
   come from the general crop note only.
 
 ## Sources
+- [Sativa – Elmoro](https://www.sativa.bio/de/elmoro-filetbohne-buschbohne-bo56)
 - [ReinSaat - Elmoro](https://www.reinsaat.at/shop/DE/bohnen/buschbohnen/elmoro/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Checked prolonged flowering and the later end of the Swiss supplier
+  calendar.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`bush-bean.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- The two calendars differ at the end of the season. The length of picking for one
+  sowing is still unquantified.
 - Open mapping questions: in the planner a blank variety value inherits the
   general crop's harvest duration of 11 days; no variety-specific number is
   available to override it, so a sync would show the general value. Decide

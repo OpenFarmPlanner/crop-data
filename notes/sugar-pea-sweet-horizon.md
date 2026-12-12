@@ -10,9 +10,8 @@
   ([Bobby-Seeds](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2409/erbse-sweet-horizon-zuckererbse),
   [Kiepenkerl](https://www.kiepenkerl.de/zuckererbsensamen-sweet-horizon-1005050/),
   [Territorial Seed](https://territorialseed.com/products/pea-sweet-horizon)).
-- Growth duration: 90 days from sowing to first pods, intentionally reused
-  from the general `Zuckererbse` crop; sources for this variety conflict (see
-  `Comparison With General Crop Data`). Harvest duration open, also reused.
+- Growth duration is approximately 60 days from direct sowing in the New England
+  guide. Use 21 days for repeated harvests as a general snow-pea allowance.
 
 ## Sowing & Planting
 
@@ -69,8 +68,8 @@
 
 ## Comparison With General Crop Data
 - Sowing window (early April-mid June) sits within the general crop's "about
-  March to early June" guidance; slightly later start, not treated as a
-  meaningful deviation.
+  March to early June" guidance except for the latest June sowings. The German
+  commercial schedule also covers these later sowings.
 - Sowing depth (3-4 cm, or 2.5-4 cm per Territorial Seed) is within the
   general crop's 3-5 cm range; reused as consistent, not overridden.
 - Row/in-row spacing (30-50 cm rows, 3-5 cm within row, depending on source)
@@ -82,14 +81,15 @@
   different variety). This is documented as a genuine variety-specific
   deviation, not reused from the general value; see `Planning Value
   Derivations`.
-- Growth duration: intentionally reused from the general crop (90 days).
-  Variety sources conflict: US retailer Territorial Seed states 60-70 days to
-  maturity, whereas German retailers' April sowing with first harvest in
-  June/July implies roughly 75-100 days. The general value of 90 days lies
-  inside the plausible spread and no variety-specific source contradicts it
-  reliably, so it is reused rather than picking one source silently.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- For Sweet Horizon, the [New England Vegetable Management Guide –
+  Pea](https://nevegetable.org/crops/pea) gives 60 days from seeding, earlier than
+  the 75-day mid-April reference in the mild German schedule. [ReinSaat – 2026
+  catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
+  (p. 18) classes Sweet Horizon as medium-late alongside early Norli. Relative
+  earliness within a trial and an absolute interval from another region can
+  coexist.
+- The general 21-day snow-pea picking period is reused for repeated hand picking.
+  The German catalogue months cover successive sowings.
 - Yield: no `Sweet Horizon`-specific kg/m² figure was found. The general
   crop's planning value, corrected on 2026-09-22 from 1.5 kg/m² to 1.0 kg/m²
   (see `sugar-pea.md`), is intentionally reused; no variety-specific source
@@ -102,44 +102,39 @@
 - Thousand kernel weight: 240 g, taken directly from
   [Bobby-Seeds](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2409/erbse-sweet-horizon-zuckererbse)
   ("ca. 240 Gramm"). No rounding applied; used as given.
-- Growth duration: 90 days, reused from the general crop and measured from
-  direct sowing to first pods. Source basis: Territorial Seed's 60-70 days
-  (US catalog day count, probably for warmer-season sowings) versus the
-  implied 75-100 days from German sowing and harvest durations (April sowing,
-  harvest from June/July). Derivation: no source is silently preferred; the
-  general crop value falls within the credible spread and is used as an
-  intentional general planning value. Uncertainty: about +/- 15 days
-  depending on sowing date; an early cold-soil sowing is at the upper end.
-- Harvest duration and yield: both reused directly from the general crop note
-  (harvest duration open since 2026-12-08; 1.0 kg/m², corrected from 1.5 kg/m² on 2026-09-22) as intentional
-  general planning values; no variety-specific source was found for either,
-  and no variety-specific source contradicts the general values.
+- Use the 60 days explicitly counted from seeding by the New England guide, also
+  the lower end of the 60–70 days from Territorial Seed. The German calendar does
+  not pair each sowing with its first harvest, so it cannot establish a second
+  duration.
+- Harvest duration and yield use the [general crop](sugar-pea.md) references of 21
+  days and 1.0 kg/m². A measured yield and harvest duration for this variety in
+  Central Europe remain open.
 
 ## Sources
+- [New England Vegetable Management Guide – Pea](https://nevegetable.org/crops/pea)
+- [ReinSaat – 2026 catalogue](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf)
 - [Bobby-Seeds - Erbse Sweet Horizon, Zuckererbse](https://www.bobby-seeds.com/gemuesesamen/bohnen-erbsensamen/erbsensamen/2409/erbse-sweet-horizon-zuckererbse)
 - [Kiepenkerl - Zuckererbsensamen Sweet Horizon](https://www.kiepenkerl.de/zuckererbsensamen-sweet-horizon-1005050/)
 - [Territorial Seed - Pea Sweet Horizon](https://territorialseed.com/products/pea-sweet-horizon)
 
 ## Research Status
+- 2026-12-12 — Checked days from sowing independently of the June–September retail
+  calendar and retained the general picking allowance.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: yes (`sugar-pea.md`)
 - Open source conflicts:
-  - Growth duration/days to maturity: Territorial Seed states 60-70 days;
-    German retailers' sowing-to-harvest season implies a longer period. The
-    general crop value of 90 days is reused; the conflict itself is not
-    resolved.
+  - The New England maturity estimate needs local checking for early Central
+  European sowings.
   - Plant height: 60-80 cm (Bobby-Seeds, Kiepenkerl) versus 127-152 cm / 50-60
     in (Territorial Seed). Not resolved; height is not currently a mapped
     structured field, so this does not block a structured value, but it is
     flagged as a genuine identity/consistency question about whether all
     three sources describe the same growing conditions or possibly a
     different regional strain under the same trade name.
-- Open mapping questions: none beyond the general crop note's existing open
-  items; calendar values are intentional reuses of the general crop.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
+- Open mapping questions follow the general crop except for the variety-specific
+  maturity reference.
 - Public-readiness: needs review; the plant-height conflict should be resolved
-  (or explicitly accepted) and the reused growth duration confirmed before any
+  (or explicitly accepted) and the regional growth duration confirmed before any
   Phase 2 sync of those values.

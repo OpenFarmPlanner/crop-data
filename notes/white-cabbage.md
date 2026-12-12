@@ -8,6 +8,7 @@
   sowing) and late storage/kraut types (about 120 days from sowing).
 
 ## Sowing & Planting
+- In Austria, raise early white cabbage from February and processing or storage types from March to mid-May. Transplant after 5–6 weeks (35–42 days). The named varieties range from 50–55 field days for Early Day to 140–150 for Holt. Braunschweiger and Türkis have their own shorter field times in the same table. [ReinSaat 2026 catalogue, p. 28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28). [ReinSaat 2026 catalogue, p. 29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29).
 
 ### Transplants
 - Description: pre-cultivate and transplant for an even stand. Storage cabbage
@@ -82,6 +83,7 @@
   before hard frost and keep for weeks to months in a cool cellar.
 
 ## Planning Value Derivations
+- For market-size heads cut once per plant, allow **7 days per planting** as the lower end of the Minnesota commercial harvest range of 1–2 weeks (7–14 days), with cuts three times a week. This is a general field allowance. Overwintering, prolonged field storage and fresh head regrowth have different endpoints. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Yield cross-check: the [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives a
   reference yield level of 700 dt/ha (7 kg/m²) for `Weißkohl, Frischmarkt` in
@@ -93,27 +95,15 @@
   mass (200-330 seeds per gram) given by [Hortipendium - Weißkohl
   (Erwerbsanbau)](https://www.hortipendium.de/Weißkohl_Erwerbsanbau).
 
-- Harvest duration review (2026-12-03): Single harvest with some field
-  holding: market cabbage is cut when the heads are firm, and the first split
-  heads mark the end of the window ([BLE](https://ble-medienservice.de/simpledownloadable/freedownload/link/hash/d958c7619f468b18f08def228176f90f), as
-  summarised in search results; not verified in full). Early types split
-  within days to a week or two, storage types hold a few weeks. 21 days is an
-  inferred middle value; the earlier 45 days was an unsourced stored value.
-- Growth duration: 120 days as the general planning value for late
-  storage/kraut white cabbage from a spring sowing. Garden sources give roughly
-  50 days for early types and about 120 days for mid-late and late types
-  ([Gartenjournal](https://www.gartenjournal.net/weisskohl-anbauen),
-  [Plantura](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)).
-  The stored crop is the storage type, so the late-type value is used; early
-  types deviate strongly. The live variety record `Türkis` also stores 120 days.
-- Harvest duration: open. No source gives how long one planting can be
-  harvested before quality drops; the calendar harvest season from seed
-  catalogues is not converted into days (decision of 2026-12-08).
+- Growth duration: the older 120-day garden reference starts at sowing. For transplants, use the named variety’s field interval. The commercial Austrian catalogue lists storage types ranging from 80–90 days to 140–150 days after planting. A single field-duration value would conceal that difference. [ReinSaat 2026 catalogue, p. 29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29).
 - Yield: about 5.0 kg/m² is the stored general value (heavy heads); not
   re-derived here.
-- Propagation duration: about 42 days (pre-cultivation), already stored.
+- Propagation duration: 42 days is the upper end of the 5–6-week range. [ReinSaat 2026 catalogue, p. 28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28).
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28)
+- [ReinSaat 2026 catalogue, p. 29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf)
 - [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
 - [Hortipendium - Weißkohl Erwerbsanbau](https://www.hortipendium.de/Wei%C3%9Fkohl_Erwerbsanbau)
@@ -133,16 +123,15 @@
 - [Intercropping trial – Turnip](https://doi.org/10.1016/j.biocontrol.2023.105389)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Separated nursery timing from field growth
+  for early, processing and storage types.
 - Checked the white and red cabbage recommendations against the scope of a heading-cabbage trial. (2026-12-12)
 - 2026-12-12: Added the effect of heavy rain on mature heads from guidance for heading cabbages.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
-- Open source conflicts: none; the 50-150 day span is a type spread, not a
-  conflict. The general value is deliberately set for the storage type.
-- Open mapping questions: if an early white-cabbage variety is added, its
-  growth duration must be researched separately, not inherited from this value.
-- Harvest duration reviewed on 2026-12-03 (45 -> 21 days; see
-  `docs/harvest-duration-audit.md`).
+- Timing depends on the named variety and whether the count starts at sowing or transplanting.
+- A transplant plan needs the maturity group or named cultivar to select its field interval.
+
 - Germination added on 2026-12-03.
 - Companion planting added on 2026-12-03 from the Sativa Rheinau sheet; broad groups (`Salat`, `Bohnen`, `Sellerie`, other cabbages) are recorded as named.
 - Crop rotation section added on 2026-12-03.
@@ -152,6 +141,5 @@
   cultivation data.
 - Usual harvest unit added on 2026-12-03 from the Hortipendium commercial
   page.
-- Harvest duration set to open on 2026-12-08: the earlier value was estimated
-  or read off a calendar season, not taken from a source for one planting.
-- Public-readiness: growth duration set for the storage type.
+
+- Early, processing and storage varieties have different field periods.

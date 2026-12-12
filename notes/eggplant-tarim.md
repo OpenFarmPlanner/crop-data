@@ -14,10 +14,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open, as for the general crop (60-90 days from transplant to
-  first fruit); ReinSaat calls Tarim early-ripening but gives no figure.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration for an early-May field planting with fleece uses the general 80
+  days from transplant to first fruit. Allow 56 days of picking per planting.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -44,6 +42,13 @@
 - Repeated picking. Use: grilled, stir-fried, braised.
 
 ## Comparison With General Crop Data
+- ReinSaat describes early fruiting but also slow, uneven emergence. Check
+  transplant readiness before fixing the bed date. The early rating describes
+  fruiting and gives no nursery interval. The [general eggplant](eggplant.md)
+  field schedule uses about 50 days of propagation, 80 days from planting and
+  eight weeks of repeated picking. No variety trial here quantifies a different
+  duration. [Hortipendium – Commercial eggplant
+  schedules](https://www.hortipendium.de/Auberginen_Erwerbsanbau)
 - Fruit type: long, slender, lavender Asian type.
 - Germination: slow and uneven at too low temperatures; keep warm (22-25 °C in
   ReinSaat's group notes).
@@ -60,15 +65,18 @@
   come from the general crop note only.
 
 ## Sources
+- [Hortipendium – Commercial eggplant schedules](https://www.hortipendium.de/Auberginen_Erwerbsanbau)
 - [ReinSaat - Tarim](https://www.reinsaat.at/shop/DE/melanzani_1/tarim/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Checked the field reference for this selection against the variety
+  description. The durations are crop-level estimates.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`eggplant.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: field growth and harvest duration, spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: seed lists may record this variety as a long eggplant

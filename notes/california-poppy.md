@@ -10,10 +10,14 @@
 - Sowing April to May; prefers dry, sunny sites and self-seeds.
 - Grown as an annual. The species can also persist as a short-lived perennial
   in USDA zones 8–10. [NC State Extension – Eschscholzia californica](https://plants.ces.ncsu.edu/plants/eschscholzia-californica/).
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- Plan spring direct sowing for summer bloom. The timing of a marketable
+  cut remains open.
 
 ## Sowing & Planting
+- For a Central European spring crop the Austrian supplier gives
+  April–May. [Johnny’s Selected Seeds – California poppy growing guide](https://www.johnnyseeds.com/growers-library/flowers/poppy/california-poppy-key-growing-information.html) recommends sowing after frost danger passes.
+  For an early start, sow in individual cells 2–3 weeks before the last
+  frost and plant out after hardening off. Cool nights favour flowering.
 - Sow in the final position. Plants tolerate transplanting poorly unless they
   are moved as very young seedlings. [USDA Natural Resources Conservation Service – California poppy plant guide](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_esca2.pdf).
 - In a square bed, allow 15 cm between rows and between plants. This uses the
@@ -47,6 +51,9 @@
   annual border chosen for flower colour. [Royal Horticultural Society – wildflower planting combinations](https://www.rhs.org.uk/plants/articles/misc/wildflower-combinations).
 
 ## Harvest & Use
+- For ‘Karminkönig’, the Austrian supplier describes bloom from June
+  into autumn. The first cut and length of the usable stem harvest remain
+  open. [ReinSaat – Karminkönig](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/goldmohn_karminkoenig/)
 - Use: bedding, cut flower.
 
 ## Identity And Mapping Note
@@ -66,6 +73,7 @@
 - [Royal Horticultural Society – wildflower planting combinations](https://www.rhs.org.uk/plants/articles/misc/wildflower-combinations)
 
 ## Research Status
+- Checked spring sowing and the short lead time for the optional transplant method. (2026-12-12)
 - Researched on: 2026-12-12
 - Direct sowing, spacing and the range for emergence are documented.
 - General crop note exists: not applicable (this is the general crop note)

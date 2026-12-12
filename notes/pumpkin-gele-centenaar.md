@@ -13,11 +13,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 105 days from planting out, reused from the general crop. No
-  variety-specific culture duration was found.
-- Harvest duration: open, as for the general crop; no source gives the harvest
-  period of one planting (decision of 2026-12-08). Winter squash are usually
-  harvested once when ripe and then stored; storage is not harvest duration.
+- About 90–105 days from emergence in a secondary variety profile. Timing from
+  planting out remains unconfirmed.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -46,6 +43,9 @@
 - Use: pickling, chutney, jam, pie; carving.
 
 ## Comparison With General Crop Data
+- Use the general 14 days for gathering mature winter squash. Keep 28 days for
+  raising plants. The general 105 days after transplanting is only a fallback, as
+  the variety figure starts at emergence.
 
 - For edible fruit, 150 cm between rows and 100 cm between plants fits the wider
   end of ReinSaat’s pumpkin range. Kiepenkerl gives that same spacing for the
@@ -64,12 +64,29 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- For one field planting [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows one or two harvests weekly for two weeks (14 days). This is a general
+  field schedule, with no cultivar-specific measurement. Exclude curing and
+  storage.
+- [Agronom – Gele
+  Centenaar](https://agronom.cc/en/sorta/cucurbita-maxima/gele-centenaar) gives
+  90–105 days from emergence. Adding the general 8–12 days to germination gives
+  roughly 98–117 days from direct sowing if emergence follows promptly. Soil
+  temperature and the unspecified trial conditions limit this estimate. No
+  transplant conversion is documented.
+
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Agronom – Gele Centenaar](https://agronom.cc/en/sorta/cucurbita-maxima/gele-centenaar)
 - [Kiepenkerl – Gele Reuzen (Gelber Zentner)](https://www.kiepenkerl.de/kuerbissamen-gele-reuzen-1008550/)
 - [ReinSaat - Gele Centenaar (Gelber Zentner)](https://www.reinsaat.at/shop/DE/kuerbis/gele_centenaar_gelber_zentner/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Reused the winter squash harvest period for ripe fruit. Added an
+  emergence-based range. The direct-sowing estimate is provisional.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pumpkin.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

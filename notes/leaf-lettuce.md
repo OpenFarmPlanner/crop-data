@@ -16,8 +16,7 @@
   (whole rosette, repeated picking, baby leaf). Oak-leaf rosettes of about
   400 g take about 36-60 days from planting, depending on season (see
   `Planning Value Derivations`).
-- Harvest duration: open; no source gives the harvest period of one planting
-  for leaf lettuce (decision of 2026-12-08).
+- A planned two-cut leaf crop has 21–28 days between cuts. For a single mature rosette or a longer run of individual leaves the holding time is open.
 - Propagation duration: about 21 days in summer and up to about 70 days for
   the first sowings of the year
   ([Hortipendium - Eichblattsalat Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)).
@@ -51,6 +50,12 @@
   30 x 30 cm. Sativa Rheinau gives 25-30 cm between rows and 15-20 cm within
   the row for picking and cutting lettuce; the closer spacing fits leaf-by-leaf
   harvest, the wider one whole rosettes.
+
+### Crop timing
+
+When the plan calls for exactly two cuts of a leaf-lettuce stand, allow 21–28 days from the first cut to the second (3–4 weeks). A third cut is sometimes possible, but the guide gives no day for it. This interval belongs to the two-cut method. [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+
+For marketable leaf lettuce, a North Carolina extension guide gives 50–60 days from direct sowing and 30–45 days after transplanting. UK garden guidance allows the first young leaves in 4–6 weeks in warm conditions. These are different harvest stages. Picking individual leaves repeatedly or taking a whole mature rosette changes the bed schedule. Both first-harvest ranges depend on stage. Neither defines how long a mature rosette can stand. [North Carolina State Extension, lettuce production](https://content.ces.ncsu.edu/lettuce) [RHS, growing lettuce](https://www.rhs.org.uk/vegetables/lettuce/grow-your-own)
 
 ## Germination
 - Leaf lettuce is the same species as head lettuce (`Lactuca sativa`). The
@@ -170,6 +175,10 @@
 - Field/form constraint: whole days for durations.
 
 ## Sources
+
+- [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+- [RHS, growing lettuce](https://www.rhs.org.uk/vegetables/lettuce/grow-your-own)
+- [North Carolina State Extension, lettuce production](https://content.ces.ncsu.edu/lettuce)
 - [Yıldırım and Turan](https://psa.pastic.gov.pk/article/9371/growth-yield-and-mineral-content-of-broccoli-intercropped-with-lettuce)
 - [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Eichblattsalat Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)
@@ -189,12 +198,13 @@
 - [Intercropping trial – Carrot](https://apct.sede.embrapa.br/pab/en/article/view/7257)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. A two-cut stand has a documented 21–28 days between cuts. Open endpoints are whole-rosette holding and longer repeated picking.
 - Verified a field trial with broccoli and checked the garden planting tables. (2026-12-12)
 - 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: none; harvest duration is open for lack of a
-  per-planting source.
+- Whole-rosette holding and a long picking period remain unquantified. For a two-cut bed, see the measured interval under Crop timing.
 - Open source conflicts: light germinator (ProSpecieRara, head-lettuce row)
   versus dark germinator sown 1 cm deep (Sativa Rheinau leaf-lettuce sheet);
   germination 15-18 °C in 7-14 days (ProSpecieRara) versus 10-15 °C in 4-7

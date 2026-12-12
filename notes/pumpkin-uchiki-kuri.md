@@ -12,11 +12,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 105 days from planting out, reused from the general crop.
-  ReinSaat calls it early but gives no figure.
-- Harvest duration: open, as for the general crop; no source gives the harvest
-  period of one planting (decision of 2026-12-08). Winter squash are usually
-  harvested once when ripe and then stored; storage is not harvest duration.
+- A US reference gives 92 days from direct sowing or about 72 days from
+  transplanting, with three weeks of propagation.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -45,34 +42,51 @@
 - Use: soups, roasted, purée; the skin can be eaten.
 
 ## Comparison With General Crop Data
-- Identity: `notes/pumpkin-hokkaido.md` names `Uchiki Kuri` as another name for
-  Hokkaido. ReinSaat sells `Uchiki Kuri` and `Hokkaido Orange` as two separate
-  Hokkaido-type varieties, so this note treats Uchiki Kuri as its own variety.
-  The Hokkaido note's synonym should be revisited.
+- Use the general 14 days for gathering mature winter squash. Use the early
+  variety schedule below in place of the general 105 days after planting and 28
+  days of propagation where conditions are comparable.
+- Keep this early selection distinct from Hokkaido Orange. [ReinSaat – Uchiki
+  Kuri](https://www.reinsaat.at/shop/DE/kuerbis/uchiki_kuri/) lists it separately.
 - Piece weight: about 1,500 g (source value).
 - Thousand kernel weight: 198.96 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives no single value
   (200-500 g in ReinSaat's group notes). Lot values vary from year to year.
 - Values not mentioned above (sowing depth, spacing, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- For one field planting [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows one or two harvests weekly for two weeks (14 days). This is a general
+  field schedule, with no cultivar-specific measurement. Exclude curing and
+  storage.
+- [Fedco – Red Kuri, also named Uchiki
+  Kuri](https://fedcoseeds.com/seeds/red-kuri-kabocha-squash-1626) counts 92 days
+  from direct sowing and explicitly deducts 20 for transplants (92 − 20 = 72
+  days). Start indoors three weeks (21 days) before planting. The 20-day
+  adjustment already accounts for the head start. Local summer temperatures and
+  seed selection can shift maturity.
+
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Fedco – Red Kuri, also named Uchiki Kuri](https://fedcoseeds.com/seeds/red-kuri-kabocha-squash-1626)
 - [ReinSaat - Uchiki Kuri](https://www.reinsaat.at/shop/DE/kuerbis/uchiki_kuri/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Reused the winter squash harvest period for ripe fruit. Added a
+  named US reference with both starting points. Local days to maturity remain
+  unverified.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pumpkin.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
-- Open mapping questions: the Hokkaido note lists `Uchiki Kuri` as a synonym;
-  ReinSaat treats it as a separate variety.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

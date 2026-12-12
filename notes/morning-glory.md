@@ -12,10 +12,13 @@
 - Pre-cultivation from March, direct sowing from May; flowers June to October
   or until the first frost.
 - Life cycle: annual.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- For a screen, plan for bloom until frost. Harvest duration does not apply.
 
 ## Sowing & Planting
+- For morning glories (*Ipomoea* spp.), allow 3–4 weeks (21–28 days)
+  from indoor sowing to planting. Harden off and plant after frost or
+  direct sow 1–2 weeks after the last frost. Apply this frost check to
+  the Austrian May window. [Johnny’s Selected Seeds – flower growing guide, p. 8](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw377bb4f5/assets/information/flower-growing-guide.pdf#page=8).
 - Cultivation calendar from [ReinSaat - Prachtwinde, Star of
   Yelta](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_star_of_yelta/)
   in half-month steps (Central European lowland conditions; the supplier is in
@@ -27,6 +30,8 @@
   same species gives 30 cm both between and within rows. [Kiepenkerl – Blue Star morning glory](https://www.kiepenkerl.de/prunkwindensamen-blue-star-1064340/).
 
 ## Germination
+- The genus guide gives 5–14 days at 18–24 °C under about 6 mm of cover.
+  [Johnny’s Selected Seeds – flower growing guide, p. 8](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw377bb4f5/assets/information/flower-growing-guide.pdf#page=8).
 - Nick the hard seed coat and soak the seed in water overnight before sowing.
   [University of Illinois Extension – common morning glory](https://web.extension.illinois.edu/hortanswers/PlantDetail.cfm?PlantID=529&PlantTypeID=5).
 - Thousand kernel weight: 32.17 g (Prachtwinde, Star of Yelta); 20.3 g
@@ -50,6 +55,9 @@
   soybean plants. [Oliver et al. – field competition between tall morningglory and soybean](https://www.cambridge.org/core/journals/weed-science/article/abs/field-competition-between-tall-morningglory-and-soybean-i-growth-analysis/2A1E05209AA3BB62D2A743F0A37D0B28).
 
 ## Harvest & Use
+- In field studies of *I. purpurea*, first flowers appeared 6–8 weeks
+  after emergence. The studies do not identify either ornamental strain
+  or measure from sowing or transplanting. [Cornell University – morningglories](https://cals.cornell.edu/weed-science/weed-profiles/morningglories).
 - Flowering period (calendar, regional): late June to late October in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -63,6 +71,8 @@
   name decides.
 
 ## Sources
+- [Johnny’s Selected Seeds – flower growing guide, p. 8](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw377bb4f5/assets/information/flower-growing-guide.pdf#page=8)
+- [Cornell University – morningglories](https://cals.cornell.edu/weed-science/weed-profiles/morningglories)
 - [ReinSaat - Prachtwinde, Star of Yelta](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_star_of_yelta/)
 - [ReinSaat - Prachtwinde Carnevale di Venezia](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_carnevale_di_venezia/)
 - [University of Illinois Extension – common morning glory](https://web.extension.illinois.edu/hortanswers/PlantDetail.cfm?PlantID=529&PlantTypeID=5)
@@ -72,10 +82,11 @@
 - [Oliver et al. – field competition between tall morningglory and soybean](https://www.cambridge.org/core/journals/weed-science/article/abs/field-competition-between-tall-morningglory-and-soybean-i-growth-analysis/2A1E05209AA3BB62D2A743F0A37D0B28)
 
 ## Research Status
+- Checked the nursery interval and the starting point for first bloom. (2026-12-12)
 - Researched on: 2026-12-12
 - Seed pretreatment, support and recognised plant-health problems are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sowing depth, germination temperature and time, nutrient demand and
+- Seed depth and germination data are genus-level only. Nutrient demand and
   rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: which variety is meant; family Convolvulaceae missing

@@ -7,10 +7,17 @@
   sites, with whitish-pink flower umbels and an earthy scent. The dried roots
   are traditionally used to calm and aid sleep. Flowers May to August.
 - Life cycle: perennial.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- The plant is perennial. For root production, plan one destructive
+  harvest in the planting year or after overwintering.
 
 ## Sowing & Planting
+- For one-season root production in Bavaria, raise plants under glass
+  from late February to early April, harden off over 10–14 days in cool
+  frost-free conditions, then set out in mid-April. [Bavarian valerian cultivation guide](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf)
+- For an overwintered crop, start trays in mid-July for planting by
+  late August or drill in late August to early September. Winter cold
+  induces flowering and can reduce root yield. The Bavarian trials found
+  spring direct sowing gave insufficient root yield that autumn. [Bavarian valerian cultivation guide](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf)
 - Cultivation calendar from [ReinSaat -
   Baldrian](https://www.reinsaat.at/shop/DE/blumen_1/baldrian/) in half-month
   steps (Central European lowland conditions; the supplier is in Lower Austria
@@ -45,9 +52,10 @@
   crop rotation and gives no specific pest, distance or measured effect. [German IPM guidelines for medicinal crops, valerian, p. 29](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29).
 
 ## Harvest & Use
-- Harvest window (calendar, regional): early September to late September in the
-  ReinSaat chart; not a harvest duration.
-- The ReinSaat chart shows a root harvest in September.
+- The Austrian supplier marks September for lifting. The [Bavarian valerian cultivation guide](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf)
+  favours late September to mid-October in dry soil to balance yield and
+  root quality. These are regional lifting periods. No per-stand holding
+  interval is given.
 - Use: medicinal root, bee forage.
 
 ## Identity And Mapping Note
@@ -64,10 +72,12 @@
 - [German IPM guidelines for medicinal crops, valerian, p. 29](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29)
 
 ## Research Status
+- Verified annual and overwintered production of roots as separate schedules. The harvest removes the plant. (2026-12-12)
 - Researched on: 2026-12-12
 - Plug emergence and field emergence are recorded separately.
 - General crop note exists: not applicable (this is the general crop note)
 - Pests and diseases, nutrient demand and rotation break remain open.
-- Open source conflicts: none found.
+- Regional harvest windows overlap in late September. The general
+  nursery and field calendars do not distinguish root-production cycles.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

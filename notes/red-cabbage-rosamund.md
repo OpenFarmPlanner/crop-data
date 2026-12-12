@@ -15,10 +15,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 70 days, ReinSaat's stated culture duration (see `Planning
-  Value Derivations`).
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration: about 70 days from transplanting, longer for the earliest cold planting.
+- Harvest duration: 7 days as a general field allowance for cutting mature market heads in several passes.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -43,6 +41,8 @@
 - Use: fresh as salad or braised; medium storability.
 
 ## Comparison With General Crop Data
+- The Austrian breeder’s comparison table explicitly counts its 70 days from field planting. Raise plants for 5–6 weeks (35–42 days) first. Mid-March planting and first cuts from mid-June in the breeder’s early schedule indicate a longer, cooler cycle. [ReinSaat 2026 catalogue, p. 31](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=31). [ReinSaat 2026 catalogue, p. 32](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=32).
+- For a stand cut once for firm heads, intentionally use the general cabbage allowance of 7 days (published range 7–14 days). An observation of how long this particular variety remains marketable after maturity is still missing. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - Growth duration: 70 days, a variety-specific source value at the short end of
   the general 75-130-day range; the general crop has no single value.
 - Piece weight: 1,000-1,800 g (source value).
@@ -64,10 +64,15 @@
   the counting basis is read as from planting.
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 31](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=31)
+- [ReinSaat 2026 catalogue, p. 32](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=32)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [ReinSaat - Rosamund](https://www.reinsaat.at/shop/DE/kohlgewaechse/rosamund/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked timing for the early crop and the
+  general allowance for cutting mature heads.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`red-cabbage.md`)
 - Verified from the variety source: description, culture duration, head weight,

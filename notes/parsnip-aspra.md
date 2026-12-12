@@ -31,6 +31,10 @@
   x 5-10 cm; sowing depth about 2 cm; thousand kernel mass 4-6 g; seed
   requirement 30-40 g per 100 m², about 50 seeds per running metre.
 
+### Crop timing
+
+Count the variety’s 160–180 days from field sowing. For staggered lifting the 130-day general planning value assumes roots ready around late October that can remain until late February in workable soil. A first lifting in November leaves fewer days even if the last lifting is still at winter’s end. [Hortipendium, parsnip sowing and harvest table](https://www.hortipendium.de/Pastinaken_im_Hausgarten)
+
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): early January to late
   January; early October to late December in the
@@ -57,10 +61,14 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Hortipendium, parsnip sowing and harvest table](https://www.hortipendium.de/Pastinaken_im_Hausgarten)
 - [ReinSaat - Aspra](https://www.reinsaat.at/shop/DE/pastinaken_1/aspra/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The 170-day growth value is cultivar-specific. The general 130-day winter lifting period applies only with a late-October start.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`parsnip.md`)
 - Verified from the variety source: description, development time, cultivation

@@ -31,6 +31,7 @@
 - Eaten cooked.
 
 ## Comparison With General Crop Data
+- The breeder’s international figure is **155 days from planting**, confirming the German supplier’s figure. A separate Danish catalogue lists 160 days, May planting and October harvest. For a May field planting keep 155 days, with autumn warmth affecting the first picking date. Neither source quantifies how many days one stand can be picked. [Bejo – Nautic](https://www.bejo.com/brussels-sprouts/nautic). [Voltz – organic Brussels sprouts comparison, p. 89](https://cs.cz.voltz-maraichage.com/sites/default/files/2023-02/lgdm_bio_dk_2023.pdf#page=89).
 - Crop identity matches the general `Rosenkohl` / Brussels sprouts note: both
   are `Brassica oleracea var. gemmifera`.
 - Growth duration: 155 days vs. 160 days in the general note; nearly equal,
@@ -73,6 +74,8 @@
   crop; no variety-specific source-backed figures were found.
 
 ## Sources
+- [Bejo – Nautic](https://www.bejo.com/brussels-sprouts/nautic)
+- [Voltz – organic Brussels sprouts comparison, p. 89](https://cs.cz.voltz-maraichage.com/sites/default/files/2023-02/lgdm_bio_dk_2023.pdf#page=89)
 - [Hartmann Brockhaus - Rosenkohl Nautic F1](https://www.hartmann-brockhaus.de/detail/Rosenkohl-Nautic-F1)
 - [Beringmeier - Rosenkohl Nautic F1 Bio](https://www.beringmeier.de/kohl-saatgut/oeko-kohl/Rosenkohl-Nautic-F1-oeko.html)
 - [Bejo Samen - Nautic F1](https://www.bejosamen.de/rosenkohl/nautic-f1)
@@ -80,6 +83,8 @@
   sowing depth reuse)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. The breeder supports 155 days from
+  transplanting. Field holding remains open.
 - Researched on: 2026-09-18
 - General crop note exists: yes (`brussels-sprouts.md`)
 - Open source conflicts: sources broadly agree; one source describes the

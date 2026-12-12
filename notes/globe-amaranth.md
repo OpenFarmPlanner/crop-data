@@ -8,10 +8,13 @@
   until the first frost, also in full sun on dry sites.
 - ReinSaat marks its `Kugelamarant Mix` as sold out (December 2026).
 - Life cycle: annual.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- The flowering period depends on frost. Cut dates depend on whether
+  the heads are intended for fresh or dried arrangements.
 
 ## Sowing & Planting
+- Start indoors 6–8 weeks before the local last frost, harden the
+  plants off and transplant after frost danger passes. [University of Wisconsin–Madison Extension – globe amaranth](https://hort.extension.wisc.edu/articles/globe-amaranth-gomphrena-globosa/)
+  The 7–8 weeks to planting in [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables) fall within this range.
 - For longer cut stems, space plants 6–8 inches (15–20 cm) apart. A square
   cutting bed at the wider end has 20 cm between rows and plants. [University of Wisconsin–Madison Extension – globe amaranth](https://hort.extension.wisc.edu/articles/globe-amaranth-gomphrena-globosa/).
 - Cover the seed lightly (see Germination).
@@ -38,6 +41,10 @@
   detrimental crop neighbour. [University of Wisconsin–Madison Extension – globe amaranth](https://hort.extension.wisc.edu/articles/globe-amaranth-gomphrena-globosa/).
 
 ## Harvest & Use
+- For fresh stems, cut while the heads show colour but are still opening.
+  [Johnny’s Selected Seeds – QIS Formula Mix](https://www.johnnyseeds.com/flowers/gomphrena-globe-amaranth/qis-formula-mix-gomphrena-seed-1737.11.html) gives 85–100 days from sowing for this named mix.
+  Its schedule includes nursery time. The Austrian ‘Kugelamarant Mix’
+  flowers from July to frost and has no separate cutting interval.
 - For drying, cut when the heads show their strongest colour and hang the
   stems upside down in bunches. [Iowa State University Extension – harvesting flowers for drying](https://yardandgarden.extension.iastate.edu/article/1993/7-28-1993/everlast.html).
 - Use: cut and dried flower.
@@ -48,12 +55,14 @@
   question.
 
 ## Sources
+- [Johnny’s Selected Seeds – QIS Formula Mix](https://www.johnnyseeds.com/flowers/gomphrena-globe-amaranth/qis-formula-mix-gomphrena-seed-1737.11.html)
 - [ReinSaat - Kugelamarant Mix](https://www.reinsaat.at/shop/DE/blumen_1/kugelamarant_mix/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Iowa State University Extension – harvesting flowers for drying](https://yardandgarden.extension.iastate.edu/article/1993/7-28-1993/everlast.html)
 - [University of Wisconsin–Madison Extension – globe amaranth](https://hort.extension.wisc.edu/articles/globe-amaranth-gomphrena-globosa/)
 
 ## Research Status
+- Verified the nursery phase and a commercial comparison for the species. The first and last cuts of the Austrian mix remain open. (2026-12-12)
 - Researched on: 2026-12-12
 - Germination conditions and the harvest stage for dried flowers are documented.
 - General crop note exists: not applicable (this is the general crop note)

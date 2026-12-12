@@ -8,11 +8,12 @@
   climate (Hortipendium).
 - Life cycle: annual as grown (the plant is biennial in botany, like the
   turnip); recorded as annual for planning, see "Identity And Mapping Note".
-- Growth duration: open; no source gives a culture duration.
+- Growth duration: about 42–56 days for developed stem greens, with earlier cuts possible for named selections.
 - Harvest duration: open; no source gives the harvest period of one planting
   (decision of 2026-12-08).
 
 ## Sowing & Planting
+- For stem and leaf harvest, the Bavarian university guide gives a crop duration of 6–8 weeks (42–56 days) for densely sown greens, depending on crop material. Namenia is one selection with a shorter supplier estimate. The Austrian winter guide also records October nursery sowings followed by October–November transplanting for protected cutting, or early-November direct sowings for February–March harvests. [Weihenstephan-Triesdorf University – vegetable and herb profiles, p. 45](https://www.hswt.de/fileadmin/Redaktion/Hochschule/Organisation/Zentrale_Einrichtungen/Weihenstephaner_Gaerten/Infodienst_Weihenstephan_Spezial_-_Gemuese_und_Kraeuter.pdf#page=45). [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12).
 
 ### Direct Sowing
 - Sowing: in April or in July and August (Hortipendium; Rhineland-Palatinate
@@ -63,17 +64,24 @@
   Variety note: `notes/turnip-greens-namenia.md`.
 - The species record has no German display name yet.
 
+## Planning Value Derivations
+- For a direct-sown crop harvested at developed leaf-stalk size, 49 days is the midpoint of the reported 42–56 days to the first cut. The guide allows lifting at 10–25 cm leaf length. Shorter baby-leaf cycles and winter sowings need their own schedule. [Weihenstephan-Triesdorf University – vegetable and herb profiles, p. 45](https://www.hswt.de/fileadmin/Redaktion/Hochschule/Organisation/Zentrale_Einrichtungen/Weihenstephaner_Gaerten/Infodienst_Weihenstephan_Spezial_-_Gemuese_und_Kraeuter.pdf#page=45).
+
 ## Sources
+- [Weihenstephan-Triesdorf University – vegetable and herb profiles, p. 45](https://www.hswt.de/fileadmin/Redaktion/Hochschule/Organisation/Zentrale_Einrichtungen/Weihenstephaner_Gaerten/Infodienst_Weihenstephan_Spezial_-_Gemuese_und_Kraeuter.pdf#page=45)
+- [ReinSaat winter-growing guide, p. 12](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=12)
 - [Hortipendium – Rübstiel im Erwerbsanbau](https://www.hortipendium.de/R%C3%BCbstiel_Erwerbsanbau)
 - [Hortipendium - Rübstiel im Hausgarten](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 - [ReinSaat - Namenia](https://www.reinsaat.at/shop/DE/salate/asiasalate/namenia/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked the range for developed stems
+  separately from younger leaves.
 - Checked the radish and carrot pairings and the uncertain broad crop names. (2026-12-12)
 - 2026-12-12: Replaced Asian-greens group guidance with a crop-specific seed temperature and thousand-seed weight range.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: growth duration, germination time and seed light requirement, site light, water
+- Sections not yet researched: germination time and seed light requirement, site light, water
   need, winter hardiness, nutrient demand, yield.
 - Open source conflicts: none found.
 - Open mapping questions: `Namenia` as a species synonym; `Rüben` and

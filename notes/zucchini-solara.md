@@ -35,6 +35,8 @@
 - Repeated picking. Use: cooked, grilled.
 
 ## Comparison With General Crop Data
+- The breeder evaluated selected plants over four-week observation periods. That was a recording interval during breeding, so it cannot establish the productive life of one Solara planting. The 35-day outdoor growth allowance and 56-day minimum picking period remain general zucchini estimates. [Kultursaat – Solara breeding report](https://www.kultursaat.org/dateien/zuechtung/sorten/solara.pdf#page=1). [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten).
+- For a spring transplant batch, intentionally use the general German March nursery reference of 19 days (18–20 days). An early-summer nursery may take just 8–10 days. For direct sowing in warmed soil the commercial zucchini table gives 40–45 days to first fruit. These are crop-level timings. The 56-day picking allowance applies to one healthy early planting in the German home-garden schedule. [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau). [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten).
 
 - Bingenheimer gives this open-growing courgette 100 × 100 cm, one plant per
   square metre. The general courgette spacing fits. [Bingenheimer Saatgut – Solara](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/courgette/solara-g763)
@@ -49,9 +51,13 @@
   come from the general crop note only.
 
 ## Sources
+- [Hortipendium – commercial zucchini production](https://www.hortipendium.de/Zucchini_Erwerbsanbau)
+- [Hortipendium – zucchini planting and harvest table](https://www.hortipendium.de/Zucchini_im_Hausgarten)
+- [Kultursaat – Solara breeding report](https://www.kultursaat.org/dateien/zuechtung/sorten/solara.pdf#page=1)
 - [Bingenheimer Saatgut - Solara](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/courgette/solara-g763)
 
 ## Research Status
+- Calendar checked 2026-12-12. Nursery age and direct-sown timing were compared with the crop-level field tables. No duration was derived from the season on the packet.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`zucchini.md`)
 - Verified from the variety source: description, breeder, calendar, spacing,

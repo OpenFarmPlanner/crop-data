@@ -13,10 +13,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 120 days, reused from the general crop's value for late
-  types. No variety-specific culture duration was found.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration: 85 days from transplanting (80–90 days).
+- Harvest duration: 7 days as a general field allowance for cutting mature market heads in several passes.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -45,7 +43,10 @@
 - Use: fresh, cooked, long-term storage.
 
 ## Comparison With General Crop Data
-- Type: a storage cabbage, matching the late-type general value of 120 days.
+- For a stand cut once for firm heads, intentionally use the general cabbage allowance of 7 days (published range 7–14 days). An observation of how long this particular variety remains marketable after maturity is still missing. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
+- Allow 85 days in the field after the general 5–6 weeks (35–42 days) of
+  propagation. Storage suitability alone is a poor guide to time in the field.
+- Type: a storage cabbage with an 80–90-day field interval in the Austrian breeder table.
 - Piece weight: 1,800-2,500 g (source value).
 - Thousand kernel weight: 4.17 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 4.0 g. Lot values vary from
@@ -57,16 +58,29 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The breeder gives 80–90 days from transplanting for this selection. The midpoint
+  gives 85 days to harvest. The nursery period precedes this interval. [ReinSaat
+  2026 catalogue, p.
+  28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28)
+  [ReinSaat 2026 catalogue, p.
+  29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29)
+
 ## Sources
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [ReinSaat 2026 catalogue, p. 28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28)
+- [ReinSaat 2026 catalogue, p. 29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29)
 - [ReinSaat - Türkis](https://www.reinsaat.at/shop/DE/kohlgewaechse/tuerkis/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Verified transplant timing for storage
+  heads. The harvest period is a general field estimate.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`white-cabbage.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: none.

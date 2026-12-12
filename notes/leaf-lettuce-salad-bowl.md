@@ -17,8 +17,7 @@
   from the oak-leaf culture durations in `notes/leaf-lettuce.md`. With
   leaf-by-leaf picking the first harvest can come earlier; no source gives a
   figure.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- A planned two-cut leaf crop has 21–28 days between cuts. For a single mature rosette or a longer run of individual leaves the holding time is open.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -26,6 +25,14 @@
   steps. The supplier is in Lower Austria and the chart names no region, so
   read it as guidance for Central European lowland conditions.
   - Sowing or planting outdoors: early March to late July.
+
+### Crop timing
+
+If this lettuce is grown for exactly two cuts, the general 21–28 days from the first cut to the regrowth cut can be used. The source does not measure standing time for a mature whole rosette or the duration of picking individual outer leaves. [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+
+For a direct-sown rosette, use the extension benchmark of 50–60 days for mature leaf lettuce. When picking outer leaves instead, the UK guidance gives 4–6 weeks to the first young leaves in warm weather. Keep the existing 50 field days for transplanted whole rosettes as a separate schedule. The last acceptable cut of a Salad Bowl planting remains unquantified. [North Carolina State Extension, lettuce production](https://content.ces.ncsu.edu/lettuce) [RHS, growing lettuce](https://www.rhs.org.uk/vegetables/lettuce/grow-your-own)
+
+The named green Salad Bowl is listed at 45–50 days to maturity. The entry does not define whether that starts at sowing or transplanting, so retain the method-specific benchmarks above. [Cornell Vegetable Varieties for Gardeners, Salad Bowl](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=905)
 
 ## Harvest & Use
 - Harvest window (`Erntefenster`, calendar, regional): late April to late
@@ -52,10 +59,17 @@
   come from the general crop note only.
 
 ## Sources
+
+- [Cornell Vegetable Varieties for Gardeners, Salad Bowl](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=905)
+- [Nebraska Extension, harvesting greens](https://lancaster.unl.edu/harvesting-greens/)
+- [RHS, growing lettuce](https://www.rhs.org.uk/vegetables/lettuce/grow-your-own)
+- [North Carolina State Extension, lettuce production](https://content.ces.ncsu.edu/lettuce)
 - [ReinSaat - Salad Bowl](https://www.reinsaat.at/shop/DE/salate/salad_bowl/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The cultivar listing reports 45–50 days to maturity without a start point. A two-cut harvest interval is available at crop level.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`leaf-lettuce.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

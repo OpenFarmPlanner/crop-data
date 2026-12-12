@@ -9,6 +9,7 @@
   calls cauliflower an annual.
 
 ## Sowing & Planting
+- The Austrian nursery schedule for summer and autumn cauliflower runs from February to mid-May, with 4–6 weeks (28–42 days) before planting. A separate outdoor winter crop of suitable cultivars is sown from mid-June to late July, planted in August and harvested in November–December. [ReinSaat 2026 catalogue, p. 26](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=26). [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4).
 - Sowing depth: about 1 cm ([Sativa Rheinau -
   Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)).
 - Spacing: about 35 cm between rows and 35 cm within the row ([Biogemüse
@@ -57,6 +58,7 @@
 - **Disease hosts.** [BUND](https://www.bund.net/naturgarten/nutzgarten/gemuesegarten/mischkulturen/) advises against growing cauliflower and kohlrabi directly together because of common diseases. Both are susceptible to soilborne clubroot on infested sites. [University of Minnesota Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/clubroot).
 
 ## Harvest & Use
+- The Minnesota transplant table gives 7–14 days to cut the curds of a single planting in several passes. This independently supports the 14-day allowance for a stand with staggered maturity. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
 - For white types with exposed curds, fold or tie the outer leaves over the curd as it appears. Self-blanching types cover it naturally. Orange, green, purple and Romanesco types develop their full color with light on the curd. [University of Minnesota Extension – Growing cauliflower](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower)
 - Usual harvest unit: pieces (heads). [Hortipendium - Blumenkohl
   Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau) grades
@@ -102,6 +104,9 @@
   are cut over that period.
 
 ## Sources
+- [ReinSaat 2026 catalogue, p. 26](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=26)
+- [ReinSaat winter-growing guide, p. 4](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=4)
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
 - [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [BUND](https://www.bund.net/naturgarten/nutzgarten/gemuesegarten/mischkulturen/)
 - [University of Minnesota Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/clubroot)
@@ -117,6 +122,8 @@
 - [Hortipendium - Blumenkohl Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Checked seasonal nursery timing and the
+  field cutting period for a planting.
 - Checked the cauliflower sheet, including the warning actually written for broccoli. (2026-12-12)
 - 2026-12-12: Verified how curd color and leaf cover affect blanching.
 - Researched on: 2026-12-03

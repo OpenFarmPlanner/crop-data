@@ -15,11 +15,8 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: open, as for the general crop; no variety-specific culture
-  duration was found. ReinSaat's group notes give harvest after about 10-20
-  weeks depending on variety.
-- Harvest duration: open, as for the general crop; no variety-specific source
-  gives the harvest period of one planting (decision of 2026-12-08).
+- Growth duration: 93 days from field planting (90–95 days).
+- Harvest duration: 7 days as a general field allowance for cutting mature market heads in several passes.
 
 ## Sowing & Planting
 - Cultivation calendar from
@@ -48,6 +45,9 @@
 - Use: sauerkraut, also fresh.
 
 ## Comparison With General Crop Data
+- For a stand cut once for firm heads, intentionally use the general cabbage allowance of 7 days (published range 7–14 days). An observation of how long this particular variety remains marketable after maturity is still missing. [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers).
+- Allow 93 days in the field after the general 5–6 weeks (35–42 days) of
+  propagation. The general crop has no single field interval covering all types.
 - Identity: Filderkraut is often listed as white cabbage; ReinSaat files it
   under pointed cabbage (`Spitzkraut`) and the description confirms the pointed
   shape. See the identity note in `notes/pointed-cabbage.md`.
@@ -64,16 +64,29 @@
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- The breeder gives 90–95 days from transplanting for this selection. The midpoint
+  rounded up to the next whole day gives 93 days to harvest. The nursery period
+  precedes this interval. [ReinSaat 2026 catalogue, p.
+  28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28)
+  [ReinSaat 2026 catalogue, p.
+  29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29)
+
 ## Sources
+- [University of Minnesota Extension – vegetable crop planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [ReinSaat 2026 catalogue, p. 28](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=28)
+- [ReinSaat 2026 catalogue, p. 29](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=29)
 - [ReinSaat - Filderkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/filderkraut/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. The Austrian transplant interval supports 93
+  field days. The cutting duration is a cabbage estimate.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pointed-cabbage.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: spacing, sowing depth,
   germination, yield and site values.
 - Open source conflicts: none found.
 - Open mapping questions: Filderkraut may be recorded as white cabbage

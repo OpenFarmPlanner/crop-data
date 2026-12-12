@@ -5,6 +5,8 @@
 - To distinguish it from `B. vulgaris`, examine a basal leaf and mature seed pods. `B. verna` has 4–10 pairs of lateral leaf lobes and generally longer pods, usually 53–70 mm. [Native Plant Trust – identification key to Barbarea](https://gobotany.nativeplanttrust.org/dkey/barbarea/)
 
 ## Sowing & Planting
+- The Welsh grower permits sowing from March but favours August–September outdoors or under cover to reduce heat-induced bolting. Sow in modules for larger plants. Nursery age and days from planting out remain unmeasured for that route. [Wales Seed Hub – land cress](https://www.seedhub.wales/seed/land-cress/).
+- For *Barbarea verna*, Illinois guidance gives 50 days from sowing to leaf harvest; direct sow in late summer with autumn spinach for a cool-season crop. The Austrian catalogue’s August winter-cress entry is explicitly *B. vulgaris*, so its calendar cannot establish an Austrian window for *B. verna*. [University of Illinois Extension – Vegetable Gardening in the Midwest, cress](https://www.ideals.illinois.edu/items/28324/bitstreams/95757/data.pdf#page=149). [ReinSaat 2026 catalogue, p. 101](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=101).
 - For larger rosettes of *Barbarea verna*, [Wales Seed Hub – land cress](https://www.seedhub.wales/seed/land-cress/) gives 20 cm between rows and 20 cm between plants. Its guidance also allows broadcast sowing for smaller leaves. This layout applies to *B. verna*.
 
 ## Germination
@@ -46,16 +48,16 @@
 - Diamondback moth responses to Barbarea depend on the species and plant type tested. Choice and survival tests identified potential for B. verna as a trap crop. Field protection of a specific adjacent crop remains to be demonstrated. [Badenes-Pérez et al., Barbarea species and diamondback moth](https://pubmed.ncbi.nlm.nih.gov/24342111/)
 
 ## Harvest & Use
-- Harvest duration: open. Available sources are retail listings that give an
-  October-to-March harvest range across sowings; no per-sowing figure was
-  found.
+- For full-size *B. verna* rosettes a second source also gives **50 days**. It specifies direct sowing from mid-spring onward. Use this direct-sown crop time for leaf production, with autumn sowing as a separate overwintering choice. [Johnny’s Selected Seeds – upland cress](https://www.johnnyseeds.com/vegetables/greens/cress/upland-cress-green-seed-381.11.html).
+- Harvest duration per sowing remains open. Illinois gives first harvest after 50 days, without a last usable cutting date.
 
 ## Planning Value Derivations
-- Harvest duration: left open. A winter field-storage logic is plausible (one
-  late-summer sowing cut repeatedly through winter), but without a non-retail
-  source no value is set.
+- Harvest duration: an autumn-to-spring picking season across sowings cannot establish how long each sowing provides usable leaves.
 
 ## Sources
+- [Johnny’s Selected Seeds – upland cress](https://www.johnnyseeds.com/vegetables/greens/cress/upland-cress-green-seed-381.11.html)
+- [University of Illinois Extension – Vegetable Gardening in the Midwest, cress](https://www.ideals.illinois.edu/items/28324/bitstreams/95757/data.pdf#page=149)
+- [ReinSaat 2026 catalogue, p. 101](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=101)
 - [Wales Seed Hub – land cress](https://www.seedhub.wales/seed/land-cress/)
 - [Royal Horticultural Society – American cress](https://www.rhs.org.uk/plants/73341/barbarea-verna/details)
 - [Native Plant Trust – identification key to Barbarea](https://gobotany.nativeplanttrust.org/dkey/barbarea/)
@@ -64,6 +66,8 @@
 - [Badenes-Pérez et al., Barbarea species and diamondback moth](https://pubmed.ncbi.nlm.nih.gov/24342111/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Kept species-specific calendars separate
+  when reviewing sowing and first cutting.
 - Row and plant spacing for *B. verna* rosettes checked on 2026-12-12.
 - Botanical identity and biennial development checked for B. verna (2026-12-12).
 - Researched on: 2026-12-03

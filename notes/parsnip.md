@@ -14,6 +14,10 @@
   (Erwerbsanbau)](https://www.hortipendium.de/Pastinake_Erwerbsanbau) gives
   10-15 mm.
 
+### Crop timing
+
+The German garden table pairs a March sowing under fleece with about 220 days to the first October lifting. April sowing outdoors takes 200 days to late October; May sowing takes around 190 days to November. Each example continues to the end of winter if ground conditions permit lifting. The 130-day holding estimate corresponds to the April row. Later sowings have less winter remaining. [Hortipendium, parsnip sowing and harvest table](https://www.hortipendium.de/Pastinaken_im_Hausgarten)
+
 ## Germination
 - Optimal germination temperature: 15-25 °C; minimum: 6 °C
 - Germination time: 21-28 days (slow); seed loses viability quickly
@@ -125,6 +129,8 @@ Listed as good in these sources:
   about 20 October to the end of February this is about 130 days.
 
 ## Sources
+
+- [Hortipendium, parsnip sowing and harvest table](https://www.hortipendium.de/Pastinaken_im_Hausgarten)
 - [Royal Horticultural Society – Carrot fly](https://www.rhs.org.uk/biodiversity/carrot-fly)
 - [Royal Horticultural Society – Growing radishes](https://www.rhs.org.uk/vegetables/radishes/grow-your-own)
 - [University of Minnesota Extension – Growing carrots and parsnips](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips)
@@ -139,6 +145,8 @@ Listed as good in these sources:
 - [Grower guidance – Mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The 130-day field-holding example depends on an October start and a late-February end.
 - Verified the end of the overwintered harvest and how to lift long roots (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

@@ -95,6 +95,10 @@ TFZ also names mustard as a mixing partner without saying which species, so
 it is not listed. This source addresses cover-crop partners.
 
 ## Harvest & Use
+- For a summer cover crop in New York State, aim to terminate at full
+  bloom before seed becomes viable. In warm conditions this took about
+  six weeks from sowing. Use the stage to plan when to clear the bed.
+  [Cornell University – buckwheat cover crop trial](https://www.hort.cornell.edu/bjorkman/lab/pubs/PDFs/BuckwheatPlantTime.pdf#page=4)
 - Heat during early flowering can prevent seed set even when the stand
   blooms well. [Cornell University – Buckwheat growth and development](https://www.hort.cornell.edu/bjorkman/lab/buck/guide/growthdevelopment.php)
 - Harvest criterion (grain): harvest when 70-80 % of the seeds are ripe, from
@@ -124,6 +128,7 @@ it is not listed. This source addresses cover-crop partners.
   call it a germination value directly.
 
 ## Sources
+- [Cornell University – buckwheat cover crop trial](https://www.hort.cornell.edu/bjorkman/lab/pubs/PDFs/BuckwheatPlantTime.pdf#page=4)
 - [University of Hawaiʻi – Cover crops and insect-transmitted viruses in zucchini](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-36.pdf)
 - [Cornell University – Buckwheat growth and development](https://www.hort.cornell.edu/bjorkman/lab/buck/guide/growthdevelopment.php)
 - [TFZ Bayern - Anbauhinweise Buchweizen](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/pfl_anbau_buchweizen.pdf)
@@ -132,6 +137,7 @@ it is not listed. This source addresses cover-crop partners.
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Checked when to end a summer cover crop separately from grain ripening. (2026-12-12)
 - Verified field emergence and sensitivity of seed set to heat (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

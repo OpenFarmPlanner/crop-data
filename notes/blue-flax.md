@@ -8,8 +8,8 @@
   June to July. Cut back after flowering or seed set.
 - Sowing February to April, planting from March.
 - Life cycle: perennial.
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- Plan as a perennial. The flowering period alone gives no duration
+  for harvesting stems.
 
 ## Sowing & Planting
 - Propagate by seed or stem cuttings. The sparse roots make clump division
@@ -46,6 +46,10 @@
   pair. [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/).
 
 ## Harvest & Use
+- For seed-established stands, allow until at least the second growing
+  season for full flowering. This guidance from [USDA NRCS – blue flax establishment](https://www.nrcs.usda.gov/plantmaterials/idpmspg4837.pdf#page=2)
+  covers western North American flax plantings including *Linum perenne*.
+  The timing for ‘Himmelszelt’ in Europe remains unverified.
 - Flowering period (calendar, regional): early June to late August in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
   period, not a harvest duration.
@@ -62,18 +66,22 @@
   changes.
 
 ## Sources
+- [USDA NRCS – blue flax establishment](https://www.nrcs.usda.gov/plantmaterials/idpmspg4837.pdf#page=2)
 - [ReinSaat - Lein mehrjährig, Himmelszelt](https://www.reinsaat.at/shop/DE/blumen_1/lein_mehrjaehrig_himmelszelt/)
 - [NC State Extension – Linum perenne](https://plants.ces.ncsu.edu/plants/linum-perenne/)
 - [Jora Dahl – Linum perenne](https://joradahl.de/produkt/linum-perenne-blauer-stauden-lein/)
 - [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/)
 
 ## Research Status
+- Checked establishment and flowering. The nursery interval, stand life and first year of saleable cut stems remain open. (2026-12-12)
 - Researched on: 2026-12-12
 - Propagation methods, suitable light levels and pest observations are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Sowing depth, germination temperature and time, water need, nutrient demand and
   rotation break remain open.
-- Open source conflicts: none found.
+- The supplier text allows March planting while the combined outdoor
+  chart starts in May. Its main bloom in June–July lies within the longer
+  flowering chart.
 - Open mapping questions: `Blauer Lein` could also mean `Linum usitatissimum`;
   family Linaceae missing from the planner list.
 - Public-readiness: needs review; thin ornamental note.

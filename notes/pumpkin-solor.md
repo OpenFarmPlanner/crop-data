@@ -13,13 +13,14 @@
   Unternehmen](https://www.reinsaat.at/DE/unternehmen/)); the product page
   itself does not repeat this, and no ReinSaat product page mentions F1
   hybrids.
-- Growth duration: 105 days from planting out, reused from the general crop. No
-  variety-specific culture duration was found.
-- Harvest duration: open, as for the general crop; no source gives the harvest
-  period of one planting (decision of 2026-12-08). Winter squash are usually
-  harvested once when ripe and then stored; storage is not harvest duration.
+- Use 105 days from planting out only as a general fallback. A similarly named
+  selection flowers earlier than Red Kuri.
 
 ## Sowing & Planting
+- The Swiss chart for [Sativa – Solor
+  DB](https://www.sativa.bio/de/solor-db-kuerbis-kue21) shows pot sowing from late
+  April through May, direct sowing in May and planting out from mid-May to
+  mid-June. Delay outdoor work if frost threatens.
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kuerbis/solor/), in half-month
   steps. The supplier is in Lower Austria and the chart names no region, so
@@ -37,6 +38,9 @@
   direct sowing 100-140 seeds per 100 m².
 
 ## Harvest & Use
+- [Sativa – Solor DB](https://www.sativa.bio/de/solor-db-kuerbis-kue21) marks
+  mid-August to late October for the harvest season. Local warmth and sowing date
+  affect the actual start.
 - Harvest window (`Erntefenster`, calendar, regional): late August to late
   October in the [ReinSaat](https://www.reinsaat.at/shop/DE/kuerbis/solor/)
   chart. This calendar period spans successive plantings; it is not the harvest
@@ -45,6 +49,8 @@
 - Use: soups, roasted; stores at about 15 °C.
 
 ## Comparison With General Crop Data
+- Use the general 14 days for gathering mature winter squash. Reuse the general 28
+  days in pots in the absence of a cultivar-specific nursery period.
 
 - ReinSaat specifies 10,000–12,000 plants/ha for Solor. At the supplier’s 150 cm
   row spacing, plants 60 cm apart give about 11,100 plants/ha. [ReinSaat – Solor](https://www.reinsaat.at/shop/DE/kuerbis/solor/)
@@ -60,16 +66,30 @@
   come from the general crop note only.
 
 ## Planning Value Derivations
+- For one field planting [University of Minnesota Extension – Field planning
+  tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+  allows one or two harvests weekly for two weeks (14 days). This is a general
+  field schedule, with no cultivar-specific measurement. Exclude curing and
+  storage.
+- [Sativa – Solor DB](https://www.sativa.bio/de/solor-db-kuerbis-kue21) reports
+  earlier flowering than Red Kuri and 105 days of development. The DB selection
+  may differ from this seed lot. The numerical match with the crop estimate gives
+  no independent confirmation of 105 days after transplanting. The starting point
+  is unspecified, so no sowing-to-planting adjustment is justified.
 
 - At 150 cm row spacing, 10,000–12,000 plants/ha requires about 56–67 cm
   between plants. Use 60 cm in the row, giving 10,000 ÷ (1.5 × 0.6) ≈ 11,100
   plants/ha. [ReinSaat – Solor](https://www.reinsaat.at/shop/DE/kuerbis/solor/)
 
 ## Sources
+- [University of Minnesota Extension – Field planning tables](https://extension.umn.edu/vegetable-growing-guides-farmers/crop-and-field-planning-tools-vegetable-farmers)
+- [Sativa – Solor DB](https://www.sativa.bio/de/solor-db-kuerbis-kue21)
 - [ReinSaat - Solor](https://www.reinsaat.at/shop/DE/kuerbis/solor/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Reused the winter squash harvest period for ripe fruit. Checked the
+  regional calendar. Days from planting to first harvest still need confirmation.
 - Variety spacing checked on 2026-12-12.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pumpkin.md`)

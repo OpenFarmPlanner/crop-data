@@ -5,9 +5,7 @@
   long and 8-9 mm in diameter; black seed. Bred with resistance to bean common
   mosaic virus (BCMV) and to common bacterial/leaf-spot blight
   ([Hartmann-Brockhaus](https://www.hartmann-brockhaus.de/detail/Buschbohne-Rocdor-gelb---Wachsbohne)).
-- Growth duration: 56 days from sowing to first pods, intentionally reused
-  from the general crop (no `Rocdor`-specific day count was found; see
-  `Comparison With General Crop Data`).
+- Growth duration is about 52 days from direct sowing to first yellow pods.
 
 ## Sowing & Planting
 
@@ -31,10 +29,11 @@
   canning/freezing.
 
 ## Comparison With General Crop Data
-- Growth duration is reused from the general `Buschbohne` crop note
-  (`bush-bean.md`, 56 days, corrected from an earlier 49 days on 2026-09-21).
-  No `Rocdor`-specific day count exists, and wax beans are not documented as
-  faster or slower than green types (see `Planning Value Derivations`).
+- Rocdor matures earlier than the 56-day general reference. [Cornell –
+  Rocdor](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=1875)
+  gives 50–53 days and the [PEI Seed Alliance – Yellow wax
+  beans](https://peiseedalliance.ca/our-seed-2016/beans/) lists 54. Start checking
+  pods at the early end of that range.
 - Harvest duration and yield are likewise reused from the general crop note
   (harvest duration 11 days, yield about 1.3 kg/m², re-confirmed against garden
   and trial sources on 2026-09-22). No `Rocdor`-specific figures were found
@@ -59,19 +58,18 @@
 
 ## Planning Value Derivations
 
-- Growth duration: 56 days from direct sowing to first pods, reused from the
-  general crop. No `Rocdor`-specific day count was found. General guidance:
-  [Gärtner Pötschke](https://www.poetschke.de/buschbohnen-anbauen-aussaat-pflege-und-ernte/)
-  gives about eight weeks (56 days); a general guide summary gives 50-60 days;
-  the early green bush bean `Saxa` is quoted at 60-66 days
-  ([raimund Biogartenbedarf](https://www.biogartenbedarf.de/bio-saatgut/bohnen-saatgut/buschbohne-saxa/)).
-  Inferred, not a variety source value; uncertainty about plus/minus 7 days.
-- Harvest duration: 11 days, reused from the general crop; both values are
-  measured from direct sowing (no propagation). [LWG Veitshöchheim](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php)
-  gives an average harvest period per sowing of about 8-14 days. Inferred,
-  not a `Rocdor` source value.
+- Growth duration is (50 + 53) ÷ 2 = 51.5 days, rounded to 52 from the Cornell
+  range. Direct sowing is the assumed start for this outdoor bush bean. These
+  North American figures can shift with temperature.
+- Harvest duration starts at the first pick. Use the [general crop](bush-bean.md)
+  11 days, the midpoint of 8–14 days per sowing from [Bavarian Garden Academy –
+  Bush
+  beans](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php).
+  The variety sources give no separate picking duration.
 
 ## Sources
+- [Cornell – Rocdor](https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=1875)
+- [PEI Seed Alliance – Yellow wax beans](https://peiseedalliance.ca/our-seed-2016/beans/)
 - [Hartmann-Brockhaus - Buschbohne Rocdor (gelb, Wachsbohne)](https://www.hartmann-brockhaus.de/detail/Buschbohne-Rocdor-gelb---Wachsbohne)
 - [Gartencenter Nordharz - Buschbohne 'Rocdor'](https://www.gartencenter-nordharz.de/pflanzen/saatgut/gemuesesamen/bohnensamen/buschbohne-rocdor)
 - [Oldenburger Wohngarten - Buschbohne 'Rocdor'](https://www.oldenburger-wohngarten.de/shop/pflanzen/saatgut/gemuesesamen/bohnensamen/buschbohne-rocdor)
@@ -80,16 +78,15 @@
 - [LWG Veitshöchheim - Infoschrift Buschbohnen](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064339/index.php)
 
 ## Research Status
+- 2026-12-12 — Verified the shorter variety cycle and distinguished time to first
+  pods from the subsequent picking period.
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: yes (`bush-bean.md`)
-- Open source conflicts: none for `Rocdor` itself. The general crop was
-  corrected from 49 to 56 days on 2026-09-21 (sources 50-60 days, about 56
-  days, Saxa 60-66). Whether the general
-  crop's 160 g thousand-kernel weight applies to `Rocdor` is unresolved; no
-  variety-specific seed-weight source was found.
+- The variety references differ slightly in maturity. The general 160 g
+  thousand-kernel weight still lacks confirmation for Rocdor.
 - Open mapping questions: none beyond the thousand-kernel weight above.
 - Calendar values re-verified on: 2026-09-21
-- Public-readiness: needs review; calendar values rely on intentional reuse
-  from the general crop rather than variety-specific sources.
+- Public-readiness is pending review of the seed weight and the transfer of the
+  maturity range to local conditions.

@@ -20,6 +20,11 @@
   period of one sowing.
 
 ## Sowing & Planting
+- In its Central European calendar, [Sativa – Purple
+  Queen](https://www.sativa.bio/de/purple-queen-buschbohne-bo59) shows direct
+  sowings in May–July and harvests from July into early October. The supplier
+  highlights suitability for early sowing in cool, wet conditions. Wait for warm
+  soil at the early end of this window.
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/bohnen/buschbohnen/purple_queen/),
   in half-month steps. The supplier is in Lower Austria and the chart names no
@@ -42,6 +47,9 @@
 - Use: cooked green beans; raw pods keep their violet colour in salads.
 
 ## Comparison With General Crop Data
+- The tolerance of cool weather supports early sowing. It gives no measured
+  reduction in time to first pods. Use the [general crop](bush-bean.md) 56 days
+  from sowing and 11 days for repeated picking.
 
 - For a crop of fresh pods, rows 50 cm apart with 8 cm between plants fit
   ReinSaat’s row-sown bush-bean range of 40–60 × 5–10 cm. The general row spacing
@@ -59,17 +67,21 @@
   come from the general crop note only.
 
 ## Sources
+- [Sativa – Purple Queen](https://www.sativa.bio/de/purple-queen-buschbohne-bo59)
 - [ReinSaat - Purple Queen](https://www.reinsaat.at/shop/DE/bohnen/buschbohnen/purple_queen/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- 2026-12-12 — Checked the proposed early start against the variety description
+  and retained both general durations.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`bush-bean.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: growth duration, spacing, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- The Swiss supplier shows some later sowings and harvests than the Austrian
+  calendar. Last feasible sowing depends on autumn frost.
 - Open mapping questions: the product page sits outside ReinSaat's main bean
   listing (it was found by search, under a herb category path), but its
   breadcrumb files it under violet bush beans.

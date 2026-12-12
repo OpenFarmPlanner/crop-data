@@ -11,6 +11,7 @@
   Value Derivations`).
 
 ## Sowing & Planting
+- German commercial spring and summer batches use much shorter field times than some garden types. Early-January sowings spend 60 days in the nursery and 63 days under fleece after planting. Late-April and mid-June sowings each need about 32 nursery days and 42 field days. The table follows successive sowings through late July, plantings through late August and harvests from May to October. [Hortipendium – commercial kohlrabi schedule](https://www.hortipendium.de/Kohlrabi_Erwerbsanbau).
 
 ### Transplants
 - Description: pre-cultivate early types for a head start under protection or
@@ -146,6 +147,8 @@
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Compared seasonal field intervals in garden
+  and commercial production.
 - Checked two specific cabbage neighbours that share disease risks with kohlrabi. (2026-12-12)
 - 2026-12-12: Added the effect of water and heat stress on stem quality.
 - Researched on: 2026-09-18

@@ -19,13 +19,17 @@
 - Sowing depth: 0.5 cm, reused from the general note.
 - Site: sun, moist humus-rich soil.
 
+### Crop timing
+
+The Swiss seed catalogue specifies about 80 days outdoors after planting. In its early programme planting begins in April and first harvest in July. Together with 56 nursery days this gives about 136 days from seed. A single planting’s last marketable harvest remains unquantified. [Sativa, Tango crop calendar](https://gsi.s3cdn.live.srag.cahosting.de/c/epaper-Sativa-Katalog-2025b-EU-DE/epaper/Sativa-Katalog-2025-EU-DE.pdf#page=103) [Hortipendium, stalk celery in the garden](https://www.hortipendium.de/Stangensellerie_im_Hausgarten)
+
 ## Harvest & Use
 - Harvest July to late October, about 80 days after planting.
 - Fresh use.
 
 ## Comparison With General Crop Data
 - Growth duration: 80 days from planting (variety, source-backed); general
-  open. `Conga` about 75 days: the five-day difference is small, so "early vs
+  crop 80 days. `Conga` about 75 days: the five-day difference is small, so "early vs
   late" refers mainly to the sowing/harvest season, not to a large duration
   gap. Noted as a weak distinction.
 - Harvest duration: open, as for the general crop; no variety-specific source
@@ -38,7 +42,7 @@
   extends the season into late October.
 - Propagation duration: 56 days (8 weeks), which matches the supplier
   statement of about 8 weeks from sowing to planting.
-- All durations are counted from transplanting, as in `celery.md`.
+- Field growth counts from transplanting; the nursery phase counts from sowing.
 - Spacing 40 x 40 cm matches the general garden value.
 - Sowing depth: 0.5 cm, reused from the general note; no variety-specific
   figure found.
@@ -79,17 +83,22 @@
   General Crop Data`.
 
 ## Sources
+
+- [Hortipendium, stalk celery in the garden](https://www.hortipendium.de/Stangensellerie_im_Hausgarten)
+- [Sativa, Tango crop calendar](https://gsi.s3cdn.live.srag.cahosting.de/c/epaper-Sativa-Katalog-2025b-EU-DE/epaper/Sativa-Katalog-2025-EU-DE.pdf#page=103)
 - [Biogartenversand - Stangensellerie Tango](https://biogartenversand.de/biosaatgut/wurzelgemuese/sellerie/stangensellerie-tango)
 - [Beringmeier - Stangensellerie Tango Bio](https://www.beringmeier.de/wurzelgemuese-knollengemuese-saatgut/oeko-wurzel-knolle/Stangensellerie-Tango-oeko.html)
 - [Hortipendium - Stangensellerie Erwerbsanbau](https://www.hortipendium.de/Stangensellerie_Erwerbsanbau)
 
 ## Research Status
+
+- Crop timing reviewed on 2026-12-12. The cultivar catalogue confirms 80 field days. A standing interval after maturity remains open.
 - Researched on: 2026-09-21
 - Calendar values researched on: 2026-09-21
 - General crop note exists: yes (`celery.md`)
 - Open source conflicts: none; the "late type" label is the requester's
   framing, sources describe a long season, not a formally late maturity class.
-- Open mapping questions: harvest duration inferred; nutrient-demand
+- Open mapping questions: harvest duration open; nutrient-demand
   inconsistency with the general crop and `Conga` documented above and not
   fully resolved (kept as `medium`, flagged as likely overstated).
 - Yield and spacing values researched on: 2026-09-22 (yield and sowing depth

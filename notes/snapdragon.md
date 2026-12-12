@@ -8,10 +8,13 @@
   cutting and window boxes.
 - Pre-cultivation from March, planting in May.
 - Life cycle: annual (as grown).
-- Growth duration and harvest duration: open; no source gives them. For an
-  ornamental the flowering period below is the relevant calendar information.
+- The short bedding mix has no measured interval from planting to the
+  first saleable stem or from the first to the last cut.
 
 ## Sowing & Planting
+- [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables) allows 8–10 weeks from seed to planting out.
+  For cut stems, [Utah State University – snapdragon production](https://extension.usu.edu/productionhort/files/Snapdragon-Cut-Flower-Production-Utah.pdf) uses a shorter six-week nursery
+  phase and three-week intervals between sowings for successive crops.
 - Cultivation calendar from [ReinSaat -
   Löwenmäulchen](https://www.reinsaat.at/shop/DE/blumen_1/loewenmaeulchen/) in
   half-month steps (Central European lowland conditions; the supplier is in
@@ -43,6 +46,9 @@
   or yield with and without the neighbour. [Promesse de Fleurs – snapdragons in planted containers](https://www.promessedefleurs.ie/gardening-tips/familysheet/snapdragon-dragon-s-mouth-sowing-planting-care/).
 
 ## Harvest & Use
+- In Utah cut-flower production, opening can start about eight weeks
+  after transplanting, depending on temperature and cultivar. Inspect
+  spikes for the cutting stage below. [Utah State University – snapdragon production](https://extension.usu.edu/productionhort/files/Snapdragon-Cut-Flower-Production-Utah.pdf)
 - For cut stems, harvest when the florets on the lower third to half of the
   spike have opened. [Mississippi State University Extension – cut snapdragons](https://extension.msstate.edu/sites/default/files/publications/P3301_web.pdf#page=3).
 - Flowering period (calendar, regional): late June to late October in the
@@ -56,6 +62,7 @@
   is a named variety. The seed list names no variety.
 
 ## Sources
+- [Utah State University – snapdragon production](https://extension.usu.edu/productionhort/files/Snapdragon-Cut-Flower-Production-Utah.pdf)
 - [ReinSaat - Löwenmäulchen](https://www.reinsaat.at/shop/DE/blumen_1/loewenmaeulchen/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Mississippi State University Extension – cut snapdragons](https://extension.msstate.edu/sites/default/files/publications/P3301_web.pdf#page=3)
@@ -63,11 +70,12 @@
 - [Promesse de Fleurs – snapdragons in planted containers](https://www.promessedefleurs.ie/gardening-tips/familysheet/snapdragon-dragon-s-mouth-sowing-planting-care/)
 
 ## Research Status
+- Separated cut-stem timing from the short bedding mixture. Its first cut and productive interval remain open. (2026-12-12)
 - Researched on: 2026-12-12
 - The sowing method and cut-stage criterion are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Water need, pests and diseases, nutrient demand and rotation
   break remain open.
-- Open source conflicts: none found.
+- Nursery intervals vary with the type and production system.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

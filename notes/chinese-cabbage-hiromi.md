@@ -22,6 +22,8 @@
   the harvest period of one planting.
 
 ## Sowing & Planting
+- For a winter crop in Austria, direct sow from late July to late August outdoors
+  or under protection. [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
 - Cultivation calendar from
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/hiromi/), in
   half-month steps. The supplier is in Lower Austria and the chart names no
@@ -37,6 +39,8 @@
   °C; thousand kernel mass 2.5-4 g.
 
 ## Harvest & Use
+- The direct-sown Austrian winter crop is harvested in October–December. [ReinSaat
+  winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
 - Harvest window (`Erntefenster`, calendar, regional): late September to early
   November in the
   [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/hiromi/) chart. This
@@ -47,6 +51,8 @@
 - Use: raw as salad or steamed.
 
 ## Comparison With General Crop Data
+- The general 60 days count from planting out. The Austrian winter guide gives a
+  separate direct-sowing schedule.
 
 - For whole heads, the general 40 × 30 cm layout uses the closer end of ReinSaat’s
   range of 40–50 cm between rows and 30–40 cm within rows. [ReinSaat – Hiromi](https://www.reinsaat.at/shop/DE/kohlgewaechse/hiromi/)
@@ -60,17 +66,29 @@
   lot of this variety; the general crop note gives 3.25 g. Lot values vary from
   year to year.
 - Values not mentioned above (sowing depth, germination, yield,
-  propagation duration, site and plant health) have no variety-specific source;
+  site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours
   come from the general crop note only.
 
+## Planning Value Derivations
+- For transplants use the midpoint of the general 21–35 days in the nursery, or 28
+  days. Days from direct sowing to first cut are unverified for the winter
+  schedule. [ReinSaat winter-growing guide, p.
+  5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
+  [ReinSaat 2026 catalogue, p.
+  36](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=36)
+
 ## Sources
+- [ReinSaat winter-growing guide, p. 5](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat_Winterernte.pdf#page=5)
+- [ReinSaat 2026 catalogue, p. 36](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=36)
 - [ReinSaat - Hiromi](https://www.reinsaat.at/shop/DE/kohlgewaechse/hiromi/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Crop timing reviewed on 2026-12-12. Separated direct-sown winter production from
+  first harvest after transplanting.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`chinese-cabbage.md`)
 - Verified from the variety source: description, head weight, culture time,
