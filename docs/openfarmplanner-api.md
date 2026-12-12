@@ -50,13 +50,14 @@ the same requests.
 Confirmed writable by PATCH: `name`, `crop_display_name`,
 `growth_duration_days`, `harvest_duration_days`, `propagation_duration_days`,
 `expected_yield`, `harvest_method`, `nutrient_demand`, `notes`, spacing and
-sowing-depth fields, `thousand_kernel_weight_g`, seed-rate fields.
+sowing-depth fields, `thousand_kernel_weight_g`, seed-rate fields,
+`life_cycle`, `standing_time_years`, `first_harvest_delay_years`,
+`annual_harvest_window` (format `MM-DD/MM-DD`).
 
 Writable crop fields in the planner's crop serializer (v1.220.0), which also
 serves token PATCH requests, but **not yet confirmed by a readback** in a sync
 from this repository: `botanical_name`,
-`seed_type`, `life_cycle`, `standing_time_years`, `rotation_break_years`,
-`annual_harvest_window`, `first_harvest_delay_years`, the germination and
+`seed_type`, `rotation_break_years`, the germination and
 stratification fields, `light_requirement`, `water_requirement`,
 `winter_hardiness`, `pests_diseases`, `sowing_depth_max_m`,
 `default_harvest_unit`, `average_harvest_piece_weight_g`,
@@ -68,6 +69,18 @@ list above.
 On a variety linked to its general crop, `crop_family`, `nutrient_demand` and
 `rotation_break_years` are species-invariant: a value sent for the variety is
 routed to the general crop or rejected. Write them on the general crop only.
+
+**Side effect on varieties that inherit their cultivation types.** A variety
+whose own `cultivation_types` list is empty inherits it from its general crop.
+Any PATCH to such a variety, even one that only sends a duration field, makes
+the server store `["pre_cultivation"]` as the variety's own value. Inheritance
+breaks, and a direct-sown crop silently becomes pre-cultivated. Seen in
+December 2026; the serializer exempts an empty list only when a variety is
+created. Neither a token PATCH nor the model accepts an empty list again, so
+the inheritance cannot be restored through the API. Before patching a variety,
+check its own `cultivation_types`. If the list is empty, either skip the variety
+or send its current effective cultivation types explicitly, with the user's
+approval, because that stores them as the variety's own value.
 
 `plant_health` (structured pest and disease selections) is writable but must
 stay untouched until the plant-health catalogue is researched (crop-data issue
