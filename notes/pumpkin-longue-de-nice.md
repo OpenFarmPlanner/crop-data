@@ -47,13 +47,17 @@
   eight months.
 
 ## Comparison With General Crop Data
+
+- Sativa gives this trailing cultivar 150–200 cm between rows and 100 cm within
+  each row. A 150 × 100 cm layout fits the narrower end of that recommendation,
+  including when fruits are left to mature. [Sativa – Longue de Nice](https://www.sativa.bio/fr/longue-de-nice-courge-prospecierara-kue48)
 - Species: `Cucurbita moschata`, unlike the Hokkaido types; see the identity
   note in `notes/pumpkin.md`.
 - Dual use: young green fruits like zucchini, ripe fruits as winter squash.
 - Thousand kernel weight: 120.68 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives no single value
   (200-500 g in ReinSaat's group notes). Lot values vary from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
@@ -61,6 +65,7 @@
   come from the general crop note only.
 
 ## Sources
+- [Sativa – Longue de Nice](https://www.sativa.bio/fr/longue-de-nice-courge-prospecierara-kue48)
 - [ReinSaat - Longue de Nice](https://www.reinsaat.at/shop/DE/kuerbis/longue_de_nice/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 

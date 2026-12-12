@@ -14,6 +14,7 @@
   (see `Planning Value Derivations`).
 
 ## Sowing & Planting
+- For individual plants grown on for foliage or umbels, [Utah State University Extension – dill](https://extension.usu.edu/yardandgarden/research/dill-in-the-garden) uses rows 12 inches apart and thins to 9 inches in each row. This gives a final garden layout of about 30 × 23 cm. A dense stand for young cut leaves needs a different layout.
 
 ### Direct Sowing
 - Description: sow directly outdoors from April, in sets every 14 days for a
@@ -89,6 +90,7 @@ Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
   dill is listed at 250 dt/ha. Commercial reference value.
 
 ## Sources
+- [Utah State University Extension – dill](https://extension.usu.edu/yardandgarden/research/dill-in-the-garden)
 - [University of Minnesota Extension – growing dill](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill)
 - [ReinSaat - Dill](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/dill/)
 - [Hortipendium - Dill Erwerbsanbau](https://www.hortipendium.de/Dill_Erwerbsanbau)
@@ -97,6 +99,7 @@ Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12.
 - Direct sowing depth, site and harvest stages checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

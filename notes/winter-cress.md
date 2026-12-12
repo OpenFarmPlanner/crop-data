@@ -4,6 +4,9 @@
 - The crop is a biennial grown for its basal rosette. In the second year it produces upright flowering stems. [Royal Horticultural Society – American cress](https://www.rhs.org.uk/plants/73341/barbarea-verna/details)
 - To distinguish it from `B. vulgaris`, examine a basal leaf and mature seed pods. `B. verna` has 4–10 pairs of lateral leaf lobes and generally longer pods, usually 53–70 mm. [Native Plant Trust – identification key to Barbarea](https://gobotany.nativeplanttrust.org/dkey/barbarea/)
 
+## Sowing & Planting
+- For larger rosettes of *Barbarea verna*, [Wales Seed Hub – land cress](https://www.seedhub.wales/seed/land-cress/) gives 20 cm between rows and 20 cm between plants. Its guidance also allows broadcast sowing for smaller leaves. This layout applies to *B. verna*.
+
 ## Germination
 - Optimal germination temperature: 10-18 °C (retailer seed-packet data)
 - Germination time: 7-14 days (retailer seed-packet data)
@@ -49,12 +52,14 @@
   source no value is set.
 
 ## Sources
+- [Wales Seed Hub – land cress](https://www.seedhub.wales/seed/land-cress/)
 - [Royal Horticultural Society – American cress](https://www.rhs.org.uk/plants/73341/barbarea-verna/details)
 - [Native Plant Trust – identification key to Barbarea](https://gobotany.nativeplanttrust.org/dkey/barbarea/)
 - [HORNBACH - FloraSelf Winterkresse 'Barbarakraut'](https://www.hornbach.at/p/kraeutersamen-floraself-winterkresse-barbarakraut/12011276/)
 - [NaturaDB - Frühlings-Barbarakraut](https://www.naturadb.de/pflanzen/barbarea-verna/)
 
 ## Research Status
+- Row and plant spacing for *B. verna* rosettes checked on 2026-12-12.
 - Botanical identity and biennial development checked for B. verna (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

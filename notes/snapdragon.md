@@ -18,7 +18,10 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to late April.
   - Planting outdoors: late May to early June.
-- Spacing remains open. Press the seed onto the surface (see Germination).
+- For short bedding forms, use 15 cm in both directions in a square bed, based
+  on the recommended 6-inch plant spacing. The guide gives larger forms 12
+  inches (about 30 cm). [University of Maryland Arboretum – snapdragon bedding forms, p. 11](https://arboretum.umd.edu/sites/default/files/2023-09/Herbaceous%20Plant%20ID.pdf#page=11).
+- Press the seed onto the surface (see Germination).
 
 ## Germination
 - Surface sow and press the seed onto the medium so it receives light.
@@ -50,12 +53,13 @@
 - [ReinSaat - Löwenmäulchen](https://www.reinsaat.at/shop/DE/blumen_1/loewenmaeulchen/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Mississippi State University Extension – cut snapdragons](https://extension.msstate.edu/sites/default/files/publications/P3301_web.pdf#page=3)
+- [University of Maryland Arboretum – snapdragon bedding forms, p. 11](https://arboretum.umd.edu/sites/default/files/2023-09/Herbaceous%20Plant%20ID.pdf#page=11)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The sowing method and cut-stage criterion are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Plant spacing, water need, pests and diseases, nutrient demand, rotation
+- Water need, pests and diseases, nutrient demand, rotation
   break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.

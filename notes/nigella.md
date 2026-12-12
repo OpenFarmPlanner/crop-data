@@ -22,7 +22,8 @@
   - Pre-cultivation: early April to early May.
   - Sowing or planting outdoors: late May to late June; early September to late
     September.
-- Spacing and sowing depth: no figure found in this pass.
+- For a bed of annual love-in-a-mist, leave 20 cm between rows and 10 cm
+  between plants in the row. [Kiepenkerl – Nigella damascena](https://www.kiepenkerl.de/nigellasamen-jungfer-im-gruenen-1016300/).
 
 ## Germination
 - Thousand kernel weight: 2.76 g (Jungfer im Grünen, blau), ReinSaat's current
@@ -54,12 +55,13 @@
 ## Sources
 - [ReinSaat - Jungfer im Grünen, blau](https://www.reinsaat.at/shop/DE/blumen_1/jungfer_im_gruenen_blau/)
 - [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/)
+- [Kiepenkerl – Nigella damascena](https://www.kiepenkerl.de/nigellasamen-jungfer-im-gruenen-1016300/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Transplant sensitivity and the choice between flowers and capsules are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, sowing depth, germination temperature and time, pests and diseases,
+- Sowing depth, germination temperature and time, pests and diseases,
   nutrient demand, rotation break and companion planting remain open.
 - ReinSaat charts pre-cultivation. The extension guidance favours direct sowing
   because the seedlings tolerate transplanting poorly.

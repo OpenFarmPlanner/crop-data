@@ -33,12 +33,16 @@
 - Use: raw in salads, braised or grilled.
 
 ## Comparison With General Crop Data
+
+- ProSpecieRara gives 30 × 30 cm for Rossa di Verona grown for its edible
+  rosettes. This supports the general spacing while the identity of the ReinSaat
+  selection remains open. [ProSpecieRara – Rossa di Verona](https://www.prospecierara.ch/pflanzen/sortenfinder/GE-1315)
 - Thousand kernel weight: 1.40 g for both ReinSaat selections (current seed
   lots); the general crop note gives 1.4 g.
 - Growth duration: Pasqualino (60-65 days) is shorter and Romeo (90 days) is
   longer than the general planning value of 85 days.
 - Bolting resistance is a supplier claim for both selections.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
@@ -46,6 +50,7 @@
   come from the general crop note only.
 
 ## Sources
+- [ProSpecieRara – Rossa di Verona](https://www.prospecierara.ch/pflanzen/sortenfinder/GE-1315)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 - [ReinSaat - Rossa di Verona/Pasqualino](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_pasqualino/)
 - [ReinSaat - Rossa di Verona/Romeo](https://www.reinsaat.at/shop/DE/salate/rossa_di_verona_romeo/)

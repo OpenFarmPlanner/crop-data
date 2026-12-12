@@ -20,7 +20,8 @@
   Lower Austria and names no region):
   - Pre-cultivation: late February to late April.
   - Sowing or planting outdoors: early May to late June.
-- Spacing and sowing depth: no figure found in this pass.
+- For a group of perennial flax, plant on 30 cm centres. A square layout gives
+  30 cm both between rows and within each row. [Jora Dahl – Linum perenne](https://joradahl.de/produkt/linum-perenne-blauer-stauden-lein/).
 
 ## Germination
 - Thousand kernel weight: 1.58 g (Lein mehrjährig, Himmelszelt), ReinSaat's
@@ -56,12 +57,13 @@
 ## Sources
 - [ReinSaat - Lein mehrjährig, Himmelszelt](https://www.reinsaat.at/shop/DE/blumen_1/lein_mehrjaehrig_himmelszelt/)
 - [NC State Extension – Linum perenne](https://plants.ces.ncsu.edu/plants/linum-perenne/)
+- [Jora Dahl – Linum perenne](https://joradahl.de/produkt/linum-perenne-blauer-stauden-lein/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Propagation methods, suitable light levels and pest observations are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, sowing depth, germination temperature and time, water need, nutrient demand,
+- Sowing depth, germination temperature and time, water need, nutrient demand,
   rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: `Blauer Lein` could also mean `Linum usitatissimum`;

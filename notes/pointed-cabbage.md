@@ -30,9 +30,7 @@
   Eersteling](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/cabbage/white-cabbage/eersteling-g212)).
 
 - Sowing depth: 1-2 cm (ReinSaat); about 1 cm (Bingenheimer).
-- Spacing: 50-60 x 45-60 cm for large heads (ReinSaat group notes); about
-  50 x 40 cm, about 5 plants/m², for early, small pointed cabbages
-  (Bingenheimer).
+- For early, small pointed heads, plant in rows 50 cm apart with 40 cm between plants (about 5 plants/m²). [Bingenheimer Saatgut – Growing early and small pointed cabbage, p. 21](https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf#page=21) gives this layout for the crop type. For large heads, [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/spitzkraut/) gives 50–60 × 45–60 cm in its cabbage growing notes.
 
 ## Germination
 - Germination temperature: 15-20 °C (ReinSaat group notes; Bingenheimer for
@@ -96,6 +94,7 @@ this crop's neighbours yet.
   values.
 
 ## Sources
+- [Bingenheimer Saatgut – Growing early and small pointed cabbage, p. 21](https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf#page=21)
 - [Industrieverband Agrar – Spitzkohl](https://www.iva.de/iva-magazin/schule-wissen/spitzkohl-mild-zart-und-bekoemmlich)
 - [Hortipendium - Kopfkohl Erwerbsanbau](https://www.hortipendium.de/Kopfkohl_Erwerbsanbau)
 - [ReinSaat - Spitzkraut](https://www.reinsaat.at/shop/DE/kohlgewaechse/spitzkraut/)
@@ -106,6 +105,7 @@ this crop's neighbours yet.
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Verified the spacing for early, small pointed heads (2026-12-12).
 - 2026-12-12: Added a pointed-cabbage-specific source for light, soil and watering.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

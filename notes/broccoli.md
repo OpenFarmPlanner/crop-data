@@ -28,9 +28,7 @@
   Broccoli](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/broccoli.html)).
 
 - Sowing depth: about 1 cm (Sativa Rheinau).
-- Spacing: 50 cm between rows and 40-50 cm within the row (Sativa Rheinau).
-  For heads of about 500 g, commercial growers plant about 4 plants/m²
-  (Hortipendium).
+- For a crop of roughly 500 g heads, plant in rows 50 cm apart with 50 cm between plants (4 plants/m²). This bed layout is given by [Hortipendium – Commercial broccoli production](https://www.hortipendium.de/Brokkoli_Erwerbsanbau). [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/broccoli.html) also uses 50 cm rows and gives a range of 40–50 cm within each row.
 
 ## Germination
 - Optimal germination temperature: 18-22 °C; minimum: 8 °C; germination time
@@ -128,6 +126,7 @@ Bad neighbours:
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified the bed layout for 500 g heads (2026-12-12).
 - 2026-12-12: Added a transplant production interval and the effect of overgrown transplants on head development.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

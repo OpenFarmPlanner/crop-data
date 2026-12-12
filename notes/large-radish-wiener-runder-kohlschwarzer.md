@@ -41,13 +41,16 @@
 - Use: raw, grated, as a winter storage vegetable.
 
 ## Comparison With General Crop Data
+
+- For mature black winter radishes, 25 cm between rows and 15 cm between roots are
+  the midpoints of the supplier’s 20–30 × 10–20 cm range. [ReinSaat – Wiener Runder Kohlschwarzer](https://www.reinsaat.at/shop/DE/radies_rettich/wiener_runder_kohlschwarzer/)
 - Type: black winter radish, much slower than the summer and autumn radishes
   behind the general 65 days.
 - Growth duration: 113 days, a variety-specific source value.
 - Thousand kernel weight: 8.81 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 11 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

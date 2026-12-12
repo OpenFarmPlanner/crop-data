@@ -39,12 +39,15 @@
 - Use: storage beets, cooked.
 
 ## Comparison With General Crop Data
+
+- Rows 30 cm apart with plants thinned to 10 cm fit ReinSaat’s range of 30–50 ×
+  5–10 cm and leave room for mature roots. [ReinSaat – Karmazyn](https://www.reinsaat.at/shop/DE/rote_ruebe/karmazyn/)
 - Maturity: late, so possibly longer than the general 130 days; not changed
   without a figure.
 - Thousand kernel weight: 12.16 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives 17.5 g. Lot values vary
   from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

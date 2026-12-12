@@ -18,7 +18,8 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to early May.
   - Sowing or planting outdoors: early April to late June.
-- Spacing and sowing depth: no figure found in this pass.
+- For ‘Frohe Mischung’ grown as cut flowers, plant out at 30 cm between rows
+  and 30 cm between plants. [Weigelt – Frohe Mischung painted daisy](https://www.weigelt-es.de/Chrysanthemum-carinatum-Frohe-Mischung/D140G1).
 
 ## Germination
 - Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
@@ -54,12 +55,13 @@
 - [ReinSaat - Wucherblume „Frohe Mischung“](https://www.reinsaat.at/shop/DE/blumen_1/wucherblume_frohe_mischung/)
 - [Royal Botanic Gardens, Kew – Ismelia carinata](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A226246-1)
 - [Royal Horticultural Society – tricoloured chrysanthemum](https://www.rhs.org.uk/plants/130396/chrysanthemum-carinatum/details)
+- [Weigelt – Frohe Mischung painted daisy](https://www.weigelt-es.de/Chrysanthemum-carinatum-Frohe-Mischung/D140G1)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The accepted name and its synonyms are verified against Kew.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
+- Sections not yet researched: sowing depth, germination temperature
   and time, water need, pests and diseases, nutrient demand, rotation break,
   companion planting.
 - Open source conflicts: none found.

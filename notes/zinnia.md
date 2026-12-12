@@ -15,8 +15,9 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to late April.
   - Sowing or planting outdoors: early May to early June.
-- Pre-cultivation from March or April; prick out into boxes and plant at 25 x
-  25 cm (ReinSaat).
+- Raise under cover from March or April and prick out into boxes.
+- For the tall cut-flower mix, leave 25 cm between rows and 25 cm between
+  plants. [ReinSaat – tall mixed zinnias](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/zinnien_hohe_prachtmischung/).
 
 ## Germination
 - For *Zinnia elegans*, covered seed at an air temperature of 70 °F (about

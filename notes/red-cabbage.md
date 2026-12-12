@@ -30,10 +30,8 @@
   Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)).
 
 - Sowing depth: about 1-2 cm (Sativa Rheinau; ReinSaat).
-- Spacing: rows about 50-65 cm apart and 35-60 cm within the row depending
-  on variety (Hortipendium); ReinSaat gives 50-60 x 45-60 cm, Sativa Rheinau
-  40-60 cm between rows and 50-60 cm within the row. Head size can be steered
-  partly by density.
+- For autumn heads, use 60 cm between rows and 50 cm within the row. [Federal Information Centre for Agriculture (BZL) – Growing heading cabbage](https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/kopfkohl-selbst-im-garten-anbauen) gives 50 × 50 cm for early red cabbage and 60 × 60 cm for storage crops.
+- General recommendations also vary by variety: about 50–65 × 35–60 cm in [Hortipendium](https://www.hortipendium.de/Rotkohl_Erwerbsanbau), 50–60 × 45–60 cm in [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/rotkraut/) and 40–60 × 50–60 cm in [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html).
 
 ## Germination
 - Optimal germination temperature: 18-20 °C, possible from 10 to 35 °C;
@@ -129,6 +127,7 @@ Bad neighbours:
   reference value.
 
 ## Sources
+- [Federal Information Centre for Agriculture (BZL) – Growing heading cabbage](https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/kopfkohl-selbst-im-garten-anbauen)
 - [University of Wisconsin–Madison Vegetable Pathology – Brassica black rot](https://vegpath.plantpath.wisc.edu/diseases/brassica-black-rot/)
 - [Hortipendium - Rotkohl Erwerbsanbau](https://www.hortipendium.de/Rotkohl_Erwerbsanbau)
 - [Sativa Rheinau - Weiss- und Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
@@ -139,13 +138,13 @@ Bad neighbours:
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified separate spacing for early, autumn and storage crops (2026-12-12).
 - 2026-12-12: Added symptoms and prevention of black rot from a cabbage disease guide.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Additional red-cabbage-specific pest guidance remains open.
 - Open source conflicts: germination 18-20 °C (Hortipendium, Sativa) versus
-  18-22 °C (ProSpecieRara heading cabbage row); spacing differs slightly
-  between the three sources.
+  18-22 °C (ProSpecieRara heading cabbage row).
 - Open mapping questions: general growth duration open; companion groups
   (`Salat`, `Bohnen`, `andere Kohlarten`) not resolved; partner notes do not
   yet name red cabbage.

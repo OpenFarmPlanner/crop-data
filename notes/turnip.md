@@ -24,9 +24,7 @@
 - Sowing: mid-March to late July or early August; the best yields come from
   March and April and from July and August sowings (Hortipendium, warmer
   regions of Germany).
-- Spacing: May turnips about 20 cm between rows and 10-15 cm within the row;
-  autumn turnips 25-50 x 20-30 cm; Teltower turnips 12-15 x 8-12 cm
-  (Hortipendium).
+- For spring (May) turnip roots, use rows 20 cm apart and thin to 12 cm between plants. [Landwirtschaftskammer Steiermark – Turnip growing guide, p. 2](https://ooe.lko.at/media.php?filename=download%3D%2F2018.07.04%2F1530702114595462.pdf&rn=Speiser%C3%BCbe_Kulturanleitung_Stmk_03_2018.pdf#page=2) specifies 20–25 cm rows with a final in-row spacing of 12 cm. [Hortipendium](https://www.hortipendium.de/Speiser%C3%BCben_im_Hausgarten) likewise gives about 20 × 10–15 cm for May turnips, compared with 25–50 × 20–30 cm for autumn turnips and 12–15 × 8–12 cm for Teltow types.
 - Sowing depth: 1-2 cm ([ReinSaat - Blanc globe à collet
   violet](https://www.reinsaat.at/shop/DE/kohlgewaechse/blanc_globe_collet_violet/)
   group notes).
@@ -116,6 +114,7 @@ question. No bad neighbours are named.
 - Field/form constraint: whole days.
 
 ## Sources
+- [Landwirtschaftskammer Steiermark – Turnip growing guide, p. 2](https://ooe.lko.at/media.php?filename=download%3D%2F2018.07.04%2F1530702114595462.pdf&rn=Speiser%C3%BCbe_Kulturanleitung_Stmk_03_2018.pdf#page=2)
 - [Utah State University Extension – Growing rutabagas and turnips](https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden)
 - [Hortipendium - Speiserüben im Hausgarten](https://www.hortipendium.de/Speiser%C3%BCben_im_Hausgarten)
 - [ReinSaat - Blanc globe à collet violet](https://www.reinsaat.at/shop/DE/kohlgewaechse/blanc_globe_collet_violet/)
@@ -124,6 +123,7 @@ question. No bad neighbours are named.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified a spring turnip spacing separately from autumn and Teltow types (2026-12-12).
 - Verified soil temperature for germination and the time to seedling emergence (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

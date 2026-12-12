@@ -16,7 +16,8 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to late April.
   - Sowing or planting outdoors: late April to late May.
-- Spacing and sowing depth: no figure found in this pass.
+- For annual plains coreopsis, leave 20 cm between rows and 25 cm between
+  plants in the row. [Sativa Rheinau – Coreopsis tinctoria](https://www.sativa.bio/de/maedchenauge-einjaehrige-blume-b129).
 
 ## Germination
 - Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
@@ -51,12 +52,13 @@
 ## Sources
 - [ReinSaat - Mädchenauge gelb/rot, einjährig](https://www.reinsaat.at/shop/DE/blumen_1/maedchenauge_gelb_rot_einjaehrig/)
 - [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/)
+- [Sativa Rheinau – Coreopsis tinctoria](https://www.sativa.bio/de/maedchenauge-einjaehrige-blume-b129)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Soil drainage, watering and deadheading are documented for the annual species.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, sowing depth, germination temperature and time, pests and diseases,
+- Sowing depth, germination temperature and time, pests and diseases,
   nutrient demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: annual or perennial coreopsis.

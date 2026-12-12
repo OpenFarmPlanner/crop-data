@@ -14,6 +14,10 @@
 ## Sowing & Planting
 - Sow about 3 mm deep (⅛ inch) and handle transplants gently to protect
   the roots. [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/).
+- For ‘Flamingo Pink’ in a flower bed, use 25 cm between plants. On a square
+  layout this gives 25 cm between rows as well. [Promesse de Fleurs – Flamingo Pink wheat celosia](https://de.promessedefleurs.ch/balkonblumen/blumensamen/blumensamen-nach-sorten/celosiasamen-silber-brandschopf/celosia-argentea-var-spicata-flamingo-pink-silber-brandschopf.html).
+  For field-grown cut flowers, the Maryland guide gives a wider spacing of
+  24–36 inches (61–91 cm) for wheat types. [University of Maryland Extension – cut-flower celosia](https://extension.umd.edu/resource/production-celosia-cut-flower).
 
 ## Germination
 - Seed emerges in 7–14 days in soil at or above 65 °F (about 18 °C).
@@ -46,12 +50,14 @@
 ## Sources
 - [ReinSaat - Flamingo Pink](https://www.reinsaat.at/shop/DE/blumen_1/flamingo_pink/)
 - [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/)
+- [Promesse de Fleurs – Flamingo Pink wheat celosia](https://de.promessedefleurs.ch/balkonblumen/blumensamen/blumensamen-nach-sorten/celosiasamen-silber-brandschopf/celosia-argentea-var-spicata-flamingo-pink-silber-brandschopf.html)
+- [University of Maryland Extension – cut-flower celosia](https://extension.umd.edu/resource/production-celosia-cut-flower)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The wheat-spiked taxon and its seed propagation are documented separately from plumed cockscomb.
 - General crop note exists: not applicable (this is the general crop note)
-- Plant spacing, optimum germination temperature, nutrient demand, rotation
+- Optimum germination temperature, nutrient demand, rotation
   break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: variety `Flamingo Pink` recorded in the general note.

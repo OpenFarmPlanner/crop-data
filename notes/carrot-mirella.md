@@ -44,13 +44,16 @@
 - Use: bunched fresh carrots or storage carrots.
 
 ## Comparison With General Crop Data
+
+- A final stand of 35 cm between rows and 3 cm between roots fits the 30–40 × 2–4
+  cm range in ReinSaat’s carrot guidance. Adjust thinning to the root size sought. [ReinSaat – Mirella](https://www.reinsaat.at/shop/DE/karotten_moehren_1/mirella/)
 - Growth duration: 105 days, a variety-specific value; the general crop keeps a
   source range (80-100 days early, 100-150 days late).
 - Split resistance is a supplier claim.
 - Thousand kernel weight: 1.6 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 1.1 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

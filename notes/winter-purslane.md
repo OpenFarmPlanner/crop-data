@@ -13,6 +13,7 @@
   (decision of 2026-12-08).
 
 ## Sowing & Planting
+- In a direct-sown bed for individual rosettes, [Austrosaat – winter purslane](https://www.austrosaat.at/shop/OShop/ViewProduct.aspx?ParentProductCategoryGUID=c07e6794-1ada-4838-94be-48d98ee96a2f&ProductGUID=94139dd3-6f8f-4726-bf78-ac83d9c5d58c) recommends rows 15 cm apart and thinning to 15 cm between plants.
 
 ### Direct Sowing
 - Description: sow from late August in several sets (ReinSaat).
@@ -66,12 +67,14 @@
   family Portulacaceae).
 
 ## Sources
+- [Austrosaat – winter purslane](https://www.austrosaat.at/shop/OShop/ViewProduct.aspx?ParentProductCategoryGUID=c07e6794-1ada-4838-94be-48d98ee96a2f&ProductGUID=94139dd3-6f8f-4726-bf78-ac83d9c5d58c)
 - [Johnny’s Selected Seeds – claytonia](https://www.johnnyseeds.com/vegetables/greens/specialty-greens/claytonia-specialty-green-seed-388.11.html)
 - [Royal Horticultural Society – Claytonia perfoliata](https://www.rhs.org.uk/plants/3903/claytonia-perfoliata/details)
 - [ReinSaat - Winterpostelein](https://www.reinsaat.at/shop/DE/salate/sonstige_salate/winterpostelein/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12.
 - Rosette spacing, sowing depth and site checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

@@ -43,6 +43,10 @@
 - Use: autumn and winter salad; the pale heart is the tenderest part.
 
 ## Comparison With General Crop Data
+
+- For mature heads, the general spacing of 33 × 30 cm fits ReinSaat’s endive
+  guidance. Its table gives the row range in descending order (40–30 cm) and 30 cm
+  between plants. [ReinSaat – Bubikopf 2](https://www.reinsaat.at/shop/DE/salate/bubikopf_2/)
 - Leaf type: broad, smooth-leaved (escarole) type; the general note covers both
   frisée and escarole types.
 - Frost tolerance is a supplier claim without a frost limit; the general note's
@@ -53,7 +57,7 @@
 - Thousand kernel weight: 1.57 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 1.5 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

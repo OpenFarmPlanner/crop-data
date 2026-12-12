@@ -45,6 +45,9 @@
 - Use: cooked, raw, pickled.
 
 ## Comparison With General Crop Data
+
+- For a crop of mature cauliflower heads, 60 × 50 cm is the closer end of the
+  supplier’s 60–75 cm row range with 50 cm between plants. [ReinSaat – Tabiro](https://www.reinsaat.at/shop/DE/kohlgewaechse/tabiro/)
 - Growth duration: 105 days, longer than the general 85 days from planting,
   matching the medium-late to late type.
 - Self-covering of the curd is a supplier claim; it reduces the need to tie
@@ -52,7 +55,7 @@
 - Thousand kernel weight: 2.96 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 3.5 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

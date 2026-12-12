@@ -16,14 +16,15 @@
 ## Sowing & Planting
 - Sow in the final position. Plants tolerate transplanting poorly unless they
   are moved as very young seedlings. [USDA Natural Resources Conservation Service – California poppy plant guide](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_esca2.pdf).
+- In a square bed, allow 15 cm between rows and between plants. This uses the
+  recommended 6 inches between established plants in both directions. [Johnny’s Selected Seeds – California poppy growing guide](https://www.johnnyseeds.com/growers-library/flowers/poppy/california-poppy-key-growing-information.html).
 
 ## Germination
 - The two ReinSaat listings call the seed light-germinating. The USDA guide
   distinguishes seed lots by dormancy. It recommends about 3 mm of cover
   for non-dormant seed and 6–13 mm for dormant seed from populations in
   which light inhibits germination. Keep a general light requirement open. [USDA Natural Resources Conservation Service – California poppy plant guide](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_esca2.pdf).
-- For garden seed, Johnny’s gives 14–21 days at 16–18 °C and about 15 cm
-  (6 inches) between established plants. [Johnny’s Selected Seeds – California poppy growing guide](https://www.johnnyseeds.com/growers-library/flowers/poppy/california-poppy-key-growing-information.html).
+- For garden seed, emergence takes 14–21 days at 16–18 °C. [Johnny’s Selected Seeds – California poppy growing guide](https://www.johnnyseeds.com/growers-library/flowers/poppy/california-poppy-key-growing-information.html).
 - Thousand kernel weight: 1.4 g (Goldmohn ,Karminkönig’); 1.64 g (Kaliforn.
   Mohn, Goldmohn), ReinSaat's current seed lots.
 

@@ -27,9 +27,7 @@
 - Outdoor planting: open; Hof Jeebel gives protected and outdoor planting
   periods but not one reusable transplant-age value.
 
-- Spacing: source-backed options include broadcast sowing, row spacing around
-  15-25 cm with close in-row spacing for leaf harvest, and wider 25 x 25 cm or
-  30 x 30 cm spacing where rosette harvest is intended.
+- For direct-sown plants grown to pick young leaves, plan 20 cm between rows and thin to 10 cm within the row. [Runåbergs Fröer – Green in Snow](https://en.runabergsfroer.se/?p=1023) gives 20–35 cm between rows and 5–20 cm between plants for this variety. For whole rosettes, [Hof Jeebel](https://biogartenversand.de/biosaatgut/blattgemuese/blattgemuese-gruen-im-schnee) gives 25 × 25 or 30 × 30 cm.
 - Site: sunny to partially shaded; moist, nutrient-rich, well-drained soil.
 
 ## Harvest & Use
@@ -58,6 +56,8 @@
 identity matches the general crop because all product-level botanical sources
 place the variety in `Brassica juncea`.
 
+The closer 20 × 10 cm spacing for picking young leaves follows the variety source. The general crop’s 30 × 15 cm layout allows more room for developed leaves.
+
 No reliable single variety-specific growth-duration value was found. The
 general mustard greens note also leaves growth duration open because warm-season
 baby-leaf harvests and winter crops differ substantially.
@@ -77,26 +77,25 @@ derived.
 - Sowing depth: use 1 cm if a single integer planning value is needed, because
   it is inside ReinSaat's 1-2 cm range and matches Naturgarten-Samen. Document
   it as a rounded planning value, not as a universal mustard-greens rule.
-- Spacing: leave the structured value open unless the harvest form is selected.
-  Close row spacing fits cut-leaf production, while wider square spacing fits
-  rosette production.
+- The 20 × 10 cm layout selects the narrowest row in the variety guide and an in-row distance within its 5–20 cm range for picking young leaves. In a separate [ARCHE NOAH trial including Green in Snow](https://www.arche-noah.at/media/anmag_4-16_senfkohl.pdf#page=1), growers thinned part of each row to 10 cm, with 25 cm between rows.
 - Harvest duration: open, as for the general crop; no variety-specific source
   gives the harvest period of one planting (decision of 2026-12-08).
 
 ## Sources
+- [Runåbergs Fröer – Green in Snow](https://en.runabergsfroer.se/?p=1023)
+- [ARCHE NOAH – Leaf mustard variety trial](https://www.arche-noah.at/media/anmag_4-16_senfkohl.pdf#page=1)
 - [ReinSaat - Green in Snow](https://www.reinsaat.at/shop/EN/salate/asiasalate/gruen_im_schnee/)
 - [ReinSaat - Asian greens category](https://www.reinsaat.at/shop/DE/salate/asiasalate/)
 - [Hof Jeebel - Green in Snow](https://biogartenversand.de/biosaatgut/blattgemuese/blattgemuese-gruen-im-schnee)
 - [Naturgarten-Samen - Blattsenf Green in Snow](https://naturgarten-samen.de/produkt/blattsenf-gruen-im-schnee-50-korn/)
 
 ## Research Status
+- Verified spacing for a young-leaf crop against a variety guide and checked in-row thinning against a variety trial (2026-12-12).
 - Researched on: 2026-09-03
 - General crop note exists: yes
 - Open source conflicts: spacing and sowing windows vary by supplier and
   intended harvest form; this is not a botanical identity conflict.
-- Open mapping questions: structured spacing, growth duration, harvest duration,
-  and yield should remain open until the intended harvest form is chosen or
-  better variety-specific planning sources are found.
+- Open mapping questions: growth duration, harvest duration and yield still need variety-specific sources for the intended harvest stage.
 - Harvest duration reviewed on 2026-12-03 (added: 45 days; see
   `docs/harvest-duration-audit.md`).
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated

@@ -17,7 +17,7 @@
 - Description: direct sow after the last frost.
 - Apply only a light covering (see Germination).
 
-- Spacing: about 25-30 cm each way.
+- Space plants about 25–30 cm apart each way. For a cutting bed, [Kiepenkerl – strawflower growing guide](https://www.kiepenkerl.de/strohblumen/) specifies 30 cm between rows and 30 cm between plants.
 - Site: full sun, well-drained soil; wind-sheltered so stems stay straight.
 
 ## Germination
@@ -79,12 +79,14 @@
   it that way.
 
 ## Sources
+- [Kiepenkerl – strawflower growing guide](https://www.kiepenkerl.de/strohblumen/)
 - [HORNBACH - FloraSelf Strohblume Mischung](https://www.hornbach.at/p/blumensamen-floraself-strohblume-mischung/12011222/)
 - [NaturaDB - Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
 - [Xerochrysum bracteatum - Wikipedia](https://en.wikipedia.org/wiki/Xerochrysum_bracteatum)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 
 ## Research Status
+- Spacing for a cutting bed checked on 2026-12-12.
 - Researched on: 2026-12-12
 - Extension guidance for indoor germination now supplements the packet data.
 - General crop note exists: not applicable (this is the general crop note)
@@ -103,7 +105,7 @@
   this note; open items are marked in the section.
 - Winter hardiness confirmed and pests added on 2026-12-03 from NaturaDB.
 - Companion planting, checked again on 2026-12-03: no neighbour source found
-  (Kiepenkerl and Plantura have no strawflower page).
+  (no crop-specific companion list was found in the cited growing guides).
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated
   or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: seed weight added; yield deliberately open.

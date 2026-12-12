@@ -28,8 +28,7 @@
 - Sowing: open
 - Outdoor planting: open
 
-- Spacing: open as a general value. Sources for `Green in Snow` range from
-  dense row spacing for cut leaves to wider plant spacing for rosette harvest.
+- For a crop of developed leaves, plan 30 cm between rows and 15 cm between plants. [Oregon State University – Mustard greens and condiment mustard](https://horticulture.oregonstate.edu/oregon-vegetables/article/mustard-greens-and-condiment-mustard) gives 1–2 ft between rows and 4–6 in within the row for leafy mustard production.
 - Site: sunny to partially shaded; moist, nutrient-rich soil is supported by
   the `Green in Snow` supplier sources.
 
@@ -132,11 +131,10 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 - Harvest duration: open. No source gives how long one planting can be
   harvested before quality drops; the calendar harvest season from seed
   catalogues is not converted into days (decision of 2026-12-08).
-- Spacing: no single general planning value. Dense baby-leaf spacing, row
-  sowing, broadcast sowing, and wider rosette spacing all appear in the source
-  set.
+- Spacing for developed leaves uses the narrow row and wider in-row distance in the Oregon State guide: 1 ft (30.48 cm) and 6 in (15.24 cm), rounded to 30 × 15 cm. Baby leaves can be sown more densely.
 
 ## Sources
+- [Oregon State University – Mustard greens and condiment mustard](https://horticulture.oregonstate.edu/oregon-vegetables/article/mustard-greens-and-condiment-mustard)
 - [Utah State University Extension – Growing mustard in the garden](https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden)
 - [Plantura - Senf pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen)
 - [Bingenheimer Saatgut Gemüsebauportal - Wintergemüse im geschützten Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
@@ -148,6 +146,7 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 - [Naturgarten-Samen - Blattsenf Green in Snow](https://naturgarten-samen.de/produkt/blattsenf-gruen-im-schnee-50-korn/)
 
 ## Research Status
+- Verified spacing for mustard grown for developed leaves (2026-12-12).
 - 2026-12-12: Added leafy-mustard germination and emergence guidance and distinguished it from the Red Giant packet figures.
 - Researched on: 2026-09-03
 - General crop note exists: not applicable
@@ -155,7 +154,7 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
   `Brassica juncea`; broad category sources remain mixed and should not define
   the crop identity.
 - Open mapping questions: the stored growth duration and harvest duration are
-  inferred; spacing and yield still need more mustard-greens-specific sources.
+  inferred; yield still needs more mustard-greens-specific sources.
 - Harvest duration reviewed on 2026-12-03 (90 -> 45 days; see
   `docs/harvest-duration-audit.md`).
 - Companion planting added on 2026-12-03 from a Plantura page (retailer
@@ -173,4 +172,4 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated
   or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: identity mapped; calendar values inferred,
-  spacing and yield need review.
+  yield needs review.

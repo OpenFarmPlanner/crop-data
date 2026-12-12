@@ -52,11 +52,14 @@
 - Use: raw or cooked; stores until March.
 
 ## Comparison With General Crop Data
+
+- Allow 60 cm between rows and 50 cm between plants for this giant kohlrabi.
+  ReinSaat explicitly separates Superschmelz from the 30–40 × 30 cm layout for
+  standard bulbs. [ReinSaat – Superschmelz](https://www.reinsaat.at/shop/DE/kohlgewaechse/superschmelz/)
 - Type: a giant kohlrabi, unlike the standard types behind the general values.
 - Growth duration and harvest duration: the general values are deliberately not
   reused because the variety is slow-growing and holds its quality; both stay
   open.
-- Spacing: 60 x 50 cm (ReinSaat) instead of the general 25 x 25 cm.
 - Piece weight: about 1,000-1,500 g for July plantings (source value); not
   converted into a yield because the general yield refers to standard kohlrabi.
 - Storage until March is storage after harvest, not harvest duration in the
@@ -64,7 +67,7 @@
 - Thousand kernel weight: 3.14 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 4.5 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
@@ -76,6 +79,7 @@
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Variety spacing checked on 2026-12-12.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`kohlrabi.md`)
 - Verified from the variety source: description, cultivation calendar, harvest

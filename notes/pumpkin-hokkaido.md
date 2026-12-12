@@ -1,11 +1,7 @@
 ## Short Description
-- `Hokkaido` (also called `Zwiebelkürbis`/`Uchiki Kuri`) is `Cucurbita
-  maxima`, confirmed via
-  [ReinSaat - Kürbis > Speisekürbis (Edible Pumpkins/Squash)](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/),
-  listed there as `Hokkaido Orange`. **Identity note:** this differs
-  botanically from `Butternut` (`Cucurbita moschata`), even though both are
-  filed under the same ReinSaat shop category; see the general `Kürbis` note
-  for the full discussion of this nuance.
+- This note covers `Hokkaido Orange`, a Red Kuri type of `Cucurbita maxima`
+  from ReinSaat’s maintenance breeding. Hokkaido is also a market type that
+  includes other named cultivars such as `Uchiki Kuri`. [ReinSaat – Hokkaido Orange, German crop sheet](https://www.reinsaat.at/shop/DE/kuerbis/hokkaido_orange/) [ReinSaat – Uchiki Kuri](https://www.reinsaat.at/shop/DE/kuerbis/uchiki_kuri/)
 - Pear-shaped fruits, 2-3 kg at maturity, orange-yellow flesh with a
   chestnut-like flavor; the peel softens during cooking and is edible, so the
   fruit does not need peeling before use
@@ -38,25 +34,8 @@
 - Sowing depth: 2-3 cm
   ([ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)).
 
-- Spacing: about 2 m between rows, about 1 m within the row
-  ([ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)).
-  A separate garden-guidance source gives roughly 1 m x 1 m for `Hokkaido`
-  specifically
-  ([Plantura/samen.de garden guidance, cross-checked](https://samen.de/blog/hokkaido-kuerbis-anbau-von-der-aussaat-bis-zur-ernte.html));
-  the ReinSaat figure is used as the primary planning value since it comes
-  from the variety's own seed source, with the narrower garden figure noted
-  as a plausible closer-spacing alternative for small gardens. Re-verified
-  2026-09-22: the 2 m row spacing was flagged as potentially above the
-  plausible band and re-checked against independent sources. It is confirmed
-  as plausible, not an outlier: general commercial pumpkin row-spacing
-  guidance gives 1.5-2.5 m depending on variety vigor
-  ([onfarming.at](https://www.onfarming.at/inhalt/sortiment-ratgeber/ratgeber/landwirte/ackerbau/aussaat/kurbis-sorten-anbau-und-kulturfuhrung)),
-  and Dutch commercial Hokkaido practice explicitly uses up to 1.5 m for quick
-  ground cover, or wider for other goals
-  (referenced via [oekolandbau.nrw.de - Pflanzweiten bei Hokkaido](https://www.oekolandbau.nrw.de/projekt/unterschiedliche-pflanzweiten-bei-hokkaido-kuerbis)).
-  2 m sits at the upper end of this range, consistent with wide, untrellised
-  ground cultivation; it is kept as the ReinSaat-sourced planning value rather
-  than narrowed to the tighter garden alternative.
+- For a mature crop, use 150 cm between rows and 100 cm between plants at the
+  wider end of the German guide’s 50–100 cm within-row range. [ReinSaat – Hokkaido Orange, German crop sheet](https://www.reinsaat.at/shop/DE/kuerbis/hokkaido_orange/)
 - Site: full sun, warm, wind-sheltered; nutrient-rich, well-drained soil.
 
 ## Harvest & Use
@@ -74,10 +53,10 @@
   ([ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)).
 
 ## Comparison With General Crop Data
-- Spacing (2 m x 1 m per the variety's own source) is within the general
-  crop's commercial range (1.5-2.5 m x 0.5-1.5 m) and somewhat wider than the
-  general note's garden-guidance figure (100-150 cm); kept as the more
-  specific variety-sourced value rather than the general range.
+
+- ReinSaat’s German crop sheet supports a general pumpkin layout of 150 × 100 cm
+  for Hokkaido Orange. Its English sheet gives the wider alternative of 200 ×
+  about 100 cm. Both are pumpkin-group guidelines. [ReinSaat – Hokkaido Orange, German crop sheet](https://www.reinsaat.at/shop/DE/kuerbis/hokkaido_orange/) [ReinSaat – Hokkaido Orange, English crop sheet](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)
 - Sowing depth (2-3 cm) matches the general crop note exactly; no deviation.
 - Fruit weight (2-3 kg) is notably smaller than `Butternut` (up to 3.5 kg,
   see `pumpkin-butternut.md`), consistent with the general crop note's
@@ -98,7 +77,7 @@
   gardening blogs/forums that were not used for a precise derivation. The
   general crop's planning value of 7 kg/m² (set 2026-09-22, see `pumpkin.md`)
   is intentionally reused instead; a rough cross-check (about 4 fruits x
-  1-1.5 kg on the 2 m² per plant implied by the 2 m x 1 m spacing above,
+  1-1.5 kg on the 2 m² per plant in the wider English-guide spacing,
   giving roughly 2-3 kg/m²) is noticeably lower than the reused general
   value, which is documented here as an open uncertainty rather than silently
   resolved - the general value is kept because it is the better-sourced
@@ -124,6 +103,8 @@
   lower informal per-plant cross-check that is documented but not used.
 
 ## Sources
+- [ReinSaat – Uchiki Kuri](https://www.reinsaat.at/shop/DE/kuerbis/uchiki_kuri/)
+- [ReinSaat – Hokkaido Orange, German crop sheet](https://www.reinsaat.at/shop/DE/kuerbis/hokkaido_orange/)
 - [ReinSaat - Hokkaido Orange](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/hokkaido_orange/)
 - [ReinSaat - Edible Pumpkins/Squash (category)](https://www.reinsaat.at/shop/EN/kuerbis/speisekuerbis/)
 - [samen.de - Hokkaido-Kürbis: Anbau von der Aussaat bis zur Ernte](https://samen.de/blog/hokkaido-kuerbis-anbau-von-der-aussaat-bis-zur-ernte.html)
@@ -135,18 +116,15 @@
 - Researched on: 2026-09-18
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
+- German and English spacing guidance compared on 2026-12-12.
 - General crop note exists: yes (`pumpkin.md`)
-- Open source conflicts: spacing given as 2 m x 1 m (ReinSaat, primary source
-  used) vs. about 1 m x 1 m in a general garden-guidance source; not silently
-  resolved, primary variety source preferred and now independently confirmed
-  as plausible (within the 1.5-2.5 m commercial band). An informal per-plant
-  yield cross-check (~2-3 kg/m²) sits below the reused general planning value
-  (7 kg/m²); documented as an open uncertainty rather than silently resolved.
+- Open source conflicts: ReinSaat’s German and English pumpkin-group sheets give
+  different row spacings. The German range includes 150 × 100 cm. The informal
+  yield cross-check for the wider layout falls below the general yield value.
 - Open mapping questions: species difference from `Butternut` (`C. maxima` vs.
   `C. moschata`) despite shared shop category - see general `Kürbis` note.
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated
   or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: needs review; yield is an intentional reuse of the general
-  crop with a documented lower cross-check; row spacing has now been
-  independently verified as plausible; calendar values are documented
-  planning values.
+  crop with a documented lower cross-check. The two supplier layouts are
+  documented above. Calendar values are planning values.

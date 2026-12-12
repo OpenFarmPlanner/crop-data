@@ -37,6 +37,11 @@
 - Usual harvest unit: pieces (cobs). Use: cooked or grilled cobs.
 
 ## Comparison With General Crop Data
+
+- For a garden block, 80 × 25 cm fits the University of Illinois’s guidance of
+  30–36 inches between rows and 9–12 inches between plants. Sativa lists a denser
+  40 × 20 cm layout for Tramunt. The garden layout can be reused for this
+  cultivar. [University of Illinois Extension – Growing corn](https://extension.illinois.edu/gardening/corn) [Sativa – Tramunt KS](https://www.sativa.bio/de/tramunt-ks-zuckermais-bioverita-zu60)
 - Growth duration: 105 days from sowing, a variety-specific source value; the
   general crop has no value.
 - Supplier: Tramunt is also sold by other organic seed companies (for example
@@ -45,7 +50,7 @@
 - Thousand kernel weight: 151 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives no value (left open). Lot
   values vary from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
@@ -53,6 +58,8 @@
   come from the general crop note only.
 
 ## Sources
+- [University of Illinois Extension – Growing corn](https://extension.illinois.edu/gardening/corn)
+- [Sativa – Tramunt KS](https://www.sativa.bio/de/tramunt-ks-zuckermais-bioverita-zu60)
 - [ReinSaat - Tramunt](https://www.reinsaat.at/shop/DE/mais/tramunt/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
@@ -63,7 +70,8 @@
   calendar, harvest window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: spacing, sowing depth, germination, yield and
   site values.
-- Open source conflicts: none found.
+- Spacing guidance differs: published spacing varies with planting arrangement.
+  Sativa gives a denser layout than the Illinois garden recommendation.
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

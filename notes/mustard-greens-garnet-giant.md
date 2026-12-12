@@ -49,6 +49,10 @@
 - Harvested as baby leaf or as larger leaves. Use: salad mixes, briefly cooked.
 
 ## Comparison With General Crop Data
+
+- For transplanted mustard grown for mature leaves, 30 cm between rows and 15 cm
+  within rows fits the supplier’s range. For a baby-leaf crop, ReinSaat gives a
+  separate layout of 15 × 5 cm. [ReinSaat – Garnet Giant](https://www.reinsaat.at/shop/DE/kohlgewaechse/garnet_giant/)
 - Growth duration: the general crop has no single value; 45 days to full
   development is a variety-specific source value, with 21 days for baby leaf.
 - Colour (deep red) and mild taste distinguish it from green, hotter mustards
@@ -56,7 +60,7 @@
 - Thousand kernel weight: 1.75 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives no value (left open). Lot
   values vary from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, site and
+- Values not mentioned above (sowing depth, germination, site and
   plant health) come from ReinSaat's group guidance or the general crop; no
   contradicting variety-specific source was found.
 - Plant family, nutrient demand, rotation break and good and bad neighbours

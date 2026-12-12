@@ -18,7 +18,8 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to late April.
   - Sowing or planting outdoors: late April to late July.
-- Spacing and sowing depth: no figure found in this pass.
+- For small groups in a perennial bed, set plants 20–30 cm apart. A square
+  layout at the wider end gives 30 cm between rows and between plants. [Flora di Berna – Polemonium caeruleum](https://flora-di-berna.ch/wildpflanze/polemonium-caeruleum-himmelsleiter/).
 
 ## Germination
 - Thousand kernel weight: 0.93 g (Himmelsleiter), ReinSaat's current seed lots.
@@ -47,12 +48,13 @@
 ## Sources
 - [ReinSaat - Himmelsleiter](https://www.reinsaat.at/shop/DE/blumen_1/himmelsleiter/)
 - [Royal Horticultural Society – Polemonium caeruleum](https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details)
+- [Flora di Berna – Polemonium caeruleum](https://flora-di-berna.ch/wildpflanze/polemonium-caeruleum-himmelsleiter/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Clump division and suitable site conditions are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, sowing depth, germination temperature and time, pests and diseases,
+- Sowing depth, germination temperature and time, pests and diseases,
   nutrient demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.

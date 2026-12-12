@@ -11,9 +11,8 @@
   them.
 
 ## Sowing & Planting
-- No sowing calendar or spacing from a reliable source was found in this
-  pass; seed retailers advise pre-cultivation in March to April and wide
-  spacing because plants can grow tall, but these were not verified.
+- [Sativa Rheinau – sweet wormwood](https://www.sativa.bio/de/einjaehriger-beifuss-artemisia-annua-hp20) recommends 50 cm between rows and 50 cm between plants. Use this wider of two documented layouts for individual herb plants. [Südflora – sweet wormwood transplants](https://suedflora.de/produkt/besondere-nutzpflanzen/artemisia-annua-einjaehriger-beifuss-kaufen/) recommends the same row width and 30 cm in the row.
+- A verified sowing calendar is still open.
 
 ## Germination
 - Of three constant temperatures tested (20, 25 and 30 °C), 25 °C gave the highest germination for three-month-old seed (66%). Seed age affected the result. The trial does not establish a species-wide optimum range or outdoor emergence time. [Manish Das – seed physiology and germination in sweet wormwood](https://indianjournals.com/article/mpijpri-8-3-009)
@@ -44,14 +43,17 @@
 - The seed in use is own-saved seed; no supplier variety is involved.
 
 ## Sources
+- [Südflora – sweet wormwood transplants](https://suedflora.de/produkt/besondere-nutzpflanzen/artemisia-annua-einjaehriger-beifuss-kaufen/)
+- [Sativa Rheinau – sweet wormwood](https://www.sativa.bio/de/einjaehriger-beifuss-artemisia-annua-hp20)
 - [Manish Das – seed physiology and germination in sweet wormwood](https://indianjournals.com/article/mpijpri-8-3-009)
 - [NaturaDB - Einjähriger Beifuß](https://www.naturadb.de/pflanzen/artemisia-annua/)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12.
 - Germination temperature checked against a controlled seed trial (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: sowing calendar, spacing, germination light requirement, growth
+- Sections not yet researched: sowing calendar, germination light requirement, growth
   duration, pests and diseases, nutrient demand, rotation break, harvest
   timing, yield.
 - Open source conflicts: NaturaDB gives a height of about 50 cm, while seed

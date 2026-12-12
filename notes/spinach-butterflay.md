@@ -41,13 +41,16 @@
 - Use: raw young leaves, cooked spinach.
 
 ## Comparison With General Crop Data
+
+- For row-sown spinach grown for its leaves, a layout of 25 × 5 cm fits ReinSaat’s
+  guidance of 20–30 × 2–5 cm. Broadcast sowing is a separate option. [ReinSaat – Butterflay](https://www.reinsaat.at/shop/DE/spinat/butterflay/)
 - Late bolting supports spring sowings into longer days.
 - Mildew: tolerance of unspecified scope, not resistance.
 - Also sold as precision seed.
 - Thousand kernel weight: 12.17 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives 12 g. Lot values vary
   from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

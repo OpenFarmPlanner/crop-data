@@ -45,12 +45,15 @@
 - Use: sauerkraut, cooked; short-term storage.
 
 ## Comparison With General Crop Data
+
+- For its large, flat heads for slicing, a 60 × 60 cm layout uses the wider end of
+  ReinSaat’s 50–60 × 45–60 cm range for this cabbage group. [ReinSaat – Braunschweiger](https://www.reinsaat.at/shop/DE/kohlgewaechse/brunswijker_braunschweiger/)
 - Type: a late cutting cabbage for sauerkraut.
 - Piece weight: 2,000-3,000 g (source value).
 - Thousand kernel weight: 3.9 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 4.0 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

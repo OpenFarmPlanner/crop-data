@@ -40,13 +40,16 @@
 - Use: soups, roasted, purée; harvest from autumn through winter.
 
 ## Comparison With General Crop Data
+
+- For full-size parsnips, rows 40 cm apart and plants thinned to 10 cm fit the
+  supplier’s range of 30–50 × 5–10 cm. [ReinSaat – Aspra](https://www.reinsaat.at/shop/DE/pastinaken_1/aspra/)
 - Growth duration: 170 days, shorter than the general 190 days.
 - Thousand kernel weight: ReinSaat's lot value (3.53 g) is below its own group
   range of 4-6 g.
 - Thousand kernel weight: 3.53 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 4 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

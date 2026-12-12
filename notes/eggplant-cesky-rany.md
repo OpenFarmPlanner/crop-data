@@ -44,12 +44,17 @@
 - Repeated picking. Use: grilled, braised, baked.
 
 ## Comparison With General Crop Data
+
+- For field eggplants ReinSaat gives rows 60–70 cm apart and plants 50 cm apart.
+  The general square layout at 55 × 55 cm provides nearly the same area per plant
+  as 60 × 50 cm (0.303 versus 0.300 m²). It can be reused for this outdoor
+  cultivar when beds are planted on a square grid. [ReinSaat – Cesky Rany](https://www.reinsaat.at/shop/DE/melanzani_1/cesky_rany/)
 - Suited to open-field growing in cooler regions, unlike most eggplants that
   need protection (supplier claim).
 - Thousand kernel weight: 4.53 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 4.3 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

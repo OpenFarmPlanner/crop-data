@@ -12,7 +12,9 @@
   ornamental the flowering period below is the relevant calendar information.
 
 ## Sowing & Planting
-- Spacing and precise sowing depth remain open. Cover the seed lightly.
+- For longer cut stems, space plants 6–8 inches (15–20 cm) apart. A square
+  cutting bed at the wider end has 20 cm between rows and plants. [University of Wisconsin–Madison Extension – globe amaranth](https://hort.extension.wisc.edu/articles/globe-amaranth-gomphrena-globosa/).
+- Cover the seed lightly (see Germination).
 
 ## Germination
 - A light covering and an air temperature of 70 °F (about 21 °C) give
@@ -42,12 +44,13 @@
 - [ReinSaat - Kugelamarant Mix](https://www.reinsaat.at/shop/DE/blumen_1/kugelamarant_mix/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Iowa State University Extension – harvesting flowers for drying](https://yardandgarden.extension.iastate.edu/article/1993/7-28-1993/everlast.html)
+- [University of Wisconsin–Madison Extension – globe amaranth](https://hort.extension.wisc.edu/articles/globe-amaranth-gomphrena-globosa/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Germination conditions and the harvest stage for dried flowers are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, precise sowing depth, water need, pests and diseases, nutrient
+- Precise sowing depth, water need, pests and diseases, nutrient
   demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.

@@ -16,16 +16,14 @@
   (decision of 2026-12-08).
 
 ## Sowing & Planting
-ReinSaat gives the same cultivation notes and calendar for all its Asian leaf
-vegetables (mizuna, mibuna, pak choi, mustard greens and others), so the
-values below are group-level guidance, not mizuna-specific. Region: Central
-European lowland conditions; the supplier is in Lower Austria.
+The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mizuna/) give a shared sowing calendar for Asian leaf vegetables in Central European lowland conditions. The outdoor thinning distances below come from the Royal Horticultural Society’s guide to both mizuna and mibuna.
 
 ### Direct Sowing
 - Sowing: outdoors February to April under fleece or in an unheated house,
   and July to September; the chart shows outdoor sowing or planting from
   early March to early September.
-- Spacing: broadcast, or 15 x 5 cm for baby leaf.
+- For larger leaves, sow in rows 23 cm apart and thin to 20 cm between plants. For frequent pickings of smaller leaves, thin to 10–15 cm instead. [Royal Horticultural Society – Growing mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own).
+- Baby-leaf production can also use broadcast sowing or a 15 × 5 cm layout (ReinSaat group guidance).
 - Seed requirement: 80-100 g per 100 m² for bunched produce, 150-180 g per
   100 m² for cut produce (0.8-1.0 and 1.5-1.8 g/m²).
 
@@ -89,6 +87,7 @@ European lowland conditions; the supplier is in Lower Austria.
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Verified final spacing for direct-sown plants grown for larger leaves (2026-12-12).
 - 2026-12-12: Verified emergence time, light exposure and soil moisture advice for both crops.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

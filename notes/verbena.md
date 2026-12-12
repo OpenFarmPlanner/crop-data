@@ -16,7 +16,8 @@
 ## Sowing & Planting
 - Plants can be raised from seed or propagated from root cuttings.
   [NC State Extension – Verbena bonariensis](https://plants.ces.ncsu.edu/plants/verbena-bonariensis/).
-- Spacing and sowing depth: no figure found in this pass.
+- Allow 40 cm between plants in the border. A square planting of the species
+  uses the same 40 cm between rows. [Jora Dahl – Verbena bonariensis](https://joradahl.de/produkt/patagonisches-eisenkraut/).
 
 ## Germination
 - Thousand kernel weight: 0.27 g (Patagonisches Eisenkraut), ReinSaat's current
@@ -45,12 +46,13 @@
 ## Sources
 - [ReinSaat - Patagonisches Eisenkraut](https://www.reinsaat.at/shop/DE/blumen_1/patagonisches_eisenkraut/)
 - [NC State Extension – Verbena bonariensis](https://plants.ces.ncsu.edu/plants/verbena-bonariensis/)
+- [Jora Dahl – Verbena bonariensis](https://joradahl.de/produkt/patagonisches-eisenkraut/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The biological life cycle is distinguished from annual cultivation.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, sowing depth, germination temperature and time, nutrient demand,
+- Sowing depth, germination temperature and time, nutrient demand,
   rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: `Eisenkraut` could also mean `Verbena officinalis`;

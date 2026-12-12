@@ -22,7 +22,9 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to late April.
   - Sowing or planting outdoors: early May to late May.
-- Spacing and sowing depth: no figure found in this pass.
+- Allow 30 cm between ‘Star of Yelta’ plants along a support. [Bishy Barnabee’s – Star of Yelta morning glory](https://www.bishybarnabeescottagegarden.com/products/ipomoea-star-of-yelta).
+  For a bed with more than one supported row, the guide to ‘Blue Star’ of the
+  same species gives 30 cm both between and within rows. [Kiepenkerl – Blue Star morning glory](https://www.kiepenkerl.de/prunkwindensamen-blue-star-1064340/).
 
 ## Germination
 - Nick the hard seed coat and soak the seed in water overnight before sowing.
@@ -58,12 +60,14 @@
 - [ReinSaat - Prachtwinde Carnevale di Venezia](https://www.reinsaat.at/shop/DE/blumen_1/prachtwinde_carnevale_di_venezia/)
 - [University of Illinois Extension – common morning glory](https://web.extension.illinois.edu/hortanswers/PlantDetail.cfm?PlantID=529&PlantTypeID=5)
 - [NC State Extension – Ipomoea purpurea](https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/)
+- [Bishy Barnabee’s – Star of Yelta morning glory](https://www.bishybarnabeescottagegarden.com/products/ipomoea-star-of-yelta)
+- [Kiepenkerl – Blue Star morning glory](https://www.kiepenkerl.de/prunkwindensamen-blue-star-1064340/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Seed pretreatment, support and recognised plant-health problems are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, sowing depth, germination temperature and time, nutrient demand,
+- Sowing depth, germination temperature and time, nutrient demand,
   rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: which variety is meant; family Convolvulaceae missing

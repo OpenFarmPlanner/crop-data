@@ -11,6 +11,7 @@
   "Harvest & Use" for the recurring harvest period.
 
 ## Sowing & Planting
+- For a direct-sown stand for repeated leaf harvest, [Quedlinburger Saatgut – common sorrel](https://www.quedlinburger-saatgut.de/saatgut/artikel/sauerampfer-495442.html) specifies rows 25–30 cm apart and thinning to 10 cm in the row. Plan with the wider row option, 30 × 10 cm.
 
 ### Direct Sowing
 - Sowing: ReinSaat charts outdoor sowing or planting from early March to late
@@ -54,15 +55,17 @@
   question.
 
 ## Sources
+- [Quedlinburger Saatgut – common sorrel](https://www.quedlinburger-saatgut.de/saatgut/artikel/sauerampfer-495442.html)
 - [Royal Horticultural Society – growing sorrel](https://www.rhs.org.uk/herbs/sorrel/grow-your-own)
 - [ReinSaat - Kultursauerampfer](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/kultursauerampfer/)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12.
 - Germination conditions and propagation by division checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: standing time, years to first harvest,
-  spacing for the cultivated form, site, pests and diseases, nutrient
+  site, pests and diseases, nutrient
   demand, rotation break, companion planting, yield.
 - Sowing depth differs: ReinSaat advises a light covering for its cultivated sorrel, while the RHS guide gives roughly 1 cm for garden sorrels.
 - Open mapping questions: recurring harvest period from a catalogue chart.

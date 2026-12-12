@@ -19,7 +19,11 @@
   Lower Austria and names no region):
   - Sowing or planting outdoors: early March to late May; early September to
     late September.
-- Spacing and precise sowing depth remain open. Cover the seed lightly.
+- For ‘Blauer Junge’, space rows 30 cm apart and plants 20 cm apart within the
+  row. [beetfreunde – Blauer Junge cornflower](https://www.beetfreunde.de/produkt/kornblume-blauer-junge/).
+  For the same cultivar, Kiepenkerl describes thinning to about 20 cm,
+  although its table lists rows 20 cm apart and plants 30 cm apart. [Kiepenkerl – Blauer Junge cornflower](https://www.kiepenkerl.de/kornblumensamen-blauer-junge-1062591/).
+- Cover the seed lightly (see Germination).
 
 ## Germination
 - Cover the seed lightly. At 65–70 °F (about 18–21 °C) air temperature,
@@ -50,13 +54,15 @@
 ## Sources
 - [ReinSaat - Kornblume ,Blauer Junge’](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/kornblume_blauer_junge/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+- [beetfreunde – Blauer Junge cornflower](https://www.beetfreunde.de/produkt/kornblume-blauer-junge/)
+- [Kiepenkerl – Blauer Junge cornflower](https://www.kiepenkerl.de/kornblumensamen-blauer-junge-1062591/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Germination time and temperature are documented for the species.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, precise sowing depth, water need, pests and diseases, nutrient
+- Precise sowing depth, water need, pests and diseases, nutrient
   demand, rotation break and companion planting remain open.
-- Open source conflicts: none found.
+- Suppliers differ on the orientation of the 30 × 20 cm layout for ‘Blauer Junge’ (see Sowing & Planting).
 - Open mapping questions: which blue cornflower variety is meant.
 - Public-readiness: needs review; thin ornamental note.

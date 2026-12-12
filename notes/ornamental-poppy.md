@@ -19,7 +19,9 @@
   in half-month steps (Central European lowland conditions; the supplier is in
   Lower Austria and names no region):
   - Sowing or planting outdoors: late March to late May.
-- Thin to 15-20 cm within the row (ReinSaat).
+- For an ornamental bed of annual poppies, 15 cm between rows and 15 cm
+  between plants is the published minimum. [GrowVeg – annual poppy growing guide](https://www.growveg.co.uk/plants/uk-and-europe/how-to-grow-poppy-annual/).
+  For ‘Pink Peony’, the supplier gives 15–20 cm in the row. [ReinSaat – Pink Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/).
 
 ## Germination
 - Thousand kernel weight: 0.3 g (Ziermohn Pink Peony), ReinSaat's current seed
@@ -52,12 +54,13 @@
 ## Sources
 - [ReinSaat - Ziermohn Pink Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/)
 - [University of Washington, Burke Herbarium – Papaver somniferum](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Papaver+somniferum)
+- [GrowVeg – annual poppy growing guide](https://www.growveg.co.uk/plants/uk-and-europe/how-to-grow-poppy-annual/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Flower structure was checked against a herbarium description of the species.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, sowing depth, germination temperature
+- Sections not yet researched: sowing depth, germination temperature
   and time, water need, pests and diseases, nutrient demand, rotation break,
   companion planting.
 - Open source conflicts: none found.

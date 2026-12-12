@@ -46,14 +46,18 @@
 - Use: pickling, chutney, jam, pie; carving.
 
 ## Comparison With General Crop Data
+
+- For edible fruit, 150 cm between rows and 100 cm between plants fits the wider
+  end of ReinSaat’s pumpkin range. Kiepenkerl gives that same spacing for the
+  giant pumpkin it sells as Gele Reuzen (Gelber Zentner). [Kiepenkerl – Gele Reuzen (Gelber Zentner)](https://www.kiepenkerl.de/kuerbissamen-gele-reuzen-1008550/)
 - Size: a giant type, far above the 2-3 kg Hokkaido fruits behind most general
-  values; spacing and yield may differ strongly.
+  values. Its weight per fruit alone does not determine yield per square metre.
 - Use overlaps with ornamental carving pumpkins, but it is grown as an edible
   squash here.
 - Thousand kernel weight: 277.26 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives no single value
   (200-500 g in ReinSaat's group notes). Lot values vary from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
@@ -61,6 +65,7 @@
   come from the general crop note only.
 
 ## Sources
+- [Kiepenkerl – Gele Reuzen (Gelber Zentner)](https://www.kiepenkerl.de/kuerbissamen-gele-reuzen-1008550/)
 - [ReinSaat - Gele Centenaar (Gelber Zentner)](https://www.reinsaat.at/shop/DE/kuerbis/gele_centenaar_gelber_zentner/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 

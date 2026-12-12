@@ -51,6 +51,10 @@
   pv. phaseolicola`), `BCMV` bean common mosaic virus.
 
 ## Comparison With General Crop Data
+
+- For a crop of fresh pods, rows 50 cm apart with 8 cm between plants fit
+  ReinSaat’s row-sown bush-bean range of 40–60 × 5–10 cm. The general row spacing
+  can be reused. [ReinSaat – Domino](https://www.reinsaat.at/shop/DE/bohnen/buschbohnen/domino/)
 - Maturity: late, so the first harvest may come later than the general 56 days;
   not changed without a figure.
 - Harvest form: bred for a single harvest; the general 11-day harvest duration
@@ -59,7 +63,7 @@
 - Thousand kernel weight: 173.8 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives 160 g. Lot values vary
   from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

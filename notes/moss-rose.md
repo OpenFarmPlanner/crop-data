@@ -18,7 +18,10 @@
   Lower Austria and names no region):
   - Pre-cultivation: early April to late April.
   - Sowing or planting outdoors: early May to early June.
-- Surface sow as described under Germination. Spacing remains open.
+- The single-flowered mix has a recommended final spacing of 15 × 20 cm. With
+  the rows on the wider spacing, this gives 20 cm between rows and 15 cm
+  between plants in the row. [Quedlinburger Saatgut – single-flowered moss rose](https://www.quedlinburger-saatgut.de/saatgut/artikel/portulakroeschen-einfache-mischung-520102.html).
+- Surface sow as described under Germination.
 
 ## Germination
 - Press the seed onto the surface and keep it exposed to light. At an air
@@ -48,12 +51,13 @@
 ## Sources
 - [ReinSaat - Portulakröschen](https://www.reinsaat.at/shop/DE/blumen_1/portulakroeschen/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+- [Quedlinburger Saatgut – single-flowered moss rose](https://www.quedlinburger-saatgut.de/saatgut/artikel/portulakroeschen-einfache-mischung-520102.html)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The surface-sowing method, temperature and germination time are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Plant spacing, water need, pests and diseases, nutrient demand, rotation
+- Water need, pests and diseases, nutrient demand, rotation
   break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.

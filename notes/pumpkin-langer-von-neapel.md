@@ -47,13 +47,17 @@
 - Use: soups, roasted, purée.
 
 ## Comparison With General Crop Data
+
+- For ground-grown vines bearing mature fruit, Tatgut gives 200 × 150 cm for Lunga
+  di Napoli (Langer von Neapel), providing 3 m² per plant. Use this named
+  cultivar’s spacing in place of ReinSaat’s shared pumpkin layout. [Tatgut – Langer aus Neapel (Lunga di Napoli)](https://tatgut.de/product/pumpkin-long-from-naples)
 - Growth duration: left open because of the stated long season; in the planner
   a blank value would inherit the general 105 days.
 - Species: `Cucurbita moschata`.
 - Thousand kernel weight: 142.74 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives no single value
   (200-500 g in ReinSaat's group notes). Lot values vary from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
@@ -61,17 +65,19 @@
   come from the general crop note only.
 
 ## Sources
+- [Tatgut – Langer aus Neapel (Lunga di Napoli)](https://tatgut.de/product/pumpkin-long-from-naples)
 - [ReinSaat - Langer von Neapel](https://www.reinsaat.at/shop/DE/kuerbis/langer_von_neapel/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
 ## Research Status
+- Variety spacing checked on 2026-12-12.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`pumpkin.md`)
 - Verified from the variety source: description, cultivation calendar, harvest
   window and thousand kernel weight from ReinSaat.
-- Reused from the general crop: growth duration, spacing, sowing depth,
+- Reused from the general crop: growth duration, sowing depth,
   germination, yield and site values.
-- Open source conflicts: none found.
+- Tatgut gives this cultivar more room than ReinSaat’s shared pumpkin guidance.
 - Open mapping questions: a blank growth duration inherits the general 105
   days, which is probably too short.
 - Public-readiness: needs review; most planning values are reused from the

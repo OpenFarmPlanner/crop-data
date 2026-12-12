@@ -43,6 +43,10 @@
   purée.
 
 ## Comparison With General Crop Data
+
+- For a crop of dried seed, rows 50 cm apart with 8 cm between plants fit
+  ReinSaat’s row-sown bush-bean range of 40–60 × 5–10 cm. The general row spacing
+  can be reused. [ReinSaat – Black Turtle](https://www.reinsaat.at/shop/DE/bohnen/black_turtle/)
 - Identity: Black Turtle is a black bean, not a kidney bean. It is filed under
   this crop because `notes/kidney-bean.md` covers the dry-seed use of bush
   beans and has the matching harvest logic (pods ripen and dry on the plant).
@@ -52,7 +56,7 @@
 - Thousand kernel weight: 202.19 g, the value ReinSaat gives for its current
   seed lot of this variety; the general crop note gives 470 g. Lot values vary
   from year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

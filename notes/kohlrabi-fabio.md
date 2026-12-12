@@ -29,13 +29,15 @@
 - Use: raw or cooked.
 
 ## Comparison With General Crop Data
+
+- For a mature summer crop, use 40 × 40 cm. Sativa links that wider layout to
+  Fabio’s vigorous summer growth. The table on the same page also lists 30 × 30
+  cm. [Sativa – Fabio (SAT 23)](https://www.sativa.bio/en/fabio-sat-23-kohlrabi-bioverita-ko53)
 - Name: the seed list name `Auslese Sommer` matches the code `SAT 23`, which
   Sativa now sells as `Fabio`; treated as the same variety.
-- Spacing: 40 x 40 cm (description) or 30 x 30 cm (table), against the general
-  25 x 25 cm.
 - Nutrient requirement `medium` on the supplier page is a variety label;
   nutrient demand is a general-crop field and is not changed by it.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
@@ -46,12 +48,13 @@
 - [Sativa - Fabio (SAT 23)](https://www.sativa.bio/en/fabio-sat-23-kohlrabi-bioverita-ko53)
 
 ## Research Status
+- Variety spacing checked on 2026-12-12.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`kohlrabi.md`)
 - Verified from the variety source: description, spacing, sowing depth and
   Bioverita status from Sativa.
-- Reused from the general crop: growth duration, spacing, sowing depth,
-  germination, yield and site values.
+- Reused from the general crop: growth duration, germination, yield and site
+  values.
 - Open source conflicts: spacing 40 x 40 cm (description) versus 30 x 30 cm
   (table) on the same supplier page.
 - Open mapping questions: old name `Auslese Sommer` versus current name `Fabio

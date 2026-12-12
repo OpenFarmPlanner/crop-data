@@ -39,9 +39,7 @@
 
 - Sowing depth: about 1-2 cm according to Sativa Rheinau, which calls romaine
   a dark germinator; see the conflict under `Germination`.
-- Spacing: 25-30 cm between rows and 30-35 cm within the row (Sativa
-  Rheinau). Hortipendium gives about 10 plants/m² for full-size romaine and
-  16-20 plants/m² for romaine hearts.
+- For full-size heads, plan 30 cm between rows and 35 cm between plants. [Sativa Rheinau – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html) gives 25–30 cm between rows and 30–35 cm within rows. [Hortipendium](https://www.hortipendium.de/Romana_Salat_Erwerbsanbau) distinguishes full heads (10 plants/m²) from small romaine hearts (16–20 plants/m²).
 
 ## Germination
 - Optimal germination temperature: 10-15 °C; germination time 4-7 days
@@ -132,6 +130,7 @@ family) is left out as an open mapping question.
   density and yield but not in botany or harvest logic.
 
 ## Planning Value Derivations
+- Taking the wider end of both spacing ranges gives about 9.5 full-size heads per square metre (1 ÷ 0.30 ÷ 0.35), close to the commercial density of 10 plants/m².
 - Growth duration: left open. Hortipendium's early-cropping table gives
   only a protected early crop (planted late February, harvest from about
   19 April to 1 May, so about 8-9 weeks under double cover), which does not
@@ -154,6 +153,7 @@ family) is left out as an open mapping question.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified a full-head spacing against commercial stand density (2026-12-12).
 - 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

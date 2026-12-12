@@ -44,6 +44,10 @@
   mid-February.
 
 ## Comparison With General Crop Data
+
+- Sativa lists 30 × 30 cm for the compact heads of TT 206, supporting use of that
+  general layout. ReinSaat’s German guidance for winter harvest allows wider rows
+  at 40 × 30–40 cm. [Sativa – TT 206 Radicchio Treviso](https://www.sativa.bio/en/tt-206-radicchio-treviso-zs71) [ReinSaat – Treviso 206 TT](https://www.reinsaat.at/shop/DE/salate/treviso_206_tt/)
 - Head type: long Treviso heads instead of the round Chioggia heads that
   dominate the general note's sources.
 - Growth duration: 90 days from planting, a direct variety-specific source
@@ -53,7 +57,7 @@
 - Thousand kernel weight: 1.4 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 1.4 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) use the general crop values or
   ReinSaat's group guidance above; no contradicting variety-specific source was
   found.
@@ -61,6 +65,7 @@
   come from the general crop note only.
 
 ## Sources
+- [Sativa – TT 206 Radicchio Treviso](https://www.sativa.bio/en/tt-206-radicchio-treviso-zs71)
 - [ReinSaat - Treviso 206 TT](https://www.reinsaat.at/shop/DE/salate/treviso_206_tt/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
 
@@ -71,7 +76,8 @@
   calendar, harvest window and thousand kernel weight from ReinSaat.
 - Reused from the general crop: spacing, sowing depth, germination, yield and
   site values.
-- Open source conflicts: none found.
+- Spacing guidance differs: 30 × 30 cm for TT 206 (Sativa) and 40 × 30–40 cm for
+  winter heads (ReinSaat).
 - Open mapping questions: none.
 - Public-readiness: needs review; most planning values are reused from the
   general crop.

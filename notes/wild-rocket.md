@@ -27,8 +27,7 @@
   greenhouse, from March under fleece and from mid-April to early September
   outdoors (warmer regions of Germany). ReinSaat charts outdoor sowing from
   early April to late August (Central European lowland conditions).
-- Spacing: rows mostly 25 cm apart; commercial direct sowings aim at about
-  250 plants per running metre, about 1,000 plants/m² (Hortipendium).
+- For a direct-sown leaf crop, use rows 25 cm apart with 1 cm between plants. [Bingenheimer Saatgut – Wild rocket, p. 40](https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf#page=40) gives 25–30 × 0.5–1 cm for direct sowing and about 25 × 15 cm for transplants. [Hortipendium](https://www.hortipendium.de/Rucola_Erwerbsanbau) describes a denser commercial cutting stand of 250 plants per metre in 25 cm rows (1,000 plants/m²).
 
 - Surface-sown seeds gave the most seedlings in a study of Australian wild-rocket populations. Fewer than 10% emerged when buried 0.5–2 cm. This result favours a shallow sowing. [Kleemann and colleagues – seed germination of perennial wall rocket](https://agris.fao.org/search/en/records/671222d77f591113e2a460eb)
 
@@ -90,6 +89,7 @@
   created.
 
 ## Planning Value Derivations
+- At 25 cm row spacing, 1 cm between plants gives 400 plants/m² (1 ÷ 0.25 ÷ 0.01). This uses the wider in-row limit for a direct-sown cutting bed. At the closer 0.5 cm limit, the same rows give the catalogue’s reference stand of 800 plants/m².
 - Growth duration: 35 days from sowing. [Hortipendium - Rucola im
   Hausgarten](https://www.hortipendium.de/Rucola_im_Hausgarten) gives 35-38
   days for outdoor sowings from mid-May to early August, 43-45 days in
@@ -105,6 +105,7 @@
 - Field/form constraint: whole days.
 
 ## Sources
+- [Bingenheimer Saatgut – Wild rocket, p. 40](https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf#page=40)
 - [Kleemann and colleagues – seed germination of perennial wall rocket](https://agris.fao.org/search/en/records/671222d77f591113e2a460eb)
 - [ReinSaat - Rucola selvatica](https://www.reinsaat.at/shop/DE/salate/rucola_selvatica/)
 - [Hortipendium - Rucola im Hausgarten](https://www.hortipendium.de/Rucola_im_Hausgarten)
@@ -114,6 +115,7 @@
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified final spacing for a direct-sown cutting bed and distinguished it from transplant spacing (2026-12-12).
 - Sowing depth and emergence checked in a species-specific trial (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

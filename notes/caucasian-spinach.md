@@ -13,12 +13,12 @@
   "Harvest & Use".
 
 ## Sowing & Planting
+- Plant young vines 50 cm apart in both directions and provide climbing support. [Association Kokopelli – Caucasian spinach](https://kokopelli-semences.fr/en/p/hablitzia-tamnoides)
 
 ### Transplants
 - Description: sow in pots and plant out; seedlings grow slowly in the first
   year and must not be exposed to heat and drought (Fedco).
-- Spacing: no source found; the plants need a climbing support such as a
-  trellis, pergola, wigwam or a tree (RHS).
+- A trellis, pergola, wigwam or tree can support the climbing stems (RHS).
 
 ## Germination
 - Temperature requirement: cold germinator (`Kaltkeimer`). Fedco reports that
@@ -65,15 +65,17 @@
   created.
 
 ## Sources
+- [Association Kokopelli – Caucasian spinach](https://kokopelli-semences.fr/en/p/hablitzia-tamnoides)
 - [Incredible Vegetables – growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/)
 - [RHS - Hablitzia tamnoides](https://www.rhs.org.uk/plants/114111/hablitzia-tamnoides/details)
 - [Fedco Seeds - Caucasian Mountain Spinach](https://fedcoseeds.com/seeds/caucasian-mountain-spinach-eco-perennial-greens-2590)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12.
 - Sowing depth, dormancy treatments and crown harvest checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, germination time and light
+- Sections not yet researched: germination time and light
   requirement, nutrient demand, standing time, yield, companion planting.
 - Open source conflicts: cold, moist treatment lengths differ (see Germination).
   Time to maturity 2-5 years (RHS) versus fast growth

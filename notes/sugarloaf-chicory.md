@@ -43,10 +43,7 @@
 
 - Sowing depth: about 1-2 cm (Sativa Rheinau, which calls sugarloaf a dark
   germinator); ReinSaat gives 1 cm.
-- Spacing: 30-40 cm between rows and 30 cm within the row (Sativa Rheinau);
-  ReinSaat gives 40 x 30-40 cm. The commercial density is about 8-9 plants
-  per m² ([Hortipendium - Zuckerhut
-  Erwerbsanbau](https://www.hortipendium.de/Zuckerhut_Erwerbsanbau)).
+- For whole heads outdoors, plan 40 cm between rows and 30 cm between plants. [Sativa Rheinau – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html) gives 30–40 cm rows with plants 30 cm apart. [ReinSaat](https://www.reinsaat.at/shop/DE/salate/zichoriensalat_radicchio/zuckerhut/) gives 40 × 30–40 cm.
 
 ## Germination
 - Optimal germination temperature: 20-25 °C; germination time 6-12 days
@@ -123,6 +120,7 @@ group) is left out as an open mapping question.
   note has the same open decision.
 
 ## Planning Value Derivations
+- A 40 × 30 cm layout gives about 8.3 heads/m² (1 ÷ 0.40 ÷ 0.30). This fits the commercial target of 8–9 plants/m² from [Hortipendium](https://www.hortipendium.de/Zuckerhut_Erwerbsanbau).
 - Growth duration: 50 days from planting. [Hortipendium - Zuckerhut im
   Hausgarten](https://www.hortipendium.de/Zuckerhut_im_Hausgarten) gives
   culture durations of 45 days for planting on 15 July, 50 days for 1 August
@@ -153,6 +151,7 @@ group) is left out as an open mapping question.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified a spacing for whole heads outdoors (2026-12-12).
 - 2026-12-12: Verified symptoms and prevention of Sclerotinia rot in the crop protection guide covering sugarloaf chicory.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

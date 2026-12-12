@@ -11,6 +11,7 @@
   planting.
 
 ## Sowing & Planting
+- For fresh basil raised in small bunches, plan 25 cm between rows and 20 cm between planting stations. A station holds the transplanted bunch. [ReinSaat – basil crop guidance, p. 141](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=141)
 
 ### Transplants
 - Description: sow in pots or trays from mid-April and plant out after the
@@ -24,7 +25,6 @@
 
 - Sowing depth: cover only lightly, because basil is a light germinator
   (ReinSaat).
-- Spacing: no source found in this pass.
 
 ## Germination
 - Germination temperature: 18-22 °C (Hortipendium).
@@ -62,16 +62,18 @@
   are not covered by this note without checking their botanical name.
 
 ## Sources
+- [ReinSaat – basil crop guidance, p. 141](https://www.reinsaat.at/fileadmin/Bibliothek/Allgemeine/Katalog-Brosch%C3%BCren-Downloads/ReinSaat-Katalog2026-DE-WEB.pdf#page=141)
 - [University of Minnesota Extension – growing basil](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil)
 - [Hortipendium - Basilikum im Hausgarten](https://www.hortipendium.de/Basilikum_im_Hausgarten)
 - [ReinSaat - Basilikum Genovese](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/basilikum_genovese/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12.
 - Germination time checked for direct-sown sweet basil (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: growth duration, spacing,
+- Sections not yet researched: growth duration,
   water need, pests and diseases, rotation break, companion planting, yield.
 - Open source conflicts: none found.
 - Open mapping questions: lemon and holy basil taxa.

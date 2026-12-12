@@ -47,6 +47,9 @@
 - Use: raw as salad or steamed.
 
 ## Comparison With General Crop Data
+
+- For whole heads, the general 40 × 30 cm layout uses the closer end of ReinSaat’s
+  range of 40–50 cm between rows and 30–40 cm within rows. [ReinSaat – Hiromi](https://www.reinsaat.at/shop/DE/kohlgewaechse/hiromi/)
 - Growth duration: ReinSaat's 60-70 days include the general 60 days; the
   general value is kept because the counting basis is not stated.
 - Piece weight: about 1,200 g, a variety-specific source value. With ReinSaat's
@@ -56,7 +59,7 @@
 - Thousand kernel weight: 3.7 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 3.25 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

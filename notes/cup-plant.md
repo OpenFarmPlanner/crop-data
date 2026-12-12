@@ -14,6 +14,7 @@
 - Growth duration and harvest duration: not used for this perennial.
 
 ## Sowing & Planting
+- The [University of Hohenheim – cup plant teaching plot](https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/silphie) uses 50 cm between rows and 50 cm between transplants. Each plant occupies 0.25 m², giving four plants per m². This layout is for a planted stand.
 - Establishment: by planting or, now more common, by sowing into a fine,
   weed-free, well-settled seedbed, sown shallowly to keep contact with soil
   moisture; also undersown in a cover crop such as maize (TFZ).
@@ -52,14 +53,16 @@
 - The seed source is not stated in the seed list; not a ReinSaat product.
 
 ## Sources
+- [University of Hohenheim – cup plant teaching plot](https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/silphie)
 - [Prairie Moon Nursery – cup plant](https://www.prairiemoon.com/silphium-perfoliatum-cup-plant)
 - [TFZ Bayern - Die Durchwachsene Silphie, TFZ-Kompakt 17](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/tfz_kompakt_17_silphie_a.pdf)
 
 ## Research Status
+- Row and final in-row spacing checked on 2026-12-12.
 - Cold pretreatment checked for untreated seed (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: germination time and temperature, spacing in garden use, nutrient
+- Sections not yet researched: germination time and temperature, nutrient
   demand, companion planting, flowering period in months.
 - Open source conflicts: standing time 15-20 years (TFZ) versus 10-15 years
   in other extension leaflets found by search; TFZ is used.

@@ -13,15 +13,13 @@
   (decision of 2026-12-08).
 
 ## Sowing & Planting
-The values below are from ReinSaat's tatsoi page (Central European lowland
-conditions; the supplier is in Lower Austria). The sowing calendar on the
-page is the same as for ReinSaat's other Asian leaf vegetables.
+The sowing calendar is from [ReinSaat](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/tatsoi_rosetten_pak_choi/) and covers Central European lowland conditions. The supplier uses this calendar for its Asian leaf vegetables.
 
 ### Direct Sowing
 - Sowing: outdoors under fleece from February or March, and from July to
   the end of September; in an unheated house February to April.
-- Spacing: broadcast, or in rows about 25-30 cm apart with about 25-30 cm
-  within the row; about 80 seeds per running metre.
+- For whole rosettes, plan 30 cm between rows and 30 cm between plants. [ReinSaat – Tatsoi](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/tatsoi_rosetten_pak_choi/) gives 25–30 cm in each direction and describes mature rosettes up to 30 cm across, so the wider end allows room for a full rosette. [Sperli](https://www.sperli.de/pak-choi-samen-tatsoi-81172/) gives a tighter 25 × 20 cm layout for its compact rosettes.
+- ReinSaat also lists broadcast sowing and a row sowing rate of about 80 seeds per running metre.
 - Seed requirement: 80-100 g per 100 m² for bunched produce, 150-180 g per
   100 m² for cut produce.
 
@@ -69,12 +67,13 @@ page is the same as for ReinSaat's other Asian leaf vegetables.
 - [ReinSaat - Tatsoi, Rosetten Pak Choi](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/tatsoi_rosetten_pak_choi/)
 
 ## Research Status
+- Verified spacing for mature whole rosettes (2026-12-12).
 - 2026-12-12: Added germination conditions and site exposure for the compact rosette crop sold as Tatsoi.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: seed light requirement, water
   need, winter hardiness, nutrient demand, pests and diseases, companion
   planting, yield.
-- Open source conflicts: none found.
+- The two suppliers give different in-row spacings for their rosette crops. The planning value follows ReinSaat’s whole-rosette layout.
 - Open mapping questions: none.
 - Public-readiness: needs review; thin note.

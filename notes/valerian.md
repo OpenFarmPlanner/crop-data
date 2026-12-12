@@ -19,6 +19,9 @@
     August.
 - For direct drilling, sow 1–2 cm deep. In plug trays, cover with vermiculite
   to the thickness of the seed. [Bavarian valerian cultivation guide](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf).
+- For a transplanted root crop, set the clumps 25 cm apart in rows 50 cm
+  apart. The Bavarian guide lists 42, 50 or 62.5 cm between rows and 25–30 cm
+  between clumps. [Bavarian State Research Center for Agriculture – valerian cultivation](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf).
 
 ## Germination
 - With bottom heat at 20 °C, plug seedlings emerged in about a week in the
@@ -57,7 +60,7 @@
 - Researched on: 2026-12-12
 - Plug emergence and field emergence are recorded separately.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, pests and diseases, nutrient demand, rotation break and companion
+- Pests and diseases, nutrient demand, rotation break and companion
   planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.

@@ -17,7 +17,8 @@
   Lower Austria and names no region):
   - Pre-cultivation: early March to late April.
   - Sowing or planting outdoors: late April to late May.
-- Spacing and sowing depth: no figure found in this pass.
+- For mixed bedding nemesia, leave 30 cm between rows and 20 cm between plants
+  in the row. [Bruno Nebelung – Nemesia strumosa mix](https://www.nebelung.de/Elfenspiegel-Nemesia-Mischung/01014600-000-00).
 
 ## Germination
 - Light requirement: light germinator (`Lichtkeimer`), stated by ReinSaat.
@@ -49,12 +50,13 @@
 ## Sources
 - [ReinSaat - Elfenspiegel](https://www.reinsaat.at/shop/DE/blumen_1/elfenspiegel/)
 - [NC State Extension – Nemesia strumosa](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/)
+- [Bruno Nebelung – Nemesia strumosa mix](https://www.nebelung.de/Elfenspiegel-Nemesia-Mischung/01014600-000-00)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Site moisture, light and the response to pinching are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Spacing, sowing depth, germination temperature and time, pests and diseases,
+- Sowing depth, germination temperature and time, pests and diseases,
   nutrient demand, rotation break and companion planting remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.

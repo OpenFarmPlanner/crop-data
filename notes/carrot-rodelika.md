@@ -40,12 +40,15 @@
 - Use: storage carrots, juice, processing.
 
 ## Comparison With General Crop Data
+
+- A final stand of 35 cm between rows and 3 cm between roots fits the 30–40 × 2–4
+  cm range in ReinSaat’s carrot guidance. Adjust thinning to the root size sought. [ReinSaat – Rodelika](https://www.reinsaat.at/shop/DE/karotten_moehren_1/rodelika/)
 - Growth duration: 145 days, a late type at the upper end of the general range.
 - Suitability for heavy soils is a supplier claim.
 - Thousand kernel weight: 1.04 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 1.1 g. Lot values vary from
   year to year.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.

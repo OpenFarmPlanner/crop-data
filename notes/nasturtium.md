@@ -19,7 +19,8 @@
 ### Direct Sowing
 - Sowing: in May (ReinSaat).
 
-- Spacing and sowing depth: no source found in this pass.
+- In beds, use 30 cm between rows and 30 cm between plants for the bush mix. [beetfreunde – bush nasturtium](https://www.beetfreunde.de/produkt/kapuzinerkresse-nicht-rankend/).
+  The same distances are given for one climbing mix. [Quedlinburger Saatgut – climbing nasturtium mix](https://www.quedlinburger-saatgut.de/bio-saatgut/artikel/kapuzinerkresse-rankende-mischung-2923500.html).
 
 ## Germination
 - Cover the seed to keep it dark. At an air temperature of 65–70 °F
@@ -64,12 +65,14 @@ repository. No bad neighbours are named.
 - [ReinSaat - Kapuzinerkresse](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/kapuzinerkresse/)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+- [beetfreunde – bush nasturtium](https://www.beetfreunde.de/produkt/kapuzinerkresse-nicht-rankend/)
+- [Quedlinburger Saatgut – climbing nasturtium mix](https://www.quedlinburger-saatgut.de/bio-saatgut/artikel/kapuzinerkresse-rankende-mischung-2923500.html)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Germination conditions and transplant sensitivity are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: spacing, precise sowing depth, site,
+- Sections not yet researched: precise sowing depth, site,
   pests and diseases, nutrient demand, rotation break, yield.
 - Open source conflicts: none found.
 - Open mapping questions: the flowering period is recorded as a calendar

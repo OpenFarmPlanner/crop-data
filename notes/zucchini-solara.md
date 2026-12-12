@@ -35,10 +35,13 @@
 - Repeated picking. Use: cooked, grilled.
 
 ## Comparison With General Crop Data
+
+- Bingenheimer gives this open-growing courgette 100 × 100 cm, one plant per
+  square metre. The general courgette spacing fits. [Bingenheimer Saatgut – Solara](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/courgette/solara-g763)
 - Fruit: yellow, short and barrel-shaped (`Cucurbita pepo convar. giromontiina`
   on the supplier page).
-- Spacing 100 x 100 cm and sowing depth 3 cm fit the general values.
-- Values not mentioned above (sowing depth, spacing, germination, yield,
+- Sowing depth of 3 cm fits the general value.
+- Values not mentioned above (sowing depth, germination, yield,
   propagation duration, site and plant health) have no variety-specific source;
   the general crop values are intentionally reused, and no contradicting
   variety-specific source was found.
