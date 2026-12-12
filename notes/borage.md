@@ -49,13 +49,8 @@
 
 ## Companion Planting
 
-Good neighbours:
-- Coriander (`Koriander`): repels or lures away pests; Plantura coriander page
-  only (partner side added 2026-12-03; retailer garden magazine, gardening
-  tradition).
-
-Bad neighbours:
-- none listed
+- Plantura lists borage with coriander as a garden pairing. It supplies no comparison of pest damage or yield for that pair. [Plantura, Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
+- In a garden experiment, strawberries grown beside flowering borage produced more fruit and a higher total fruit weight than those three metres away. Mean individual berry weight did not differ significantly. [Ecological Entomology, borage and strawberry garden trial](https://resjournals.onlinelibrary.wiley.com/doi/full/10.1111/een.12880)
 
 ## Harvest & Use
 - Harvest duration: open. No source with a per-planting basis was found. A
@@ -76,16 +71,13 @@ Bad neighbours:
 - [LfULG Sachsen, Gartenakademie - Krankheiten und Schädlinge beim Anbau von Küchenkräutern im Garten (2009)](https://publikationen.sachsen.de/bdb/artikel/13788/documents/16024)
 - [HORNBACH - FloraSelf Boretsch einjährig](https://www.hornbach.at/p/kraeutersamen-floraself-boretsch-einjaehrig/12011204/)
 - [NaturaDB - Borretsch](https://www.naturadb.de/pflanzen/borago-officinalis/)
+- [Ecological Entomology, borage and strawberry garden trial](https://resjournals.onlinelibrary.wiley.com/doi/full/10.1111/een.12880)
 
 ## Research Status
 - Establishment method checked (2026-12-12).
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)
-- All planning values: not yet researched beyond this harvest-duration check.
 - Open source conflicts: none beyond those named above.
-- Companion planting: only the partner side of the coriander note (Plantura,
-  retailer garden magazine) so far; the BUND and DLR neighbour tables have no
-  row for borage.
 - Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in

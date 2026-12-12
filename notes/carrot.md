@@ -54,6 +54,23 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+Brazilian organic trials paired lettuce with carrots. Both the crisp-leaved ‘Verônica’ and
+smooth-leaved lettuce treatments needed less land for the combined harvest than
+separate stands. This is a joint yield advantage at the tested spacing. [Salgado et al. – Organic lettuce with carrots or radishes](https://apct.sede.embrapa.br/pab/en/article/view/7257)
+
+Carrot–onion results depend on growth stage and pest pressure. One trial found less
+carrot fly damage with young onions, with little effect after bulbing. Seven years of
+small Finnish plots showed only slightly less damage beside onion rows at low overall
+infestation. Bavarian garden advisers do not recommend relying on the pairing for fly
+control. [Uvah and Coaker – Effects of mixed cropping on pests of carrots and onions](https://agris.fao.org/search/en/providers/122535/records/65deb2ea0f3e94b9e5d08c14) [Varis – Seven years of carrot–onion intercropping trials](https://journal.fi/afs/article/download/72420/34216/96504) [Bayerische Gartenakademie – Mischkulturen im Gemüsegarten](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+
+Carrot and parsnip roots are both susceptible to carrot fly larvae. This is a
+shared-host risk where the fly is present. The RHS recommends insect-proof netting for
+protection and gives no protective distance between the two crops. [Royal Horticultural Society – Carrot fly](https://www.rhs.org.uk/biodiversity/carrot-fly)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -64,7 +81,7 @@ Mischkulturen im Gemüsegarten, Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Dill: other; both rows.
 - Pea (`Erbse`): other; both rows.
 - Garlic (`Knoblauch`): other; both rows.
@@ -75,7 +92,6 @@ Good neighbours:
 - Radish (`Radieschen`, `Rettich`): other; both rows.
 - Black salsify (`Schwarzwurzel`): other; both rows.
 - Tomato (`Tomate`): other; both rows.
-- Onion (`Zwiebel`): other; both rows.
 - Zucchini: other; DLR zucchini row only.
 - Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
   side added 2026-12-03).
@@ -84,11 +100,22 @@ Good neighbours:
 - Head lettuce (`Kopfsalat`): other; Sativa Rheinau head lettuce sheet only
   (partner side added 2026-12-03).
 
-Bad neighbours:
+Listed as poor in these sources:
 - Coriander (`Koriander`): shares pests or diseases; Plantura coriander page
   only (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
 - Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau carrot sheet.
+
+### Evidence from companion crop profiles
+
+- **Chinese cabbage.** The gardening guide lists carrot as a companion for chinese cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html)
+- **Iceberg lettuce.** The gardening guide lists carrot as a companion for iceberg lettuce. No effect was measured. [Grower guidance](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
+- **Puntarelle.** The gardening guide lists carrot as a companion for puntarelle. No effect was measured. [Grower guidance](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
+- **Radicchio.** The gardening guide lists carrot as a companion for radicchio. No effect was measured. [Grower guidance](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- **Romaine lettuce.** The gardening guide lists carrot as a companion for romaine lettuce. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- **Turnip greens.** The gardening guide lists carrot as a companion for turnip greens. No effect was measured. [Grower guidance](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
+- **Pointed cabbage.** The gardening guide lists carrot as a companion for pointed cabbage. No effect was measured. [Grower guidance](https://gemueseliebe.com/wp-content/uploads/2024/09/Spitzkohl.pdf#page=1)
+- **Savoy cabbage.** The gardening guide lists carrot as a companion for savoy cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Harvest & Use
 - Harvest duration: open. No source gives how long one planting can be
@@ -127,6 +154,11 @@ Bad neighbours:
   catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
+- [Salgado et al. – Organic lettuce with carrots or radishes](https://apct.sede.embrapa.br/pab/en/article/view/7257)
+- [Uvah and Coaker – Effects of mixed cropping on pests of carrots and onions](https://agris.fao.org/search/en/providers/122535/records/65deb2ea0f3e94b9e5d08c14)
+- [Varis – Seven years of carrot–onion intercropping trials](https://journal.fi/afs/article/download/72420/34216/96504)
+- [Bayerische Gartenakademie – Mischkulturen im Gemüsegarten](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Royal Horticultural Society – Carrot fly](https://www.rhs.org.uk/biodiversity/carrot-fly)
 - [University of Minnesota Extension – Growing carrots and parsnips](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Möhren (Erwerbsanbau)](https://www.hortipendium.de/M%C3%B6hren_Erwerbsanbau)
@@ -140,6 +172,13 @@ Bad neighbours:
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
+- [Grower guidance – Iceberg lettuce](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
+- [Grower guidance – Puntarelle](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
+- [Grower guidance – Radicchio](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- [Grower guidance – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- [Grower guidance – Turnip greens](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
+- [Grower guidance – Pointed cabbage](https://gemueseliebe.com/wp-content/uploads/2024/09/Spitzkohl.pdf#page=1)
+- [Grower guidance – Savoy cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Research Status
 - Verified early taproot development and care during emergence (2026-12-12).

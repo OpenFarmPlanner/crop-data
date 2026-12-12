@@ -60,12 +60,20 @@
   sheet).
 
 ## Companion Planting
+
+Finnish field plots used turnip (Brassica rapa var. rapa) as a perimeter trap crop
+around white cabbage. Flea beetles and pollen beetles were attracted to the turnip
+border. The cabbage yield result came from plots also intercropped with faba beans.
+The turnip border itself can sustain feeding damage. [Ruhanen et al. – Turnip trap crops around white cabbage in Finland](https://doi.org/10.1016/j.biocontrol.2023.105389)
+
+### Existing garden tables
+
 Evidence: from [Hortipendium - Speiserüben im
 Hausgarten](https://www.hortipendium.de/Speiser%C3%BCben_im_Hausgarten), a
 list without reasons or trial data, so the reason is "other" and the evidence
 level is gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Tomato (`Tomate`): other.
 - Bush bean and pole bean (`Buschbohne`, `Stangenbohne`): other; the page
   says only `Bohnen`.
@@ -114,6 +122,7 @@ question. No bad neighbours are named.
 - Field/form constraint: whole days.
 
 ## Sources
+- [Ruhanen et al. – Turnip trap crops around white cabbage in Finland](https://doi.org/10.1016/j.biocontrol.2023.105389)
 - [Landwirtschaftskammer Steiermark – Turnip growing guide, p. 2](https://ooe.lko.at/media.php?filename=download%3D%2F2018.07.04%2F1530702114595462.pdf&rn=Speiser%C3%BCbe_Kulturanleitung_Stmk_03_2018.pdf#page=2)
 - [Utah State University Extension – Growing rutabagas and turnips](https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden)
 - [Hortipendium - Speiserüben im Hausgarten](https://www.hortipendium.de/Speiser%C3%BCben_im_Hausgarten)

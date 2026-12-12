@@ -38,6 +38,12 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- Moss rose forms a low mat on sunny, well-drained edges. The guide describes
+  this garden use but does not compare the growth or pest pressure of a
+  neighbouring crop. A specific crop pairing remains unverified. [NC State Extension – moss rose](https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/).
+
 ## Harvest & Use
 - Flowering period (calendar, regional): early June to early October in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
@@ -52,13 +58,14 @@
 - [ReinSaat - Portulakröschen](https://www.reinsaat.at/shop/DE/blumen_1/portulakroeschen/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Quedlinburger Saatgut – single-flowered moss rose](https://www.quedlinburger-saatgut.de/saatgut/artikel/portulakroeschen-einfache-mischung-520102.html)
+- [NC State Extension – moss rose](https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The surface-sowing method, temperature and germination time are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Water need, pests and diseases, nutrient demand, rotation
-  break and companion planting remain open.
+- Water need, pests and diseases, nutrient demand and rotation
+  break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

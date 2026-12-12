@@ -31,6 +31,11 @@
 - Nutrient demand: NaturaDB names nutrient-rich soil; no class recorded.
 - Rotation break: no source found.
 
+## Companion Planting
+
+- An Artemisia growers’ manual reports successful mixed stands with bush beans planted after Artemisia. The advice covers the Artemisia species in the manual and does not quantify yields for sweet wormwood alone. [La Maison de l’Artemisia, cultivation manual, p. 18](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
+- An Artemisia growers’ manual describes lettuce as a short intercrop harvested early to release space for Artemisia. It does not report a sweet-wormwood-specific yield comparison. [La Maison de l’Artemisia, cultivation manual, p. 18](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
+
 ## Harvest & Use
 - Harvest leaves and flowers for drying; no harvest timing from a reliable
   source was found in this pass.
@@ -47,6 +52,7 @@
 - [Sativa Rheinau – sweet wormwood](https://www.sativa.bio/de/einjaehriger-beifuss-artemisia-annua-hp20)
 - [Manish Das – seed physiology and germination in sweet wormwood](https://indianjournals.com/article/mpijpri-8-3-009)
 - [NaturaDB - Einjähriger Beifuß](https://www.naturadb.de/pflanzen/artemisia-annua/)
+- [La Maison de l’Artemisia, cultivation manual, p. 18](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
 
 ## Research Status
 - Row and final in-row spacing checked on 2026-12-12.

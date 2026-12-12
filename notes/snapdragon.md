@@ -36,6 +36,12 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- Dwarf snapdragons and zinnias are recommended together for containers as an
+  ornamental display. The planting advice gives no comparison of growth, pests
+  or yield with and without the neighbour. [Promesse de Fleurs – snapdragons in planted containers](https://www.promessedefleurs.ie/gardening-tips/familysheet/snapdragon-dragon-s-mouth-sowing-planting-care/).
+
 ## Harvest & Use
 - For cut stems, harvest when the florets on the lower third to half of the
   spike have opened. [Mississippi State University Extension – cut snapdragons](https://extension.msstate.edu/sites/default/files/publications/P3301_web.pdf#page=3).
@@ -54,13 +60,14 @@
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Mississippi State University Extension – cut snapdragons](https://extension.msstate.edu/sites/default/files/publications/P3301_web.pdf#page=3)
 - [University of Maryland Arboretum – snapdragon bedding forms, p. 11](https://arboretum.umd.edu/sites/default/files/2023-09/Herbaceous%20Plant%20ID.pdf#page=11)
+- [Promesse de Fleurs – snapdragons in planted containers](https://www.promessedefleurs.ie/gardening-tips/familysheet/snapdragon-dragon-s-mouth-sowing-planting-care/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The sowing method and cut-stage criterion are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Water need, pests and diseases, nutrient demand, rotation
-  break and companion planting remain open.
+- Water need, pests and diseases, nutrient demand and rotation
+  break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

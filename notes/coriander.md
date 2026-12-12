@@ -66,7 +66,7 @@
   sheet gives 4-5 years without Apiaceae; the lower end is used.
 
 ## Companion Planting
-Evidence: every entry comes from the [Plantura - Koriander
+Evidence for the gardening list below: every entry comes from the [Plantura - Koriander
 pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
 page of a garden-products retailer's magazine. It gives neighbours from
 gardening experience, mostly without reasons and without trial data; the
@@ -76,17 +76,18 @@ notes that such effects are hard to prove. Treat the entries as gardening
 tradition.
 
 Good neighbours:
-- Cucumber (`Gurke`): repels or lures away pests; coriander is said to keep
-  aphids and cabbage white butterflies away and to attract hoverflies.
-- Beetroot (`Rote Bete`): repels or lures away pests; coriander is said to
-  keep aphids and cabbage white butterflies away and to attract hoverflies.
-- Borage (`Borretsch`): repels or lures away pests; coriander is said to keep
-  aphids and cabbage white butterflies away and to attract hoverflies.
+- The guide pairs coriander with cucumber and beetroot. It gives no pest counts or yields for either pairing.
 
 Bad neighbours:
 - Carrot family (Apiaceae, for example Florence fennel, carrot and celery):
   shares pests or diseases; pests such as carrot fly spread quickly between
   closely planted umbellifers.
+
+### Findings for specific pairings
+
+- A Brazilian field trial caught fewer adult whiteflies (Bemisia tabaci) in tomato plots interplanted with coriander than in tomato alone under both organic and conventional management. [Togni et al., tomato and coriander field trial](https://orgprints.org/id/eprint/20342/1/Togni_din%C3%A2mica.pdf#page=1)
+- Plantura lists borage with coriander as a garden pairing. It supplies no comparison of pest damage or yield for that pair. [Plantura, Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
+- The BUND gardening chart lists dill and coriander as unfavourable neighbours. It gives no trial or mechanism for this pairing. [BUND, Mischkultur – Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
 - For coriander seed, allow the plants to flower. Cut the umbels as the heads turn brown and finish drying them in a paper bag to catch the seed as it detaches. [Utah State University Extension – cilantro and coriander](https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden.pdf)
@@ -135,6 +136,8 @@ Bad neighbours:
 - [meine-ernte - Koriander](https://www.meine-ernte.de/pflanzen-a-z/kraeuter/koriander/)
 - [Plantura - Koriander ernten](https://www.plantura.garden/kraeuter/koriander/koriander-ernten)
 - [Plantura - Koriander pflanzen](https://www.plantura.garden/kraeuter/koriander/koriander-pflanzen)
+- [Togni et al., tomato and coriander field trial](https://orgprints.org/id/eprint/20342/1/Togni_din%C3%A2mica.pdf#page=1)
+- [BUND, Mischkultur – Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Research Status
 - Seed harvest stage checked separately from leaf harvest (2026-12-12).

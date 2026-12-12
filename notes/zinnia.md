@@ -35,6 +35,13 @@
 - Plant family: Asteraceae.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- In greenhouse cucumbers, cotton aphids stayed at lower densities when
+  flowering zinnias accompanied releases of the parasitoid wasp Aphidius
+  colemani than when the wasps were released alone. The trial tested that
+  combined intervention under cover. [Greenhouse trial – zinnias and biological aphid control in cucumbers](https://pmc.ncbi.nlm.nih.gov/articles/PMC11508801/).
+
 ## Harvest & Use
 - Cut fully developed flower heads, leaving two or three pairs of leaves on
   the remaining stem. [Mississippi State University Extension – cut zinnias](https://extension.msstate.edu/publications/zinnias-zinnia-elegans-for-the-farmer-florist).
@@ -53,13 +60,14 @@
 - [ReinSaat - Zinnien, hohe, Prachtmischung](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/zinnien_hohe_prachtmischung/)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [Mississippi State University Extension – cut zinnias](https://extension.msstate.edu/publications/zinnias-zinnia-elegans-for-the-farmer-florist)
+- [Greenhouse trial – zinnias and biological aphid control in cucumbers](https://pmc.ncbi.nlm.nih.gov/articles/PMC11508801/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Germination time, temperature and a cut-flower harvest stage are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Spacing for other forms, sowing depth, water need, pests and diseases,
-  nutrient demand, rotation break and companion planting remain open.
+  nutrient demand and rotation break remain open.
 - Advice on light during germination differs between the tall mixture
   and the species guide.
 - Open mapping questions: which zinnia variety is meant.

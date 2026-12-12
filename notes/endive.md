@@ -97,25 +97,8 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the [BUND -
-Mischkultur: Gute und schlechte
-Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
-neighbour table, a list of gardening experience without reasons or trial data,
-so the reason is "other" throughout. The [Bayerische Gartenakademie -
-Mischkulturen im Gemüsegarten, Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove and that reported observations
-often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
-- Florence fennel (`Fenchel`): other; both rows.
-- Leek (`Lauch`, `Porree`): other; both rows.
-- Pole bean (`Stangenbohne`): other; both rows.
-
-Bad neighbours:
-- Kohlrabi: other; Endivien row only.
-- Sweet pepper (`Paprika`): other; Endivien row only.
-- Tomato (`Tomate`): other; Endivien row only.
+- **Garden practice.** The [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) specifically pairs endive with leek, fennel and pole bean and cautions against tomato, sweet pepper and kohlrabi. The table gives neither a mechanism nor a field trial. Its reference to unspecified “beans” in the unfavourable column cannot be extended to all beans because the favourable column specifically names pole beans.
 
 ## Harvest & Use
 - Usual harvest unit: pieces (heads). [Hortipendium - Endivien
@@ -294,6 +277,7 @@ merge.
   which lists "Endivie" as Mittelzehrer without separating leaf types.
 
 ## Sources
+- [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Endivien](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/endivien.html)
 - [NaturaDB - Endivie](https://www.naturadb.de/pflanzen/cichorium-endivia/)
@@ -332,6 +316,7 @@ merge.
   (2026-09-28 research: independent frisée-only yield figure, 2-3 kg/m²)
 
 ## Research Status
+- Checked the named pole bean, leek and kohlrabi entries in the BUND table. (2026-12-12)
 - 2026-12-12: Verified a germination time with the corresponding temperature on the grower’s endive sheet.
 - Researched on: 2026-09-18 (original), 2026-09-24 (split into two Kulturen,
   see git history), 2026-09-28 (counter-research and merge back into one

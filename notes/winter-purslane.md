@@ -47,6 +47,10 @@
   feeders.
 - Rotation break: open; no source found.
 
+## Companion Planting
+
+- The commercial crop guide describes a short-cycle winter salad crop. It gives no comparison that would identify a specific beneficial or harmful garden neighbour. [Hortipendium, Tellerkraut im Erwerbsanbau](https://www.hortipendium.de/Tellerkraut_Erwerbsanbau)
+
 ## Harvest & Use
 - Cut the leaves and stems several times; leave the growing point so the
   plants regrow (ReinSaat).
@@ -72,13 +76,14 @@
 - [Royal Horticultural Society – Claytonia perfoliata](https://www.rhs.org.uk/plants/3903/claytonia-perfoliata/details)
 - [ReinSaat - Winterpostelein](https://www.reinsaat.at/shop/DE/salate/sonstige_salate/winterpostelein/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+- [Hortipendium, Tellerkraut im Erwerbsanbau](https://www.hortipendium.de/Tellerkraut_Erwerbsanbau)
 
 ## Research Status
 - Row and final in-row spacing checked on 2026-12-12.
 - Rosette spacing, sowing depth and site checked (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
-- Sections not yet researched: germination, water-demand class, pests and diseases, rotation break, companion planting, yield,
+- Sections not yet researched: germination, water-demand class, pests and diseases, rotation break, yield,
   growth duration.
 - Open source conflicts: none found.
 - Open mapping questions: none.

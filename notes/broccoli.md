@@ -68,21 +68,15 @@
   good rotation partners.
 
 ## Companion Planting
-Evidence: from [Sativa Rheinau -
-Broccoli](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/broccoli.html),
-gardening guidance without reasons or trial data, so the reason is "other"
-unless stated and the evidence level is gardening tradition.
 
-Good neighbours:
-- Stalk celery and celeriac (`Sellerie`): other; the sheet says only
-  `Sellerie`.
-- Potato (`Kartoffel`): other.
-- Eggplant (`Aubergine`): other.
+- **Potato.** In one broccoli–potato field treatment, the two crops together produced the output of 1.27 units of land in sole crops. The authors attributed this to different timing of crop development. [Santos et al., broccoli intercropping experiments](https://agris.fao.org/search/en/providers/122535/records/65dfdb4f63b8185d9caf809a). This directly tested pairing is more specific than the generic caution about potatoes beside cabbage crops in the [BUND garden table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf).
+- **Leaf lettuce.** In a two-year Turkish field experiment, leaf lettuce grew between broccoli rows without a significant reduction in broccoli yield. Some broccoli leaf nutrient concentrations declined. [Yıldırım and Turan](https://psa.pastic.gov.pk/article/9371/growth-yield-and-mineral-content-of-broccoli-intercropped-with-lettuce).
+- **Garden practice.** [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/broccoli.html) also lists eggplant and celery. Its celery recommendation does not distinguish stalk celery and celeriac.
+- **Conflicting advice on onions.** Sativa advises against onions. A separate two-year experiment with onion sets between broccoli rows found similar broccoli yield but smaller onion diameters. These results depend on the layout, inputs and intended onion size. [Yıldırım et al., broccoli and onion trial](https://czasopisma.up.lublin.pl/asphc/article/view/2123). No single good or bad rating is assigned for onion. Sativa's caution about other cabbage crops does not identify a specific neighbour.
 
-Bad neighbours:
-- Onion (`Zwiebel`): other.
-- Other cabbage crops (`andere Kohlsorten`): shares pests or diseases; the
-  mapping to the family Brassicaceae is open, as in the white-cabbage note.
+### Evidence from companion crop profiles
+
+- **Nasturtium.** Broccoli planted with nasturtiums showed little cabbage looper injury in a one-season Iowa field trial. [Intercropping trial](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Harvest & Use
 - Harvest the main head in the bud stage, before the buds open; in Europe
@@ -117,6 +111,10 @@ Bad neighbours:
 - Field/form constraint: whole days.
 
 ## Sources
+- [Santos et al., broccoli intercropping experiments](https://agris.fao.org/search/en/providers/122535/records/65dfdb4f63b8185d9caf809a)
+- [Yıldırım and Turan](https://psa.pastic.gov.pk/article/9371/growth-yield-and-mineral-content-of-broccoli-intercropped-with-lettuce)
+- [Yıldırım et al., broccoli and onion trial](https://czasopisma.up.lublin.pl/asphc/article/view/2123)
+- [BUND garden table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Iowa State University Extension – Growing broccoli in the home garden](https://yardandgarden.extension.iastate.edu/how-to/growing-broccoli)
 - [Hortipendium - Brokkoli im Hausgarten](https://www.hortipendium.de/Brokkoli_im_Hausgarten)
 - [Hortipendium - Brokkoli Erwerbsanbau](https://www.hortipendium.de/Brokkoli_Erwerbsanbau)
@@ -124,8 +122,10 @@ Bad neighbours:
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Intercropping trial – Nasturtium](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Research Status
+- Verified broccoli–potato and broccoli–leaf lettuce trials and reviewed the conflicting onion advice. (2026-12-12)
 - Verified the bed layout for 500 g heads (2026-12-12).
 - 2026-12-12: Added a transplant production interval and the effect of overgrown transplants on head development.
 - Researched on: 2026-12-09
@@ -134,6 +134,5 @@ Bad neighbours:
 - Open source conflicts: germination 18-22 °C in 6-12 days (ProSpecieRara)
   versus 15-20 °C in 6-10 days (Sativa Rheinau); yield 1.5 kg/m² (DüV) versus
   about 2.0 kg/m² from density times head weight.
-- Open mapping questions: `andere Kohlsorten` as a family-level bad
-  neighbour; partner notes do not yet name broccoli.
+- Open mapping question: Sativa’s term for other cabbages does not identify a particular crop or all Brassicaceae.
 - Public-readiness: needs review.

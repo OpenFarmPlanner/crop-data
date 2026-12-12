@@ -38,6 +38,13 @@
   list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- Perennial flax and love-in-a-mist are recommended together for a
+  meadow-style border. The recommendation describes their combined appearance.
+  It does not report a crop-performance benefit or a pest effect for this
+  pair. [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/).
+
 ## Harvest & Use
 - Flowering period (calendar, regional): early June to late August in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
@@ -58,13 +65,14 @@
 - [ReinSaat - Lein mehrjährig, Himmelszelt](https://www.reinsaat.at/shop/DE/blumen_1/lein_mehrjaehrig_himmelszelt/)
 - [NC State Extension – Linum perenne](https://plants.ces.ncsu.edu/plants/linum-perenne/)
 - [Jora Dahl – Linum perenne](https://joradahl.de/produkt/linum-perenne-blauer-stauden-lein/)
+- [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Propagation methods, suitable light levels and pest observations are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sowing depth, germination temperature and time, water need, nutrient demand,
-  rotation break and companion planting remain open.
+- Sowing depth, germination temperature and time, water need, nutrient demand and
+  rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: `Blauer Lein` could also mean `Linum usitatissimum`;
   family Linaceae missing from the planner list.

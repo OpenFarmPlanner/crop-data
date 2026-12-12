@@ -34,6 +34,12 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- Pouch nemesia is recommended for flower beds and containers in cool
+  conditions. The species guide gives no evidence that growing it beside a
+  particular crop benefits or harms that neighbour. [NC State Extension – pouch nemesia](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/).
+
 ## Harvest & Use
 - Pinching the growing tips encourages branching. Remove faded flowers to
   encourage further bloom. [NC State Extension – Nemesia strumosa](https://plants.ces.ncsu.edu/plants/nemesia-strumosa/).
@@ -57,7 +63,7 @@
 - Site moisture, light and the response to pinching are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Sowing depth, germination temperature and time, pests and diseases,
-  nutrient demand, rotation break and companion planting remain open.
+  nutrient demand and rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

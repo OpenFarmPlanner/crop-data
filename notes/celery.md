@@ -62,7 +62,7 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the [BUND -
+Evidence for the gardening list below: unless stated otherwise, each entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 neighbour table, a list of gardening experience without reasons or trial data,
@@ -76,7 +76,6 @@ Good neighbours:
 - Bush bean (`Buschbohne`): other; both rows.
 - Cucumber (`Gurke`): other; both rows.
 - Kohlrabi: other; both rows.
-- Leek (`Lauch`, `Porree`): other; both rows.
 - Spinach (`Spinat`): other; both rows.
 - Pole bean (`Stangenbohne`): other; both rows.
 - Tomato (`Tomate`): other; both rows.
@@ -105,6 +104,11 @@ Rheinau -
 Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 sheet calls celery unsuitable next to head lettuce. The pair between head
 lettuce and this crop stays out until the conflict is resolved.
+
+### Findings for specific pairings
+
+- Sativa Rheinau lists courgette as a companion for stalk celery in its crop guide, without presenting a yield or pest comparison. [Sativa Rheinau, Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
+- A three-year study of leek with stalk celery or celeriac found improved weed suppression. Celery outcompeted leek, both lost quality, and the mix produced no extra total biomass. The balance depends on the grower’s objective. [Baumann et al., leek–celery competition](https://acsess.onlinelibrary.wiley.com/doi/10.2135/cropsci2001.413764x)
 
 ## Harvest & Use
 - Inspect the outer leaf stalks (petioles) as the bunch approaches market size. White, dry, spongy tissue inside a stalk is pith breakdown and signals loss of crispness. Water stress and the onset of bolting can contribute. [UC Davis Postharvest Research and Extension Center – celery](https://postharvest.ucdavis.edu/produce-facts-sheets/celery)
@@ -185,6 +189,7 @@ lettuce and this crop stays out until the conflict is resolved.
 - [Plantura - Staudensellerie](https://www.plantura.garden/gemuese/sellerie/staudensellerie)
 - [Arenenberg - Kulturblatt Sellerie](https://arenenberg.tg.ch/public/upload/assets/9009/2015_Kulturblatt_Sellerie.pdf) (listed only; not readable)
 - [Statistisches Bundesamt - Anbau und Erntemenge von Gemüse](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Obst-Gemuese-Gartenbau/Tabellen/betriebe-anbau-erntemenge-gemuese.html)
+- [Baumann et al., leek–celery competition](https://acsess.onlinelibrary.wiley.com/doi/10.2135/cropsci2001.413764x)
 
 ## Research Status
 - Stalk quality at harvest checked (2026-12-12).

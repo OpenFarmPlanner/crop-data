@@ -39,6 +39,14 @@
 - Plant family: Asteraceae.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- In Swiss white cabbage fields, cornflowers between the heads supported
+  natural enemies of caterpillars. Researchers recorded more parasitism of
+  caterpillars and more predation on moth eggs. A two-year trial found less
+  feeding damage and greater cabbage biomass in at least one season; results
+  varied by year. [Balmer et al. – natural enemies in white cabbage fields](https://pmc.ncbi.nlm.nih.gov/articles/PMC3930038/) [Balmer et al. – two-year cabbage field trial](https://edoc.unibas.ch/entities/publication/a96d9a9c-f3ce-4545-b3ca-a4dd2395db30).
+
 ## Harvest & Use
 - Flowering period (calendar, regional): early June to late August in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
@@ -56,13 +64,15 @@
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [beetfreunde – Blauer Junge cornflower](https://www.beetfreunde.de/produkt/kornblume-blauer-junge/)
 - [Kiepenkerl – Blauer Junge cornflower](https://www.kiepenkerl.de/kornblumensamen-blauer-junge-1062591/)
+- [Balmer et al. – natural enemies in white cabbage fields](https://pmc.ncbi.nlm.nih.gov/articles/PMC3930038/)
+- [Balmer et al. – two-year cabbage field trial](https://edoc.unibas.ch/entities/publication/a96d9a9c-f3ce-4545-b3ca-a4dd2395db30)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Germination time and temperature are documented for the species.
 - General crop note exists: not applicable (this is the general crop note)
 - Precise sowing depth, water need, pests and diseases, nutrient
-  demand, rotation break and companion planting remain open.
+  demand and rotation break remain open.
 - Suppliers differ on the orientation of the 30 × 20 cm layout for ‘Blauer Junge’ (see Sowing & Planting).
 - Open mapping questions: which blue cornflower variety is meant.
 - Public-readiness: needs review; thin ornamental note.

@@ -33,6 +33,13 @@
 - Plant family: Asteraceae.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- New Mexico trials found more insect predators and parasitoids in a
+  six-species mixture that included plains coreopsis, dill and buckwheat. The
+  study did not isolate a contribution from coreopsis to any one neighbouring
+  crop. [New Mexico State University – insectary plantings](https://pubs.nmsu.edu/_h/H169/index.html).
+
 ## Harvest & Use
 - Removing faded heads encourages further flowering and limits self-sowing
   on bare ground. [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/).
@@ -53,13 +60,14 @@
 - [ReinSaat - Mädchenauge gelb/rot, einjährig](https://www.reinsaat.at/shop/DE/blumen_1/maedchenauge_gelb_rot_einjaehrig/)
 - [NC State Extension – Coreopsis tinctoria](https://plants.ces.ncsu.edu/plants/coreopsis-tinctoria/)
 - [Sativa Rheinau – Coreopsis tinctoria](https://www.sativa.bio/de/maedchenauge-einjaehrige-blume-b129)
+- [New Mexico State University – insectary plantings](https://pubs.nmsu.edu/_h/H169/index.html)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Soil drainage, watering and deadheading are documented for the annual species.
 - General crop note exists: not applicable (this is the general crop note)
 - Sowing depth, germination temperature and time, pests and diseases,
-  nutrient demand, rotation break and companion planting remain open.
+  nutrient demand and rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: annual or perennial coreopsis.
 - Public-readiness: needs review; thin ornamental note.

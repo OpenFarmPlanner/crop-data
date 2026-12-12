@@ -62,6 +62,23 @@
   a bed. [Sativa Rheinau – Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html) recommends a four-year break before growing eggplant again.
 
 ## Companion Planting
+
+In two greenhouse seasons, one row of bush beans, romaine lettuce or leaf lettuce
+between young eggplant rows gave a second harvest from the same ground. Early and
+total eggplant yields were similar to those in sole crops. Eggplant rows were 1 m
+apart. Leaf lettuce gave the highest combined land-use efficiency in both years. [Güvenç and Yildirim – Eggplant with bean, cos lettuce and leaf lettuce under glass](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
+
+Potato and eggplant are both hosts of Colorado potato beetle (Leptinotarsa
+decemlineata). Inspect both crops where the beetle occurs. This is a shared-host
+warning. The cited distance for crop rotation concerns last year’s fields. [Cornell IPM – Colorado potato beetle](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/colorado-potato-beetle-leptinotarsa-decemlineata-vegetable-ipm-fact-sheet)
+
+A Sativa garden guide advises against pairing eggplants and peppers. In an Indian
+chilli trial, eggplant was among the alternate-row treatments: all tested intercrops
+had less pest infestation than sole chilli. The study did not establish the effect
+on eggplant yield. A general rating for this pair remains open. [Aswathanarayanareddy et al. – Intercropping and pest infestation in irrigated chilli](https://arccjournals.com/journal/indian-journal-of-agricultural-research/ARCC2789)
+
+### Existing garden tables
+
 Evidence: the [Sativa Rheinau -
 Auberginen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/auberginen.html)
 sheet advises against planting eggplant alongside other nightshades, naming
@@ -69,16 +86,17 @@ potato, pepper and tomato. Its other crop sheets supply the positive pairings
 below. These are gardening recommendations without an accompanying trial
 or mechanism.
 
-Good neighbours:
+Listed as good in these sources:
 - Brussels sprouts (`Rosenkohl`): other; Brussels sprouts sheet only.
 - Cauliflower (`Karfiol`): other; cauliflower sheet only.
 - Spinach (`Spinat`): other; Sativa Rheinau spinach sheet only (partner side
   added 2026-12-03).
 
-Bad neighbours:
-- Sweet pepper, chili and Pfefferoni (`Paprika und Peperoni`): other,
-  listed in the eggplant and pepper guides.
-- Potato (`Kartoffel`): other, listed in the eggplant and potato guides.
+### Evidence from companion crop profiles
+
+- **Broccoli.** The gardening guide lists eggplant as a companion for broccoli. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/broccoli.html)
+- **Cauliflower.** The gardening guide lists eggplant as a companion for cauliflower. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
+- **Brussels sprouts.** The gardening guide lists eggplant as a companion for Brussels sprouts. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
 
 ## Harvest & Use
 - Harvest duration: open. No source gives how long one planting can be
@@ -98,6 +116,9 @@ Bad neighbours:
   weight where available.
 
 ## Sources
+- [Aswathanarayanareddy et al. – Intercropping and pest infestation in irrigated chilli](https://arccjournals.com/journal/indian-journal-of-agricultural-research/ARCC2789)
+- [Güvenç and Yildirim – Eggplant with bean, cos lettuce and leaf lettuce under glass](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
+- [Cornell IPM – Colorado potato beetle](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/colorado-potato-beetle-leptinotarsa-decemlineata-vegetable-ipm-fact-sheet)
 - [University of Maryland Extension – Growing eggplant](https://extension.umd.edu/resource/growing-eggplant-home-garden)
 - [Sativa Rheinau - Kartoffel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kartoffel.html)
 - [Sativa Rheinau - Spinat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/spinat.html)
@@ -105,6 +126,9 @@ Bad neighbours:
 - [NaturaDB - Aubergine](https://www.naturadb.de/pflanzen/solanum-melongena/)
 - [Hortipendium - Aubergine](https://www.hortipendium.de/Aubergine)
 - [Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)
+- [Grower guidance – Broccoli](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/broccoli.html)
+- [Grower guidance – Cauliflower](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
+- [Grower guidance – Brussels sprouts](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
 
 ## Research Status
 - Checked harvest maturity and converted the supplier’s seed count from ounces (2026-12-12).

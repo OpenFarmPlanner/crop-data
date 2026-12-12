@@ -52,6 +52,17 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+Carrot and parsnip roots are both susceptible to carrot fly larvae. This is a
+shared-host risk where the fly is present. The RHS recommends insect-proof netting for
+protection and gives no protective distance between the two crops. [Royal Horticultural Society – Carrot fly](https://www.rhs.org.uk/biodiversity/carrot-fly)
+
+The RHS recommends a few quick salad radishes as row markers when sowing
+slow-germinating parsnips. Harvest the radishes before the parsnips need the space.
+This use depends on the shorter radish crop cycle. [Royal Horticultural Society – Growing radishes](https://www.rhs.org.uk/vegetables/radishes/grow-your-own)
+
+### Existing garden tables
+
 Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
 Kultur verschiedener Gemüsearten im
 Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
@@ -62,12 +73,14 @@ Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Onion (`Zwiebel`): other; DLR row.
 - Swiss chard (`Mangold`): other; Sativa Rheinau parsnip sheet.
 
-Bad neighbours:
-- none listed
+### Evidence from companion crop profiles
+
+- **Mibuna.** Harvest the short mibuna intercrop between parsnip rows before the main crop needs the space. [Grower guidance](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
+- **Mizuna.** Harvest the short mizuna intercrop between parsnip rows before the main crop needs the space. [Grower guidance](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 
 ## Harvest & Use
 - Where overwintering is feasible, cold soil sweetens the roots. Lift
@@ -112,6 +125,8 @@ Bad neighbours:
   about 20 October to the end of February this is about 130 days.
 
 ## Sources
+- [Royal Horticultural Society – Carrot fly](https://www.rhs.org.uk/biodiversity/carrot-fly)
+- [Royal Horticultural Society – Growing radishes](https://www.rhs.org.uk/vegetables/radishes/grow-your-own)
 - [University of Minnesota Extension – Growing carrots and parsnips](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Pastinake (Erwerbsanbau)](https://www.hortipendium.de/Pastinake_Erwerbsanbau)
@@ -121,6 +136,7 @@ Bad neighbours:
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Pastinake](https://www.hortipendium.de/Pastinake)
+- [Grower guidance – Mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 
 ## Research Status
 - Verified the end of the overwintered harvest and how to lift long roots (2026-12-12).

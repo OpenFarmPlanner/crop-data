@@ -38,6 +38,12 @@
 - Plant family: Caprifoliaceae.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- Potato and pumpkin fields are listed as pest hosts to avoid when choosing a
+  site for valerian root production. The guidance treats this separately from
+  crop rotation and gives no specific pest, distance or measured effect. [German IPM guidelines for medicinal crops, valerian, p. 29](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29).
+
 ## Harvest & Use
 - Harvest window (calendar, regional): early September to late September in the
   ReinSaat chart; not a harvest duration.
@@ -55,13 +61,13 @@
 - [ReinSaat - Baldrian](https://www.reinsaat.at/shop/DE/blumen_1/baldrian/)
 - [Bavarian State Research Center for Agriculture – valerian cultivation](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20073.pdf)
 - [NC State Extension – Valeriana officinalis](https://plants.ces.ncsu.edu/plants/valeriana-officinalis/)
+- [German IPM guidelines for medicinal crops, valerian, p. 29](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Plug emergence and field emergence are recorded separately.
 - General crop note exists: not applicable (this is the general crop note)
-- Pests and diseases, nutrient demand, rotation break and companion
-  planting remain open.
+- Pests and diseases, nutrient demand and rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

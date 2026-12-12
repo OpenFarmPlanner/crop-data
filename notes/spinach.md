@@ -61,7 +61,7 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the
+Evidence for the gardening list below: unless stated otherwise, each entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
 [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf) states that neighbour effects are hard to prove and that reported
@@ -86,8 +86,6 @@ Good neighbours:
 - Cabbage crops (`Kohlgewächse`): other; both rows. Mapping open.
 - Savoy cabbage (`Wirsing`): other; Sativa Rheinau savoy sheet only (partner
   side added 2026-12-03).
-- Brussels sprouts (`Rosenkohl`): other; Sativa Rheinau Brussels sprouts sheet
-  only (partner side added 2026-12-03).
 - Leek (`Lauch`): other; Sativa Rheinau spinach sheet only.
 - Eggplant (`Aubergine`): other; Sativa Rheinau spinach sheet only.
 - Spring onion (`Lauchzwiebel`): other; Plantura spring onion page only
@@ -99,6 +97,18 @@ Bad neighbours:
 - Swiss chard (`Mangold`): other; spinach row only. All three crops are
   Amaranthaceae; the source gives no reason, so a shared-pest reason is
   not assumed.
+
+### Findings for specific pairings
+
+- The [Saarland Chamber of Agriculture](https://www.lwk-saarland.de/fileadmin/landwirtschaftskammer/data/downloads/pflanze/ackerbau-gruenland/Gemuesesortenliste_Publisher2.pdf#page=9) cautions that spinach and Brussels sprouts differ in water requirements. [Sativa’s guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html) suggests planting them together. A general rating remains open.
+
+- Spinach can occupy space between young maize rows if harvested before the main crop needs that space. Allowing spinach to stand longer increases competition. [Bayerische Gartenakademie, Mischkulturen im Gemüsegarten](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+
+### Evidence from companion crop profiles
+
+- **Beetroot.** Beet and spinach leafminers use both crops as hosts. Check neighbouring plants for mines during an outbreak. The source does not measure a spacing effect. [Plant health guidance](https://extension.umd.edu/resource/beet-and-spinach-leafminers)
+- **Chinese cabbage.** The gardening guide lists spinach as a companion for chinese cabbage. No effect was measured. [Grower guidance](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- **Savoy cabbage.** The gardening guide lists spinach as a companion for savoy cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Harvest & Use
 - Longer days trigger the transition from leaf growth to flowering. Heat and water stress can speed up bolting, and cultivars differ in how quickly they bolt. The length of a picking period therefore depends partly on day length and crop conditions. [University of Minnesota Extension – spinach and Swiss chard](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard)
@@ -157,6 +167,11 @@ Bad neighbours:
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Saarland Chamber of Agriculture](https://www.lwk-saarland.de/fileadmin/landwirtschaftskammer/data/downloads/pflanze/ackerbau-gruenland/Gemuesesortenliste_Publisher2.pdf#page=9)
+- [Sativa’s guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
+- [Plant health guidance – Beetroot](https://extension.umd.edu/resource/beet-and-spinach-leafminers)
+- [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- [Grower guidance – Savoy cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
 
 ## Research Status
 - Day-length response and bolting checked (2026-12-12).

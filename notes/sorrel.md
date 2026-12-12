@@ -35,6 +35,10 @@
 - Plant family: Polygonaceae
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- An organic trial with the loose-leaf lettuces ‘Regina’ and ‘Vanda’ and common sorrel produced more combined crop per unit of land. Individual lettuce plants were lighter. It compared whole-plant harvests and did not test butterhead lettuce or repeated picking. [Lettuce, sorrel and carrot in organic production](https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/66954)
+
 ## Harvest & Use
 - Recurring harvest period (perennial): ReinSaat charts harvests from late
   April to late August (Central European lowland conditions). As a perennial,
@@ -58,6 +62,7 @@
 - [Quedlinburger Saatgut – common sorrel](https://www.quedlinburger-saatgut.de/saatgut/artikel/sauerampfer-495442.html)
 - [Royal Horticultural Society – growing sorrel](https://www.rhs.org.uk/herbs/sorrel/grow-your-own)
 - [ReinSaat - Kultursauerampfer](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/kultursauerampfer/)
+- [Lettuce, sorrel and carrot in organic production](https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/66954)
 
 ## Research Status
 - Row and final in-row spacing checked on 2026-12-12.
@@ -66,7 +71,7 @@
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: standing time, years to first harvest,
   site, pests and diseases, nutrient
-  demand, rotation break, companion planting, yield.
+  demand, rotation break, yield.
 - Sowing depth differs: ReinSaat advises a light covering for its cultivated sorrel, while the RHS guide gives roughly 1 cm for garden sorrels.
 - Open mapping questions: recurring harvest period from a catalogue chart.
 - Public-readiness: needs review; thin note, most structured values open.

@@ -37,6 +37,15 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- California poppy was one of several species planted along a vegetable field
+  in California. Beneficial insects were monitored across the border as a
+  whole. The study did not isolate an effect of poppies on a particular
+  vegetable. [Xerces Society – insectary habitat on a California vegetable farm](https://xerces.org/sites/default/files/publications/21-027%20Insectary%20Wildlife%20Habitat%20Trial%20-%20California%20Mixed%20Vegetable%20Farm.pdf#page=6).
+- California poppies and cornflowers also feature together in an ornamental
+  annual border chosen for flower colour. [Royal Horticultural Society – wildflower planting combinations](https://www.rhs.org.uk/plants/articles/misc/wildflower-combinations).
+
 ## Harvest & Use
 - Use: bedding, cut flower.
 
@@ -53,13 +62,15 @@
 - [USDA Natural Resources Conservation Service – California poppy plant guide](https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_esca2.pdf)
 - [Johnny’s Selected Seeds – California poppy growing guide](https://www.johnnyseeds.com/growers-library/flowers/poppy/california-poppy-key-growing-information.html)
 - [NC State Extension – Eschscholzia californica](https://plants.ces.ncsu.edu/plants/eschscholzia-californica/)
+- [Xerces Society – insectary habitat on a California vegetable farm](https://xerces.org/sites/default/files/publications/21-027%20Insectary%20Wildlife%20Habitat%20Trial%20-%20California%20Mixed%20Vegetable%20Farm.pdf#page=6)
+- [Royal Horticultural Society – wildflower planting combinations](https://www.rhs.org.uk/plants/articles/misc/wildflower-combinations)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Direct sowing, spacing and the range for emergence are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Water need, pests and diseases, nutrient demand,
-  rotation break and companion planting remain open.
+- Water need, pests and diseases, nutrient demand and
+  rotation break remain open.
 - Light response varies with dormancy. ReinSaat does not identify the
   dormancy state of its lots.
 - Open mapping questions: variety `Karminkönig` recorded in the general note;

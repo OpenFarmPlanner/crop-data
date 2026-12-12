@@ -52,6 +52,12 @@
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
 
+## Companion Planting
+
+- Strawflower attracted bumblebees and other wild bees in a high-tunnel trial.
+  The researchers counted visits to separate groups of cut flowers. They did
+  not test a particular neighbour for yield or pollination. [Nobes et al. – insect visitors of high-tunnel cut flowers](https://pmc.ncbi.nlm.nih.gov/articles/PMC9175293/).
+
 ## Harvest & Use
 - Harvest duration: open. No source gives how long one planting can be
   harvested before quality drops; the calendar harvest season from seed
@@ -84,6 +90,7 @@
 - [NaturaDB - Garten-Strohblume](https://www.naturadb.de/pflanzen/helichrysum-bracteatum/)
 - [Xerochrysum bracteatum - Wikipedia](https://en.wikipedia.org/wiki/Xerochrysum_bracteatum)
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
+- [Nobes et al. – insect visitors of high-tunnel cut flowers](https://pmc.ncbi.nlm.nih.gov/articles/PMC9175293/)
 
 ## Research Status
 - Spacing for a cutting bed checked on 2026-12-12.
@@ -97,15 +104,11 @@
   for this ornamental crop.
 - Harvest duration reviewed on 2026-12-03 (added: 90 days; see
   `docs/harvest-duration-audit.md`).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
 - Germination added on 2026-12-03 from retailer seed-packet data (flagged as such).
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.
 - Winter hardiness confirmed and pests added on 2026-12-03 from NaturaDB.
-- Companion planting, checked again on 2026-12-03: no neighbour source found
-  (no crop-specific companion list was found in the cited growing guides).
 - Harvest duration set to open on 2026-12-08: the earlier value was estimated
   or read off a calendar season, not taken from a source for one planting.
 - Public-readiness: seed weight added; yield deliberately open.

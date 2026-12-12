@@ -68,37 +68,9 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the
-[BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
-trial data, so the reason is "other" throughout. The
-[Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf) states that neighbour effects are hard to prove and that reported
-observations often contradict each other, because site and care matter as
-well. Treat these entries as gardening tradition. "Both rows" means the
-table lists the pair under each of the two crops; "one row" means only under
-the crop named.
 
-Good neighbours:
-- Bush bean (`Buschbohne`): other; both rows.
-- Pole bean (`Stangenbohne`): other; both rows.
-- Shelling pea (`Erbse`): other; both rows.
-- Tomato (`Tomate`): other; both rows.
-- Celeriac (`Sellerie`): other; both rows.
-- Leek (`Lauch`, `Porree`): other; both rows.
-- Spinach (`Spinat`): other; both rows.
-- Potato (`Kartoffel`): other; both rows.
-- Beetroot (`Rote Bete`): other; both rows.
-- Head lettuce (`Kopfsalat`): other; both rows.
-- Radish (`Radieschen`, `Rettich`): other; both rows.
-- Black salsify (`Schwarzwurzel`): other; both rows.
-- Asparagus (`Spargel`): other; both rows.
-- Pumpkin (`Kürbis`): other; pumpkin row only.
-- Celery (`Stangensellerie`): other; Sativa Rheinau celery sheet only (partner
-  side added 2026-12-03).
-
-Bad neighbours:
-- Endive (`Endivie`): other; endive row only.
-- Chives (`Schnittlauch`): other; Plantura chives page only (partner side
-  added 2026-12-03; retailer garden magazine, gardening tradition).
+- **Garden practice.** The [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) lists bush bean, pole bean, peas, tomato, celery, leek, spinach, potato, beetroot, head lettuce, radishes, black salsify and asparagus with kohlrabi. The pumpkin row also names kohlrabi. The endive row advises against kohlrabi next to endive. The table does not give a measured effect for these pairings. A chive warning also appears in retailer gardening advice, without a cited trial.
+- **Disease hosts.** Avoid a close planting with cauliflower or Chinese cabbage when common diseases are a concern. These pairs are named by [BUND (cauliflower)](https://www.bund.net/naturgarten/nutzgarten/gemuesegarten/mischkulturen/) and [Sativa Rheinau (Chinese cabbage)](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html). The three crops are susceptible to soilborne clubroot. [Saskatchewan Ministry of Agriculture](https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/disease/clubroot-of-canola).
 
 ## Harvest & Use
 - The swollen stem stays juicier when it grows steadily. Heat and water stress reduce quality, and overmature stems become fibrous sooner in warm conditions. [University of Minnesota Extension – Growing kohlrabi](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-kohlrabi)
@@ -151,6 +123,8 @@ Bad neighbours:
   confirms the general sowing depth of 1-2 cm already used in this note.
 
 ## Sources
+- [BUND (cauliflower)](https://www.bund.net/naturgarten/nutzgarten/gemuesegarten/mischkulturen/)
+- [Saskatchewan Ministry of Agriculture](https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/disease/clubroot-of-canola)
 - [University of Minnesota Extension – Growing kohlrabi](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-kohlrabi)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
@@ -172,6 +146,7 @@ Bad neighbours:
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 
 ## Research Status
+- Checked two specific cabbage neighbours that share disease risks with kohlrabi. (2026-12-12)
 - 2026-12-12: Added the effect of water and heat stress on stem quality.
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
@@ -182,11 +157,7 @@ Bad neighbours:
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
 - Germination and companion planting researched on: 2026-11-26
-- Companion mapping questions: the kohlrabi row lists no bad
-  neighbours, but the BUND cabbage-crop row lists other cabbage crops
-  as bad. Whether that covers kohlrabi is open; kohlrabi and the other
-  cabbages are Brassicaceae, so rotation already keeps them apart. The other side of each pair is now recorded in the partner notes
-  (2026-12-03).
+- The reason for the adverse endive pairing in the BUND table remains open.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in
   this note; open items are marked in the section.

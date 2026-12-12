@@ -32,6 +32,12 @@
 - Plant family: Amaranthaceae.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- High-tunnel observations recorded frequent bumblebee visits to wheat
+  celosia. The experiment compared flower visitors between plots of cut
+  flowers and did not measure the performance of a neighbouring crop. [Nobes et al. – insect visitors of high-tunnel cut flowers](https://pmc.ncbi.nlm.nih.gov/articles/PMC9175293/).
+
 ## Harvest & Use
 - Use: cut flower, bedding.
 
@@ -52,13 +58,14 @@
 - [University of Wisconsin Extension – wheat celosia](https://hort.extension.wisc.edu/articles/wheat-celosia-celosia-spicata/)
 - [Promesse de Fleurs – Flamingo Pink wheat celosia](https://de.promessedefleurs.ch/balkonblumen/blumensamen/blumensamen-nach-sorten/celosiasamen-silber-brandschopf/celosia-argentea-var-spicata-flamingo-pink-silber-brandschopf.html)
 - [University of Maryland Extension – cut-flower celosia](https://extension.umd.edu/resource/production-celosia-cut-flower)
+- [Nobes et al. – insect visitors of high-tunnel cut flowers](https://pmc.ncbi.nlm.nih.gov/articles/PMC9175293/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The wheat-spiked taxon and its seed propagation are documented separately from plumed cockscomb.
 - General crop note exists: not applicable (this is the general crop note)
-- Optimum germination temperature, nutrient demand, rotation
-  break and companion planting remain open.
+- Optimum germination temperature, nutrient demand and rotation
+  break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: variety `Flamingo Pink` recorded in the general note.
 - Public-readiness: needs review; thin ornamental note.

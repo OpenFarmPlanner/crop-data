@@ -34,6 +34,12 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- The flowers provide forage for pollinating insects. The species profile
+  gives no evidence of improved pollination, yield or pest control in a
+  particular neighbouring crop. [Royal Horticultural Society – Polemonium caeruleum](https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details).
+
 ## Harvest & Use
 - Flowering period (calendar, regional): early July to late September in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
@@ -55,7 +61,7 @@
 - Clump division and suitable site conditions are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Sowing depth, germination temperature and time, pests and diseases,
-  nutrient demand, rotation break and companion planting remain open.
+  nutrient demand and rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

@@ -37,17 +37,21 @@
 - Nutrient demand and rotation break: no source found.
 
 ## Companion Planting
-Evidence: from the `Kapuzinerkresse` row of the [BUND - Mischkultur: Gute
-und schlechte
-Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
-table, gardening tradition without reasons.
 
-Good neighbours:
-- Pole bean (`Stangenbohne`): other.
-- Radish and large radish (`Radieschen`, `Rettich`): other.
-
-The row also names fruit trees (`Obstbäume`), which are not crops in this
-repository. No bad neighbours are named.
+- Broccoli and butterhead lettuce showed less caterpillar injury beside
+  nasturtiums in a small Iowa field trial. Squash bugs appeared later on
+  zucchini growing with nasturtiums. The observations cover one site and
+  season. [Iowa State University – Riesselman, companion planting field trial](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content).
+- In a Brazilian field trial, green and red head cabbage intercropped with
+  nasturtium used less land for a combined harvest of heads and edible flowers
+  than separate stands required for equivalent yields. Nasturtium alone gave
+  more flowers per hectare, and red cabbage alone gave a higher head yield. [Moraes et al. – cabbage and nasturtium intercropping trial](https://www.scielo.br/scielo.php?lng=en&pid=S1413-70542008000400024&script=sci_arttext&tlng=en).
+- An Iowa trial reported less caterpillar injury in head cabbage with
+  nasturtiums. In a separate Minnesota trial that included nasturtium, thyme
+  and rosemary, most counts showed no lasting change in cabbage pests. [Iowa State University – Riesselman, companion planting field trial](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content) [Cranshaw – Minnesota cabbage trial](https://scholar.valpo.edu/tgle/vol17/iss1/2/).
+- Pole beans and both small and large radishes are traditional companions of
+  nasturtiums in the BUND table. The chart also lists fruit trees. It supplies
+  neither a mechanism nor a field trial for these recommendations. [BUND – vegetable companion planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf).
 
 ## Harvest & Use
 - Flowering (ReinSaat chart): late June to late October (Central European
@@ -67,6 +71,9 @@ repository. No bad neighbours are named.
 - [Iowa State University Extension – germination requirements](https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables)
 - [beetfreunde – bush nasturtium](https://www.beetfreunde.de/produkt/kapuzinerkresse-nicht-rankend/)
 - [Quedlinburger Saatgut – climbing nasturtium mix](https://www.quedlinburger-saatgut.de/bio-saatgut/artikel/kapuzinerkresse-rankende-mischung-2923500.html)
+- [Iowa State University – Riesselman, companion planting field trial](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
+- [Moraes et al. – cabbage and nasturtium intercropping trial](https://www.scielo.br/scielo.php?lng=en&pid=S1413-70542008000400024&script=sci_arttext&tlng=en)
+- [Cranshaw – Minnesota cabbage trial](https://scholar.valpo.edu/tgle/vol17/iss1/2/)
 
 ## Research Status
 - Researched on: 2026-12-12
@@ -74,7 +81,7 @@ repository. No bad neighbours are named.
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: precise sowing depth, site,
   pests and diseases, nutrient demand, rotation break, yield.
-- Open source conflicts: none found.
+- Cabbage pest responses differed between the Iowa and Minnesota trials (see Companion Planting).
 - Open mapping questions: the flowering period is recorded as a calendar
   period; the planner has no flowering field.
 - Public-readiness: needs review; thin note.

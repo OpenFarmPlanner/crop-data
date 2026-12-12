@@ -56,6 +56,20 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+In an Indonesian organic field trial, sweet corn intercropped with kidney beans
+suppressed weeds and produced a similar sweet corn yield to corn alone. The result
+supports ground cover and a corn harvest under the tested layout. A bean-yield gain
+was not established. [Nurjanah et al. – Weed growth and sweet corn yield in organic intercrops](https://doi.org/10.1088/1755-1315/694/1/012019)
+
+Advice on pairing peas with common beans conflicts. A Guatemalan snow-pea trial found
+no significant total-yield difference among the tested strip crops, but snow peas with
+black dry beans gave the highest local profit margin under the tested management. This
+result is specific to the black-bean treatment and local costs. The pair remains
+unclassified. [Sullivan et al. – Integrated crop management of snow peas in Guatemala](https://www.ircwash.org/sites/default/files/210-00ST-16256.pdf#page=109)
+
+### Existing garden tables
+
 Evidence: from the [Sativa Rheinau - Stangen- und
 Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)
 cultivation sheet (gardening guidance without reasons or trials), so the
@@ -68,14 +82,13 @@ Buschbohne](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/buschb
 gives the same lists, so they are applied to kidney beans as `Phaseolus
 vulgaris` dry beans.
 
-Good neighbours:
+Listed as good in these sources:
 - Cucumber (`Gurke`): other.
 - Cabbage crops (`Kohlarten`): other.
 - Lettuce (`Salate`): other.
 - Tomato: other.
 
-Bad neighbours:
-- Pea (`Erbse`): other.
+Listed as poor in these sources:
 - Florence fennel (`Fenchel`): other.
 - Leek (`Lauch`): other.
 - Onion (`Zwiebel`): other.
@@ -115,6 +128,8 @@ Bad neighbours:
 - Propagation duration: left empty. Kidney beans are direct sown.
 
 ## Sources
+- [Nurjanah et al. – Weed growth and sweet corn yield in organic intercrops](https://doi.org/10.1088/1755-1315/694/1/012019)
+- [Sullivan et al. – Integrated crop management of snow peas in Guatemala](https://www.ircwash.org/sites/default/files/210-00ST-16256.pdf#page=109)
 - [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sativa Rheinau - Stangen- und Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)

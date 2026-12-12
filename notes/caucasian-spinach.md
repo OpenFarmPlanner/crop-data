@@ -44,6 +44,10 @@
 - Nutrient demand and rotation break: no source found. As a perennial that
   stays in place for years, rotation hardly applies.
 
+## Companion Planting
+
+- Hablitzia is a perennial climber and can grow against a support. This growth habit alone gives no basis for rating a particular vegetable as a good or bad neighbour. [Incredible Vegetables, growing Hablitzia](https://incrediblevegetables.co.uk/hablitzia-tamnoides-how-to-grow/)
+
 ## Harvest & Use
 - Recurring harvest period (perennial): young shoots and leaves in spring and
   early summer (RHS, Fedco). No dates found that are precise enough for the
@@ -76,7 +80,7 @@
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: germination time and light
-  requirement, nutrient demand, standing time, yield, companion planting.
+  requirement, nutrient demand, standing time, yield.
 - Open source conflicts: cold, moist treatment lengths differ (see Germination).
   Time to maturity 2-5 years (RHS) versus fast growth
   once established (Fedco); these describe different stages.

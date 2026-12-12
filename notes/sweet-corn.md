@@ -55,6 +55,32 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+In an Indonesian organic field trial, sweet corn intercropped with kidney beans
+suppressed weeds and produced a similar sweet corn yield to corn alone. The result
+supports ground cover and a corn harvest under the tested layout. A bean-yield gain
+was not established. [Nurjanah et al. – Weed growth and sweet corn yield in organic intercrops](https://doi.org/10.1088/1755-1315/694/1/012019)
+
+The Three Sisters planting method uses established, sturdy corn stalks to support
+climbing beans. The University of California recommends letting corn reach about 15 cm before sowing
+the beans. Choose a tall sweet corn cultivar strong enough to carry the vines. This is
+a practical support system. [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
+
+In a Three Sisters garden, plant vining winter squash at the perimeter and direct the
+vines around the established corn and beans. The leaves cover exposed ground while the
+corn occupies the upper canopy. This requires space for trailing vines and describes a
+planting layout. [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
+
+A four-year Chinese field trial measured fresh soybean and sweet corn grain together.
+In most year and fertiliser combinations, separate crops would have needed more land
+for the same combined harvest. Corn was the stronger competitor. The trial does not
+establish a yield increase for each crop. [Yu et al. – Competition in sweet corn and soybean intercrops](https://mdpi-res.com/d_attachment/agronomy/agronomy-13-02268/article_deploy/agronomy-13-02268.pdf)
+
+The BUND chart gives conflicting advice for sweet corn and tomato. The combination
+remains unclassified. [BUND – Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -65,7 +91,7 @@ Mischkulturen im Gemüsegarten, Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Cucumber (`Gurke`): other; Mais row only.
 - Potato (`Kartoffel`): other; Mais row only.
 - Head lettuce (`Kopfsalat`): other; both rows.
@@ -74,12 +100,15 @@ Good neighbours:
 - Ornamental pumpkin (`Zierkürbis`): other; Plantura pumpkin page only
   (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
-- Tomato (`Tomate`): other; Sativa Rheinau tomato sheet only (partner side
-  added 2026-12-03).
 
-Bad neighbours:
+Listed as poor in these sources:
 - Beetroot (`Rote Bete`): other; both rows.
 - Celery or celeriac (`Sellerie`): other; both rows.
+
+### Evidence from companion crop profiles
+
+- **Spinach.** Spinach can occupy space between young maize rows if harvested before the main crop needs that space. Allowing spinach to stand longer increases competition. [Grower guidance](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- **Romaine lettuce.** Sativa lists maize with romaine. Application to sweet corn is a species-level transfer without a sweet-corn-specific trial. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
 
 ## Harvest & Use
 - Check an ear when its silks have browned. Puncture a kernel: milky juice
@@ -119,6 +148,10 @@ Bad neighbours:
   catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
+- [Nurjanah et al. – Weed growth and sweet corn yield in organic intercrops](https://doi.org/10.1088/1755-1315/694/1/012019)
+- [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
+- [Yu et al. – Competition in sweet corn and soybean intercrops](https://mdpi-res.com/d_attachment/agronomy/agronomy-13-02268/article_deploy/agronomy-13-02268.pdf)
+- [BUND – Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Utah State University Extension – Growing sweet corn](https://extension.usu.edu/yardandgarden/research/sweet-corn-in-the-garden)
 - [Iowa State University Extension – When to harvest sweet corn](https://yardandgarden.extension.iastate.edu/faq/when-should-i-harvest-sweet-corn)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -129,6 +162,8 @@ Bad neighbours:
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Zuckermais Erwerbsanbau](https://www.hortipendium.de/Zuckermais_Erwerbsanbau)
 - [Gesundheit.gv.at - Mais im Saisonkalender](https://www.gesundheit.gv.at/leben/ernaehrung/saisonkalender/alle/mais.html)
+- [Grower guidance – Spinach](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Grower guidance – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
 
 ## Research Status
 - Verified the cultivar maturity range, pollination layout and milk-stage test (2026-12-12).

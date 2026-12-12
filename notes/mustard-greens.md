@@ -69,26 +69,9 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: every entry comes from the [Plantura - Senf
-pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen) page of a
-garden-products retailer's magazine. It gives neighbours from gardening
-experience, mostly without reasons and without trial data; the [Bayerische
-Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-notes that such effects are hard to prove. Treat the entries as gardening
-tradition.
 
-Good neighbours:
-- none listed
-
-Bad neighbours:
-- Cabbage family (Brassicaceae, other crucifers): shares pests or diseases;
-  the source advises against mixing mustard with other crucifers because
-  diseases can pass between them.
-
-The same page says almost any other vegetable can grow next to mustard. It
-covers white, brown and black mustard together and mainly as a green manure,
-so the entry above is a transfer to leaf mustard (`Brassica juncea`).
+- **Disease hosts.** [Plantura’s mustard growing guide](https://www.plantura.garden/gemuese/senfpflanze/senf-pflanzen) advises against growing mustard immediately alongside other brassicas because diseases can pass between susceptible crops. Leaf mustard, cabbage and several other brassicas are hosts of clubroot, a soilborne disease. [University of Minnesota Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/clubroot). This is a risk for susceptible crops on infested ground.
+- **Flea-beetle trap strips.** In field trials, mustard strips provided inconsistent protection for young broccoli. ‘Green Wave’ also failed to draw beetles reliably away from tatsoi or mizuna, which were themselves attractive to the beetles. [Organic Farming Research Foundation field report](https://hub.ofrf.org/wp-content/uploads/1997/03/smith_97-39.pdf#page=4).
 
 ## Harvest & Use
 - Harvest leaves young for salads or as a cooked leafy vegetable, depending on
@@ -134,9 +117,11 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 - Spacing for developed leaves uses the narrow row and wider in-row distance in the Oregon State guide: 1 ft (30.48 cm) and 6 in (15.24 cm), rounded to 30 × 15 cm. Baby leaves can be sown more densely.
 
 ## Sources
+- [University of Minnesota Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/clubroot)
+- [Organic Farming Research Foundation field report](https://hub.ofrf.org/wp-content/uploads/1997/03/smith_97-39.pdf#page=4)
 - [Oregon State University – Mustard greens and condiment mustard](https://horticulture.oregonstate.edu/oregon-vegetables/article/mustard-greens-and-condiment-mustard)
 - [Utah State University Extension – Growing mustard in the garden](https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden)
-- [Plantura - Senf pflanzen](https://www.plantura.garden/gemuese/senf/senf-pflanzen)
+- [Plantura - Senf pflanzen](https://www.plantura.garden/gemuese/senfpflanze/senf-pflanzen)
 - [Bingenheimer Saatgut Gemüsebauportal - Wintergemüse im geschützten Anbau](https://gemuesebauportal.bingenheimersaatgut.de/wintergemuese-im-geschuetzten-anbau)
 - [Gartenversandhaus - Blattsenf Red Giant](https://www.gartenversandhaus.de/Balkonpflanzen-Sonnig/Blattsenf-Red-Giant)
 - [NaturaDB - Brauner Senf](https://www.naturadb.de/pflanzen/brassica-juncea/)
@@ -146,6 +131,7 @@ so the entry above is a transfer to leaf mustard (`Brassica juncea`).
 - [Naturgarten-Samen - Blattsenf Green in Snow](https://naturgarten-samen.de/produkt/blattsenf-gruen-im-schnee-50-korn/)
 
 ## Research Status
+- Checked host overlap and mixed evidence from mustard trap strips. (2026-12-12)
 - Verified spacing for mustard grown for developed leaves (2026-12-12).
 - 2026-12-12: Added leafy-mustard germination and emergence guidance and distinguished it from the Red Giant packet figures.
 - Researched on: 2026-09-03

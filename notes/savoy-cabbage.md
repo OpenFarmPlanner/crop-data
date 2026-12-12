@@ -57,28 +57,9 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: from the [Sativa Rheinau -
-Wirsing](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html)
-cultivation sheet (gardening guidance without reasons or trials), so the
-reason is "other" unless stated. The [Bayerische Gartenakademie -
-Mischkulturen im Gemüsegarten, Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove; treat these entries as
-gardening tradition.
 
-Good neighbours:
-- Spinach (`Spinat`): other.
-- Celery or celeriac (`Sellerie`): other.
-- Lettuce (`Salat`): other.
-- Sweet pepper (`Paprika`): other.
-- Carrot (`Möhre`): other.
-- Potato (`Kartoffel`): other.
-- Beans (`Bohnen`): other.
-
-Bad neighbours:
-- Onion (`Zwiebel`): other.
-- Garlic (`Knoblauch`): other.
-- Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
+- **Garden practice.** [Sativa Rheinau’s savoy guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/wirsingwirz.html) lists spinach, carrot, sweet pepper, lettuce, celery, beans and potato with savoy cabbage. It cautions against onions, garlic and other cabbage crops. The guide does not identify the types of lettuce, celery, beans or other cabbages, or report a mechanism or trial.
+- The [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) advises against potato with cabbage crops in general. The conflicting potato recommendations are left open for savoy.
 
 ## Harvest & Use
 - Check mature heads after heavy rain. A sudden influx of water can split them. Cultivars differ in how long a mature head can remain intact in the field. [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
@@ -123,6 +104,7 @@ Bad neighbours:
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Hortipendium - Wirsing (Erwerbsanbau)](https://www.hortipendium.de/Wirsing_Erwerbsanbau)
@@ -135,6 +117,7 @@ Bad neighbours:
 - [Gartenjournal - Wirsing-Zeit](https://www.gartenjournal.net/wirsing-zeit)
 
 ## Research Status
+- Checked garden recommendations for savoy cabbage and flagged conflicting potato guidance. (2026-12-12)
 - 2026-12-12: Added the effect of heavy rain on mature heads from guidance for heading cabbages.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)

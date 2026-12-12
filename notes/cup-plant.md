@@ -41,6 +41,10 @@
   perennial; avoid rapeseed, sunflower and bush bean as preceding crops
   (TFZ).
 
+## Companion Planting
+
+- Silage maize can serve as a nurse crop during cup plant establishment if maize density is reduced and the site supplies enough water. Evidence from this biomass system does not establish a sweet-corn pairing for a vegetable bed. [TFZ, cup plant undersown in maize](https://www.tfz.bayern.de/rohstoffpflanzen/mehrjaehrigekulturen/034459/index.php)
+
 ## Harvest & Use
 - Use on a farm or garden: bee and insect forage, ornamental, biomass. The
   biomass crop is harvested once a year from the second year.
@@ -56,6 +60,7 @@
 - [University of Hohenheim – cup plant teaching plot](https://lehrgarten-agrarwissenschaften.uni-hohenheim.de/silphie)
 - [Prairie Moon Nursery – cup plant](https://www.prairiemoon.com/silphium-perfoliatum-cup-plant)
 - [TFZ Bayern - Die Durchwachsene Silphie, TFZ-Kompakt 17](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/tfz_kompakt_17_silphie_a.pdf)
+- [TFZ, cup plant undersown in maize](https://www.tfz.bayern.de/rohstoffpflanzen/mehrjaehrigekulturen/034459/index.php)
 
 ## Research Status
 - Row and final in-row spacing checked on 2026-12-12.
@@ -63,7 +68,7 @@
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: germination time and temperature, nutrient
-  demand, companion planting, flowering period in months.
+  demand, flowering period in months.
 - Open source conflicts: standing time 15-20 years (TFZ) versus 10-15 years
   in other extension leaflets found by search; TFZ is used.
 - Open mapping questions: official species missing; how to plan a

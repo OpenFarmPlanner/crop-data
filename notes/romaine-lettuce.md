@@ -83,31 +83,13 @@
   goosefoot (Amaranthaceae) and nightshade crops.
 
 ## Companion Planting
-Evidence: all entries come from [Sativa Rheinau -
-Lattich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html),
-a list of gardening experience without reasons or trial data, so the reason
-is "other" and the evidence level is gardening tradition.
 
-Good neighbours:
-- Bush bean and pole bean (`Buschbohne`, `Stangenbohne`): other; the sheet
-  says only `Bohnen`.
-- Florence fennel (`Knollenfenchel`): other.
-- Cucumber (`Schlangengurke`, `Einlegegurke`): other; the sheet says only
-  `Gurken`.
-- Leek (`Porree`): other.
-- Sweet corn (`Zuckermais`): other; the sheet says `Mais`.
-- Carrot (`Karotte`): other.
-- Tomato (`Tomate`): other.
-- Onion (`Zwiebel`): other.
+- **Garden practice.** [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html) lists fennel, cucumber, leek, maize, carrot, tomato and onion with romaine. Its references to beans and cabbage are group names. It cautions against parsley and celery without specifying the cultivated forms. No mechanism or trial accompanies those recommendations.
+- **Field evidence on heading cabbage.** A three-year field study found higher combined net income when cos lettuce was grown with heading cabbage, with no significant reduction in cabbage yield. The abstract identifies heading cabbage but does not specify a red, white or savoy type, so the result remains at heading-cabbage level. [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf).
 
-Bad neighbours:
-- Curly and flat-leaf parsley (`Krause Petersilie`, `Glatte Petersilie`):
-  other; the sheet says only `Petersilie`.
-- Stalk celery and celeriac (`Staudensellerie`, `Knollensellerie`): other;
-  the sheet says only `Sellerie`.
+### Evidence from companion crop profiles
 
-Not resolved: `Kohlarten` (cabbage crops; a broad group, not a species or
-family) is left out as an open mapping question.
+- **Eggplant.** Romaine in the space between metre-wide eggplant rows provided an extra harvest and similar eggplant yield in two greenhouse seasons. [Intercropping trial](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
 
 ## Harvest & Use
 - Harvest when the head is closed and the heart is filled; hearts are
@@ -144,6 +126,7 @@ family) is left out as an open mapping question.
 - Field/form constraint: whole days.
 
 ## Sources
+- [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf)
 - [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Romana Salat Erwerbsanbau](https://www.hortipendium.de/Romana_Salat_Erwerbsanbau)
 - [Sativa Rheinau - Lattich](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
@@ -151,8 +134,10 @@ family) is left out as an open mapping question.
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Gartenakademie Rheinland-Pfalz - Frostverträglichkeit von Gemüse- und Salatarten](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/(Web_P_GA_XP_Kat_UKat)/ECDACB839656627DC1258DB6002868AA?OpenDocument=)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Intercropping trial – Eggplant](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
 
 ## Research Status
+- Checked the garden recommendations and a cos lettuce trial with heading cabbage. (2026-12-12)
 - Verified a full-head spacing against commercial stand density (2026-12-12).
 - 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
@@ -164,6 +149,5 @@ family) is left out as an open mapping question.
   versus light germinator (ProSpecieRara, head-lettuce row); yield DüV
   4.5 kg/m² versus about 3 kg/m² from density times head weight.
 - Open mapping questions: companion entries name beans, cucumbers, celery and
-  parsley only at group level and `Kohlarten` is not resolved; partner notes
-  do not yet name romaine.
+  parsley at group level, and the term `Kohlarten` is unresolved.
 - Public-readiness: needs review.

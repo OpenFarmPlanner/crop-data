@@ -59,23 +59,8 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: from the [Sativa Rheinau -
-Zichoriensalate](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html)
-cultivation sheet (gardening guidance without reasons or trials), so the
-reason is "other". The [Bayerische Gartenakademie - Mischkulturen im
-Gemüsegarten, Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove; treat these entries as
-gardening tradition. The sheet covers chicory salads in general.
 
-Good neighbours:
-- Beans (`Bohnen`): other.
-- Florence fennel (`Fenchel`): other.
-- Cabbage crops (`Kohlarten`): other.
-- Leek (`Lauch`): other.
-
-Bad neighbours:
-- none listed
+- **Garden practice.** [InOrto’s guide to catalogna and puntarelle](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/) recommends growing this chicory beside fennel, carrot, lettuce or radicchio. The recommendation is specific to catalogna, but it does not explain the effect or report comparative trials. [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zichoriensalate.html) also lists fennel and leek for chicory salads as a group. A particular lettuce type or a detrimental companion for puntarelle was not identified in these guides.
 
 ## Harvest & Use
 - For a whole Catalogna puntarelle plant, assess maturity by the formed central shoots and fully developed leaves. Heading chicories reach their harvest stage when a head forms. [Community Plant Variety Office – Leaf chicory, criteria for harvest maturity](https://www.crea.gov.it/documents/63509/2337090/Cicoria%2Bdi%2Btipo%2Bitaliano%2Bo%2Bcicoria%2Ba%2Bfoglia%2Blarga-2023.pdf/0db7577e-6bf8-4129-33ff-2c041fefe3f7?t=1672312593846#page=20)
@@ -106,6 +91,7 @@ Bad neighbours:
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [InOrto’s guide to catalogna and puntarelle](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
 - [Community Plant Variety Office – Leaf chicory, criteria for harvest maturity](https://www.crea.gov.it/documents/63509/2337090/Cicoria%2Bdi%2Btipo%2Bitaliano%2Bo%2Bcicoria%2Ba%2Bfoglia%2Blarga-2023.pdf/0db7577e-6bf8-4129-33ff-2c041fefe3f7?t=1672312593846#page=20)
 - [NaturaDB - Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
@@ -116,6 +102,7 @@ Bad neighbours:
 - [biogartenversand - Blattzichorie Catalogna Puntarelle di Galatina](https://biogartenversand.de/biosaatgut/salat/blattzichorie-catalogna-puntarelle-di-galatina)
 
 ## Research Status
+- Added garden guidance that names catalogna and puntarelle directly. (2026-12-12)
 - 2026-12-12: Verified the crop-specific shoot harvest stage and reviewed the source scope for seed light requirements.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)

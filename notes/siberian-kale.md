@@ -75,6 +75,11 @@
   a break of 3. The longer, explicit break is used; the wording conflict is
   documented here. After clubroot, at least 7 years.
 
+## Companion Planting
+
+- A field study of dill, coriander and flowering companions measured natural enemies of aphids on *Brassica oleracea* var. *acephala*. Siberian and Russian kale belong to *B. napus*, so this trial cannot establish a pairing for this crop. [Kale companion-plant field study](https://academicjournals.org/journal/AJAR/article-full-text/637C69059568).
+- [University of Vermont Extension](https://www.uvm.edu/vtvegandberry/factsheets/fleabeetle.html) explicitly lists red Russian kale as a flea-beetle host. That host record alone provides no specific beneficial or harmful neighbour to enter for Siberian kale.
+
 ## Harvest & Use
 - Harvest young leaves and tender stems at several development stages: baby leaf
   for salads, larger leaves as a cooked vegetable.
@@ -119,6 +124,8 @@
   lighter at about 2.86 g.
 
 ## Sources
+- [Kale companion-plant field study](https://academicjournals.org/journal/AJAR/article-full-text/637C69059568)
+- [University of Vermont Extension](https://www.uvm.edu/vtvegandberry/factsheets/fleabeetle.html)
 - [Seed Ambassadors Project – Russian and Siberian kale](https://www.seedambassadors.org/all-about-russian-siberian-kale-napus-kale/)
 - [NaturaDB - Raps](https://www.naturadb.de/pflanzen/brassica-napus/)
 - [VEN - Steckrübe, Gemüse des Jahres 2017/2018 (2023)](https://www.nutzpflanzenvielfalt.de/sites/nutzpflanzenvielfalt.de/files/artikel/u334/Steckruebe_2023_Ansichtsdatei.pdf)
@@ -130,6 +137,7 @@
 - [Open Organic Farm - Grünkohl](https://openorganic.farm/plants/30)
 
 ## Research Status
+- Distinguished evidence for Siberian kale as a flea beetle host from trials on other kale species. (2026-12-12)
 - 2026-12-12: Verified the germination temperature, moderate water demand and suitable light exposure directly for leaf-harvested Brassica napus.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)
@@ -145,8 +153,7 @@
     replaced when a Siberian-kale-specific source is found.
 - Harvest duration reviewed on 2026-12-03 (kept; see
   `docs/harvest-duration-audit.md`).
-- Companion planting: no source covers this crop yet; the BUND and DLR
-  neighbour tables have no row for it.
+- The crop-specific host record does not establish a neighbouring crop effect for Siberian kale.
 - Germination time remains open. The ProSpecieRara table has no row for this crop.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in

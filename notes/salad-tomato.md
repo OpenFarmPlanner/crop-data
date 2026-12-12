@@ -76,7 +76,7 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the
+Evidence for the gardening list below: unless stated otherwise, each entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
 [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf) states that neighbour effects are hard to prove and that reported
@@ -116,7 +116,6 @@ Good neighbours:
 - Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau beetroot sheet only
   (partner side added 2026-12-03).
 - Basil (`Basilikum`): other; Sativa Rheinau tomato sheet.
-- Sweet corn (`Mais`): other; Sativa Rheinau tomato sheet.
 
 Bad neighbours:
 - Potato (`Kartoffel`): shares pests or diseases; both rows. Late blight
@@ -137,6 +136,25 @@ Bad neighbours:
   2026-12-03).
 - Cucumber (`Gurke`): other; Sativa Rheinau cucumber sheet only (partner side
   added 2026-12-03).
+
+### Findings for specific pairings
+
+- In two Kenyan field trials, tomatoes grown with basil hosted fewer whiteflies (Bemisia tabaci). Interplanting basil between tomato rows worked better than planting it around the plot. [Mutisya et al., open-field tomato and basil trial](https://www.mdpi.com/2073-4395/6/3/42)
+- A Brazilian field trial caught fewer adult whiteflies (Bemisia tabaci) in tomato plots interplanted with coriander than in tomato alone under both organic and conventional management. [Togni et al., tomato and coriander field trial](https://orgprints.org/id/eprint/20342/1/Togni_din%C3%A2mica.pdf#page=1)
+- In an Egyptian field trial over two seasons, tomatoes grown with sweet marjoram had less wilt and root galling than sole-cropped tomatoes under the disease pressure at that site. [Egyptian Journal of Phytopathology, tomato intercrop trial](https://ejp.journals.ekb.eg/article_115720_6fa6175252c7f42f51abcaed1c5bbf3c.pdf#page=1)
+- The chart recommends maize in its tomato row and discourages tomato in its maize row. The maize–tomato pairing remains unresolved. [BUND, Mischkultur – Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+
+### Evidence from companion crop profiles
+
+- **Potato.** Airborne late-blight spores can spread from infected potato foliage to tomato. Bavarian crop advisers recommend separating tomatoes from early potatoes. [Plant health guidance](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/tomaten-krankheiten-schaedlinge-lfl-merkblatt.pdf#page=2)
+- **Chinese cabbage.** The gardening guide lists tomato as a companion for chinese cabbage. No effect was measured. [Grower guidance](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- **Iceberg lettuce.** The gardening guide lists tomato as a companion for iceberg lettuce. No effect was measured. [Grower guidance](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
+- **Cauliflower.** The gardening guide lists tomato as a companion for cauliflower. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
+- **Radicchio.** The gardening guide lists tomato as a companion for radicchio. No effect was measured. [Grower guidance](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- **Romaine lettuce.** The gardening guide lists tomato as a companion for romaine lettuce. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- **Red cabbage.** The gardening guide lists tomato as a companion for red cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- **White cabbage.** The gardening guide lists tomato as a companion for white cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- **Sugarloaf chicory.** The gardening guide lists tomato as a companion for sugarloaf chicory. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Harvest & Use
 - For standard fresh-market tomatoes picked green for later ripening, check a sample fruit. At minimum harvest maturity the seeds are developed enough to slide past the knife, with gel established in at least one seed cavity and beginning in the others. Extended-shelf-life cultivars need a later picking stage for satisfactory off-vine ripening. [UC Davis Postharvest Research and Extension Center – tomato](https://postharvest.ucdavis.edu/produce-facts-sheets/tomato)
@@ -208,12 +226,24 @@ Bad neighbours:
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sächsische Gartenakademie - Kraut- und Braunfäule an Tomaten und Kartoffeln](https://www.gartenakademie.sachsen.de/download/Kraut_Braunfaeule_Tomaten_Kartoffeln.pdf)
+- [Sächsische Gartenakademie - Kraut- und Braunfäule an Tomaten und Kartoffeln](https://www.gartenakademie.sachsen.de/download/Kraut_Braunfaeule_Tomaten_Kartoffeln.pdf))
+- [Mutisya et al., open-field tomato and basil trial](https://www.mdpi.com/2073-4395/6/3/42)
+- [Togni et al., tomato and coriander field trial](https://orgprints.org/id/eprint/20342/1/Togni_din%C3%A2mica.pdf#page=1)
+- [Egyptian Journal of Phytopathology, tomato intercrop trial](https://ejp.journals.ekb.eg/article_115720_6fa6175252c7f42f51abcaed1c5bbf3c.pdf#page=1)
+- [Plant health guidance – Potato](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/tomaten-krankheiten-schaedlinge-lfl-merkblatt.pdf#page=2)
+- [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- [Grower guidance – Iceberg lettuce](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
+- [Grower guidance – Cauliflower](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
+- [Grower guidance – Radicchio](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- [Grower guidance – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- [Grower guidance – Red cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- [Grower guidance – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Research Status
 - Internal maturity cues checked for standard fresh-market fruit (2026-12-12).
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)
-- Open source conflicts: none found at the general-crop level.
+- Open source conflicts: the BUND chart gives opposing entries for maize and tomato.
 - Open mapping questions: whether `Salattomate` is the right long-term home
   for every round medium-large tomato not otherwise classed, or whether a
   future `Cocktailtomate` Kultur should be split out, is left open. Document

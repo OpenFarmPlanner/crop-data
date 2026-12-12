@@ -93,6 +93,15 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+In protected trials with the Japanese cucumber Hokushin and curly leaf lettuce
+Verônica, cucumber yield was similar with and without lettuce. Later lettuce
+transplants yielded less as the canopy shaded them. In one of the two seasons the
+mixed-crop lettuce was unmarketable. Use the space early, subject to light reaching
+the lettuce. [Cecílio Filho et al. – Curly leaf lettuce and cucumber under cover](https://www.interciencia.net/wp-content/uploads/2018/01/374-c-FILHO-6.pdf)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -103,7 +112,7 @@ Mischkulturen im Gemüsegarten, Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Bush bean (`Buschbohne`): other; both rows.
 - Dill: other; both rows.
 - Florence fennel (`Fenchel`): other; both rows.
@@ -127,17 +136,24 @@ Good neighbours:
   added 2026-12-03; retailer garden magazine, gardening tradition).
 - Rutabaga (`Steckrübe`): other; Plantura rutabaga page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
-- Coriander (`Koriander`): repels or lures away pests; Plantura coriander page
-  only (partner side added 2026-12-03; retailer garden magazine, gardening
-  tradition).
+- Coriander: Plantura lists this garden combination without measuring pest suppression for the pair.
 
-Bad neighbours:
+
+Listed as poor in these sources:
 - Pumpkin (`Kürbis`): other; Kürbis row only.
 - Radish (`Radieschen`, `Rettich`): other; both rows.
 - Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
   pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
   gardening tradition).
 - Tomato (`Tomate`): other; Sativa Rheinau cucumber sheet.
+
+### Evidence from companion crop profiles
+
+- **Zinnia.** A cucumber greenhouse trial found that flowering zinnias together with releases of Aphidius colemani kept cotton aphid numbers lower than releases of the wasp alone. [Intercropping trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC11508801/)
+- **Iceberg lettuce.** The gardening guide lists cucumber as a companion for iceberg lettuce. No effect was measured. [Grower guidance](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
+- **Romaine lettuce.** The gardening guide lists cucumber as a companion for romaine lettuce. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- **Red cabbage.** The gardening guide lists cucumber as a companion for red cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- **White cabbage.** The gardening guide lists cucumber as a companion for white cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
 
 ## Harvest & Use
 - Harvest continuously through summer into early autumn once fruits reach
@@ -216,6 +232,7 @@ Bad neighbours:
   the stated minimum of 56 days is used.
 
 ## Sources
+- [Cecílio Filho et al. – Curly leaf lettuce and cucumber under cover](https://www.interciencia.net/wp-content/uploads/2018/01/374-c-FILHO-6.pdf)
 - [Oklahoma State University Extension – Cucumber production](https://extension.okstate.edu/fact-sheets/cucumber-production)
 - [NaturaDB - Gurke](https://www.naturadb.de/pflanzen/cucumis-sativus/)
 - [Sativa Rheinau - Gurken](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/gurken.html)
@@ -229,6 +246,10 @@ Bad neighbours:
 - [grove.eco - Gurke](https://www.grove.eco/pflanzen/cucumis-sativus/)
 - [Sperli - Kulturanleitung Gurken](https://www.sperli.de/anbauexperte/kulturanleitung-gurken/)
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)
+- [Intercropping trial – Zinnia](https://pmc.ncbi.nlm.nih.gov/articles/PMC11508801/)
+- [Grower guidance – Iceberg lettuce](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
+- [Grower guidance – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- [Grower guidance – Red cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
 
 ## Research Status
 - Distinguished flower sex from the ability to set seedless fruit (2026-12-12).

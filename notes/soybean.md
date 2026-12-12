@@ -62,6 +62,17 @@
   tobacco, rapeseed, lettuce, beans and some other vegetables should not
   have grown on the field the year before, because of shared diseases.
 
+## Companion Planting
+
+A four-year Chinese field trial measured fresh soybean and sweet corn grain together.
+In most year and fertiliser combinations, separate crops would have needed more land
+for the same combined harvest. Corn was the stronger competitor. The trial does not
+establish a yield increase for each crop. [Yu et al. – Competition in sweet corn and soybean intercrops](https://mdpi-res.com/d_attachment/agronomy/agronomy-13-02268/article_deploy/agronomy-13-02268.pdf)
+
+### Evidence from companion crop profiles
+
+- **Morning glory.** Tall morning glory competing in soybean rows reduced soybean yield in a three-year field trial, depending on vine density and duration of competition. [Intercropping trial](https://www.cambridge.org/core/journals/weed-science/article/abs/field-competition-between-tall-morningglory-and-soybean-i-growth-analysis/2A1E05209AA3BB62D2A743F0A37D0B28)
+
 ## Harvest & Use
 - Sample pods when the seeds nearly touch inside. Yellowing pods have
   passed the sweet vegetable stage. Monitor the planting frequently as it
@@ -90,17 +101,19 @@
   Green` (ReinSaat).
 
 ## Sources
+- [Yu et al. – Competition in sweet corn and soybean intercrops](https://mdpi-res.com/d_attachment/agronomy/agronomy-13-02268/article_deploy/agronomy-13-02268.pdf)
 - [Pacific Northwest Extension – Edamame](https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf)
 - [South Dakota State University Extension – Edamame harvest and storage](https://extension.sdstate.edu/edamame-harvest-and-storage)
 - [Hortipendium - Soja / Edamame Erwerbsanbau](https://www.hortipendium.de/Soja_/_Edamame_Erwerbsanbau)
 - [ReinSaat - Gemüsesoja/Edamame](https://www.reinsaat.at/shop/DE/bohnen/gemuesesoja_-_edamame/)
+- [Intercropping trial – Morning glory](https://www.cambridge.org/core/journals/weed-science/article/abs/field-competition-between-tall-morningglory-and-soybean-i-growth-analysis/2A1E05209AA3BB62D2A743F0A37D0B28)
 
 ## Research Status
 - Verified edamame harvest timing, transplant use and moisture-sensitive growth stages (2026-12-12).
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: light requirement, water-demand class, pests and
-  diseases, rotation break in years, companion planting, yield.
+  diseases, rotation break in years, yield.
 - Open source conflicts: minimum soil temperature 10 °C (Hortipendium) versus
   12 °C (ReinSaat).
 - Open mapping questions: none.

@@ -30,6 +30,13 @@
 - Plant family: Amaranthaceae.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- The species guide suggests planting globe amaranth with colourful annuals in
+  a border. Those combinations are recommended for their appearance. No
+  particular vegetable or flower was verified here as a beneficial or
+  detrimental crop neighbour. [University of Wisconsin–Madison Extension – globe amaranth](https://hort.extension.wisc.edu/articles/globe-amaranth-gomphrena-globosa/).
+
 ## Harvest & Use
 - For drying, cut when the heads show their strongest colour and hang the
   stems upside down in bunches. [Iowa State University Extension – harvesting flowers for drying](https://yardandgarden.extension.iastate.edu/article/1993/7-28-1993/everlast.html).
@@ -51,7 +58,7 @@
 - Germination conditions and the harvest stage for dried flowers are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Precise sowing depth, water need, pests and diseases, nutrient
-  demand, rotation break and companion planting remain open.
+  demand and rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: see `Identity And Mapping Note`.
 - Public-readiness: needs review; thin ornamental note.

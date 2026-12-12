@@ -47,33 +47,9 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
-Kultur verschiedener Gemüsearten im
-Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
-table (2006, gardening experience without reasons), so the reason is "other"
-throughout. The [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten,
-Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove and that reported observations
-often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
-- Tomato (`Tomate`): other; DLR row.
-- Pole bean (`Stangenbohne`): other; DLR row.
-- Spinach (`Spinat`): other; DLR row.
-- Celery or celeriac (`Sellerie`): other; DLR row.
-- Radish (`Radieschen`, `Rettich`): other; DLR row.
-- Lettuce (`Salat`): other; DLR row.
-- Pea (`Erbse`): other; DLR row.
-- Carrot (`Möhre`, `Karotte`): other; Sativa Rheinau carrot sheet only
-  (partner side added 2026-12-03).
-
-Bad neighbours:
-- Garlic (`Knoblauch`): other; DLR row.
-- Potato (`Kartoffel`): other; DLR row.
-- Cabbage crops (`Kohl`): other; DLR row; shared pests and diseases of Brassicaceae are a likely reason, but the source gives none.
-- Onion (`Zwiebel`): other; DLR row.
-- Leek (`Lauch`): other; DLR row.
+- **Garden practice.** The [Rhineland-Palatinate garden academy](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2) lists tomato, pole beans, spinach, small radishes and large radishes as compatible, and garlic, potato, onion and leek as unsuitable. It also names celery, lettuce and peas without specifying the crop type. The table gives no mechanism or trial for these combinations. [Sativa Rheinau’s carrot guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/karottenmoehren.html) specifically lists Chinese cabbage with carrot.
+- **Disease hosts.** [Sativa Rheinau’s kohlrabi guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html) advises against planting kohlrabi beside Chinese cabbage as they can carry the same diseases. Both are susceptible to soilborne clubroot. [Saskatchewan Ministry of Agriculture](https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/disease/clubroot-of-canola).
 
 ## Sowing & Planting
 - Sowing depth: about 2 cm ([Sativa Rheinau -
@@ -120,6 +96,9 @@ Bad neighbours:
   August; the main-season value is used.
 
 ## Sources
+- [Rhineland-Palatinate garden academy](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- [Sativa Rheinau’s kohlrabi guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kohlrabi.html)
+- [Saskatchewan Ministry of Agriculture](https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/disease/clubroot-of-canola)
 - [University of Minnesota Extension – Growing Chinese cabbage and bok choy](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chinese-cabbage-and-bok-choy)
 - [NaturaDB - Rübsen](https://www.naturadb.de/pflanzen/brassica-rapa/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -131,6 +110,7 @@ Bad neighbours:
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 
 ## Research Status
+- Checked the DLR companion row and the shared disease hosts identified for kohlrabi. (2026-12-12)
 - 2026-12-12: Verified the link between uneven watering and tipburn in heading Chinese cabbage.
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

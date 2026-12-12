@@ -91,6 +91,21 @@ replaces the template's sowing framing.)*
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+Potato and eggplant are both hosts of Colorado potato beetle (Leptinotarsa
+decemlineata). Inspect both crops where the beetle occurs. This is a shared-host
+warning. The cited distance for crop rotation concerns last year’s fields. [Cornell IPM – Colorado potato beetle](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/colorado-potato-beetle-leptinotarsa-decemlineata-vegetable-ipm-fact-sheet)
+
+Early potatoes and tomatoes share late blight (Phytophthora infestans). Wind can carry
+spores from affected potato foliage to tomato plants. The Bavarian State Research
+Center for Agriculture advises keeping early potatoes and tomatoes apart. Separation
+within one garden provides only partial protection. [Bayerische Landesanstalt für Landwirtschaft – Krankheiten und Schädlinge an Tomaten](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/tomaten-krankheiten-schaedlinge-lfl-merkblatt.pdf#page=2)
+
+The BUND chart lists potato and beetroot with conflicting signs. The combination
+remains unclassified. [BUND – Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
@@ -100,7 +115,7 @@ well. Treat these entries as gardening tradition. "Both rows" means the
 table lists the pair under each of the two crops; "one row" means only under
 the crop named.
 
-Good neighbours:
+Listed as good in these sources:
 - Bush bean (`Buschbohne`): other; both rows.
 - Spinach (`Spinat`): other; both rows.
 - Kohlrabi: other; both rows.
@@ -115,12 +130,7 @@ Good neighbours:
 - Cauliflower (`Karfiol`): other; Sativa Rheinau cauliflower sheet only
   (partner side added 2026-12-03).
 
-Bad neighbours:
-- Tomato (`Tomate`): shares pests or diseases; both rows. Late blight
-  (`Kraut- und Braunfäule`) attacks potato and tomato alike
-  ([Sächsische Gartenakademie - Kraut- und Braunfäule an Tomaten und Kartoffeln](https://www.gartenakademie.sachsen.de/download/Kraut_Braunfaeule_Tomaten_Kartoffeln.pdf)). The same source notes that the spores travel far on the
-  wind, so distance within one garden lowers the risk only a little;
-  keeping foliage dry and choosing resistant varieties matter more.
+Listed as poor in these sources:
 - Celeriac (`Sellerie`): other; both rows.
 - Shelling pea (`Erbse`): other; both rows.
 - Strawberry (`Erdbeere`): other; strawberry row only.
@@ -134,9 +144,15 @@ Bad neighbours:
   nutrients; Plantura pumpkin page only (partner side added 2026-12-03;
   retailer garden magazine, gardening tradition).
 - Sweet pepper (`Paprika`): other; Sativa Rheinau potato sheet.
-- Eggplant (`Aubergine`): other; Sativa Rheinau potato sheet.
-- Beetroot (`Rote Bete`, `Randen`): other; Sativa Rheinau beetroot sheet only
-  (partner side added 2026-12-03).
+
+### Evidence from companion crop profiles
+
+- **Valerian.** German IPM guidance lists this crop as a pest host to avoid near valerian grown for its roots. The guide specifies neither a pest nor a buffer distance. [Plant health guidance](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29)
+- **Broccoli.** At one tested density, the broccoli and potato intercrop produced the equivalent of 1.27 units of land in sole crops. Different timing of development reduced competition. The BUND garden chart discourages the broader potato–cabbage group combination. [Intercropping trial](https://agris.fao.org/search/en/providers/122535/records/65dfdb4f63b8185d9caf809a) [BUND gardening chart](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Chinese cabbage.** The gardening guide advises against potato beside chinese cabbage. No effect was measured. [Grower guidance](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- **Kohlrabi.** The gardening guide lists potato as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Mibuna.** Harvest the short mibuna intercrop between potato rows before the main crop needs the space. [Grower guidance](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
+- **Mizuna.** Harvest the short mizuna intercrop between potato rows before the main crop needs the space. [Grower guidance](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 
 ## Harvest & Use
 - Harvest timing depends on maturity group: very early varieties from about
@@ -217,6 +233,8 @@ Bad neighbours:
   reuse.
 
 ## Sources
+- [Cornell IPM – Colorado potato beetle](https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/colorado-potato-beetle-leptinotarsa-decemlineata-vegetable-ipm-fact-sheet)
+- [Bayerische Landesanstalt für Landwirtschaft – Krankheiten und Schädlinge an Tomaten](https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/tomaten-krankheiten-schaedlinge-lfl-merkblatt.pdf#page=2)
 - [University of Minnesota Extension – Growing potatoes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes)
 - [Sativa Rheinau - Randen/Rote Beete](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/randenrote-beeterote-rueben.html)
 - [Sativa Rheinau - Kartoffel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kartoffel.html)
@@ -234,6 +252,10 @@ Bad neighbours:
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Sächsische Gartenakademie - Kraut- und Braunfäule an Tomaten und Kartoffeln](https://www.gartenakademie.sachsen.de/download/Kraut_Braunfaeule_Tomaten_Kartoffeln.pdf)
+- [Plant health guidance – Valerian](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29)
+- [Intercropping trial – Broccoli](https://agris.fao.org/search/en/providers/122535/records/65dfdb4f63b8185d9caf809a)
+- [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- [Grower guidance – Mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 
 ## Research Status
 - Verified how to prepare seed-tuber pieces and retain their growing points (2026-12-12).

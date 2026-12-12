@@ -32,6 +32,12 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- Butterflies visit the flowers, and purple basil is suggested for a
+  colour-coordinated border. A benefit to growth, yield or pest control was
+  not verified for this pair. [University of Wisconsin–Madison Extension – Verbena bonariensis](https://hort.extension.wisc.edu/articles/verbena-bonariensis/).
+
 ## Harvest & Use
 - Use: cut flower, butterfly and bee plant.
 
@@ -47,13 +53,14 @@
 - [ReinSaat - Patagonisches Eisenkraut](https://www.reinsaat.at/shop/DE/blumen_1/patagonisches_eisenkraut/)
 - [NC State Extension – Verbena bonariensis](https://plants.ces.ncsu.edu/plants/verbena-bonariensis/)
 - [Jora Dahl – Verbena bonariensis](https://joradahl.de/produkt/patagonisches-eisenkraut/)
+- [University of Wisconsin–Madison Extension – Verbena bonariensis](https://hort.extension.wisc.edu/articles/verbena-bonariensis/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The biological life cycle is distinguished from annual cultivation.
 - General crop note exists: not applicable (this is the general crop note)
-- Sowing depth, germination temperature and time, nutrient demand,
-  rotation break and companion planting remain open.
+- Sowing depth, germination temperature and time, nutrient demand and
+  rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: `Eisenkraut` could also mean `Verbena officinalis`;
   family Verbenaceae missing from the planner list.

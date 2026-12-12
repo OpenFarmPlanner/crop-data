@@ -55,6 +55,10 @@ The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiat
 - Rotation break: 4 years between two crops of this family on the same bed,
   as for the other crucifer notes (see `notes/pak-choi.md`).
 
+## Companion Planting
+
+- **Between slow crops.** Sow mibuna between parsnips or potatoes while their rows are open. Harvest the leaves before the main crop needs the space. This is a short intercrop intended to limit competition for light and room. [Royal Horticultural Society growing guide](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own). The guide supplies no crop-specific example of a harmful neighbour for mibuna.
+
 ## Harvest & Use
 - Cut leaf bunches repeatedly from about four weeks after sowing; later cut
   the whole plant (ReinSaat).
@@ -81,12 +85,13 @@ The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiat
 - [ReinSaat - Mibuna](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mibuna/)
 
 ## Research Status
+- Verified the timing of intercropping with parsnip or potato. (2026-12-12)
 - Verified final spacing for direct-sown plants grown for larger leaves (2026-12-12).
 - 2026-12-12: Verified emergence time, light exposure and soil moisture advice for both crops.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: seed light requirement,
-  water need class, nutrient demand, pests and diseases, companion planting,
+  water need class, nutrient demand, pests and diseases,
   yield. The temperatures on the ReinSaat page are group guidance.
 - Open source conflicts: none found.
 - Open mapping questions: none.

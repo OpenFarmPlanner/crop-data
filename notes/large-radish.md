@@ -62,6 +62,14 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
+
+The Hessian Plant Protection Service identifies young radishes and other brassica
+vegetables as hosts for flea beetles. Seedlings are especially vulnerable in warm, dry
+conditions. Monitor adjoining brassicas for the same shot holes. Shared susceptibility
+alone does not establish a damaging planting distance. [Pflanzenschutzdienst Hessen – Erdflöhe an Radies und Rettich](https://pflanzenschutzdienst.rp-giessen.de/pflanzenschutzinfothek/gemuese/radies-rettich/erdfloehe/)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -72,7 +80,7 @@ Mischkulturen im Gemüsegarten, Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Bush bean (`Buschbohne`): other; both rows.
 - Pea (`Erbse`): other; both rows.
 - Strawberry (`Erdbeere`): other; both rows.
@@ -96,8 +104,18 @@ Good neighbours:
 - Chives (`Schnittlauch`): other; Plantura chives page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
 
-Bad neighbours:
+Listed as poor in these sources:
 - Cucumber (`Gurke`): other; both rows.
+
+### Evidence from companion crop profiles
+
+- **Nasturtium.** BUND lists small and large radishes as traditional nasturtium companions without identifying a mechanism or a trial. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Chinese cabbage.** The gardening guide lists large radish as a companion for chinese cabbage. No effect was measured. [Grower guidance](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- **Kohlrabi.** The gardening guide lists large radish as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Leaf lettuce.** The gardening guide lists large radish as a companion for leaf lettuce. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Red cabbage.** The gardening guide lists large radish as a companion for red cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- **White cabbage.** The gardening guide lists large radish as a companion for white cabbage. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- **Turnip greens.** The gardening guide lists large radish as a companion for turnip greens. No effect was measured. [Grower guidance](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 
 ## Harvest & Use
 - On long daikon types, the shoulder often protrudes above soil level,
@@ -143,6 +161,7 @@ Bad neighbours:
   for every sowing date of normal radish types.
 
 ## Sources
+- [Pflanzenschutzdienst Hessen – Erdflöhe an Radies und Rettich](https://pflanzenschutzdienst.rp-giessen.de/pflanzenschutzinfothek/gemuese/radies-rettich/erdfloehe/)
 - [University of Minnesota Extension – Growing radishes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Schnittlauch pflanzen](https://www.plantura.garden/kraeuter/schnittlauch/schnittlauch-pflanzen)
@@ -152,6 +171,10 @@ Bad neighbours:
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Rettich Erwerbsanbau](https://www.hortipendium.de/Rettich_Erwerbsanbau)
+- [Grower guidance – Nasturtium](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- [Grower guidance – Red cabbage](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
+- [Grower guidance – Turnip greens](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 
 ## Research Status
 - Verified how to gauge and lift long daikon roots (2026-12-12).

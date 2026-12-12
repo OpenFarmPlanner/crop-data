@@ -83,7 +83,7 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the
+Evidence for the gardening list below: unless stated otherwise, each entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
 [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf) states that neighbour effects are hard to prove and that reported
@@ -136,6 +136,16 @@ Rheinau -
 Kopfsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/kopfsalat.html)
 sheet calls celery unsuitable next to head lettuce. The pair between head
 lettuce and celery or celeriac stays out until the conflict is resolved.
+
+### Findings for specific pairings
+
+- The BUND chart pairs head lettuce with bulb onion. An intercropping trial preserved marketable onion yield using onion transplants and ‘Regina 2000’, a non-heading leaf lettuce. Its result has not been verified for butterhead lettuce with onion sets. [Horticultura Brasileira, transplanted onion and lettuce trial](https://www.alice.cnptia.embrapa.br/bitstream/doc/577571/1/Viabilidade-agronomica-de-consorcios-entre-cebola-e-alface-no-sistema-2009.pdf#page=1) [Cultivar description](https://www.scielo.br/j/rbs/a/pnrs9mw9vh3fkshtyYTzFdJ/?lang=pt) [BUND chart](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- An Artemisia growers’ manual describes lettuce as a short intercrop harvested early to release space for Artemisia. It does not report a sweet-wormwood-specific yield comparison. [La Maison de l’Artemisia, cultivation manual, p. 18](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
+- An organic trial with the loose-leaf lettuces ‘Regina’ and ‘Vanda’ and common sorrel produced more combined crop per unit of land. Individual lettuce plants were lighter. It compared whole-plant harvests and did not test butterhead lettuce or repeated picking. [Lettuce, sorrel and carrot in organic production](https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/66954)
+
+### Evidence from companion crop profiles
+
+- **Nasturtium.** Butterhead lettuce ‘Buttercrunch’ with nasturtiums showed less cabbage looper damage in a small Iowa field trial. Other lettuce types were not tested. [Intercropping trial](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Harvest & Use
 - Usual harvest unit: pieces (heads); average piece weight about 400 g.
@@ -244,6 +254,11 @@ lettuce and celery or celeriac stays out until the conflict is resolved.
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Horticultura Brasileira, transplanted onion and lettuce trial](https://www.alice.cnptia.embrapa.br/bitstream/doc/577571/1/Viabilidade-agronomica-de-consorcios-entre-cebola-e-alface-no-sistema-2009.pdf#page=1)
+- [Cultivar description](https://www.scielo.br/j/rbs/a/pnrs9mw9vh3fkshtyYTzFdJ/?lang=pt)
+- [La Maison de l’Artemisia, cultivation manual, p. 18](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
+- [Lettuce, sorrel and carrot in organic production](https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/66954)
+- [Intercropping trial – Nasturtium](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Research Status
 - Harvest cues checked for butterhead lettuce (2026-12-12).

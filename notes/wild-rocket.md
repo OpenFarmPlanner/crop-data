@@ -66,6 +66,11 @@
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet and its conflict).
 
+## Companion Planting
+
+- Perennial wall rocket can suffer flea beetle damage. [Royal Horticultural Society, Diplotaxis tenuifolia](https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details)
+- UMass recommends separating early and late brassica plantings when managing flea beetles. This is guidance for successively planted stands, not evidence against every vegetable growing alongside perennial rocket. [UMass Extension, brassica flea beetles](https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/brassica-flea-beetles)
+
 ## Harvest & Use
 - Cut the leaves when they reach about 10-18 cm and let the plants regrow.
   In commercial growing the harvestable period of one sowing is often only a
@@ -113,6 +118,8 @@
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Royal Horticultural Society, Diplotaxis tenuifolia](https://www.rhs.org.uk/plants/61139/diplotaxis-tenuifolia/details)
+- [UMass Extension, brassica flea beetles](https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/brassica-flea-beetles)
 
 ## Research Status
 - Verified final spacing for a direct-sown cutting bed and distinguished it from transplant spacing (2026-12-12).
@@ -120,7 +127,7 @@
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: germination time for commercial seed and light
-  requirement, light and water need, companion planting.
+  requirement, light and water need.
 - Open source conflicts: harvest period of one sowing 14 days (home garden)
   versus often only a few days (commercial, because of bolting); the
   home-garden value is used.

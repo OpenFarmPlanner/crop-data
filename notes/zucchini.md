@@ -48,6 +48,14 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+In a Hawaiian zucchini trial, buckwheat grown as a dying mulch was associated with
+fewer aphids and fewer virus-affected plants than bare ground. Whitefly nymph numbers
+were similar across treatments. The comparison applies to this managed cover within
+the crop. [University of Hawaiʻi – Cover crops and insect-transmitted viruses in zucchini](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-36.pdf)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -58,7 +66,7 @@ Mischkulturen im Gemüsegarten, Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Pole bean (`Stangenbohne`): other; both rows.
 - Onion (`Zwiebel`): other; both rows.
 - Beetroot (`Rote Bete`): other; DLR row only.
@@ -68,11 +76,16 @@ Good neighbours:
 - Celery (`Stangensellerie`): other; Sativa Rheinau celery sheet only (partner
   side added 2026-12-03).
 
-Bad neighbours:
+Listed as poor in these sources:
 - Cabbage crops (`Kohlgewächse`): other; DLR row only; broad group, mapping open.
 - Ornamental pumpkin (`Zierkürbis`): shares pests or diseases; Plantura
   pumpkin page only (partner side added 2026-12-03; retailer garden magazine,
   gardening tradition).
+
+### Evidence from companion crop profiles
+
+- **Stalk celery.** Sativa Rheinau lists courgette as a companion for stalk celery in its crop guide, without presenting a yield or pest comparison. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
+- **Nasturtium.** Squash bugs appeared later on zucchini growing with nasturtium in a small Iowa trial. The result is specific to the local pest complex. [Intercropping trial](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Harvest & Use
 - Harvest while the skin and seeds are tender. Oversized fruits develop
@@ -113,6 +126,7 @@ Bad neighbours:
   and care; the stated minimum of 56 days is used.
 
 ## Sources
+- [University of Hawaiʻi – Cover crops and insect-transmitted viruses in zucchini](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-36.pdf)
 - [University of Minnesota Extension – Growing summer squash and zucchini](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-summer-squash-and-zucchini)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Stangensellerie](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangensellerie.html)
@@ -122,6 +136,7 @@ Bad neighbours:
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [Hortipendium - Zucchini Erwerbsanbau](https://www.hortipendium.de/Zucchini_Erwerbsanbau)
+- [Intercropping trial – Nasturtium](https://dr.lib.iastate.edu/server/api/core/bitstreams/9f6c0efd-b8b1-4ecc-b8d1-2abbdfb16548/content)
 
 ## Research Status
 - Verified eating maturity and how to identify fruit-bearing blossoms (2026-12-12).

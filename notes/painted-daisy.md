@@ -35,6 +35,13 @@
 - Plant family: Asteraceae.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- In an Estonian field trial, large white butterflies laid fewer eggs on white
+  cabbage bordered by two rows of painted daisies than on cabbage grown
+  without a flower border. The experiment assessed egg laying by this
+  particular butterfly. [Metspalu et al. – large white butterflies on cabbage](https://agronomy.emu.ee/vol012/Metspalu.pdf).
+
 ## Harvest & Use
 - Flowering period (calendar, regional): early July to late September in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
@@ -56,14 +63,14 @@
 - [Royal Botanic Gardens, Kew – Ismelia carinata](https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A226246-1)
 - [Royal Horticultural Society – tricoloured chrysanthemum](https://www.rhs.org.uk/plants/130396/chrysanthemum-carinatum/details)
 - [Weigelt – Frohe Mischung painted daisy](https://www.weigelt-es.de/Chrysanthemum-carinatum-Frohe-Mischung/D140G1)
+- [Metspalu et al. – large white butterflies on cabbage](https://agronomy.emu.ee/vol012/Metspalu.pdf)
 
 ## Research Status
 - Researched on: 2026-12-12
 - The accepted name and its synonyms are verified against Kew.
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting.
+  and time, water need, pests and diseases, nutrient demand, rotation break.
 - Open source conflicts: none found.
 - Open mapping questions: `Wucherblume` is ambiguous; ReinSaat's product is
   used as the reference.

@@ -65,26 +65,9 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: from the [Sativa Rheinau -
-Rosenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html)
-cultivation sheet (gardening guidance without reasons or trials), so the
-reason is "other" unless stated. The [Bayerische Gartenakademie -
-Mischkulturen im Gemüsegarten, Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove; treat these entries as
-gardening tradition.
 
-Good neighbours:
-- Celery or celeriac (`Sellerie`): other.
-- Spinach (`Spinat`): other.
-- Sweet pepper (`Paprika`): other.
-- Beans (`Bohnen`): other.
-- Potato (`Kartoffel`): other.
-- Eggplant (`Aubergine`): other.
-
-Bad neighbours:
-- Onion (`Zwiebel`): other.
-- Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
+- **Garden practice.** [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/rosenkohl.html) lists eggplant, sweet pepper, celery, beans, spinach and potato, and cautions against onions and other cabbages. The sheet does not distinguish bean or celery types or measure their effect.
+- **Conflicting suggestions.** The [Saarland Chamber of Agriculture](https://www.lwk-saarland.de/fileadmin/landwirtschaftskammer/data/downloads/pflanze/ackerbau-gruenland/Gemuesesortenliste_Publisher2.pdf#page=9) cautions that spinach and Brussels sprouts have different water requirements, whereas Sativa recommends the pair. The [BUND garden table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) advises against potato next to cabbage crops in general. Neither spinach nor potato is rated as an unqualified partner here.
 
 ## Harvest & Use
 - Harvest sprouts progressively from the bottom of the stem upward as they
@@ -141,6 +124,8 @@ Bad neighbours:
   range for Brussels sprouts; not previously stated in this note.
 
 ## Sources
+- [Saarland Chamber of Agriculture](https://www.lwk-saarland.de/fileadmin/landwirtschaftskammer/data/downloads/pflanze/ackerbau-gruenland/Gemuesesortenliste_Publisher2.pdf#page=9)
+- [BUND garden table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [University of Minnesota Extension – Growing Brussels sprouts](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-brussels-sprouts)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
@@ -155,6 +140,7 @@ Bad neighbours:
 - [Statistisches Bundesamt - Anbau und Erntemenge von Gemüse](https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Landwirtschaft-Forstwirtschaft-Fischerei/Obst-Gemuese-Gartenbau/Tabellen/betriebe-anbau-erntemenge-gemuese.html)
 
 ## Research Status
+- Identified competing recommendations about spinach and water demand. (2026-12-12)
 - 2026-12-12: Added a crop-specific soil pH range and drainage preference.
 - Researched on: 2026-09-18
 - General crop note exists: not applicable (this is the general crop note)

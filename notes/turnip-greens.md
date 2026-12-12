@@ -42,20 +42,8 @@
   as for the other crucifer notes (see `notes/pak-choi.md`).
 
 ## Companion Planting
-Evidence: [Hortipendium - Rübstiel im
-Hausgarten](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten) (citing
-the Gartenakademie Rheinland-Pfalz) gives a list without reasons or trial
-data, so the reason is "other" and the evidence level is gardening tradition.
 
-Good neighbours:
-- Radish (`Radieschen`): other.
-- Large radish (`Rettich`): other.
-- Carrot (`Karotte`): other.
-
-Not resolved: `Rüben` (beets or turnips, ambiguous) and `Kohlgewächse`
-(cabbage crops, a broad group). Listing crucifers as good neighbours of a
-crucifer also conflicts with the usual advice that they share pests; both
-are left out as open mapping questions.
+- **Garden practice.** [Hortipendium’s turnip-greens guide](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten) names small radish, large radish and carrot as suitable neighbours. It gives no mechanism or comparison with sole crops. The further terms “Rüben” and “Kohlgewächse” are too broad to select individual crops. The source does not identify a harmful neighbour. The shared brassica family alone does not demonstrate harm from planting the named radishes together with turnip greens.
 
 ## Harvest & Use
 - Cut the leaves with a knife; use them at once, they do not store
@@ -81,6 +69,7 @@ are left out as open mapping questions.
 - [ReinSaat - Namenia](https://www.reinsaat.at/shop/DE/salate/asiasalate/namenia/)
 
 ## Research Status
+- Checked the radish and carrot pairings and the uncertain broad crop names. (2026-12-12)
 - 2026-12-12: Replaced Asian-greens group guidance with a crop-specific seed temperature and thousand-seed weight range.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)

@@ -91,6 +91,19 @@ on PATCH); this step has to be done in the OpenFarmPlanner UI.
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+Over two irrigated seasons in India, chilli peppers grown in alternating rows with
+bulb onions had lower insect infestation and higher fresh chilli yield than chilli
+alone. The study distinguishes bulb onion as the companion crop without comparing sets
+with seed-grown onions. [Aswathanarayanareddy et al. – Intercropping and pest infestation in irrigated chilli](https://arccjournals.com/journal/indian-journal-of-agricultural-research/ARCC2789)
+
+A Sativa garden guide advises against pairing eggplants and peppers. In an Indian
+chilli trial, eggplant was among the alternate-row treatments: all tested intercrops
+had less pest infestation than sole chilli. The study did not establish the effect
+on eggplant yield. A general rating for this pair remains open. [Aswathanarayanareddy et al. – Intercropping and pest infestation in irrigated chilli](https://arccjournals.com/journal/indian-journal-of-agricultural-research/ARCC2789)
+
+### Existing garden tables
+
 Evidence: from the [Sativa Rheinau - Paprika und
 Peperoni](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/paprikapeperoni.html)
 cultivation sheet (gardening guidance without reasons or trials), so the
@@ -101,12 +114,11 @@ states that neighbour effects are hard to prove; treat these entries as
 gardening tradition. The sheet covers sweet and hot peppers (`Paprika und
 Peperoni`).
 
-Good neighbours:
+Listed as good in these sources:
 - Cabbage (`Kohl`): other.
 - Cucumber (`Gurke`): other.
 
-Bad neighbours:
-- Eggplant (`Aubergine`): other.
+Listed as poor in these sources:
 - Tomato: other.
 - Potato (`Kartoffel`): other.
 
@@ -130,6 +142,7 @@ Bad neighbours:
   open.
 
 ## Sources
+- [Aswathanarayanareddy et al. – Intercropping and pest infestation in irrigated chilli](https://arccjournals.com/journal/indian-journal-of-agricultural-research/ARCC2789)
 - [University of Minnesota Extension – Growing peppers](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers)
 - [Hortipendium - Chili (Erwerbsanbau)](https://www.hortipendium.de/Chili_Erwerbsanbau)
 - [NaturaDB - Paprika](https://www.naturadb.de/pflanzen/capsicum-annuum/)

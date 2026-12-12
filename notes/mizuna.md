@@ -58,6 +58,11 @@ The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiat
   Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
   sheet and its conflict).
 
+## Companion Planting
+
+- **Between slow crops.** Sow mizuna between parsnips or potatoes while their rows are open. Harvest the leaves before the main crop needs the space. This is a short intercrop intended to limit competition for light and room. [Royal Horticultural Society growing guide](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own).
+- **Flea beetles.** In field tests, mizuna attracted these beetles nearly as strongly as ‘Green Wave’ mustard, and rows of mizuna did not improve broccoli stand counts. Treat this as a test of trap cropping, with no protective pairing established for mizuna. [Organic Farming Research Foundation field report](https://hub.ofrf.org/wp-content/uploads/1997/03/smith_97-39.pdf#page=4).
+
 ## Harvest & Use
 - Harvest as microgreens, baby leaf, cut leaves or whole rosettes (ReinSaat).
 - Harvest window (calendar, regional): ReinSaat charts harvests from early
@@ -82,17 +87,19 @@ The [ReinSaat growing notes](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiat
   precise across these harvest forms.
 
 ## Sources
+- [Organic Farming Research Foundation field report](https://hub.ofrf.org/wp-content/uploads/1997/03/smith_97-39.pdf#page=4)
 - [Royal Horticultural Society – Growing mizuna and mibuna](https://www.rhs.org.uk/vegetables/mizuna-mibuna/grow-your-own)
 - [ReinSaat - Mizuna](https://www.reinsaat.at/shop/DE/kohlgewaechse/asiatisches_blattgemuese_senfkohl_1/mizuna/)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Verified the timing of the parsnip and potato intercrops and reviewed flea beetle trials. (2026-12-12)
 - Verified final spacing for direct-sown plants grown for larger leaves (2026-12-12).
 - 2026-12-12: Verified emergence time, light exposure and soil moisture advice for both crops.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: seed light requirement,
-  water need class, nutrient demand, pests and diseases, companion planting,
+  water need class, nutrient demand, pests and diseases,
   yield. The temperatures on the ReinSaat page are group guidance.
 - Open source conflicts: none found.
 - Open mapping questions: growth duration differs by harvest form.

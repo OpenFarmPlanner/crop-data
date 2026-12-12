@@ -58,29 +58,17 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: from the [Sativa Rheinau - Weiss- und
-Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
-cultivation sheet (gardening guidance without reasons or trials), so the
-reason is "other" unless stated. The [Bayerische Gartenakademie -
-Mischkulturen im Gemüsegarten, Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove; treat these entries as
-gardening tradition.
 
-Good neighbours:
-- Tomato: other.
-- Celery or celeriac (`Sellerie`): other.
-- Pea (`Erbse`): other.
-- Cucumber (`Gurke`): other.
-- Lettuce (`Salat`): other.
-- Beans (`Bohnen`): other.
-- Swiss chard (`Mangold`): other.
-- Large radish (`Rettich`): other.
+- **Garden practice.** [Sativa Rheinau’s white and red cabbage sheet](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html) lists tomato, cucumber, Swiss chard and large radish as compatible. It also lists celery, peas, beans and lettuce without specifying their forms. Garlic is listed as unsuitable. No mechanism or trial is given for these pairings.
+- **Limits of the cabbage-group evidence.** Sativa also cautions against onions. A field experiment with unspecified heading cabbage found higher net income with onions and no significant loss in cabbage yield. The same study recorded reduced cabbage yield with radish, but the radish type was not specified. [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf). An across-the-board onion rating and a transfer from unspecified radish to large radish are left open. Sativa's reference to other cabbage crops does not establish a warning about every brassica.
 
-Bad neighbours:
-- Onion (`Zwiebel`): other.
-- Garlic (`Knoblauch`): other.
-- Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets.
+### Evidence from companion crop profiles
+
+- **Dill.** In a New Zealand head-cabbage trial, fewer winged cabbage aphids colonised cabbages interplanted with dill. The study did not demonstrate a cabbage yield gain attributable to dill. [Intercropping trial](https://doi.org/10.1080/03015521.1988.10425616)
+- **Nasturtium.** A Brazilian field trial found a land-use advantage for the combined harvest of cabbage heads and nasturtium flowers. [Intercropping trial](https://www.scielo.br/scielo.php?lng=en&pid=S1413-70542008000400024&script=sci_arttext&tlng=en)
+- **Cornflower.** Cornflowers within Swiss white cabbage fields supported caterpillar parasitoids and predators of moth eggs. The size of the effect varied between seasons. [Intercropping trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC3930038/)
+- **Tricolour daisy.** In an Estonian field trial, large white butterflies laid fewer eggs on white cabbage with a painted-daisy border than on unbordered cabbage. [Intercropping trial](https://agronomy.emu.ee/vol012/Metspalu.pdf)
+- **Turnip.** In Finnish field plots, turnips on the perimeter attracted flea and pollen beetles. The turnip border takes feeding damage. The cabbage yield result also involved a faba bean intercrop. [Intercropping trial](https://doi.org/10.1016/j.biocontrol.2023.105389)
 
 ## Harvest & Use
 - Check mature heads after heavy rain. A sudden influx of water can split them. Cultivars differ in how long a mature head can remain intact in the field. [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
@@ -126,6 +114,7 @@ Bad neighbours:
 - Propagation duration: about 42 days (pre-cultivation), already stored.
 
 ## Sources
+- [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf)
 - [University of Minnesota Extension – Growing cabbage](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cabbage)
 - [Hortipendium - Weißkohl Erwerbsanbau](https://www.hortipendium.de/Wei%C3%9Fkohl_Erwerbsanbau)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -137,8 +126,14 @@ Bad neighbours:
 - [Gartenjournal - Weißkohl anbauen](https://www.gartenjournal.net/weisskohl-anbauen)
 - [Plantura - Weißkohl pflanzen](https://www.plantura.garden/gemuese/weisskohl/weisskohl-pflanzen)
 - [meine-ernte - Weißkohl](https://www.meine-ernte.de/pflanzen-a-z/gemuese/weisskohl/)
+- [Intercropping trial – Dill](https://doi.org/10.1080/03015521.1988.10425616)
+- [Intercropping trial – Nasturtium](https://www.scielo.br/scielo.php?lng=en&pid=S1413-70542008000400024&script=sci_arttext&tlng=en)
+- [Intercropping trial – Cornflower](https://pmc.ncbi.nlm.nih.gov/articles/PMC3930038/)
+- [Intercropping trial – Tricolour daisy](https://agronomy.emu.ee/vol012/Metspalu.pdf)
+- [Intercropping trial – Turnip](https://doi.org/10.1016/j.biocontrol.2023.105389)
 
 ## Research Status
+- Checked the white and red cabbage recommendations against the scope of a heading-cabbage trial. (2026-12-12)
 - 2026-12-12: Added the effect of heavy rain on mature heads from guidance for heading cabbages.
 - Researched on: 2026-09-04
 - General crop note exists: not applicable (this is the general crop note)

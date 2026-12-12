@@ -79,20 +79,8 @@
   goosefoot (Amaranthaceae) and nightshade crops.
 
 ## Companion Planting
-Evidence: all entries come from [Sativa Rheinau -
-Zuckerhut](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html),
-a list of gardening experience without reasons or trial data, so the reason
-is "other" and the evidence level is gardening tradition.
 
-Good neighbours:
-- Bush bean and pole bean (`Buschbohne`, `Stangenbohne`): other; the sheet
-  says only `Bohnen`.
-- Florence fennel (`Knollenfenchel`): other.
-- Tomato (`Tomate`): other.
-- Leek (`Porree`): other.
-
-The sheet names no bad neighbours. `Kohlarten` (cabbage crops; a broad
-group) is left out as an open mapping question.
+- **Garden practice.** [Sativa Rheinau’s sugarloaf guide](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html) specifically recommends fennel, tomato and leek. It also lists beans and cabbage crops without identifying types. Its advice concerns sugarloaf grown together with these vegetables, but gives no crop trial, mechanism or specific harmful neighbour.
 
 ## Harvest & Use
 - Harvest continuously once the heads are firm (Sativa Rheinau). Before hard
@@ -151,6 +139,7 @@ group) is left out as an open mapping question.
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 
 ## Research Status
+- Verified pairings on the sugarloaf-specific growing guide. (2026-12-12)
 - Verified a spacing for whole heads outdoors (2026-12-12).
 - 2026-12-12: Verified symptoms and prevention of Sclerotinia rot in the crop protection guide covering sugarloaf chicory.
 - Researched on: 2026-12-09
@@ -160,5 +149,5 @@ group) is left out as an open mapping question.
   (Hortipendium) versus about 90 days (ReinSaat, counting basis not stated).
 - Open mapping questions: life cycle (annual cultivation versus perennial
   botany); nutrient demand and water need classes; `Kohlarten` neighbour not
-  resolved; partner notes do not yet name sugarloaf.
+  resolved.
 - Public-readiness: needs review.

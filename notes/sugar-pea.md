@@ -62,6 +62,24 @@
   years is used.
 
 ## Companion Planting
+
+Appalachian Sustainable Development’s grower guide for garden and edible-podded peas
+recommends interplanting quick salad radishes to use space early in the pea crop.
+Harvest the radishes while the pea rows are still open. This is a garden layout from
+grower practice. [Appalachian Sustainable Development – Growers Manual, peas](https://www.asdevelop.org/wp-content/uploads/2022/03/2022-Growers-Manual-2-1.pdf#page=78)
+
+Advice on pairing peas with common beans conflicts. A Guatemalan snow-pea trial found
+no significant total-yield difference among the tested strip crops, but snow peas with
+black dry beans gave the highest local profit margin under the tested management. This
+result is specific to the black-bean treatment and local costs. The pair remains
+unclassified. [Sullivan et al. – Integrated crop management of snow peas in Guatemala](https://www.ircwash.org/sites/default/files/210-00ST-16256.pdf#page=109)
+
+The BUND chart gives conflicting signs for peas and pole beans. It supplies no basis
+to select one sign for an edible-podded pea and a particular climbing bean. The pair
+remains unclassified. [BUND – Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+
+### Existing garden tables
+
 Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
 Kultur verschiedener Gemüsearten im
 Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
@@ -72,7 +90,7 @@ Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Beets (`Rüben`): other; DLR row; ambiguous group, see Research Status.
 - Lettuce (`Salat`): other; DLR row.
 - Kohlrabi: other; DLR row; also good on the BUND pea and kohlrabi rows.
@@ -87,14 +105,11 @@ Good neighbours:
   (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
 
-Bad neighbours:
+Listed as poor in these sources:
 - Tomato (`Tomate`): other; DLR row; also on the BUND pea and tomato rows.
-- Beans (`Bohnen`): other; DLR row; the BUND table lists bush bean as bad on the bean row.
 - Leek (`Lauch`): other; DLR row; also on the BUND pea and leek rows.
 - Garlic (`Knoblauch`): other; DLR row; also on the BUND rows.
 - Potato (`Kartoffel`): other; DLR row; also on the BUND pea and potato rows.
-- Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
-  side added 2026-12-03).
 - Spring onion (`Lauchzwiebel`): competition for space, light, water or
   nutrients; Plantura spring onion page only (partner side added 2026-12-03;
   retailer garden magazine, gardening tradition).
@@ -149,6 +164,8 @@ Bad neighbours:
   contradicting general-crop-specific figure was found.
 
 ## Sources
+- [Appalachian Sustainable Development – Growers Manual, peas](https://www.asdevelop.org/wp-content/uploads/2022/03/2022-Growers-Manual-2-1.pdf#page=78)
+- [Sullivan et al. – Integrated crop management of snow peas in Guatemala](https://www.ircwash.org/sites/default/files/210-00ST-16256.pdf#page=109)
 - [University of Minnesota Extension – Growing peas in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peas)
 - [Plantura - Kürbis pflanzen](https://www.plantura.garden/gemuese/kuerbis/kuerbis-pflanzen)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)

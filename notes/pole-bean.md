@@ -77,6 +77,18 @@
   because their root nodules fix nitrogen.
 
 ## Companion Planting
+
+The Three Sisters planting method uses established, sturdy corn stalks to support
+climbing beans. The University of California recommends letting corn reach about 15 cm before sowing
+the beans. Choose a tall sweet corn cultivar strong enough to carry the vines. This is
+a practical support system. [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
+
+The BUND chart gives conflicting signs for peas and pole beans. It supplies no basis
+to select one sign for an edible-podded pea and a particular climbing bean. The pair
+remains unclassified. [BUND – Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+
+### Existing garden tables
+
 Evidence: entries come from the `Stangenbohnen` row of the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -85,7 +97,7 @@ Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stang
 ("Sativa"). Both are gardening experience without reasons or trial data, so
 the reason is "other" and the evidence level is gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Cucumber (`Schlangengurke`, `Einlegegurke`): other; BUND and Sativa.
 - Head lettuce (`Kopfsalat`): other; BUND and Sativa (`Salate`).
 - Zucchini: other; BUND.
@@ -97,19 +109,24 @@ Good neighbours:
 - Endive (`Endivie`): other; BUND.
 - Tomato (`Tomate`): other; Sativa.
 
-Bad neighbours:
+Listed as poor in these sources:
 - Onion (`Zwiebel`): other; BUND and Sativa.
 - Leek (`Porree`): other; BUND and Sativa.
 - Garlic (`Knoblauch`): other; BUND.
 - Florence fennel (`Knollenfenchel`): other; BUND and Sativa.
 
-Left out, source conflict: peas (`Erbsen`). The BUND row lists peas under
-both good and bad neighbours, and Sativa calls them bad. Left out until
-resolved.
 
 Not resolved: `Zichoriensalat` (chicory salads), `Rüben` and `Kohlgewächse`
 (BUND), `Kohlarten` and further `Salate` (Sativa) are broad groups and are
 left out as open mapping questions.
+
+### Evidence from companion crop profiles
+
+- **Bulb onion.** The BUND gardening chart lists bulb onion and pole bean as unfavourable neighbours. It gives no trial or mechanism for this pairing. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Nasturtium.** BUND lists pole beans and nasturtiums as traditional companions without giving a mechanism or a trial. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Chinese cabbage.** The gardening guide lists pole bean as a companion for chinese cabbage. No effect was measured. [Grower guidance](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- **Endive.** The gardening guide lists pole bean as a companion for endive. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Kohlrabi.** The gardening guide lists pole bean as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
 - For fresh snap beans, check pods as the seeds start to show through
@@ -149,6 +166,7 @@ left out as open mapping questions.
 - Field/form constraint: whole days.
 
 ## Sources
+- [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
 - [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Hortipendium - Bohnen im Hausgarten](https://www.hortipendium.de/Bohnen_im_Hausgarten)
 - [Sativa Rheinau - Stangen- und Feuerbohnen](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/stangen-und-feuerbohnen.html)
@@ -157,6 +175,7 @@ left out as open mapping questions.
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
 
 ## Research Status
 - Checked heat-related flower loss and fresh-pod maturity (2026-12-12).

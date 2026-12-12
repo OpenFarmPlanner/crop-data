@@ -52,25 +52,9 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: from the [Sativa Rheinau -
-Blumenkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html)
-cultivation sheet (gardening guidance without reasons or trials), so the
-reason is "other" unless stated. The [Bayerische Gartenakademie -
-Mischkulturen im Gemüsegarten, Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove; treat these entries as
-gardening tradition.
 
-Good neighbours:
-- Celery or celeriac (`Sellerie`): other.
-- Potato (`Kartoffel`): other.
-- Lettuce (`Salat`): other.
-- Tomato: other.
-- Eggplant (`Aubergine`): other.
-
-Bad neighbours:
-- Onion (`Zwiebel`): other.
-- Other cabbage crops (`andere Kohlarten`): shares pests or diseases; the kohlrabi sheet of the same source calls other cabbages potential disease carriers. Mapping to the family Brassicaceae is open, because radish is listed as good on some sheets. The sheet phrases this warning for broccoli, apparently a copy slip on the cauliflower sheet.
+- **Garden practice.** [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/blumenkohl.html) lists tomato, eggplant, lettuce, celery and potato with cauliflower. The lettuce and celery types are unspecified. The [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) advises against potato with cabbage crops in general, so the potato pairing remains uncertain. Sativa’s warning about onions explicitly names broccoli, leaving its application to cauliflower unresolved.
+- **Disease hosts.** [BUND](https://www.bund.net/naturgarten/nutzgarten/gemuesegarten/mischkulturen/) advises against growing cauliflower and kohlrabi directly together because of common diseases. Both are susceptible to soilborne clubroot on infested sites. [University of Minnesota Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/clubroot).
 
 ## Harvest & Use
 - For white types with exposed curds, fold or tie the outer leaves over the curd as it appears. Self-blanching types cover it naturally. Orange, green, purple and Romanesco types develop their full color with light on the curd. [University of Minnesota Extension – Growing cauliflower](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower)
@@ -118,6 +102,9 @@ Bad neighbours:
   are cut over that period.
 
 ## Sources
+- [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- [BUND](https://www.bund.net/naturgarten/nutzgarten/gemuesegarten/mischkulturen/)
+- [University of Minnesota Extension](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/clubroot)
 - [University of Minnesota Extension – Growing cauliflower](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cauliflower)
 - [NaturaDB - Blumenkohl](https://www.naturadb.de/pflanzen/brassica-oleracea-var-botrytis/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -130,6 +117,7 @@ Bad neighbours:
 - [Hortipendium - Blumenkohl Erwerbsanbau](https://www.hortipendium.de/Blumenkohl_Erwerbsanbau)
 
 ## Research Status
+- Checked the cauliflower sheet, including the warning actually written for broccoli. (2026-12-12)
 - 2026-12-12: Verified how curd color and leaf cover affect blanching.
 - Researched on: 2026-12-03
 - General crop note exists: not applicable (this is the general crop note)

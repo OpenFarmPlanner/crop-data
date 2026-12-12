@@ -63,24 +63,8 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: entries come from the [Gartenakademie Rheinland-Pfalz - Übersicht:
-Kultur verschiedener Gemüsearten im
-Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
-table (2006, gardening experience without reasons), so the reason is "other"
-throughout. The [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten,
-Merkblatt
-2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
-states that neighbour effects are hard to prove and that reported observations
-often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
-- Tomato (`Tomate`): other; DLR row.
-- Florence fennel (`Fenchel`): other; DLR row.
-- Carrot (`Möhre`): other; DLR row.
-- Lettuce (`Salat`): other; DLR row.
-
-Bad neighbours:
-- none listed
+- **Garden practice.** [Hortipendium](https://www.hortipendium.de/Radicchio_im_Hausgarten) specifically lists tomato, fennel and carrot with radicchio. It also names beans and other salad vegetables without distinguishing types. [InOrto’s catalogna growing guide](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/) specifically lists radicchio beside puntarelle. The guides report no measured yield benefit or specific harmful neighbour.
 
 ## Harvest & Use
 - Usual harvest unit: pieces (heads); average piece weight about 350 g.
@@ -136,6 +120,8 @@ Bad neighbours:
   ([Osborne Seed - Seed Count Chart](https://www.osborneseed.com/pages/seed-count-chart)).
 
 ## Sources
+- [Hortipendium](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- [InOrto’s catalogna growing guide](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
 - [Pacific Northwest Plant Disease Management Handbook – Sclerotinia cottony rot of radicchio](https://pnwhandbooks.org/plantdisease/host-disease/radicchio-cichorium-intybus-sclerotinia-cottony-rot)
 - [NaturaDB - Wegwarte](https://www.naturadb.de/pflanzen/cichorium-intybus/)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
@@ -148,6 +134,7 @@ Bad neighbours:
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 
 ## Research Status
+- Checked the garden pairings and the reverse recommendation in the catalogna guide. (2026-12-12)
 - 2026-12-12: Verified crop-specific infection conditions for Sclerotinia cottony rot.
 - Researched on: 2026-09-04
 - Yield and spacing values researched on: 2026-09-22

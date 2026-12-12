@@ -64,7 +64,7 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the
+Evidence for the gardening list below: unless stated otherwise, each entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
 [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf) states that neighbour effects are hard to prove and that reported
@@ -100,6 +100,13 @@ Bad neighbours:
 - Coriander (`Koriander`): shares pests or diseases; Plantura coriander page
   only (partner side added 2026-12-03; retailer garden magazine, gardening
   tradition).
+
+### Evidence from companion crop profiles
+
+- **Puntarelle.** The gardening guide lists Florence fennel as a companion for puntarelle. No effect was measured. [Grower guidance](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
+- **Radicchio.** The gardening guide lists Florence fennel as a companion for radicchio. No effect was measured. The vegetable guide describes fennel without naming a cultivar. [Grower guidance](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- **Romaine lettuce.** The gardening guide lists Florence fennel as a companion for romaine lettuce. No effect was measured. The vegetable guide describes fennel without naming a cultivar. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- **Sugarloaf chicory.** The gardening guide lists Florence fennel as a companion for sugarloaf chicory. No effect was measured. The vegetable guide describes fennel without naming a cultivar. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Harvest & Use
 - Cut the swollen base at soil level. The root may send up new shoots that can be picked when small. [University of Wisconsin–Madison Extension – fennel](https://hort.extension.wisc.edu/articles/fennel-foeniculum-vulgare/)
@@ -164,6 +171,10 @@ Bad neighbours:
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
 - [Gartenakademie Rheinland-Pfalz - Übersicht: Kultur verschiedener Gemüsearten im Hausgarten](https://www.dlr-rnh.rlp.de/Internet/global/themen.nsf/857f32bab23bcd4cc1258195002d7ee3/63ddf8fb46aba087c12572f8004eab8e/$FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf)
+- [Grower guidance – Puntarelle](https://www.inorto.org/coltivare/tecniche-di-coltivazione/come-coltivare-la-cicoria-catalogna-e-le-sue-puntarelle-nell-orto/)
+- [Grower guidance – Radicchio](https://www.hortipendium.de/Radicchio_im_Hausgarten)
+- [Grower guidance – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- [Grower guidance – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Research Status
 - Harvest and regrowth checked for bulb fennel (2026-12-12).

@@ -35,6 +35,12 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- The RHS lists flower borders and informal gardens as suitable settings. The
+  species guide names no particular crop as a beneficial or detrimental
+  neighbour in an ornamental bed. [Royal Horticultural Society – Papaver somniferum](https://www.rhs.org.uk/plants/58799/papaver-somniferum/details).
+
 ## Harvest & Use
 - Flowering period (calendar, regional): early June to late July in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
@@ -55,14 +61,14 @@
 - [ReinSaat - Ziermohn Pink Peony](https://www.reinsaat.at/shop/DE/blumen_1/einjaehrige/ziermohn_pink_peony/)
 - [University of Washington, Burke Herbarium – Papaver somniferum](https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Papaver+somniferum)
 - [GrowVeg – annual poppy growing guide](https://www.growveg.co.uk/plants/uk-and-europe/how-to-grow-poppy-annual/)
+- [Royal Horticultural Society – Papaver somniferum](https://www.rhs.org.uk/plants/58799/papaver-somniferum/details)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Flower structure was checked against a herbarium description of the species.
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: sowing depth, germination temperature
-  and time, water need, pests and diseases, nutrient demand, rotation break,
-  companion planting.
+  and time, water need, pests and diseases, nutrient demand, rotation break.
 - Open source conflicts: none found.
 - Open mapping questions: which ornamental poppy variety is meant; family
   Papaveraceae missing from the planner list.

@@ -39,6 +39,13 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- A nursery recommends perennial flax and California poppy alongside
+  love-in-a-mist for a meadow-like display. The advice concerns the appearance
+  of the border. A benefit or drawback to a neighbouring crop was not
+  established. [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/).
+
 ## Harvest & Use
 - Leave spent blooms on stems intended for pod harvest. Removing them can
   prolong flowering but prevents capsules forming on those stems. [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/).
@@ -56,13 +63,14 @@
 - [ReinSaat - Jungfer im Grünen, blau](https://www.reinsaat.at/shop/DE/blumen_1/jungfer_im_gruenen_blau/)
 - [NC State Extension – Nigella damascena](https://plants.ces.ncsu.edu/plants/nigella-damascena/)
 - [Kiepenkerl – Nigella damascena](https://www.kiepenkerl.de/nigellasamen-jungfer-im-gruenen-1016300/)
+- [Promesse de Fleurs – love-in-a-mist planting combinations](https://www.promessedefleurs.ie/gardening-tips/familysheet/nigella-damascena-semis-culture-et-entretien/)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Transplant sensitivity and the choice between flowers and capsules are documented.
 - General crop note exists: not applicable (this is the general crop note)
 - Sowing depth, germination temperature and time, pests and diseases,
-  nutrient demand, rotation break and companion planting remain open.
+  nutrient demand and rotation break remain open.
 - ReinSaat charts pre-cultivation. The extension guidance favours direct sowing
   because the seedlings tolerate transplanting poorly.
 - Open mapping questions: see `Identity And Mapping Note`.

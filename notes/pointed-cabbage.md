@@ -64,15 +64,9 @@
   years.
 
 ## Companion Planting
-No pointed-cabbage specific source was found. The [Sativa Rheinau - Weiss-
-und
-Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
-sheet for heading cabbage gives the neighbours listed in
-`notes/white-cabbage.md` (good: tomato, celery, pea, cucumber, lettuce,
-beans, Swiss chard, large radish; bad: onion, garlic, other cabbage crops),
-all gardening tradition without reasons. Whether they should be copied to
-pointed cabbage is an open mapping question; they are not listed here as
-this crop's neighbours yet.
+
+- **Field trial.** Pointed cabbage and vegetable faba bean (*Vicia faba*) together produced a land equivalent ratio of 1.06. The yield of cabbage per metre of row increased while fresh faba bean seed yield per metre did not differ significantly. This result is specific to the tested bean species. [Shanmugam et al.](https://orgprints.org/id/eprint/43219/1/Shanmugam%20et%20al%202021_fababean%20sum.12765.pdf#page=1).
+- **Garden practice.** [GemüseLiebe’s pointed cabbage guide](https://gemueseliebe.com/wp-content/uploads/2024/09/Spitzkohl.pdf#page=1) names carrot, potato, beans, peas, lettuce and celery as compatible, without distinguishing the types of celery or legumes. Its potato advice conflicts with a general cabbage–potato caution in the [BUND table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf), so a potato recommendation remains open. No specifically tested harmful neighbour was identified for pointed cabbage.
 
 ## Harvest & Use
 - Harvest window (calendar, regional): May to October for the early type
@@ -94,6 +88,9 @@ this crop's neighbours yet.
   values.
 
 ## Sources
+- [Shanmugam et al.](https://orgprints.org/id/eprint/43219/1/Shanmugam%20et%20al%202021_fababean%20sum.12765.pdf#page=1)
+- [GemüseLiebe’s pointed cabbage guide](https://gemueseliebe.com/wp-content/uploads/2024/09/Spitzkohl.pdf#page=1)
+- [BUND table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bingenheimer Saatgut – Growing early and small pointed cabbage, p. 21](https://info.bingenheimersaatgut.de/dateien/downloads/2025-2026_Hauptkatalog_DE_web.pdf#page=21)
 - [Industrieverband Agrar – Spitzkohl](https://www.iva.de/iva-magazin/schule-wissen/spitzkohl-mild-zart-und-bekoemmlich)
 - [Hortipendium - Kopfkohl Erwerbsanbau](https://www.hortipendium.de/Kopfkohl_Erwerbsanbau)
@@ -105,15 +102,15 @@ this crop's neighbours yet.
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 
 ## Research Status
+- Verified an intercropping trial with pointed cabbage and faba bean. (2026-12-12)
 - Verified the spacing for early, small pointed heads (2026-12-12).
 - 2026-12-12: Added a pointed-cabbage-specific source for light, soil and watering.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: pointed-cabbage specific pests and
-  diseases, companion planting and yield (the DüV table has no pointed
+  diseases and yield (the DüV table has no pointed
   cabbage row).
 - Open source conflicts: germination 15-20 °C (ReinSaat, Bingenheimer) versus
   18-22 °C (ProSpecieRara heading cabbage).
-- Open mapping questions: general growth duration and yield open;
-  companions not yet copied from white cabbage.
+- Open mapping questions: general growth duration and yield open.
 - Public-readiness: needs review.

@@ -44,7 +44,7 @@
 - Rotation break: no source found.
 
 ## Companion Planting
-Evidence: from the `Dill` row of the [BUND - Mischkultur: Gute und schlechte
+The gardening list below comes from the `Dill` row of the [BUND - Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 table, gardening experience without reasons or trial data, so the reason is
 "other" and the evidence level is gardening tradition.
@@ -67,6 +67,10 @@ Bad neighbours:
 - Coriander (`Koriander`): other.
 
 Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
+
+### Findings for specific pairings
+
+- In a New Zealand head-cabbage trial, fewer winged cabbage aphids colonised cabbages interplanted with dill. The study did not demonstrate a cabbage yield gain attributable to dill. [Kenny & Chapman, cabbage intercrop experiment](https://doi.org/10.1080/03015521.1988.10425616)
 
 ## Harvest & Use
 - Harvest leafy shoots before the umbels open. Flowering umbels are useful for pickling. For dry seed, cut the heads just before the seeds turn tan and finish drying them in a ventilated place. [University of Minnesota Extension – growing dill](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill)
@@ -97,6 +101,7 @@ Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Kenny & Chapman, cabbage intercrop experiment](https://doi.org/10.1080/03015521.1988.10425616)
 
 ## Research Status
 - Row and final in-row spacing checked on 2026-12-12.
@@ -106,6 +111,5 @@ Not resolved: `Rüben` (beets or turnips, ambiguous) is left out.
 - Sections not yet researched: growth duration, germination light requirement and time,
   water need, pests and diseases, rotation break.
 - Open source conflicts: none found.
-- Open mapping questions: `Rüben` neighbour; partner notes do not yet name
-  dill (several of them already list dill from the partner side).
+- Open mapping question: the BUND entry for `Rüben` does not identify a single species.
 - Public-readiness: needs review.

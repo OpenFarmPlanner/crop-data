@@ -53,6 +53,10 @@
   sheet gives 3 years as the minimum break before the same species returns to
   a bed; no longer crop-specific break was found.
 
+## Companion Planting
+
+- In an Egyptian field trial over two seasons, tomatoes grown with sweet marjoram had less wilt and root galling than sole-cropped tomatoes under the disease pressure at that site. [Egyptian Journal of Phytopathology, tomato intercrop trial](https://ejp.journals.ekb.eg/article_115720_6fa6175252c7f42f51abcaed1c5bbf3c.pdf#page=1)
+
 ## Harvest & Use
 - For the fullest leaf flavour, cut shoots before the flower buds open, then strip the leaves for fresh use or drying. [Royal Horticultural Society – growing marjoram](https://www.rhs.org.uk/herbs/marjoram/grow-your-own)
 - Harvest duration: open. No source gives how long one planting can be
@@ -81,6 +85,7 @@
 - [Kiepenkerl - Majoran](https://www.kiepenkerl.de/kulturanleitungen/majoran/)
 - [NaturaDB - Majoran](https://www.naturadb.de/pflanzen/origanum-majorana/)
 - [Hortipendium - Majoran](https://www.hortipendium.de/Majoran)
+- [Egyptian Journal of Phytopathology, tomato intercrop trial](https://ejp.journals.ekb.eg/article_115720_6fa6175252c7f42f51abcaed1c5bbf3c.pdf#page=1)
 
 ## Research Status
 - Harvest cue checked for the leaf crop (2026-12-12).
@@ -93,7 +98,7 @@
   2026-12-03 from Hortipendium and Sativa Rheinau; still open: growth
   duration. Region-dependent sowing windows are out of scope.
 - Open source conflicts: none beyond those named above.
-- Companion planting: no source covers this crop yet; the BUND and DLR
+- Companion planting: the BUND and DLR
   neighbour tables have no row for it.
 - Crop rotation section added on 2026-12-03.
 - Site and plant health section added on 2026-12-03 from statements already in

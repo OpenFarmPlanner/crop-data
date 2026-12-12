@@ -96,6 +96,14 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+In a Three Sisters garden, plant vining winter squash at the perimeter and direct the
+vines around the established corn and beans. The leaves cover exposed ground while the
+corn occupies the upper canopy. This requires space for trailing vines and describes a
+planting layout. [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -106,17 +114,22 @@ Mischkulturen im Gemüsegarten, Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Pea (`Erbse`): other; Kürbis row only.
 - Kohlrabi: other; Kürbis row only.
 - Sweet corn (`Mais`): other; both rows.
 - Onion (`Zwiebel`): other; Kürbis row only.
 
-Bad neighbours:
+Listed as poor in these sources:
 - Cucumber (`Gurke`): other; Kürbis row only.
 - Tomato (`Tomate`): other; Kürbis row only.
 - Potato (`Kartoffel`): other; Sativa Rheinau pumpkin sheet.
 - Zucchini (`Zucchetti`): other; Sativa Rheinau pumpkin sheet.
+
+### Evidence from companion crop profiles
+
+- **Valerian.** German IPM guidance lists this crop as a pest host to avoid near valerian grown for its roots. The guide specifies neither a pest nor a buffer distance. [Plant health guidance](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29)
+- **Kohlrabi.** The gardening guide lists pumpkin as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
 - Early flowers are usually male. Female flowers appear later and carry a
@@ -193,6 +206,7 @@ Bad neighbours:
   catalogues is not converted into days (decision of 2026-12-08).
 
 ## Sources
+- [University of California Agriculture and Natural Resources – Planning and Growing a Three Sisters Garden](https://ucanr.edu/sites/default/files/2025-04/Planning%20and%20Growing%20a%203%20Sisters%20Garden.pdf)
 - [University of Minnesota Extension – Growing pumpkins and winter squash in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/pumpkins-and-winter-squash)
 - [NaturaDB - Riesenkürbis](https://www.naturadb.de/pflanzen/cucurbita-maxima/)
 - [NaturaDB - Garten-Kürbis](https://www.naturadb.de/pflanzen/cucurbita-pepo/)
@@ -206,6 +220,8 @@ Bad neighbours:
 - [Plantura - Butternut-Kürbis](https://www.plantura.garden/gemuese/kuerbis/butternut-kuerbis)
 - [Samen.de - Anbauanleitung Butternut-Kürbis](https://samen.de/blog/anbauanleitung-fuer-butternut-kuerbis-von-der-aussaat-bis-zur-ernte.html)
 - [forum.garten-pur.de - übliche Ertragsmengen im Hausgarten/Kleingarten](https://forum.garten-pur.de/index.php?topic=28046.0)
+- [Plant health guidance – Valerian](https://www.nap-pflanzenschutz.de/fileadmin/SITE_MASTER/content/IPS/Integrierter_Pflanzenschutz/Leitlinien_IPS/Leitlinie_IPS_AuG.pdf#page=29)
+- [Grower guidance – Kohlrabi](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Research Status
 - Verified flower sequence and pollination in fruiting pumpkin plants (2026-12-12).

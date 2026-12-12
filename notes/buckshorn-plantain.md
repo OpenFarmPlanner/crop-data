@@ -37,6 +37,10 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- The grower guide describes buck’s-horn plantain cultivation. A named simultaneous intercrop with a demonstrated benefit or disadvantage remains open. [Verein zur Erhaltung der Nutzpflanzenvielfalt, Hirschhornwegerich](https://www.nutzpflanzenvielfalt.de/kulturanleitung-bearbeiten-hirschhornwegerich)
+
 ## Harvest & Use
 - Cut leaves repeatedly; use young leaves for salads and baby-leaf mixes
   (ReinSaat).
@@ -65,7 +69,7 @@
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: site, pests and diseases, nutrient demand, rotation break,
-  companion planting, yield, growth duration.
+  yield, growth duration.
 - Life-cycle descriptions differ between floras, as detailed above.
 - Open mapping questions: plant family Plantaginaceae missing from the
   planner's family list.

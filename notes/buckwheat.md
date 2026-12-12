@@ -74,6 +74,13 @@
 
 ## Companion Planting
 
+In a Hawaiian zucchini trial, buckwheat grown as a dying mulch was associated with
+fewer aphids and fewer virus-affected plants than bare ground. Whitefly nymph numbers
+were similar across treatments. The comparison applies to this managed cover within
+the crop. [University of Hawaiʻi – Cover crops and insect-transmitted viruses in zucchini](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-36.pdf)
+
+### Catch-crop mixtures
+
 Good neighbours:
 - Egyptian clover (`Alexandrinerklee`, *Trifolium alexandrinum*): other; TFZ
   recommends mixing it with buckwheat in catch crops because buckwheat roots
@@ -85,7 +92,7 @@ Good neighbours:
   green-manure mixtures.
 
 TFZ also names mustard as a mixing partner without saying which species, so
-it is not listed. No bad neighbours were found.
+it is not listed. This source addresses cover-crop partners.
 
 ## Harvest & Use
 - Heat during early flowering can prevent seed set even when the stand
@@ -117,6 +124,7 @@ it is not listed. No bad neighbours were found.
   call it a germination value directly.
 
 ## Sources
+- [University of Hawaiʻi – Cover crops and insect-transmitted viruses in zucchini](https://www.ctahr.hawaii.edu/oc/freepubs/pdf/PD-36.pdf)
 - [Cornell University – Buckwheat growth and development](https://www.hort.cornell.edu/bjorkman/lab/buck/guide/growthdevelopment.php)
 - [TFZ Bayern - Anbauhinweise Buchweizen](https://www.tfz.bayern.de/mam/cms08/rohstoffpflanzen/dateien/pfl_anbau_buchweizen.pdf)
 - [LTZ Augustenberg - Buchweizen](https://ltz.landwirtschaft-bw.de/,Len/Kulturpflanzen/Buchweizen)

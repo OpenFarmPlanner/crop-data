@@ -68,6 +68,27 @@
   documented here. After clubroot, at least 7 years.
 
 ## Companion Planting
+
+Appalachian Sustainable Development’s grower guide for garden and edible-podded peas
+recommends interplanting quick salad radishes to use space early in the pea crop.
+Harvest the radishes while the pea rows are still open. This is a garden layout from
+grower practice. [Appalachian Sustainable Development – Growers Manual, peas](https://www.asdevelop.org/wp-content/uploads/2022/03/2022-Growers-Manual-2-1.pdf#page=78)
+
+Brazilian organic trials with salad radishes and the lettuce cultivars ‘Verônica’ and ‘Regina 71’ found that growing
+them together took less land for the combined harvest than separate stands. The result
+concerned salad radish. [Salgado et al. – Organic lettuce with carrots or radishes](https://apct.sede.embrapa.br/pab/en/article/view/7257)
+
+The RHS recommends a few quick salad radishes as row markers when sowing
+slow-germinating parsnips. Harvest the radishes before the parsnips need the space.
+This use depends on the shorter radish crop cycle. [Royal Horticultural Society – Growing radishes](https://www.rhs.org.uk/vegetables/radishes/grow-your-own)
+
+The Hessian Plant Protection Service identifies young radishes and other brassica
+vegetables as hosts for flea beetles. Seedlings are especially vulnerable in warm, dry
+conditions. Monitor adjoining brassicas for the same shot holes. Shared susceptibility
+alone does not establish a damaging planting distance. [Pflanzenschutzdienst Hessen – Erdflöhe an Radies und Rettich](https://pflanzenschutzdienst.rp-giessen.de/pflanzenschutzinfothek/gemuese/radies-rettich/erdfloehe/)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the [BUND -
 Mischkultur: Gute und schlechte
 Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
@@ -78,7 +99,7 @@ Mischkulturen im Gemüsegarten, Merkblatt
 states that neighbour effects are hard to prove and that reported observations
 often contradict each other. Treat these entries as gardening tradition.
 
-Good neighbours:
+Listed as good in these sources:
 - Bush bean (`Buschbohne`): other; both rows.
 - Pea (`Erbse`): other; both rows.
 - Strawberry (`Erdbeere`): other; both rows.
@@ -98,10 +119,19 @@ Good neighbours:
 - Parsley root (`Wurzelpetersilie`): other; BUND `Petersilie` row only
   (partner side added 2026-12-03).
 
-Bad neighbours:
+Listed as poor in these sources:
 - Cucumber (`Gurke`): other; both rows.
 - Chives (`Schnittlauch`): other; Plantura chives page only (partner side
   added 2026-12-03; retailer garden magazine, gardening tradition).
+
+### Evidence from companion crop profiles
+
+- **Head lettuce.** The BUND chart lists head lettuce and salad radish as compatible in the garden. It does not report a comparison with firm butterhead cultivars. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Nasturtium.** BUND lists small and large radishes as traditional nasturtium companions without identifying a mechanism or a trial. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Chinese cabbage.** The gardening guide lists small radish as a companion for chinese cabbage. No effect was measured. [Grower guidance](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- **Iceberg lettuce.** A field trial of ‘Tainá’ crisphead lettuce with ‘Crimson Gigante’ radish found similar lettuce fresh mass and a higher reported marketable radish yield. [Intercropping trial](https://www.actahort.org/books/607/607_14.htm)
+- **Kohlrabi.** The gardening guide lists small radish as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Turnip greens.** The gardening guide lists small radish as a companion for turnip greens. No effect was measured. [Grower guidance](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 
 ## Harvest & Use
 - Usual harvest unit: bunches. [Hortipendium - Radieschen
@@ -165,6 +195,10 @@ Bad neighbours:
   kept.
 
 ## Sources
+- [Appalachian Sustainable Development – Growers Manual, peas](https://www.asdevelop.org/wp-content/uploads/2022/03/2022-Growers-Manual-2-1.pdf#page=78)
+- [Salgado et al. – Organic lettuce with carrots or radishes](https://apct.sede.embrapa.br/pab/en/article/view/7257)
+- [Royal Horticultural Society – Growing radishes](https://www.rhs.org.uk/vegetables/radishes/grow-your-own)
+- [Pflanzenschutzdienst Hessen – Erdflöhe an Radies und Rettich](https://pflanzenschutzdienst.rp-giessen.de/pflanzenschutzinfothek/gemuese/radies-rettich/erdfloehe/)
 - [University of Minnesota Extension – Growing radishes in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes)
 - [AELF Abensberg-Landshut - Gemüsebau Niederbayern, Gelbes Heft 2025](https://www.aelf-al.bayern.de/mam/cms10/aelf-al/gartenbau/dateien/gelbes_heft_2025_web.pdf)
 - [Hortipendium - Radieschen im Hausgarten](https://www.hortipendium.de/Radieschen_im_Hausgarten)
@@ -178,6 +212,10 @@ Bad neighbours:
 - [Biogemüse Augsburg - Kulturdaten Gemüse](https://www.biogemuese-augsburg.de/pdfs/Kulturdaten%20Gemuese.pdf)
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [OBI - Radieschen pflanzen](https://www.obi.at/magazin/garten/pflanzen/gemuesepflanzen/radieschen-pflanzen)
+- [Grower guidance – Head lettuce](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- [Intercropping trial – Iceberg lettuce](https://www.actahort.org/books/607/607_14.htm)
+- [Grower guidance – Turnip greens](https://www.hortipendium.de/R%C3%BCbstiel_im_Hausgarten)
 
 ## Research Status
 - Verified prevention of seedbed crusting and drought-related loss of root quality (2026-12-12).

@@ -87,28 +87,13 @@
   sheet gives before the same species returns.
 
 ## Companion Planting
-Evidence: all entries come from [Hortipendium - Eisbergsalat im
-Hausgarten](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten), which
-cites the Gartenakademie Rheinland-Pfalz. It gives no reasons or trial data,
-so the reason is "other" and the evidence level is gardening tradition.
 
-Good neighbours:
-- Bush bean and pole bean (`Buschbohne`, `Stangenbohne`): other; the page
-  says only `Bohnen`.
-- Shelling pea and sugar pea (`Erbse`, `Zuckererbse`): other; the page says
-  only `Erbsen`.
-- Cucumber (`Schlangengurke`, `Einlegegurke`): other; the page says only
-  `Gurken`.
-- Carrot (`Karotte`): other.
-- Tomato (`Tomate`): other.
-- Onion (`Zwiebel`): other.
-- Florence fennel (`Knollenfenchel`): other.
+- **Small radish.** A field experiment at Jaboticabal, Brazil, compared ‘Tainá’ lettuce with and without ‘Crimson Gigante’ radish. Intercropping increased the reported marketable radish yield, with no detectable difference in lettuce fresh mass. [Resende et al.](https://www.actahort.org/books/607/607_14.htm). ‘Tainá’ is a crisphead cultivar. [Embrapa cultivar guide](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/780841/1/alface-organico-CT56-2007.pdf#page=6).
+- **Garden practice.** [Hortipendium](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten) lists cucumber, carrot, tomato, onion and fennel as compatible. It also names beans and peas without distinguishing crop types and cautions against celery and parsley without distinguishing their forms. The guide reports no comparative trial for these recommendations.
 
-Bad neighbours:
-- Stalk celery and celeriac (`Staudensellerie`, `Knollensellerie`): other;
-  the page says only `Sellerie`.
-- Curly and flat-leaf parsley (`Krause Petersilie`, `Glatte Petersilie`):
-  other; the page says only `Petersilie`.
+### Evidence from companion crop profiles
+
+- **Beetroot.** In a Brazilian trial, two short crops of crisphead lettuce ‘Tainá’ grew with a longer beetroot crop. The combined land-use advantage varied with lettuce density and green manure. [Intercropping trial](https://www.scielo.br/j/hb/a/qYcj4vBcPQZ5H7PzSypLKvt/?lang=en)
 
 ## Harvest & Use
 - Harvest when the head is firm and closed; overripe heads crack or rot from
@@ -151,6 +136,8 @@ Bad neighbours:
 - Field/form constraint: whole days.
 
 ## Sources
+- [Resende et al.](https://www.actahort.org/books/607/607_14.htm)
+- [Embrapa cultivar guide](https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/780841/1/alface-organico-CT56-2007.pdf#page=6)
 - [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Eissalat Erwerbsanbau](https://www.hortipendium.de/Eissalat_Erwerbsanbau)
 - [Hortipendium - Eisbergsalat im Hausgarten](https://www.hortipendium.de/Eisbergsalat_im_Hausgarten)
@@ -161,8 +148,10 @@ Bad neighbours:
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Intercropping trial – Beetroot](https://www.scielo.br/j/hb/a/qYcj4vBcPQZ5H7PzSypLKvt/?lang=en)
 
 ## Research Status
+- Verified the radish intercropping experiment and the identity of its crisphead cultivar. (2026-12-12)
 - 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
@@ -174,6 +163,5 @@ Bad neighbours:
   density times the 400 g reference head.
 - Open mapping questions: batavia and `Krauthäuptel` types are kept inside
   this crop; companion entries name bean, pea, cucumber, celery and parsley
-  only at group level; partner notes of the listed neighbours do not yet
-  name iceberg lettuce.
+  only at group level.
 - Public-readiness: needs review.

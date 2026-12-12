@@ -42,6 +42,13 @@
   plant-family list (`docs/plant-family-names.md`); open mapping question.
 - Nutrient demand and rotation break: no source found.
 
+## Companion Planting
+
+- Tall morning glory competing within soybean rows reduced soybean yield in a
+  three-year field trial. The impact depended on how densely the vines grew
+  and how long they remained in the crop. Keep them from climbing through
+  soybean plants. [Oliver et al. – field competition between tall morningglory and soybean](https://www.cambridge.org/core/journals/weed-science/article/abs/field-competition-between-tall-morningglory-and-soybean-i-growth-analysis/2A1E05209AA3BB62D2A743F0A37D0B28).
+
 ## Harvest & Use
 - Flowering period (calendar, regional): late June to late October in the
   ReinSaat chart. The planner has no flowering field; this is a calendar
@@ -62,13 +69,14 @@
 - [NC State Extension – Ipomoea purpurea](https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/)
 - [Bishy Barnabee’s – Star of Yelta morning glory](https://www.bishybarnabeescottagegarden.com/products/ipomoea-star-of-yelta)
 - [Kiepenkerl – Blue Star morning glory](https://www.kiepenkerl.de/prunkwindensamen-blue-star-1064340/)
+- [Oliver et al. – field competition between tall morningglory and soybean](https://www.cambridge.org/core/journals/weed-science/article/abs/field-competition-between-tall-morningglory-and-soybean-i-growth-analysis/2A1E05209AA3BB62D2A743F0A37D0B28)
 
 ## Research Status
 - Researched on: 2026-12-12
 - Seed pretreatment, support and recognised plant-health problems are documented.
 - General crop note exists: not applicable (this is the general crop note)
-- Sowing depth, germination temperature and time, nutrient demand,
-  rotation break and companion planting remain open.
+- Sowing depth, germination temperature and time, nutrient demand and
+  rotation break remain open.
 - Open source conflicts: none found.
 - Open mapping questions: which variety is meant; family Convolvulaceae missing
   from the planner list.

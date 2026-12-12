@@ -78,28 +78,13 @@
   sheet. After clubroot, at least 7 years.
 
 ## Companion Planting
-Evidence: from the [Sativa Rheinau - Weiss- und
-Rotkohl](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html)
-sheet, which covers white and red cabbage together (gardening guidance
-without reasons or trials), so the reason is "other" unless stated. The
-entries are the same as in `notes/white-cabbage.md`, which uses the same
-sheet.
 
-Good neighbours:
-- Tomato (`Tomate`): other.
-- Stalk celery and celeriac (`Sellerie`): other.
-- Pea (`Erbse`): other.
-- Cucumber (`Gurke`): other.
-- Lettuce (`Salat`): other; which lettuce crops is a mapping question.
-- Beans (`Bohnen`): other.
-- Swiss chard (`Mangold`): other.
-- Large radish (`Rettich`): other.
+- **Garden practice.** [Sativa Rheinau’s white and red cabbage sheet](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/weiss-rotkohl.html) lists tomato, cucumber, Swiss chard and large radish as compatible. It also lists celery, peas, beans and lettuce without specifying their forms. Garlic is listed as unsuitable. No mechanism or trial is given for these pairings.
+- **Limits of the cabbage-group evidence.** Sativa also cautions against onions. A field experiment with unspecified heading cabbage found higher net income with onions and no significant loss in cabbage yield. The same study recorded reduced cabbage yield with radish, but the radish type was not specified. [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf). An across-the-board onion rating and a transfer from unspecified radish to large radish are left open. Sativa's reference to other cabbage crops does not establish a warning about every brassica.
 
-Bad neighbours:
-- Onion (`Zwiebel`): other.
-- Garlic (`Knoblauch`): other.
-- Other cabbage crops (`andere Kohlarten`): shares pests or diseases.
-  Mapping to the family Brassicaceae is open, as in the white-cabbage note.
+### Evidence from companion crop profiles
+
+- **Nasturtium.** A Brazilian field trial found a land-use advantage for the combined harvest of cabbage heads and nasturtium flowers. Red cabbage alone yielded more head mass per hectare than the intercrop. [Intercropping trial](https://www.scielo.br/scielo.php?lng=en&pid=S1413-70542008000400024&script=sci_arttext&tlng=en)
 
 ## Harvest & Use
 - Harvest when the head is firm. Store frost-free and cool (Sativa Rheinau);
@@ -127,6 +112,7 @@ Bad neighbours:
   reference value.
 
 ## Sources
+- [Güvenç and Yıldırım](https://agris.fao.org/search/en/records/65dfc535b766d82b18031ccf)
 - [Federal Information Centre for Agriculture (BZL) – Growing heading cabbage](https://www.landwirtschaft.de/garten/selbst-anbauen/gemuesesteckbriefe/kopfkohl-selbst-im-garten-anbauen)
 - [University of Wisconsin–Madison Vegetable Pathology – Brassica black rot](https://vegpath.plantpath.wisc.edu/diseases/brassica-black-rot/)
 - [Hortipendium - Rotkohl Erwerbsanbau](https://www.hortipendium.de/Rotkohl_Erwerbsanbau)
@@ -136,8 +122,10 @@ Bad neighbours:
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
 - [Landwirtschaftskammer Schleswig-Holstein - Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Intercropping trial – Nasturtium](https://www.scielo.br/scielo.php?lng=en&pid=S1413-70542008000400024&script=sci_arttext&tlng=en)
 
 ## Research Status
+- Distinguished garden advice specific to red and white cabbage from trials on unspecified heading cabbage. (2026-12-12)
 - Verified separate spacing for early, autumn and storage crops (2026-12-12).
 - 2026-12-12: Added symptoms and prevention of black rot from a cabbage disease guide.
 - Researched on: 2026-12-09
@@ -146,6 +134,5 @@ Bad neighbours:
 - Open source conflicts: germination 18-20 °C (Hortipendium, Sativa) versus
   18-22 °C (ProSpecieRara heading cabbage row).
 - Open mapping questions: general growth duration open; companion groups
-  (`Salat`, `Bohnen`, `andere Kohlarten`) not resolved; partner notes do not
-  yet name red cabbage.
+  (`Salat`, `Bohnen`, `andere Kohlarten`) remain too broad to select individual crops.
 - Public-readiness: needs review.

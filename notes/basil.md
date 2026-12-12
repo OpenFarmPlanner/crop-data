@@ -46,6 +46,10 @@
   lists basil as a medium feeder.
 - Rotation break: no source found.
 
+## Companion Planting
+
+- In two Kenyan field trials, tomatoes grown with basil hosted fewer whiteflies (Bemisia tabaci). Interplanting basil between tomato rows worked better than planting it around the plot. [Mutisya et al., open-field tomato and basil trial](https://www.mdpi.com/2073-4395/6/3/42)
+
 ## Harvest & Use
 - Pick young shoots and leaves continuously (ReinSaat).
 - Harvest window (calendar, regional): ReinSaat charts harvests of Genovese
@@ -67,6 +71,7 @@
 - [Hortipendium - Basilikum im Hausgarten](https://www.hortipendium.de/Basilikum_im_Hausgarten)
 - [ReinSaat - Basilikum Genovese](https://www.reinsaat.at/shop/DE/kuechen-_und_gewuerzkraeuter/basilikum_genovese/)
 - [BUND Region Hannover - Stark-, Mittel- und Schwachzehrer im Gemüse- und Kräutergarten](https://bund-region-hannover.de/fileadmin/hannover/BUND_aktiv/Universum_Kleingarten/Publikationen_zum_Download/Handreichung_Stark-_Mittel-_und_Schwachzehrer.pdf)
+- [Mutisya et al., open-field tomato and basil trial](https://www.mdpi.com/2073-4395/6/3/42)
 
 ## Research Status
 - Row and final in-row spacing checked on 2026-12-12.
@@ -74,7 +79,7 @@
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
 - Sections not yet researched: growth duration,
-  water need, pests and diseases, rotation break, companion planting, yield.
+  water need, pests and diseases, rotation break, yield.
 - Open source conflicts: none found.
 - Open mapping questions: lemon and holy basil taxa.
 - Public-readiness: needs review; thin note.

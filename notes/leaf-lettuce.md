@@ -104,41 +104,19 @@
   (Amaranthaceae) and nightshade crops as good following crops.
 
 ## Companion Planting
-Evidence: entries come from the `Pflücksalat` row of the [BUND -
-Mischkultur: Gute und schlechte
-Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
-table ("BUND") and from the [Sativa Rheinau - Pflücksalat/Schnittsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html) sheet ("Sativa"). Both are lists of
-gardening experience without reasons or trial data, so the reason is "other"
-throughout and the evidence level is gardening tradition.
 
-Good neighbours:
-- Tomato (`Tomate`): other; BUND and Sativa.
-- Florence fennel (`Knollenfenchel`): other; BUND and Sativa.
-- Bush bean (`Buschbohne`): other; BUND and Sativa (`Bohnen`).
-- Pole bean (`Stangenbohne`): other; Sativa (`Bohnen`).
-- Asparagus (`Spargel`): other; BUND.
-- Black salsify (`Schwarzwurzel`): other; BUND.
-- Rhubarb (`Rhabarber`): other; BUND.
-- Beetroot (`Rote Rübe`, `Rote Bete`): other; BUND.
-- Radish and large radish (`Radieschen`, `Rettich`): other; BUND.
-- Dill: other; BUND.
-- Cucumber (`Schlangengurke`, `Einlegegurke`): other; Sativa (`Gurken`).
-- Leek (`Porree`): other; Sativa.
-- Carrot (`Karotte`): other; Sativa.
-- Onion (`Zwiebel`): other; Sativa.
+- An organic trial with the loose-leaf lettuces ‘Regina’ and ‘Vanda’ and common sorrel produced more combined crop per unit of land. Individual lettuce plants were lighter. It compared whole-plant harvests and did not test butterhead lettuce or repeated picking. [Organic lettuce and sorrel trial](https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/66954)
 
-Bad neighbours:
-- Curly and flat-leaf parsley (`Krause Petersilie`, `Glatte Petersilie`):
-  other; Sativa. The sheet says only `Petersilie`; which parsley crops it
-  means is a mapping question.
-- Stalk celery and celeriac (`Staudensellerie`, `Knollensellerie`): other;
-  Sativa. The sheet says only `Sellerie`. The BUND celery row lists head
-  lettuce, not leaf lettuce, as a good neighbour, so there is no direct
-  conflict for this crop.
+- **Broccoli.** In a two-year field trial, leaf lettuce planted between broccoli rows supplied an additional crop with no significant decrease in broccoli yield. [Yıldırım and Turan](https://psa.pastic.gov.pk/article/9371/growth-yield-and-mineral-content-of-broccoli-intercropped-with-lettuce).
+- **Garden practice.** The [BUND planting table](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) recommends tomato, bush bean, beetroot, small and large radishes, fennel and dill, among others. It also lists asparagus, black salsify and rhubarb. [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html) includes cucumber, leek, carrot and onion. Its warning about celery and parsley concerns the crops as groups, with no distinction between their cultivated forms. Neither list measures these effects.
 
-Not resolved: `Rüben` (BUND; beets or turnips, ambiguous) and `Kohlgewächse`
-or `Kohlarten` (BUND and Sativa; a broad group, not a species or family). Both
-are left out as open mapping questions.
+### Evidence from companion crop profiles
+
+- **Bulb onion.** The non-heading leaf lettuce ‘Regina 2000’ grew between onion rows without reducing marketable onion yield. The experiment used onion transplants. [Intercropping trial](https://www.alice.cnptia.embrapa.br/bitstream/doc/577571/1/Viabilidade-agronomica-de-consorcios-entre-cebola-e-alface-no-sistema-2009.pdf#page=1)
+- **Eggplant.** One early row of leaf lettuce between young eggplant rows improved combined land use without a measurable decline in eggplant yield over two greenhouse seasons. [Intercropping trial](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
+- **Cucumber.** Leaf lettuce established early under young cucumbers can give a second crop. Later planting reduced lettuce yield and heavy shade made it unmarketable in one season. Cucumber yield was similar. [Intercropping trial](https://www.interciencia.net/wp-content/uploads/2018/01/374-c-FILHO-6.pdf)
+- **Carrot.** The combined yield of carrot and the loose-leaf lettuce cultivar ‘Verônica’ required less land than separate crops in a Brazilian organic trial. Repeated leaf picking was not evaluated. [Intercropping trial](https://apct.sede.embrapa.br/pab/en/article/view/7257)
+- **Radish.** The combined yield of salad radish and the loose-leaf lettuce cultivar ‘Verônica’ required less land than separate crops in a Brazilian organic trial. Repeated leaf picking was not evaluated. [Intercropping trial](https://apct.sede.embrapa.br/pab/en/article/view/7257)
 
 ## Harvest & Use
 - Whole-rosette types (oak-leaf, lollo): cut when the rosette is full, before
@@ -192,6 +170,7 @@ are left out as open mapping questions.
 - Field/form constraint: whole days for durations.
 
 ## Sources
+- [Yıldırım and Turan](https://psa.pastic.gov.pk/article/9371/growth-yield-and-mineral-content-of-broccoli-intercropped-with-lettuce)
 - [University of Maryland Extension – Growing lettuce in a home garden](https://www.extension.umd.edu/resource/growing-lettuce-home-garden)
 - [Hortipendium - Eichblattsalat Erwerbsanbau](https://www.hortipendium.de/Eichblattsalat_Erwerbsanbau)
 - [ReinSaat - Pflücksalate/Bunte Salate](https://www.reinsaat.at/shop/DE/salate/pfluecksalate_bunte_salate_1/)
@@ -203,8 +182,14 @@ are left out as open mapping questions.
 - [Sativa Rheinau - Pflücksalat/Schnittsalat](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
+- [Organic lettuce and sorrel trial](https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/66954)
+- [Intercropping trial – Bulb onion](https://www.alice.cnptia.embrapa.br/bitstream/doc/577571/1/Viabilidade-agronomica-de-consorcios-entre-cebola-e-alface-no-sistema-2009.pdf#page=1)
+- [Intercropping trial – Eggplant](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
+- [Intercropping trial – Cucumber](https://www.interciencia.net/wp-content/uploads/2018/01/374-c-FILHO-6.pdf)
+- [Intercropping trial – Carrot](https://apct.sede.embrapa.br/pab/en/article/view/7257)
 
 ## Research Status
+- Verified a field trial with broccoli and checked the garden planting tables. (2026-12-12)
 - 2026-12-12: Added partial shade to suitable site conditions using guidance that covers leaf, crisphead and romaine lettuce.
 - Researched on: 2026-12-09
 - General crop note exists: not applicable (this is the general crop note)
@@ -217,6 +202,5 @@ are left out as open mapping questions.
   15-20 cm (Sativa).
 - Open mapping questions: no `Pflücksalat` species in the official library
   yet; general growth duration open because harvest forms differ; BUND
-  neighbours `Rüben` and `Kohlgewächse` not resolved; partner notes of the
-  listed neighbours do not yet name leaf lettuce.
+  neighbours `Rüben` and `Kohlgewächse` not resolved.
 - Public-readiness: needs review.

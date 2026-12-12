@@ -69,6 +69,20 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+In a two-year irrigated trial in semi-arid Brazil, two short crops of crisphead lettuce ‘Tainá’ occupied
+the gaps in one longer beetroot crop. The combined land-use advantage varied with
+lettuce density and incorporated green manure. [Guerra et al. – Two lettuce crops intercropped with beetroot](https://www.scielo.br/j/hb/a/qYcj4vBcPQZ5H7PzSypLKvt/?lang=en)
+
+Spinach and beetroot are hosts for beet and spinach leafminers (Pegomya betae and P.
+hyoscyami). Examine both crops when leaf mines appear. The shared hosts establish a
+pest risk without demonstrating a yield penalty from adjacency. The BUND garden chart lists this pair as unfavourable, without attributing the rating to leafminers. [University of Maryland Extension – Beet and spinach leafminers](https://extension.umd.edu/resource/beet-and-spinach-leafminers)
+
+The BUND chart lists potato and beetroot with conflicting signs. The combination
+remains unclassified. [BUND – Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
@@ -78,7 +92,7 @@ well. Treat these entries as gardening tradition. "Both rows" means the
 table lists the pair under each of the two crops; "one row" means only under
 the crop named.
 
-Good neighbours:
+Listed as good in these sources:
 - Bush bean (`Buschbohne`): other; both rows.
 - Onion (`Zwiebel`): other; both rows.
 - Garlic (`Knoblauch`): other; both rows.
@@ -88,22 +102,21 @@ Good neighbours:
 - Strawberry (`Erdbeere`): other; both rows.
 - Dill: other; both rows.
 - Zucchini: other; DLR zucchini row only.
-- Coriander (`Koriander`): repels or lures away pests; Plantura coriander page
-  only (partner side added 2026-12-03; retailer garden magazine, gardening
-  tradition).
+- Coriander: Plantura lists this garden combination without measuring pest suppression for the pair.
 - Tomato (`Tomate`): other; Sativa Rheinau beetroot sheet.
 
-Bad neighbours:
+Listed as poor in these sources:
 - Leek (`Lauch`, `Porree`): other; both rows.
 - Sweet corn (`Mais`): other; both rows.
-- Spinach (`Spinat`): other; spinach row only. Spinach and beetroot
-  are both Amaranthaceae; the source gives no reason, so a
-  shared-pest reason is not assumed.
 - Carrot (`Möhre`, `Karotte`): other; Sativa Rheinau carrot sheet only
   (partner side added 2026-12-03).
 - Swiss chard (`Mangold`): other; Sativa Rheinau chard sheet only (partner
   side added 2026-12-03).
-- Potato (`Kartoffel`): other; Sativa Rheinau beetroot sheet.
+
+### Evidence from companion crop profiles
+
+- **Kohlrabi.** The gardening guide lists beetroot as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Leaf lettuce.** The gardening guide lists beetroot as a companion for leaf lettuce. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
 - For storage, loosen roots with a fork and trim off the leaves. Under
@@ -174,6 +187,8 @@ Bad neighbours:
   `notes/beetroot-alvro-mono.md`).
 
 ## Sources
+- [Guerra et al. – Two lettuce crops intercropped with beetroot](https://www.scielo.br/j/hb/a/qYcj4vBcPQZ5H7PzSypLKvt/?lang=en)
+- [University of Maryland Extension – Beet and spinach leafminers](https://extension.umd.edu/resource/beet-and-spinach-leafminers)
 - [Utah State University Extension – Growing beets](https://extension.usu.edu/yardandgarden/research/beets-in-the-garden)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Sativa Rheinau - Mangold/Krautstiel](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/mangoldkrautstiel.html)

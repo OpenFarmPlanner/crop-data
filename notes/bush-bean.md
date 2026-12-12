@@ -57,6 +57,14 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
+
+A Turkish greenhouse trial grew one row of bush bean (Gina) between young eggplant
+rows a metre apart. The combined crops used land more efficiently than separate stands
+in both years, while eggplant yield was similar. The measurement concerns total use of
+space. [Güvenç and Yildirim – Eggplant with bean, cos lettuce and leaf lettuce under glass](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
+
+### Existing garden tables
+
 Evidence: unless stated otherwise, every entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
@@ -66,7 +74,7 @@ well. Treat these entries as gardening tradition. "Both rows" means the
 table lists the pair under each of the two crops; "one row" means only under
 the crop named.
 
-Good neighbours:
+Listed as good in these sources:
 - Celeriac (`Sellerie`): other; both rows. The source says `Sellerie`
   without separating celeriac and celery.
 - Beetroot (`Rote Bete`): other; both rows.
@@ -95,7 +103,7 @@ Good neighbours:
 - Puntarelle: other; Sativa Rheinau chicory sheet only (partner side added
   2026-12-03).
 
-Bad neighbours:
+Listed as poor in these sources:
 - Leek (`Lauch`, `Porree`): other; both rows.
 - Onion (`Zwiebel`, *Allium cepa*): other; both rows.
 - Garlic (`Knoblauch`): other; both rows (garlic row says `Bohnen`).
@@ -105,6 +113,15 @@ Bad neighbours:
 - Spring onion (`Lauchzwiebel`): competition for space, light, water or
   nutrients; Plantura spring onion page only (partner side added 2026-12-03;
   retailer garden magazine, gardening tradition).
+
+### Evidence from companion crop profiles
+
+- **Sweet wormwood.** An Artemisia growers’ manual reports successful mixed stands with bush beans planted after Artemisia. The advice covers the Artemisia species in the manual and does not quantify yields for sweet wormwood alone. [Grower guidance](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
+- **Florence fennel.** The BUND gardening chart lists fennel and bush bean as unfavourable neighbours. It gives no trial or mechanism for this pairing. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Leek.** The BUND gardening chart lists leek and bush bean as unfavourable neighbours. It gives no trial or mechanism for this pairing. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Bulb onion.** The BUND gardening chart lists bulb onion and bush bean as unfavourable neighbours. It gives no trial or mechanism for this pairing. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Kohlrabi.** The gardening guide lists bush bean as a companion for kohlrabi. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
+- **Leaf lettuce.** The gardening guide lists bush bean as a companion for leaf lettuce. No effect was measured. [Grower guidance](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 
 ## Harvest & Use
 - Pick fresh snap beans before the developing seeds form visible bulges.
@@ -179,6 +196,7 @@ Bad neighbours:
   of the sources checked classify it as a low feeder.
 
 ## Sources
+- [Güvenç and Yildirim – Eggplant with bean, cos lettuce and leaf lettuce under glass](https://www.pubhort.org/ejhs/2005/file_62981.pdf)
 - [University of Minnesota Extension – Growing beans in home gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans)
 - [Düngeverordnung (DüV), Anlage 4, Tabelle 4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html)
 - [Plantura - Frühlingszwiebeln pflanzen](https://www.plantura.garden/gemuese/fruehlingszwiebeln/fruehlingszwiebeln-pflanzen)
@@ -194,6 +212,7 @@ Bad neighbours:
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Grower guidance – Sweet wormwood](https://maison-artemisia.org/wp-content/uploads/2023/10/Artemisia_Cultivation_and_Processing_Manual_2023.pdf#page=18)
 
 ## Research Status
 - Verified how pod development changes the picking stage for fresh beans (2026-12-12).

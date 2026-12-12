@@ -71,7 +71,7 @@
   a bed; no longer crop-specific break was found.
 
 ## Companion Planting
-Evidence: unless stated otherwise, every entry comes from the
+Evidence for the gardening list below: unless stated otherwise, each entry comes from the
 [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf) neighbour table, a list of gardening experience without reasons or
 trial data, so the reason is "other" throughout. The
 [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf) states that neighbour effects are hard to prove and that reported
@@ -81,7 +81,6 @@ table lists the pair under each of the two crops; "one row" means only under
 the crop named.
 
 Good neighbours:
-- Celeriac (`Sellerie`): other; both rows.
 - Head lettuce (`Kopfsalat`): other; both rows.
 - Tomato (`Tomate`): other; both rows.
 - Kohlrabi: other; both rows.
@@ -102,8 +101,6 @@ Good neighbours:
   tradition).
 - Spinach (`Spinat`): other; Sativa Rheinau spinach sheet only (partner side
   added 2026-12-03).
-- Celery (`Stangensellerie`): other; Sativa Rheinau celery sheet only (partner
-  side added 2026-12-03).
 
 Bad neighbours:
 - Bush bean (`Buschbohne`): other; both rows.
@@ -112,6 +109,18 @@ Bad neighbours:
 - Beetroot (`Rote Bete`): other; both rows.
 - Kidney bean (`Kidneybohne`): other; Sativa Rheinau bean sheets only (partner
   side added 2026-12-03).
+
+### Findings for specific pairings
+
+- A three-year study of leek with stalk celery or celeriac found improved weed suppression. Celery outcompeted leek, both lost quality, and the mix produced no extra total biomass. The balance depends on the grower’s objective. [Baumann et al., leek–celery competition](https://acsess.onlinelibrary.wiley.com/doi/10.2135/cropsci2001.413764x)
+
+### Evidence from companion crop profiles
+
+- **Chinese cabbage.** The gardening guide advises against leek beside chinese cabbage. No effect was measured. [Grower guidance](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- **Leaf lettuce.** The gardening guide lists leek as a companion for leaf lettuce. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html)
+- **Romaine lettuce.** The gardening guide lists leek as a companion for romaine lettuce. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- **Sugarloaf chicory.** The gardening guide lists leek as a companion for sugarloaf chicory. No effect was measured. [Grower guidance](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
+
 ## Harvest & Use
 - Watch for a flower stalk emerging from the centre. The middle of a bolting leek turns fibrous. Remove the stalk promptly if the leek is still standing. [Royal Horticultural Society – growing leeks](https://www.rhs.org.uk/vegetables/leeks/grow-your-own)
 - Early/summer types are harvested mid-July through August; late/winter types
@@ -204,6 +213,11 @@ Bad neighbours:
 - [ProSpecieRara - Angaben zur Pflanzenanzucht](https://cms.prospecierara.ch/assets/website/prospecierara.ch/Pflanzen/Wissen/20221214_Angaben_zur_Pflanzenzucht_by_ProSpecieRara.pdf)
 - [BUND - Mischkultur: Gute und schlechte Nachbarn](https://www.bund.net/fileadmin/user_upload_bund/publikationen/naturnahes-gaertnern/Mischkultur-Gemuese-BUND.pdf)
 - [Bayerische Gartenakademie - Mischkulturen im Gemüsegarten, Merkblatt 2104](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2104-2020.pdf)
+- [Baumann et al., leek–celery competition](https://acsess.onlinelibrary.wiley.com/doi/10.2135/cropsci2001.413764x)
+- [Grower guidance – Chinese cabbage](https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/fc417b32b0301277c12577190031b799/63ddf8fb46aba087c12572f8004eab8e/%24FILE/Gem%C3%BCsearten%20f%C3%BCr%20den%20Hausgarten.pdf#page=2)
+- [Grower guidance – Leaf lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html)
+- [Grower guidance – Romaine lettuce](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/lattich.html)
+- [Grower guidance – Sugarloaf chicory](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/zuckerhut.html)
 
 ## Research Status
 - Quality at bolting checked (2026-12-12).
@@ -211,7 +225,7 @@ Bad neighbours:
 - Calendar values researched on: 2026-09-21
 - Yield and spacing values researched on: 2026-09-22
 - General crop note exists: not applicable (this is the general crop note)
-- Open source conflicts: none found; sources agree that early and late
+- Open source conflicts: leek and celery gave mixed results (see Companion Planting). Sources agree that early and late
   maturity groups differ substantially, so the general calendar values are
   documented compromises. The 500 dt/ha LfL fertilization-planning yield
   figure is higher than the 300-400 dt/ha garden-scale harvest figure used
