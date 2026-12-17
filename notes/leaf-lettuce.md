@@ -141,9 +141,18 @@ For marketable leaf lettuce, a North Carolina extension guide gives 50–60 days
 - The official crop species library has `Kopfsalat` (butterhead),
   `Eisbergsalat` (iceberg) and `Römersalat` (romaine) as separate species, and
   a broad `Salat` species (`Lactuca sativa`) that was judged too general in
-  `docs/crop-species-linking.md`. A `Pflücksalat` species (`Lactuca sativa
-  var. crispa`) does not exist yet; linking needs a species proposal. Open
-  mapping question.
+  `docs/crop-species-linking.md`. Decision (2026-12-17): leaf lettuce gets its
+  own official species `Pflücksalat` / Leaf lettuce (`Lactuca sativa var.
+  crispa`), parallel to `Kopfsalat`, `Eisbergsalat` and `Römersalat`. The
+  broad `Salat` species stays for existing project crops but is not used for
+  new library entries. `Schnittsalat` and `Blattsalat` are search synonyms
+  only; `Blattsalat` is ambiguous in everyday German (any leafy salad) and
+  must not become a displayed name. No separate Austrian or Swiss name was
+  found: [ReinSaat](https://www.reinsaat.at/shop/DE/salate/pfluecksalate_bunte_salate_1/)
+  (Austria) and [Sativa Rheinau](https://www.sativa-rheinau.ch/hausgarten/tipps/kulturblaetter/pfluecksalatschnittsalat.html)
+  (Switzerland) both use `Pflücksalat`.
+  EPPO code: `LACSP` ([EPPO Global Database](https://gd.eppo.int/taxon/LACSP)),
+  which lists `Pflücksalat`, `Schnittsalat` and `Blattsalat` as German names.
 - Oak-leaf lettuce (`Eichblattsalat`) is kept inside this crop instead of
   becoming its own crop: it is the same botanical variety (`var. crispa`), and
   both Hortipendium and ReinSaat group it with leaf lettuces. Its single
