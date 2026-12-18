@@ -9,7 +9,7 @@
 - Small romaine types are sold as romaine hearts (`Romana Herzen`,
   `Little-Gem-Typen`) and are planted much closer than full-size romaine.
 - Life cycle: annual.
-- Growth duration is left as a range by cultivar and head size; see the verified examples under Crop timing.
+- Growth duration: 50 days from planting as a general planning value for full-size heads; cultivars and head sizes differ (see Crop timing and `Planning Value Derivations`).
 - Harvest duration: open; no source gives the harvest period of one planting
   (decision of 2026-12-08).
 - Propagation duration: open as one value; about 21 days in summer and about
@@ -116,10 +116,15 @@ For nursery planning, the US head-lettuce protocol schedules sowing 3–4 weeks 
 
 ## Planning Value Derivations
 - Taking the wider end of both spacing ranges gives about 9.5 full-size heads per square metre (1 ÷ 0.30 ÷ 0.35), close to the commercial density of 10 plants/m².
-- Growth duration: left open. Hortipendium's early-cropping table gives
-  only a protected early crop (planted late February, harvest from about
-  19 April to 1 May, so about 8-9 weeks under double cover), which does not
-  fit the main season. Field timing is documented for individual cultivars under Crop timing.
+- Growth duration: 50 days from planting as a general planning value for
+  full-size heads. Decision (2026-12-18): the crop library requires one growth
+  duration for a general entry. The full-head Forellenschluss sheet gives
+  45-60 days after planting, and Little Gem hearts take about 40 days; 50
+  days lies in the main range and matches the other lettuce crops. Varieties
+  set their own value. Hortipendium's early-cropping table gives only a
+  protected early crop (planted late February, harvest from about 19 April to
+  1 May, so about 8-9 weeks under double cover), which does not fit the main
+  season.
 - Yield: 4.5 kg/m² for full-size romaine and 3.0 kg/m² for romaine hearts,
   from the yield levels of 450 dt/ha (`Salate, Romana`) and 300 dt/ha
   (`Salate, Romana Herzen`) in the [Düngeverordnung (DüV), Anlage 4, Tabelle

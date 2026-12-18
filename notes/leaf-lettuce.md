@@ -12,10 +12,10 @@
   (`cut and come again`); cutting types can be sown densely for baby leaf.
   See "Identity And Mapping Note".
 - Life cycle: annual, like all garden lettuce.
-- Growth duration: open at general level, because the harvest forms differ
-  (whole rosette, repeated picking, baby leaf). Oak-leaf rosettes of about
-  400 g take about 36-60 days from planting, depending on season (see
-  `Planning Value Derivations`).
+- Growth duration: 50 days from planting as a general planning value for
+  whole rosettes (oak-leaf, lollo); about 36 days in summer and about 60 days
+  in spring and autumn. Picking and cutting types give a first harvest
+  sooner. See `Planning Value Derivations`.
 - A planned two-cut leaf crop has 21–28 days between cuts. For a single mature rosette or a longer run of individual leaves the holding time is open.
 - Propagation duration: about 21 days in summer and up to about 70 days for
   the first sowings of the year
@@ -156,8 +156,9 @@ For marketable leaf lettuce, a North Carolina extension guide gives 50–60 days
 - Oak-leaf lettuce (`Eichblattsalat`) is kept inside this crop instead of
   becoming its own crop: it is the same botanical variety (`var. crispa`), and
   both Hortipendium and ReinSaat group it with leaf lettuces. Its single
-  whole-rosette harvest differs from picking types, so growth duration is
-  given per variety, not at general level.
+  whole-rosette harvest differs from picking types; the general growth
+  duration is set for whole rosettes, and picking types override it per
+  variety.
 - The cutting lettuce `Catalogna` (`Lactuca sativa var. crispa`) belongs here.
   It must not be confused with the chicory `Catalogna` (`Cichorium intybus`),
   see `notes/puntarelle.md`.
@@ -169,8 +170,13 @@ For marketable leaf lettuce, a North Carolina extension guide gives 50–60 days
   spring, 36 days in summer and 58 days in autumn. The mean is about 51 days,
   rounded to 50 days from planting. The page gives the same figures as the
   Hortipendium head-lettuce page, so they are typical lettuce culture
-  durations rather than oak-leaf-specific measurements. Used for oak-leaf
-  varieties only; the general crop stays open.
+  durations rather than oak-leaf-specific measurements. Decision
+  (2026-12-18): used as the general planning value, because the crop library
+  requires one growth duration for a general entry and whole rosettes are the
+  main form; picking types (first leaves about 30-45 days after
+  transplanting, see `Crop timing`) set their own value per variety. The
+  seasonal values (60/36/58) are the better basis once the planner supports
+  growth durations per season.
 - Yield: 3.5 kg/m² from the yield level of 350 dt/ha that the
   [Düngeverordnung (DüV), Anlage 4, Tabelle
   4](https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html) gives for
@@ -219,7 +225,6 @@ For marketable leaf lettuce, a North Carolina extension guide gives 50–60 days
   germination 15-18 °C in 7-14 days (ProSpecieRara) versus 10-15 °C in 4-7
   days (Sativa); spacing 30 x 30 cm (Hortipendium density) versus 25-30 x
   15-20 cm (Sativa).
-- Open mapping questions: no `Pflücksalat` species in the official library
-  yet; general growth duration open because harvest forms differ; BUND
+- Open mapping questions: BUND
   neighbours `Rüben` and `Kohlgewächse` not resolved.
 - Public-readiness: needs review.
