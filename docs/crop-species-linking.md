@@ -85,9 +85,18 @@ It contains no tokens, project identifiers, or production IDs.
 ## Already linked
 
 These general crops already have an official crop species and need no action:
-Aubergine, Blattsenf, Borretsch, Buchweizen, Buschbohne, Chinakohl, Gurke,
-Karfiol, Karotte, Kidneybohne, Knollenfenchel, Kohlrabi, Kürbis, Majoran,
-Pastinake, Tomate, Zuckermais.
+Aubergine, Blattsenf, Borretsch, Buchweizen, Buschbohne, Chinakohl,
+Einlegegurke, Fleischtomate, Karfiol, Karotte, Kidneybohne, Kirschtomate,
+Knollenfenchel, Kohlrabi, Kürbis, Majoran, Pastinake, Salattomate,
+Schlangengurke, Soßentomate, Zuckermais.
+
+`Gurke` and `Tomate` were removed from this list on 2026-12-18. Both are
+umbrella terms over crops with different harvest forms (see
+`notes/snake-cucumber.md`, `notes/pickling-cucumber.md` and the tomato notes),
+so they are not used as crop identities, although the broad live species
+`Gurke` and `Tomate` still exist for older project crops. A source that names
+only "cucumber" or "tomato" applies to every specific crop of that species,
+for example a companion relation is entered on each of them.
 
 ## Open questions for the OpenFarmPlanner maintainers
 
