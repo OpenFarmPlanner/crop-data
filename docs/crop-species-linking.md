@@ -69,6 +69,7 @@ It contains no tokens, project identifiers, or production IDs.
 
 | Crop identity | Recommended species (de / en) | Botanical name | Notes |
 |---|---|---|---|
+| Snackgurke | Snackgurke / Snack cucumber | *Cucumis sativus* | Short fresh-eating cucumbers (about 12-20 cm), own crop decided on 2026-12-18 next to `Schlangengurke` and `Einlegegurke`; the breeder ReinSaat keeps them as a separate group. No live species yet; needs a proposal. Search synonyms `Minigurke`, `Jausengurke`. See `notes/snack-cucumber.md`. |
 | Porree | Porree / Leek | *Allium ampeloprasum* (Porrum group); often written *Allium porrum* | |
 | Spinat | Spinat / Spinach | *Spinacia oleracea* | See `notes/spinach.md`. |
 | Rote Rübe | Rote Rübe / Beetroot | *Beta vulgaris* subsp. *vulgaris* (Conditiva group) | |

@@ -3,29 +3,17 @@
   sativus`) with dark green, slightly hairy, low-seed fruits of 15–20 cm
   without bitterness. Most of the yield comes from side shoots
   ([ReinSaat – RS-Gu-01.25 (Minyara)](https://www.reinsaat.at/shop/DE/gurken/rs-gu-01.25_minyara/)).
-- ReinSaat calls it a snack cucumber.
-  [Hof Jeebel – Minyara](https://biogartenversand.de/biosaatgut/gurken/minigurke-minyara)
-  sells it as a mini cucumber and calls it a pickling cucumber.
+- ReinSaat calls it a snack cucumber; it belongs to the general crop
+  `Snackgurke` (see "Identity And Mapping Note").
 
-## Identity And Mapping Question
-- `Gurke` is an umbrella term and not a crop identity here (see
-  `snake-cucumber.md` and `pickling-cucumber.md`), so the variety must be
-  placed under a specific crop.
-- Source review (2026-12-18): the breeder
+## Identity And Mapping Note
+- General crop: `Snackgurke` (`notes/snack-cucumber.md`). The breeder
   [ReinSaat](https://www.reinsaat.at/shop/DE/gurken/snackgurken/) files
-  Minyara under `Snackgurken`, together with other short fresh-eating
-  cucumbers, and not under `Einlegegurken`, `Schlangengurken` or
-  `Feldgurken`. Its product text calls it a snack cucumber (`Jausengurke`)
+  Minyara under `Snackgurken` and calls it a snack cucumber (`Jausengurke`)
   for greenhouse growing. [Hof Jeebel](https://biogartenversand.de/biosaatgut/gurken/minigurke-minyara)
   titles it a mini cucumber but calls it a pickling cucumber in the text;
   neither page names pickling as a use. The breeder's classification is
-  followed: Minyara is a snack cucumber, not a pickling cucumber.
-- Open mapping question: snack cucumbers are short (here 15–20 cm) fresh-eating
-  cucumbers, grown and pruned like slicing cucumbers but harvested as smaller
-  fruits. They are either their own crop (`Snackgurke`) or kept under
-  `Schlangengurke` as a short type, the way romaine hearts stay under
-  `Römersalat`. No `Snackgurke` crop species exists in the official library
-  yet. Values from `snake-cucumber.md` are not reused until this is decided.
+  followed (decision of 2026-12-18).
 
 ## Sowing & Planting
 - Spacing: ReinSaat gives 100 × 40 cm in the greenhouse and 100 × 30–40 cm in
@@ -33,8 +21,14 @@
   from mid-May. Hof Jeebel gives no spacing.
 
 ## Comparison With General Crop Data
-- Spacing: the general note's values depend on the training method and are not
-  reused (see the identity question). The variety source gives its own values.
+- Spacing: the same as the general crop (100 × 40 cm in the greenhouse,
+  100 × 30-40 cm in the field); ReinSaat gives the same cultivation notes for
+  all its snack cucumbers.
+- Fruit length 15-20 cm lies within the general harvest size.
+- Growth duration, germination, site values, plant family, nutrient demand,
+  rotation break and neighbours are reused from the general crop; no
+  contradicting variety-specific source was found.
+- Seed type: not stated by the sources, so left open.
 
 ## Planning Value Derivations
 - Field spacing: 100 cm between rows and 35 cm within the row, about 2.9
@@ -47,11 +41,10 @@
 - [ReinSaat – Snackgurken](https://www.reinsaat.at/shop/DE/gurken/snackgurken/)
 
 ## Research Status
-- Identity reviewed on 2026-12-18: snack cucumber per the breeder; crop
-  placement (own crop or under Schlangengurke) open.
+- Identity reviewed on 2026-12-18: snack cucumber per the breeder, placed
+  under the new general crop `Snackgurke`.
 - Spacing researched on 2026-12-12.
-- General crop note exists: yes (`snake-cucumber.md`), with an open mapping
-  question for this cucumber type.
+- General crop note exists: yes (`snack-cucumber.md`).
 - Source conflict resolved in favour of the breeder: snack cucumber, not
   pickling cucumber (Hof Jeebel's own title also says mini cucumber).
 - Sections not yet researched: timing, germination, yield and other traits.
