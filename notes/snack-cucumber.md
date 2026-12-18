@@ -1,7 +1,7 @@
 ## Short Description
 - `Snackgurke` (Kultur name; English name Snack cucumber; also `Minigurke`,
   `Jausengurke`) covers short cucumbers (`Cucumis sativus`) grown for fresh
-  eating and harvested at about 12-20 cm fruit length. They are trained and
+  eating and harvested at about 8-20 cm fruit length. They are trained and
   pruned like slicing cucumbers, mostly under glass or in protected field
   growing, but picked as small fruits that are eaten whole.
   [ReinSaat](https://www.reinsaat.at/shop/DE/gurken/snackgurken/) keeps them
@@ -104,6 +104,17 @@ well, with the same evidence levels.
   term and not a crop identity (see `snake-cucumber.md`).
 - Official crop species: no `Snackgurke` species exists in the library yet;
   linking needs a species proposal.
+- Size classes: professional seed catalogues split short cucumbers further.
+  [Rijk Zwaan](https://visuals.rijkzwaan.com/m/7d9dfd27dfd400a9/original/RZNL_Assortiment-komkommerrassen-25-26_v3.pdf)
+  lists snack, mini and midi cucumbers as separate groups next to long
+  cucumbers, [Nunhems](https://www.nunhems.com/dam/jcr:986d9747-49dd-490a-a8bc-30c7ff513e71/nunhems/www/iberia/2025/CUX/Pepino_Catalogogeneral_2025.pdf)
+  separates `Pepino Mini` and `Pepino Snack`, and
+  [FreshPlaza](https://www.freshplaza.com/europe/article/9694004/growing-the-market-for-snack-cucumbers/)
+  describes snack cucumbers in the narrow sense as about 8-12 cm, smaller than
+  mini cucumbers. This crop follows ReinSaat and covers all short
+  fresh-eating types (snack, mini such as Beit Alpha, and midi such as Silvia),
+  because they share the cultivation and harvest logic; the size class is a
+  variety trait.
 - `Jausengurke` (ReinSaat, Austria) is kept as a search synonym; it is not
   documented as a regional display name.
 - Mexican sour gherkin (`Mexikanische Minigurke`, *Melothria scabra*) is a
