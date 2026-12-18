@@ -17,13 +17,17 @@ research now resolves all **948 it/pt/nl entries**, with **83 explicit search
 aliases** and no unresolved rows. On 2026-12-17 the new species `Pflücksalat`
 (*Lactuca sativa* var. *crispa*, lettuce split) added three reviewed entries
 (`it` Lattuga da taglio, `pt` Alface de folha solta, `nl` Pluksla) and one more
-alias (`Snijsla`).
+alias (`Snijsla`). On 2026-12-18 the new species `Snackgurke` (*Cucumis
+sativus*, short fresh-eating cucumbers) added three reviewed entries
+(`it` Cetriolo mini, `pt` Minipepino, `nl` Snackkomkommer) with one alias
+each; the Italian and Portuguese evidence is weak, the Portuguese source is
+Brazilian only.
 
 | Language | Reference country | Reviewed names | Unresolved entries |
 | --- | --- | ---: | ---: |
-| it | Italy | 317 | 0 |
-| pt | Portugal, pt-PT | 317 | 0 |
-| nl | Netherlands, nl-NL | 317 | 0 |
+| it | Italy | 318 | 0 |
+| pt | Portugal, pt-PT | 318 | 0 |
+| nl | Netherlands, nl-NL | 318 | 0 |
 
 `reviewed` includes the ten deliberate scientific display labels below. It
 means the name/identity decision is documented; it does not mean every crop
