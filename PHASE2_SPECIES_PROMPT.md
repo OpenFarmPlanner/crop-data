@@ -25,7 +25,8 @@ edits species metadata; it does not decide taxonomy on its own authority.
   (`notes/*.md`, `docs/crop-species-linking.md`, and for French and Spanish
   translations `docs/crop-species-names-fr-es.md`, and for Italian, Portuguese
   and Dutch `docs/crop-species-names-it-pt-nl.md` with
-  `data/crop-species-names-it-pt-nl.csv`). Write only translation rows that
+  `data/crop-species-names-it-pt-nl.csv`, and for Swedish
+  `docs/crop-species-names-sv.md` with `data/crop-species-names-sv.csv`). Write only translation rows that
   carry no open flag or have per-language status `reviewed`. Candidate names
   in unresolved rows are not approved common names or synonyms. If the live library is
   missing something the notes already establish, sync it. If the notes
@@ -81,7 +82,9 @@ edits species metadata; it does not decide taxonomy on its own authority.
 
 For the it/pt/nl backfill, first verify the target language is enabled in the
 deployed API; planner#949 being closed alone does not establish deployment.
-Use Italy, Portugal (pt-PT) and the Netherlands respectively. Audit every
+Use Italy, Portugal (pt-PT) and the Netherlands respectively. The same steps
+apply to the Swedish backfill (Sweden, sv-SE; issue #36) once planner#2895 is
+merged and deployed. Audit every
 current published species immediately before preparing the review diff; never
 assume the historical 202-species fr/es snapshot covers it. Use the
 [`offline planner`](scripts/plan_species_translations.py) as documented in the

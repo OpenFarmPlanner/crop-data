@@ -116,8 +116,30 @@ class TranslationPlanTests(unittest.TestCase):
     def test_public_research_has_complete_language_coverage(self):
         rows = planner.load_research()
         self.assertTrue(rows)
-        self.assertEqual(len(rows), planner.coverage(rows)['species'] * 3)
+        self.assertEqual(len(rows), planner.coverage(rows)['species'] * len(planner.LANGUAGES))
         self.assertTrue(all(r['status'] == 'reviewed' for r in rows))
+
+    def test_swedish_is_planned_only_when_enabled(self):
+        self.assertIn('sv', planner.LANGUAGES)
+        changes = self.plan(enabled=['sv'])['patches'][0]['patch']['translations']
+        self.assertEqual(changes, [dict(
+            language_code='sv', common_name='Name sv', synonyms=['New alias'], regional_names={},
+        )])
+        languages = {t['language_code'] for t in self.plan()['patches'][0]['patch']['translations']}
+        self.assertEqual(languages, {'it', 'pt', 'nl'})
+
+    def test_public_tables_load_alone_and_must_cover_the_same_identities(self):
+        for table, languages in planner.RESEARCH_TABLES.items():
+            with self.subTest(table=table.name):
+                self.assertEqual({r['language_code'] for r in planner.load_research(table)}, set(languages))
+        original = planner.load_table
+        try:
+            planner.load_table = lambda path, languages: (
+                original(path, languages)[1:] if languages == ('sv',) else original(path, languages))
+            with self.assertRaises(ValueError):
+                planner.load_research()
+        finally:
+            planner.load_table = original
 
     def test_research_rejects_writable_unresolved_entries_and_duplicate_names(self):
         for change in ['unresolved-name', 'duplicate-name', 'missing-language']:

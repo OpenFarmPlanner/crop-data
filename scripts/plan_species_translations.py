@@ -11,8 +11,13 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
 
-LANGUAGES = ('it', 'pt', 'nl')
-RESEARCH = Path(__file__).resolve().parents[1] / 'data/crop-species-names-it-pt-nl.csv'
+DATA = Path(__file__).resolve().parents[1] / 'data'
+# Each public table must cover exactly these languages for every crop identity.
+RESEARCH_TABLES = {
+    DATA / 'crop-species-names-it-pt-nl.csv': ('it', 'pt', 'nl'),
+    DATA / 'crop-species-names-sv.csv': ('sv',),
+}
+LANGUAGES = tuple(language for languages in RESEARCH_TABLES.values() for language in languages)
 FIELDS = {
     'german_name', 'scientific_name', 'language_code', 'common_name',
     'synonyms', 'status', 'sources', 'candidates', 'note',
@@ -34,7 +39,18 @@ def string_list(value: object, field: str) -> list[str]:
     return value
 
 
-def load_research(path: Path = RESEARCH) -> list[dict]:
+def load_research(path: Path | None = None) -> list[dict]:
+    """Load one table, or all public tables when no path is given."""
+    if path is not None:
+        return load_table(path, RESEARCH_TABLES.get(path.resolve(), LANGUAGES))
+    tables = [load_table(table, languages) for table, languages in RESEARCH_TABLES.items()]
+    identities = [{identity(r['german_name'], r['scientific_name']) for r in rows} for rows in tables]
+    if any(keys != identities[0] for keys in identities):
+        raise ValueError('Research tables cover different crop identities')
+    return [row for rows in tables for row in rows]
+
+
+def load_table(path: Path, expected_languages: tuple[str, ...]) -> list[dict]:
     with path.open(encoding='utf-8', newline='') as stream:
         reader = csv.DictReader(stream)
         if set(reader.fieldnames or ()) != FIELDS:
@@ -51,7 +67,7 @@ def load_research(path: Path = RESEARCH) -> list[dict]:
                 raise ValueError(f'Missing {f}')
         key = identity(row['german_name'], row['scientific_name'])
         language = row['language_code']
-        if language not in LANGUAGES or (key, language) in seen:
+        if language not in expected_languages or (key, language) in seen:
             raise ValueError('Unsupported language or duplicate research identity/language')
         seen.add((key, language))
         languages_by_identity.setdefault(key, set()).add(language)
@@ -77,8 +93,8 @@ def load_research(path: Path = RESEARCH) -> list[dict]:
             aliases = [normalized(a) for a in row['synonyms']]
             if len(set(aliases)) != len(aliases) or normalized(row['common_name']) in aliases:
                 raise ValueError('Duplicate reviewed aliases')
-    if not rows or any(languages != set(LANGUAGES) for languages in languages_by_identity.values()):
-        raise ValueError('Each identity must have a review or exception in all three languages')
+    if not rows or any(languages != set(expected_languages) for languages in languages_by_identity.values()):
+        raise ValueError('Each identity must have a review or exception in every language of the table')
     return rows
 
 
@@ -88,6 +104,7 @@ def coverage(rows: list[dict]) -> dict:
         'languages': {
             language: dict(Counter(r['status'] for r in rows if r['language_code'] == language))
             for language in LANGUAGES
+            if any(r['language_code'] == language for r in rows)
         },
     }
 
@@ -188,7 +205,7 @@ def build_plan(rows: list[dict], snapshot: list[dict], enabled_languages: list[s
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--research', type=Path, default=RESEARCH)
+    parser.add_argument('--research', type=Path, help='One research table; default: all public tables')
     parser.add_argument('--snapshot', type=Path, help='Private, fresh complete published catalogue JSON list')
     parser.add_argument('--enabled-languages', nargs='+', choices=LANGUAGES)
     parser.add_argument('--out', type=Path, help='Private output path, normally under sync-private/')
@@ -206,7 +223,7 @@ def main() -> None:
         private_root = Path(__file__).resolve().parents[1] / 'sync-private'
         if not args.out.resolve().is_relative_to(private_root.resolve()):
             raise ValueError('Plan output must be inside the git-ignored sync-private directory')
-        if args.out.resolve() in (args.snapshot.resolve(), args.research.resolve()):
+        if args.out.resolve() in {p.resolve() for p in (args.snapshot, args.research, *RESEARCH_TABLES) if p}:
             raise ValueError('Output must not overwrite an input')
         plan = build_plan(rows, json.loads(args.snapshot.read_text(encoding='utf-8')), args.enabled_languages)
         args.out.parent.mkdir(parents=True, exist_ok=True)

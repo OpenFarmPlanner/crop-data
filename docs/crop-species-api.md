@@ -79,12 +79,13 @@ API prefix is identical — only the path segment and the bearer token differ).
   update must still repeat the current `common_name`. Read the record back
   after every write.
 - The planner's `SUPPORTED_LANGUAGE_CODES` includes `de`, `en`, `fr`, `es`,
-  `it`, `pt` and `nl` after planner#949. This is a source-code contract, not
+  `it`, `pt` and `nl` after planner#949. Swedish (`sv`) follows with
+  planner#2895, which was still open on 2026-12-26. This is a source-code contract, not
   proof that a particular deployment supports a language. Verify deployment
   support before writing each new language; a closed application issue or a
   fallback display label is insufficient evidence. Do not probe with writes.
   `de` remains canonical. `it` uses Italy, `pt` uses Portugal (pt-PT), and
-  `nl` uses the Netherlands as reference countries. This does not change
+  `nl` uses the Netherlands and `sv` uses Sweden as reference countries. This does not change
   mandatory-translation or fallback policies.
 - A read-only deployment check can use unauthenticated `GET /version/` (omit the catalogue token, which is intentionally restricted to catalogue endpoints), then inspect
   `backend/config/languages.py` and the crop-species translation validator in
@@ -93,7 +94,7 @@ API prefix is identical — only the path segment and the bearer token differ).
   configuration. Keep the observed deployment version and evidence in the
   private review log. A generic schema may omit the crop-species endpoints;
   its absence is not proof that the endpoint or language is unsupported.
-- New `fr`/`es`/`it`/`pt`/`nl` entries use `common_name`, `synonyms` and
+- New `fr`/`es`/`it`/`pt`/`nl`/`sv` entries use `common_name`, `synonyms` and
   `regional_names: {}`. Never introduce regional display keys for Brazil,
   Belgium or Italy. When updating an existing entry, preserve its approved
   aliases and regional names: never clear a live list merely because a new
@@ -163,6 +164,14 @@ alias with `?q=` and verify that the original species ID appears (follow
 pagination, and allow shared synonyms to return multiple crops). Record these
 checks privately. Replanning against the verified snapshot must yield no
 remaining patches for those entries.
+
+### Swedish Backfill
+
+The same workflow applies to Swedish, with the
+[Swedish notes](crop-species-names-sv.md) and
+[table](../data/crop-species-names-sv.csv) as the Phase 1 basis. Start only
+when the deployed release supports `sv`, and plan with
+`--enabled-languages sv`.
 
 ### Search Ranking Follow-up
 
