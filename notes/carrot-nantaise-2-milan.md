@@ -45,8 +45,20 @@ Count the variety’s 90–110 days from direct sowing for the normal bunching o
 
 - For fresh roots reuse the general 21-day field harvest interval. The length of field storage for this selection remains unverified.
 - Growth duration: 100 days, a variety-specific value within the general range.
-- Name: ReinSaat's product name is `Nantaise 2/Milan`; seed lists may shorten
-  it to `Nantaise 2`. Both names refer to this selection.
+- Name and identity: `Nantaise 2/Milan` is an organic selection from the older
+  open-pollinated variety `Nantaise 2` (also sold as `Nantes 2` or
+  `Early Nantes 2`). [Bingenheimer Saatgut](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/carrots/nantaise-2-milan-g286)
+  names M. Pickel as breeder, and [Sativa](https://www.sativa.bio/en/nantaise-2-milan-ks-carrots-bioverita-ka45)
+  sells it under the same name. Plain `Nantaise 2` is still sold by other
+  suppliers, for example
+  [Ferme de Sainte Marthe](https://www.fermedesaintemarthe.com/en/products/carotte-nantaise-2-ab),
+  and [Fryd](https://fryd.app/en/library/plants/8-carrots/varieties/7983-nantaise2)
+  lists `Nantaise 2` and `Nantaise 2/Milan` as separate varieties.
+- Treat `Nantaise 2` as this selection only when the source is ReinSaat or
+  another seller of the Milan line. Without such a source, `Nantaise 2` is the
+  older parent variety and not a duplicate of this note. Values in this note
+  come from the Milan selection and must not be copied to `Nantaise 2` without
+  a separate source.
 - Thousand kernel weight: 1.15 g, the value ReinSaat gives for its current seed
   lot of this variety; the general crop note gives 1.1 g. Lot values vary from
   year to year.
@@ -63,9 +75,16 @@ Count the variety’s 90–110 days from direct sowing for the normal bunching o
 - [Illinois Extension, harvesting carrots](https://extension.illinois.edu/gardening/carrots)
 - [ReinSaat - Nantaise 2/Milan](https://www.reinsaat.at/shop/DE/karotten_moehren_1/nantaise_2_milan/)
 - [ReinSaat - Unternehmen](https://www.reinsaat.at/DE/unternehmen/)
+- [Bingenheimer Saatgut - Nantaise 2/Milan](https://www.bingenheimersaatgut.de/en/organic-seeds/vegetables/carrots/nantaise-2-milan-g286)
+- [Sativa - Nantaise 2 Milan KS](https://www.sativa.bio/en/nantaise-2-milan-ks-carrots-bioverita-ka45)
+- [Ferme de Sainte Marthe - Carotte Nantaise 2](https://www.fermedesaintemarthe.com/en/products/carotte-nantaise-2-ab)
+- [Fryd - Nantaise 2](https://fryd.app/en/library/plants/8-carrots/varieties/7983-nantaise2)
 
 ## Research Status
 
+- Name identity reviewed on 2026-12-17: `Nantaise 2` and `Nantaise 2/Milan`
+  are separate; the earlier claim that both names mean this selection was
+  corrected.
 - Crop timing reviewed on 2026-12-12. The named variety’s 90–110 growing days and the general fresh lifting interval were checked separately.
 - Researched on: 2026-12-09
 - General crop note exists: yes (`carrot.md`)

@@ -6,8 +6,9 @@
   for that separate Kultur and the identity note there.
 - `Gurke` alone is a genus-level umbrella term used loosely in shops and
   everyday German; it is not used here as a Kultur name. In this project it
-  may appear only as a generic alias pointing to either `Schlangengurke` or
-  `Einlegegurke`, never as the crop identity itself.
+  may appear only as a generic alias pointing to `Schlangengurke`,
+  `Einlegegurke` or `Snackgurke` (short fresh-eating cucumbers, see
+  `notes/snack-cucumber.md`), never as the crop identity itself.
 - Warm-season, frost-sensitive fruiting crop; needs warm soil, high water and
   nutrient supply, and shelter from wind
   ([LWG Veitshöchheim - Gurkenanbau im Freiland](https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/064405/index.php)).

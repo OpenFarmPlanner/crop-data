@@ -45,6 +45,7 @@ It contains no tokens, project identifiers, or production IDs.
 | Crop identity | Recommended species (de / en) | Botanical name | Notes |
 |---|---|---|---|
 | Kopfsalat | Kopfsalat / Butterhead lettuce | *Lactuca sativa* var. *capitata* | Removed the former "Salat" entry (2026-10-02): too general a crop identity, mixing head, cut, and romaine types with different calendar logic under one species, and the live library already carries `Eisbergsalat`/`Iceberg lettuce` and `Römersalat`/`Romaine lettuce` as separate species (confirmed by a 2026-10-02 `q=Salat`/`q=Kopfsalat` search), so a shared generic species contradicts the "narrowest reusable crop identity" rule. `Kopfsalat` here means the butterhead type specifically, matching that existing split. See `notes/head-lettuce.md`; note that note's own "Short Description" still describes head lettuce as covering butterhead, iceberg, and batavia together and has not yet been split to match — flagged as an open point, not resolved here. |
+| Pflücksalat | Pflücksalat / Leaf lettuce | *Lactuca sativa* var. *crispa* | Loose-leaf lettuce: oak-leaf, lollo, picking and cutting types. Own species decided on 2026-12-17, parallel to `Kopfsalat`, `Eisbergsalat` and `Römersalat`; the broad `Salat` species is not used for new library entries. Search synonyms `Schnittsalat`, `Blattsalat`; no separate Austrian or Swiss name. EPPO code `LACSP`. See `notes/leaf-lettuce.md`. |
 | Radicchio | Radicchio / Red chicory | *Cichorium intybus* var. *foliosum* | Heading red chicory. See `notes/radicchio.md`. |
 | Puntarelle | Puntarelle / Catalogna chicory | *Cichorium intybus* var. *foliosum* | Same botanical variety as Radicchio, but the harvest form (flower shoots) and calendar differ enough to justify a separate official species rather than one shared "leaf chicory". Flag for the OpenFarmPlanner maintainers. See `notes/puntarelle.md`. |
 | Strohblume | Strohblume / Strawflower | *Xerochrysum bracteatum* (syn. *Helichrysum bracteatum*) | Ornamental cut flower; yield stays open. See `notes/strawflower.md`. |
@@ -68,6 +69,7 @@ It contains no tokens, project identifiers, or production IDs.
 
 | Crop identity | Recommended species (de / en) | Botanical name | Notes |
 |---|---|---|---|
+| Snackgurke | Snackgurke / Snack cucumber | *Cucumis sativus* | Short fresh-eating cucumbers (snack, mini and midi types, about 8-20 cm), own crop decided on 2026-12-18 next to `Schlangengurke` and `Einlegegurke`; the breeder ReinSaat keeps them as a separate group. No live species yet; needs a proposal. Search synonyms `Minigurke`, `Jausengurke`. See `notes/snack-cucumber.md`. |
 | Porree | Porree / Leek | *Allium ampeloprasum* (Porrum group); often written *Allium porrum* | |
 | Spinat | Spinat / Spinach | *Spinacia oleracea* | See `notes/spinach.md`. |
 | Rote Rübe | Rote Rübe / Beetroot | *Beta vulgaris* subsp. *vulgaris* (Conditiva group) | |
@@ -84,9 +86,18 @@ It contains no tokens, project identifiers, or production IDs.
 ## Already linked
 
 These general crops already have an official crop species and need no action:
-Aubergine, Blattsenf, Borretsch, Buchweizen, Buschbohne, Chinakohl, Gurke,
-Karfiol, Karotte, Kidneybohne, Knollenfenchel, Kohlrabi, Kürbis, Majoran,
-Pastinake, Tomate, Zuckermais.
+Aubergine, Blattsenf, Borretsch, Buchweizen, Buschbohne, Chinakohl,
+Einlegegurke, Fleischtomate, Karfiol, Karotte, Kidneybohne, Kirschtomate,
+Knollenfenchel, Kohlrabi, Kürbis, Majoran, Pastinake, Salattomate,
+Schlangengurke, Soßentomate, Zuckermais.
+
+`Gurke` and `Tomate` were removed from this list on 2026-12-18. Both are
+umbrella terms over crops with different harvest forms (see
+`notes/snake-cucumber.md`, `notes/pickling-cucumber.md` and the tomato notes),
+so they are not used as crop identities, although the broad live species
+`Gurke` and `Tomate` still exist for older project crops. A source that names
+only "cucumber" or "tomato" applies to every specific crop of that species,
+for example a companion relation is entered on each of them.
 
 ## Open questions for the OpenFarmPlanner maintainers
 

@@ -7,8 +7,9 @@
   slicing use.
 - `Gurke` alone is a genus-level umbrella term used loosely in shops and
   everyday German; it is not used here as a Kultur name. It may appear only
-  as a generic alias pointing to either `Einlegegurke` or `Schlangengurke`,
-  never as the crop identity itself.
+  as a generic alias pointing to `Einlegegurke`, `Schlangengurke` or
+  `Snackgurke` (see `notes/snack-cucumber.md`), never as the crop identity
+  itself.
 - Warm-season, frost-sensitive fruiting crop; performs best on loam or loess
   soils with high humus content that warm easily
   ([Hortigate - Einlegegurke: Anbau- und Sortenhinweise für Rheinland-Pfalz](https://www.hortigate.de/publikation/97356/Einlegegurke-Anbau-und-Sortenhinweise-fuer-den-Anbau-in-RheinlandPfalz/)).
