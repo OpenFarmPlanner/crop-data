@@ -1,6 +1,6 @@
 ---
 name: phase2-species-sync
-description: Write names that this repository's approved notes already establish (synonyms, regional names for Austria/Switzerland, fr/es translations, a missing species proposal) into OpenFarmPlanner's official crop species library with the admin crop-library token (Phase 2, admin only). Use when the user explicitly asks to update the official crop species / Kulturarten for researched crops. Not for importing a crop list (import-crop-species-list), not for GRIN batches (grin-species-batch), not for project Cultures (phase2-culture-sync).
+description: Write names that this repository's approved notes already establish (synonyms, regional names for Austria/Switzerland, fr/es/it/pt/nl/sv translations, a missing species proposal) into OpenFarmPlanner's official crop species library with the admin crop-library token (Phase 2, admin only). Use when the user explicitly asks to update the official crop species / Kulturarten for researched crops. Not for importing a crop list (import-crop-species-list), not for GRIN batches (grin-species-batch), not for project Cultures (phase2-culture-sync).
 argument-hint: "[crop species names]"
 ---
 
@@ -23,6 +23,9 @@ On top of the prompt:
   `.claude/skills/import-crop-species-list/scripts/apply_species_plan.py`
   (new species, synonym merges, `--restore` after approval) and
   `apply_scientific_names.py` (scientific names). Both are dry runs by default.
+- Translation backfills (it/pt/nl/sv): build the diff with
+  `scripts/plan_species_translations.py` and only for languages the deployed
+  release supports.
 - New species arrive as `proposed`; a moderator approves them in the UI.
   Read the records back after approval.
 - Logs and pre-write snapshots go to `sync-private/`, never to git.

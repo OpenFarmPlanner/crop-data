@@ -6,12 +6,14 @@ The always-on rules in [`CLAUDE.md`](../../CLAUDE.md) apply as well; the
 reviewed fr/es names live in
 [`docs/crop-species-names-fr-es.md`](../crop-species-names-fr-es.md), and the
 it/pt/nl research and exceptions in
-[`docs/crop-species-names-it-pt-nl.md`](../crop-species-names-it-pt-nl.md).
+[`docs/crop-species-names-it-pt-nl.md`](../crop-species-names-it-pt-nl.md), and
+the Swedish ones in
+[`docs/crop-species-names-sv.md`](../crop-species-names-sv.md).
 
 ## Crop Species Names In Other Languages
 
 When researching names of official crop species for a language other than
-German (including `fr`, `es`, `it`, `pt` and `nl`), keep the identity of the
+German (including `fr`, `es`, `it`, `pt`, `nl` and `sv`), keep the identity of the
 German record and apply the planner's
 [crop taxonomy guidelines](https://github.com/OpenFarmPlanner/planner/blob/main/docs/crop-taxonomy-guidelines.md)
 to that language:
@@ -21,7 +23,8 @@ to that language:
   / `Judía`).
 - The common name is the usual name in the reference country (France for
   `fr`, Spain for `es`, Italy for `it`, Portugal for `pt`, the Netherlands for
-  `nl`). `pt` means European Portuguese (pt-PT), not Brazilian Portuguese.
+  `nl`, Sweden for `sv`). `pt` means European Portuguese (pt-PT), not Brazilian
+  Portuguese. `sv` means sv-SE; Finland Swedish names are synonyms only.
   Verified variants from other countries (Belgium, Switzerland, Canada,
   Brazil, other Latin American countries) are synonyms only when they mean
   the same crop/use form. Do not create `pt-BR` entries or new regional keys.
@@ -59,8 +62,9 @@ not that it is in use.
 The reviewed result lives in
 [`docs/crop-species-names-fr-es.md`](../crop-species-names-fr-es.md). Rows
 with an open flag are not written in Phase 2 until the flag is resolved.
-For Italian, Portuguese and Dutch, use the per-language `reviewed` status in
-the [reference table](../../data/crop-species-names-it-pt-nl.csv). An unresolved
+For Italian, Portuguese, Dutch and Swedish, use the per-language `reviewed`
+status in the [it/pt/nl table](../../data/crop-species-names-it-pt-nl.csv) and
+the [Swedish table](../../data/crop-species-names-sv.csv). An unresolved
 language does not prevent reviewing another language of the same identity.
 Candidate botanical names are evidence to investigate, not approved synonyms.
 

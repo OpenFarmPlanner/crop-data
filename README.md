@@ -31,8 +31,11 @@ live sync logs, and no environment-specific production history belong here.
 - `docs/crop-species-names-it-pt-nl.md` - current-catalogue coverage, source
   decisions and complete Italian, European Portuguese and Dutch name coverage;
   `data/crop-species-names-it-pt-nl.csv` contains the per-language evidence.
+- `docs/crop-species-names-sv.md` - Swedish names, source decisions and rows that
+  still need a Swedish speaker; `data/crop-species-names-sv.csv` contains the
+  evidence.
 - `docs/plant-family-names.md` and `data/plant-family-names.csv` - sourced
-  labels for all 16 plant families in all seven languages.
+  labels for all 16 plant families in eight languages.
 - `scripts/plan_species_translations.py` - offline research validation and
   private translation-only review plans; makes no live requests or writes.
 - `PHASE2_PROMPT.md` - optional prompt for copying approved notes into a private
